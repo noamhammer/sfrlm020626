@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Asset_Tier_based_Rate_Adjustment_V2_Default {
+  decisionTableName = "Asset_Tier_based_Rate_Adjustment_V2"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "AssetRateAdjustment"
+  fullName = "Asset_Tier_based_Rate_Adjustment_V2_Default"
+  _alias = "Asset_Tier_based_Rate_Adjustment_V2_Default"
+}

@@ -1,0 +1,12 @@
+workspace {
+  uid = "2d33967b-d3ce-4cae-b1b2-2172b6b4ae73"
+  state = {
+    provider = "s3"
+    options = {
+      s3 = {
+        bucket = "salto-production-state-static-files"
+        prefix = "03709550-101f-4914-8f45-b1d37cb6ad6a"
+      }
+    }
+  }
+}

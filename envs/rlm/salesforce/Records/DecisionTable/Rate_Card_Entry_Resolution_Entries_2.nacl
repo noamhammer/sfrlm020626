@@ -1,0 +1,126 @@
+salesforce.DecisionTable Rate_Card_Entry_Resolution_Entries_2 {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6 AND 7 AND 8"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "Status"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 8
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "UsageProductId"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductSellingModelId"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "UsageResourceId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateCardType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateCardId"
+      isGroupByField = true
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveFrom"
+      isGroupByField = false
+      isRequired = false
+      operator = "GreaterOrEqual"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateUnitOfMeasureId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 7
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Id"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveTo"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 3
+      usage = "INPUT"
+    },
+  ]
+  description = "Fetch the rate card entry ID based on input values specified in the decision table."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Rate Card Entry Resolution Entries 2"
+  sourceObject = "RateCardEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "RatingDiscovery"
+  fullName = "Rate_Card_Entry_Resolution_Entries_2"
+  _alias = "Rate_Card_Entry_Resolution_Entries_2"
+}

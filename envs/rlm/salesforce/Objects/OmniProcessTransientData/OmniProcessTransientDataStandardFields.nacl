@@ -1,0 +1,108 @@
+type salesforce.OmniProcessTransientData {
+  serviceid Id {
+    apiName = "OmniProcessTransientData.Id"
+    label = "Omni Process Transient Data ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniProcessTransientData.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniProcessTransientData.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniProcessTransientData.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniProcessTransientData.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniProcessTransientData.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniProcessTransientData.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniProcessTransientData.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniProcessTransientData.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text AsyncApexJobIdentifier {
+    apiName = "OmniProcessTransientData.AsyncApexJobIdentifier"
+    label = "Async Apex Job ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text AsyncTransactionIdentifier {
+    apiName = "OmniProcessTransientData.AsyncTransactionIdentifier"
+    label = "Async Transaction ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist AsyncTransactionStatus {
+    apiName = "OmniProcessTransientData.AsyncTransactionStatus"
+    label = "Async Transaction Status"
+    restricted = true
+  }
+  salesforce.LongTextArea InputData {
+    apiName = "OmniProcessTransientData.InputData"
+    label = "Input Data"
+    length = 131072
+  }
+  salesforce.Text ProcessKey {
+    apiName = "OmniProcessTransientData.ProcessKey"
+    label = "Process Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ErrorMessage {
+    apiName = "OmniProcessTransientData.ErrorMessage"
+    label = "Error Message"
+    length = 32768
+  }
+  salesforce.LongTextArea ProcessMetadata {
+    apiName = "OmniProcessTransientData.ProcessMetadata"
+    label = "Process Metadata"
+    length = 32768
+  }
+  salesforce.Picklist ProcessStatus {
+    apiName = "OmniProcessTransientData.ProcessStatus"
+    label = "Process Status"
+    restricted = true
+  }
+  salesforce.Text GlobalKey {
+    apiName = "OmniProcessTransientData.GlobalKey"
+    label = "Global Key"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+}

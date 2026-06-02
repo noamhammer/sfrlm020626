@@ -1,0 +1,14 @@
+salesforce.ListView UsageGrantRenewalPolicy_mine {
+  fullName = "UsageGrantRenewalPolicy.mine"
+  columns = [
+    salesforce.UsageGrantRenewalPolicy.field.Name,
+    salesforce.UsageGrantRenewalPolicy.field.Code,
+    salesforce.UsageGrantRenewalPolicy.field.Status,
+  ]
+  filterScope = "Mine"
+  label = "My Usage Grant Renewal Policies"
+  _parent = [
+    salesforce.UsageGrantRenewalPolicy,
+  ]
+  _alias = "My Usage Grant Renewal Policies"
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules PricingAdjBatchJob {
+  fullName = "PricingAdjBatchJob"
+  _parent = [
+    salesforce.PricingAdjBatchJob,
+  ]
+  _alias = "PricingAdjBatchJob"
+}

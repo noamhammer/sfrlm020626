@@ -1,0 +1,85 @@
+type salesforce.RatingRequest {
+  salesforce.Text ContextDefinition {
+    apiName = "RatingRequest.ContextDefinition"
+    label = "Context Definition"
+    _required = true
+    length = 60
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ContextMapping {
+    apiName = "RatingRequest.ContextMapping"
+    label = "Context Mapping"
+    length = 60
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox DoesExcludeWaterfall {
+    apiName = "RatingRequest.DoesExcludeWaterfall"
+    label = "Exclude Waterfall"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "RatingRequest.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Text RatingProcedureName {
+    apiName = "RatingRequest.RatingProcedureName"
+    label = "Rating Procedure Name"
+    _required = true
+    length = 60
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "RatingRequest.Status"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "RatingRequest.Id"
+    label = "Rating Request ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RatingRequest.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "RatingRequest.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RatingRequest.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RatingRequest.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RatingRequest.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RatingRequest.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RatingRequest.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

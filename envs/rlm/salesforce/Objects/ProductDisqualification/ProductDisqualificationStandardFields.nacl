@@ -1,0 +1,88 @@
+type salesforce.ProductDisqualification {
+  salesforce.Date EffectiveFromDate {
+    apiName = "ProductDisqualification.EffectiveFromDate"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.Date EffectiveToDate {
+    apiName = "ProductDisqualification.EffectiveToDate"
+    label = "Effective To"
+    _required = true
+  }
+  salesforce.Checkbox IsDisqualified {
+    apiName = "ProductDisqualification.IsDisqualified"
+    label = "Disqualified"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductDisqualification.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentProductId {
+    apiName = "ProductDisqualification.ParentProductId"
+    label = "Product ID"
+    relationshipName = "ParentProduct"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "ProductDisqualification.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  salesforce.LongTextArea Reason {
+    apiName = "ProductDisqualification.Reason"
+    label = "Reason"
+    length = 3200
+  }
+  salesforce.Lookup RootProductId {
+    apiName = "ProductDisqualification.RootProductId"
+    label = "Product ID"
+    relationshipName = "RootProduct"
+  }
+  serviceid Id {
+    apiName = "ProductDisqualification.Id"
+    label = "Product Disqualification ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductDisqualification.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductDisqualification.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductDisqualification.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductDisqualification.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductDisqualification.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductDisqualification.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductDisqualification.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

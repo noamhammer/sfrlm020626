@@ -1,0 +1,124 @@
+type salesforce.CreditMemoLineInvoiceLine {
+  salesforce.Currency Amount {
+    apiName = "CreditMemoLineInvoiceLine.Amount"
+    label = "Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.DateTime AppliedDateTime {
+    apiName = "CreditMemoLineInvoiceLine.AppliedDateTime"
+    label = "Applied Date Time"
+  }
+  salesforce.Currency CreditMemoLineBalance {
+    apiName = "CreditMemoLineInvoiceLine.CreditMemoLineBalance"
+    label = "Credit Memo Line Balance"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup CreditMemoLineId {
+    apiName = "CreditMemoLineInvoiceLine.CreditMemoLineId"
+    label = "Credit Memo Line ID"
+    _required = true
+    relationshipName = "CreditMemoLine"
+  }
+  salesforce.TextArea Description {
+    apiName = "CreditMemoLineInvoiceLine.Description"
+    label = "Description"
+  }
+  salesforce.DateTime EffectiveDateTime {
+    apiName = "CreditMemoLineInvoiceLine.EffectiveDateTime"
+    label = "Effective Date Time"
+  }
+  salesforce.Summary ImpactAmount {
+    apiName = "CreditMemoLineInvoiceLine.ImpactAmount"
+    label = "Impact Amount"
+  }
+  salesforce.Currency InvoiceLineBalance {
+    apiName = "CreditMemoLineInvoiceLine.InvoiceLineBalance"
+    label = "Invoice Line Balance"
+    scale = 2
+    precision = 18
+  }
+  salesforce.MasterDetail InvoiceLineId {
+    apiName = "CreditMemoLineInvoiceLine.InvoiceLineId"
+    label = "Invoice Line ID"
+    _required = true
+    relationshipName = "InvoiceLine"
+  }
+  salesforce.Lookup LegalEntityAccountingPeriodId {
+    apiName = "CreditMemoLineInvoiceLine.LegalEntityAccountingPeriodId"
+    label = "Legal Entity Accounting Period ID"
+    relationshipName = "LegalEntityAccountingPeriod"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "CreditMemoLineInvoiceLine.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Lookup RelatedCrMemoLineInvcLineId {
+    apiName = "CreditMemoLineInvoiceLine.RelatedCrMemoLineInvcLineId"
+    label = "Credit Memo Line Invoice Line ID"
+    relationshipName = "RelatedCrMemoLineInvcLine"
+  }
+  salesforce.Picklist Type {
+    apiName = "CreditMemoLineInvoiceLine.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.DateTime UnappliedDateTime {
+    apiName = "CreditMemoLineInvoiceLine.UnappliedDateTime"
+    label = "Unapplied Date Time"
+  }
+  salesforce.Picklist UnappliedStatus {
+    apiName = "CreditMemoLineInvoiceLine.UnappliedStatus"
+    label = "Unapplied Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "CreditMemoLineInvoiceLine.Id"
+    label = "Credit Memo Line Invoice Line ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "CreditMemoLineInvoiceLine.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber CreditMemoLineInvoiceLineNumber {
+    apiName = "CreditMemoLineInvoiceLine.CreditMemoLineInvoiceLineNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "CreditMemoLineInvoiceLine.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "CreditMemoLineInvoiceLine.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "CreditMemoLineInvoiceLine.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "CreditMemoLineInvoiceLine.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "CreditMemoLineInvoiceLine.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

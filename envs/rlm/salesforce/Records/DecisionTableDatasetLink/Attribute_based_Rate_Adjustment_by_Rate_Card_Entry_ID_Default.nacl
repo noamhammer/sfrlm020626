@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Attribute_based_Rate_Adjustment_by_Rate_Card_Entry_ID_Default {
+  decisionTableName = "Attribute_based_Rate_Adjustment_by_Rate_Card_Entry_ID"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "RateAdjustmentByAttribute"
+  fullName = "Attribute_based_Rate_Adjustment_by_Rate_Card_Entry_ID_Default"
+  _alias = "Attribute_based_Rate_Adjustment_by_Rate_Card_Entry_ID_Default"
+}

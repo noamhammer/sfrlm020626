@@ -1,0 +1,60 @@
+salesforce.Layout FulfillmentTaskAssignmentRule_Fulfillment_Task_Assignment_Rule_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FulfillmentTaskAssignmentRuleLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentTaskAssignmentRule.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentTaskAssignmentRule.field.DestinationId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentTaskAssignmentRule.field.Priority
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentTaskAssignmentRule.field.SourceId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentTaskAssignmentRule.field.TaskAllocationType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentTaskAssignmentRule.field.UsageType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentTaskAssignmentRule-Fulfillment Task Assignment Rule Layout"
+  _parent = [
+    salesforce.FulfillmentTaskAssignmentRule,
+  ]
+  _alias = "FulfillmentTaskAssignmentRule-Fulfillment Task Assignment Rule Layout"
+}

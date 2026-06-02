@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Pricebook_Rate_Card_Decision_Table_Default {
+  decisionTableName = "Pricebook_Rate_Card_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "PriceBookRateCard"
+  fullName = "Pricebook_Rate_Card_Decision_Table_Default"
+  _alias = "Pricebook_Rate_Card_Decision_Table_Default"
+}

@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000Iuh2AAC" {
+  Code = "Handheld"
+  DisplayValue = "Handheld"
+  IsDefault = true
+  Name = "Handheld"
+  PicklistId = salesforce.AttributePicklist.instance.S0001
+  Sequence = 1
+  Status = "Active"
+  Value = "Handheld"
+  _alias = "Scanner Type Handheld"
+}

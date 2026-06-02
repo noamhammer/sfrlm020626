@@ -1,0 +1,78 @@
+type salesforce.InvoiceDocument {
+  salesforce.Lookup ContentDocumentId {
+    apiName = "InvoiceDocument.ContentDocumentId"
+    label = "Content Document ID"
+    relationshipName = "ContentDocument"
+  }
+  salesforce.Date DateGenerated {
+    apiName = "InvoiceDocument.DateGenerated"
+    label = "Date Generated"
+  }
+  salesforce.Lookup DocumentGenerationProcessId {
+    apiName = "InvoiceDocument.DocumentGenerationProcessId"
+    label = "Document Generation Process ID"
+    relationshipName = "DocumentGenerationProcess"
+  }
+  salesforce.Text ErrorMessage {
+    apiName = "InvoiceDocument.ErrorMessage"
+    label = "Error Message"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail InvoiceId {
+    apiName = "InvoiceDocument.InvoiceId"
+    label = "Invoice ID"
+    _required = true
+    relationshipName = "Invoice"
+  }
+  salesforce.Picklist Status {
+    apiName = "InvoiceDocument.Status"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "InvoiceDocument.Id"
+    label = "Invoice Document ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvoiceDocument.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber DocumentNumber {
+    apiName = "InvoiceDocument.DocumentNumber"
+    label = "Invoice Document Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvoiceDocument.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvoiceDocument.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvoiceDocument.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvoiceDocument.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvoiceDocument.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

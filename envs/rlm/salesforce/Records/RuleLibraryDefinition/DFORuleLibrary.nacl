@@ -1,0 +1,223 @@
+salesforce.RuleLibraryDefinition DFORuleLibrary {
+  contextDefinition = "SalesTransactionContext__stdctx"
+  contextRuleStatus = "Draft"
+  label = "DRO Rule Library"
+  rulesetDefinitions = {
+    apiName = "DFO_0qDWs0000000U9NMAU_RS"
+    endDate = "2024-10-26T11:59:17.000Z"
+    executionType = "Sequence"
+    label = "DFO_0qDWs0000000U9NMAU_RS"
+    ruleDefinitions = {
+      apiName = "DFO_0qDWs0000000U9NMAU_RS_Rule_1"
+      endDate = "2024-10-25T11:59:17.000Z"
+      label = "DFO_0qDWs0000000U9NMAU_RS_Rule_1"
+      rulePayload = '''
+{
+  "id" : null,
+  "ruleVersionId" : null,
+  "name" : "DFO_0qDWs0000000U9NMAU_RS_Rule_1",
+  "description" : null,
+  "apiName" : "DFO_0qDWs0000000U9NMAU_RS_Rule_1",
+  "usageType" : "Dfo",
+  "ruleLibraryApiName" : "DFORuleLibrary",
+  "usageSubType" : null,
+  "startDate" : 1728472926000,
+  "endDate" : 1729857557000,
+  "createdDate" : 1780411228000,
+  "ruleStatus" : "Active",
+  "rulesetName" : "DFO_0qDWs0000000U9NMAU_RS",
+  "sequenceNumber" : 1,
+  "variables" : [ {
+    "id" : null,
+    "name" : "varMatchedId2Output",
+    "type" : "Variable",
+    "dataType" : "Text",
+    "decimalPlaces" : 0,
+    "contextTag" : null,
+    "value" : null,
+    "attributeId" : null,
+    "aggregateFunction" : null,
+    "groupByTag" : null,
+    "filterCriteriaName" : null,
+    "contextRuleElementType" : "RuleReferenceVariable",
+    "validationName" : "varMatchedId2Output",
+    "collection" : false,
+    "output" : true,
+    "input" : false
+  }, {
+    "id" : null,
+    "name" : "isExecuteStep",
+    "type" : "Variable",
+    "dataType" : "Text",
+    "decimalPlaces" : 0,
+    "contextTag" : null,
+    "value" : null,
+    "attributeId" : null,
+    "aggregateFunction" : null,
+    "groupByTag" : null,
+    "filterCriteriaName" : null,
+    "contextRuleElementType" : "RuleReferenceVariable",
+    "validationName" : "isExecuteStep",
+    "collection" : false,
+    "output" : true,
+    "input" : false
+  }, {
+    "id" : null,
+    "name" : "OLITags_ProductName",
+    "type" : "Tag",
+    "dataType" : "Text",
+    "decimalPlaces" : 0,
+    "contextTag" : "ProductName",
+    "value" : null,
+    "attributeId" : null,
+    "aggregateFunction" : null,
+    "groupByTag" : null,
+    "filterCriteriaName" : null,
+    "contextRuleElementType" : "RuleReferenceVariable",
+    "validationName" : "OLITags_ProductName",
+    "collection" : true,
+    "output" : false,
+    "input" : true
+  }, {
+    "id" : null,
+    "name" : "varCriterian_1Output",
+    "type" : "Variable",
+    "dataType" : "Text",
+    "decimalPlaces" : 0,
+    "contextTag" : null,
+    "value" : null,
+    "attributeId" : null,
+    "aggregateFunction" : null,
+    "groupByTag" : null,
+    "filterCriteriaName" : null,
+    "contextRuleElementType" : "RuleReferenceVariable",
+    "validationName" : "varCriterian_1Output",
+    "collection" : false,
+    "output" : true,
+    "input" : false
+  }, {
+    "id" : null,
+    "name" : "contextNodeId",
+    "type" : "Tag",
+    "dataType" : "Text",
+    "decimalPlaces" : 0,
+    "contextTag" : "LineItem",
+    "value" : null,
+    "attributeId" : null,
+    "aggregateFunction" : null,
+    "groupByTag" : null,
+    "filterCriteriaName" : null,
+    "contextRuleElementType" : "RuleReferenceVariable",
+    "validationName" : "contextNodeId",
+    "collection" : true,
+    "output" : false,
+    "input" : true
+  }, {
+    "id" : null,
+    "name" : "matchingRecordIdList",
+    "type" : "Variable",
+    "dataType" : "Text",
+    "decimalPlaces" : 0,
+    "contextTag" : null,
+    "value" : null,
+    "attributeId" : null,
+    "aggregateFunction" : null,
+    "groupByTag" : null,
+    "filterCriteriaName" : null,
+    "contextRuleElementType" : "RuleReferenceVariable",
+    "validationName" : "matchingRecordIdList",
+    "collection" : false,
+    "output" : true,
+    "input" : false
+  } ],
+  "criteria" : [ {
+    "id" : null,
+    "name" : "Criteria_1",
+    "type" : "Exists",
+    "conditionLogic" : "1",
+    "executionSequence" : 1,
+    "parentFilterCriteria" : null,
+    "conditions" : [ {
+      "id" : null,
+      "name" : "Condition1",
+      "variable" : "OLITags_ProductName",
+      "operator" : "NotEquals",
+      "value" : [ "Udemy Access" ],
+      "valueType" : "Literal",
+      "sequenceNumber" : 1,
+      "matchType" : null,
+      "contextRuleElementType" : "RuleCondition",
+      "validationName" : null
+    } ],
+    "actions" : [ {
+      "id" : null,
+      "name" : "SetOutputValueToVariable",
+      "sequenceNumber" : 1,
+      "cacheIdentifier" : null,
+      "actionType" : "SetValue",
+      "actionParameters" : [ {
+        "id" : null,
+        "name" : "varCriterian_1Output",
+        "value" : "Passed",
+        "valueType" : "Literal",
+        "sequenceNumber" : 1,
+        "sourceCriteriaName" : null,
+        "contextRuleElementType" : "RuleActionParameter",
+        "validationName" : "varCriterian_1Output"
+      }, {
+        "id" : null,
+        "name" : "varMatchedId2Output",
+        "value" : "contextNodeId",
+        "valueType" : "RuleReferenceVariable",
+        "sequenceNumber" : 2,
+        "sourceCriteriaName" : null,
+        "contextRuleElementType" : "RuleActionParameter",
+        "validationName" : "varMatchedId2Output"
+      }, {
+        "id" : null,
+        "name" : "matchingRecordIdList",
+        "value" : "contextNodeId",
+        "valueType" : "RuleReferenceVariable",
+        "sequenceNumber" : 3,
+        "sourceCriteriaName" : null,
+        "contextRuleElementType" : "RuleActionParameter",
+        "validationName" : "matchingRecordIdList"
+      }, {
+        "id" : null,
+        "name" : "isExecuteStep",
+        "value" : "true",
+        "valueType" : "Literal",
+        "sequenceNumber" : 4,
+        "sourceCriteriaName" : null,
+        "contextRuleElementType" : "RuleActionParameter",
+        "validationName" : "isExecuteStep"
+      } ],
+      "contextRuleElementType" : "RuleAction",
+      "validationName" : "SetOutputValueToVariable"
+    } ],
+    "variable" : null,
+    "contextRuleElementType" : "RuleFilterCriteria",
+    "validationName" : "Criteria_1"
+  } ],
+  "actions" : [ ],
+  "hashValues" : null,
+  "ruleVersionNumbers" : [ 1 ],
+  "updateVersion" : true,
+  "contextRuleElementType" : "Rule",
+  "eligibleRule" : false,
+  "validationName" : "DFO_0qDWs0000000U9NMAU_RS_Rule_1"
+}
+'''
+      ruleStatus = "Active"
+      sequenceNumber = 1
+      startDate = "2024-10-09T11:22:06.000Z"
+      usageType = "Dfo"
+    }
+    startDate = "2024-10-09T11:18:49.000Z"
+    status = "Active"
+    usageType = "Dfo"
+  }
+  usageType = "Dfo"
+  fullName = "DFORuleLibrary"
+  _alias = "DRO Rule Library"
+}

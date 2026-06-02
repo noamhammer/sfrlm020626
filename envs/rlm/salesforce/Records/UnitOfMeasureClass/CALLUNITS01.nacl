@@ -1,0 +1,9 @@
+salesforce.UnitOfMeasureClass CALLUNITS01 {
+  Code = "CALLUNITS01"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07EEAS
+  Name = "Call Units"
+  Status = "Active"
+  Type = "Usage"
+  BaseUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07EEAS
+  _alias = "Call Units"
+}

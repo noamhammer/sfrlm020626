@@ -1,0 +1,150 @@
+type salesforce.UsageBillingPeriodItem {
+  salesforce.Lookup AccountId {
+    apiName = "UsageBillingPeriodItem.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Lookup AssetId {
+    apiName = "UsageBillingPeriodItem.AssetId"
+    label = "Asset ID"
+    relationshipName = "Asset"
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "UsageBillingPeriodItem.EndDateTime"
+    label = "End Date Time"
+    _required = true
+  }
+  salesforce.Picklist ErrorCode {
+    apiName = "UsageBillingPeriodItem.ErrorCode"
+    label = "Error Code"
+    restricted = true
+  }
+  salesforce.Text ErrorDescription {
+    apiName = "UsageBillingPeriodItem.ErrorDescription"
+    label = "Error Description"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown ExternalGrantBindingTarget {
+    apiName = "UsageBillingPeriodItem.ExternalGrantBindingTarget"
+  }
+  salesforce.Lookup GrantBindingTargetId {
+    apiName = "UsageBillingPeriodItem.GrantBindingTargetId"
+    label = "Grant Binding Target ID"
+    relationshipName = "GrantBindingTarget"
+  }
+  salesforce.Currency OverageAmount {
+    apiName = "UsageBillingPeriodItem.OverageAmount"
+    label = "Overage Amount"
+    _required = true
+    scale = 2
+    precision = 14
+  }
+  salesforce.Number OverageQuantity {
+    apiName = "UsageBillingPeriodItem.OverageQuantity"
+    label = "Overage Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "UsageBillingPeriodItem.StartDateTime"
+    label = "Start Date Time"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "UsageBillingPeriodItem.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number TotalUsedQuantity {
+    apiName = "UsageBillingPeriodItem.TotalUsedQuantity"
+    label = "Total Used Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup UoMId {
+    apiName = "UsageBillingPeriodItem.UoMId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "UoM"
+  }
+  salesforce.Lookup UsageEntitlementBucketId {
+    apiName = "UsageBillingPeriodItem.UsageEntitlementBucketId"
+    label = "Usage Entitlement Bucket ID"
+    _required = true
+    relationshipName = "UsageEntitlementBucket"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "UsageBillingPeriodItem.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "UsageBillingPeriodItem.Id"
+    label = "Liable Summary ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UsageBillingPeriodItem.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageBillingPeriodItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber UsageBillingPeriodItemNum {
+    apiName = "UsageBillingPeriodItem.UsageBillingPeriodItemNum"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageBillingPeriodItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageBillingPeriodItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageBillingPeriodItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageBillingPeriodItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageBillingPeriodItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup UsageEntitlementAccountId {
+    apiName = "UsageBillingPeriodItem.UsageEntitlementAccountId"
+    label = "Usage Entitlement Account ID"
+    relationshipName = "UsageEntitlementAccount"
+  }
+  salesforce.Summary OverageAmountDerived {
+    apiName = "UsageBillingPeriodItem.OverageAmountDerived"
+    label = "Overage Amount Derived"
+    scale = 6
+    precision = 18
+  }
+}

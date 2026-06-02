@@ -1,0 +1,9 @@
+salesforce.ListView OmniESignatureTemplate_All_OmniESignatureTemplates {
+  fullName = "OmniESignatureTemplate.All_OmniESignatureTemplates"
+  filterScope = "Everything"
+  label = "All Omni Electronic Signature Templates"
+  _parent = [
+    salesforce.OmniESignatureTemplate,
+  ]
+  _alias = "All Omni Electronic Signature Templates"
+}

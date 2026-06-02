@@ -1,0 +1,12 @@
+salesforce.EmailTemplate unfiled_public_ContractQ3Template@zcd {
+  available = true
+  encodingKey = "UTF-8"
+  name = "ContractQ3Template"
+  style = "none"
+  subject = "Your request to activate Contract {!Contract.ContractNumber} - CLM Team"
+  type = "text"
+  uiType = "Aloha"
+  fullName = "unfiled$public/ContractQ3Template"
+  content = file("salesforce/Records/EmailTemplate/unfiled$public/ContractQ3Template/ContractQ3Template.email")
+  _alias = "unfiled$public/ContractQ3Template"
+}

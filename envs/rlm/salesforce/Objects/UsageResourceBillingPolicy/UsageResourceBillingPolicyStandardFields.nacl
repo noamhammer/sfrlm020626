@@ -1,0 +1,74 @@
+type salesforce.UsageResourceBillingPolicy {
+  salesforce.Text Code {
+    apiName = "UsageResourceBillingPolicy.Code"
+    label = "Code"
+    _required = true
+    length = 80
+    unique = true
+    caseSensitive = true
+  }
+  salesforce.Text Name {
+    apiName = "UsageResourceBillingPolicy.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "UsageResourceBillingPolicy.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist UsageAccumulationMethod {
+    apiName = "UsageResourceBillingPolicy.UsageAccumulationMethod"
+    label = "Usage Accumulation Method"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist UsageAccumulationPeriod {
+    apiName = "UsageResourceBillingPolicy.UsageAccumulationPeriod"
+    label = "Usage Accumulation Period"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "UsageResourceBillingPolicy.Id"
+    label = "Usage Aggregation Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageResourceBillingPolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageResourceBillingPolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageResourceBillingPolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageResourceBillingPolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageResourceBillingPolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageResourceBillingPolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,85 @@
+salesforce.CustomApplication Revenue_Lifecycle_Management {
+  actionOverrides = [
+    {
+      actionName = "View"
+      comment = "Action override created by Lightning App Builder during activation."
+      content = "Order_Record_Page"
+      formFactor = "Large"
+      skipRecordTypeSelect = false
+      type = "Flexipage"
+      pageOrSobjectType = "Order"
+    },
+    {
+      actionName = "View"
+      comment = "Action override created by Lightning App Builder during activation."
+      content = "Order_Record_Page"
+      formFactor = "Small"
+      skipRecordTypeSelect = false
+      type = "Flexipage"
+      pageOrSobjectType = "Order"
+    },
+  ]
+  brand = {
+    headerColor = "#0070D2"
+    shouldOverrideOrgTheme = false
+  }
+  formFactors = [
+    "Small",
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Revenue Lifecycle Management"
+  navType = "Console"
+  tabs = [
+    "standard-Account",
+    "standard-Contact",
+    "standard-Opportunity",
+    "standard-Quote",
+    "standard-Order",
+    "standard-Contract",
+    "standard-report",
+    "standard-Dashboard",
+  ]
+  uiType = "Lightning"
+  utilityBar = "Revenue_Lifecycle_Management_UtilityBar"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-Account"
+      },
+      {
+        fieldName = "AccountId"
+        tab = "standard-Contact"
+      },
+      {
+        tab = "standard-Contract"
+      },
+      {
+        tab = "standard-Dashboard"
+      },
+      {
+        fieldName = "AccountId"
+        tab = "standard-Opportunity"
+      },
+      {
+        tab = "standard-Order"
+      },
+      {
+        tab = "standard-Quote"
+      },
+      {
+        tab = "standard-report"
+      },
+    ]
+  }
+  fullName = "Revenue_Lifecycle_Management"
+  _generated_dependencies = [
+    {
+      reference = salesforce.LightningPage.instance.Revenue_Lifecycle_Management_UtilityBar
+    },
+  ]
+  _alias = "Revenue Lifecycle Management"
+}

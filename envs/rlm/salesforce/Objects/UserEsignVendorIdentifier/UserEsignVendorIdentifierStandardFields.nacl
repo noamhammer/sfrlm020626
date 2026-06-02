@@ -1,0 +1,75 @@
+type salesforce.UserEsignVendorIdentifier {
+  salesforce.Text ExternalUserIdentifier {
+    apiName = "UserEsignVendorIdentifier.ExternalUserIdentifier"
+    label = "External User Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup UserId {
+    apiName = "UserEsignVendorIdentifier.UserId"
+    label = "User ID"
+    _required = true
+    relationshipName = "User"
+  }
+  salesforce.Picklist Vendor {
+    apiName = "UserEsignVendorIdentifier.Vendor"
+    label = "Vendor"
+    restricted = true
+  }
+  salesforce.Picklist VendorType {
+    apiName = "UserEsignVendorIdentifier.VendorType"
+    label = "Vendor Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "UserEsignVendorIdentifier.Id"
+    label = "User Esignature Vendor Identifier ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UserEsignVendorIdentifier.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UserEsignVendorIdentifier.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "UserEsignVendorIdentifier.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UserEsignVendorIdentifier.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UserEsignVendorIdentifier.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UserEsignVendorIdentifier.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UserEsignVendorIdentifier.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UserEsignVendorIdentifier.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

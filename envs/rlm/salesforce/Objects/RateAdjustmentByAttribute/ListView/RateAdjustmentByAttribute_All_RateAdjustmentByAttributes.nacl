@@ -1,0 +1,9 @@
+salesforce.ListView RateAdjustmentByAttribute_All_RateAdjustmentByAttributes {
+  fullName = "RateAdjustmentByAttribute.All_RateAdjustmentByAttributes"
+  filterScope = "Everything"
+  label = "All Rate Adjustments By Attribute"
+  _parent = [
+    salesforce.RateAdjustmentByAttribute,
+  ]
+  _alias = "All Rate Adjustments By Attribute"
+}

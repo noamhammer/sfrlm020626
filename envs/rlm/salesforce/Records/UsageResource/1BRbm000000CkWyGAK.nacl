@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkWyGAK" {
+  Category = "Usage"
+  Code = "API004"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07CEAS
+  Name = "Error Logs"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNldAAG
+  _alias = "Error Logs"
+}

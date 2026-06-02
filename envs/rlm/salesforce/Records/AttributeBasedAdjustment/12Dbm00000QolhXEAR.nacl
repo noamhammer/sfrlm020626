@@ -1,0 +1,16 @@
+salesforce.AttributeBasedAdjustment "12Dbm00000QolhXEAR" {
+  AdjustmentType = "Percentage"
+  AdjustmentValue = 10
+  AttributeBasedAdjRuleId = salesforce.AttributeBasedAdjRule.instance.12Hbm000000O0jfEAC
+  AttributeCount = 1
+  EffectiveFrom = "2024-07-10T07:08:00.000+0000"
+  PriceAdjustmentScheduleId = salesforce.PriceAdjustmentSchedule.instance.84Xbm000000K3GHEA0
+  PricingTerm = 1
+  PricingTermUnit = "Months"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUOAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
+  SellingModelType = "TermDefined"
+  AttributeAdjConditionsHash = "cfb7f0d0a8613362423b2ccf0edd1ba3"
+  ScheduleType = "Attribute"
+  _alias = "T001 Service Basic Training Term Based - Monthly Percentage"
+}

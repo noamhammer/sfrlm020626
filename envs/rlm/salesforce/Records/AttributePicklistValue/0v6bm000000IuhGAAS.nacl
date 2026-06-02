@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IuhGAAS" {
+  Code = "PasteColor325"
+  DisplayValue = "Paste 3.251"
+  IsDefault = false
+  Name = "PasteColorRatio325"
+  PicklistId = salesforce.AttributePicklist.instance.PCR0090345
+  Sequence = 2
+  Status = "Active"
+  Value = "3.251"
+  _alias = "Paste Color Ratio PasteColorRatio325"
+}

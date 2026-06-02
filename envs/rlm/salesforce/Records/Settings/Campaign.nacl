@@ -1,0 +1,11 @@
+salesforce.CampaignSettings {
+  aiAttributionTimeframe = 6
+  enableAccountsAsCM = false
+  enableAutoCampInfluenceDisabled = false
+  enableCampaignHistoryTrackEnabled = false
+  enableCampaignInfluence2 = true
+  enableCampaignMemberTWCF = true
+  enableSuppressNoValueCI2 = false
+  fullName = "Campaign"
+  _alias = "Campaign"
+}

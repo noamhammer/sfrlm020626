@@ -1,0 +1,7 @@
+salesforce.ProductSellingModel "0jPbm000000Gsm5EAC" {
+  DoesAutoRenewAssetByDefault = false
+  Name = "One Time"
+  SellingModelType = "OneTime"
+  Status = "Active"
+  _alias = "One Time"
+}

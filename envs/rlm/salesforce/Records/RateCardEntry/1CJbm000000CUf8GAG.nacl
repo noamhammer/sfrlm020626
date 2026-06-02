@@ -1,0 +1,16 @@
+salesforce.RateCardEntry "1CJbm000000CUf8GAG" {
+  DefaultUnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.DAT005
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07BEAS
+  EffectiveFrom = "2025-01-01T08:00:00.000+0000"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUYAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
+  RateCardId = salesforce.RateCard.instance.1CIbm000000CeJSGA0
+  RateNegotiation = "Negotiable"
+  RateUnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.CURR004
+  RateUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07HEAS
+  Status = "Active"
+  UsageResourceId = salesforce.UsageResource.instance.1BRbm000000CkWwGAK
+  RateCardType = "Tier"
+  RateUnitOfMeasureName = "USD"
+  _alias = "API Access Premium Tier Rate Card Data Transfers"
+}

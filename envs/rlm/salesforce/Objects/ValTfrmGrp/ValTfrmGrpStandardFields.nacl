@@ -1,0 +1,83 @@
+type salesforce.ValTfrmGrp {
+  salesforce.Picklist DestinationPrimitiveType {
+    apiName = "ValTfrmGrp.DestinationPrimitiveType"
+    label = "Destination Primitive Data Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Checkbox IsDestinationEnumerated {
+    apiName = "ValTfrmGrp.IsDestinationEnumerated"
+    label = "Is Destination an Enumeration"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSourceEnumerated {
+    apiName = "ValTfrmGrp.IsSourceEnumerated"
+    label = "Is Source an Enumeration"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "ValTfrmGrp.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist SourcePrimitiveType {
+    apiName = "ValTfrmGrp.SourcePrimitiveType"
+    label = "Source Primitive Data Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "ValTfrmGrp.UsageType"
+    label = "Usage Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ValTfrmGrp.Id"
+    label = "Value Transformation Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ValTfrmGrp.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ValTfrmGrp.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ValTfrmGrp.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ValTfrmGrp.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ValTfrmGrp.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ValTfrmGrp.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ValTfrmGrp.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,96 @@
+salesforce.DecisionTable Price_Adjustment_Tier_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6 AND 7"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "PriceAdjustmentScheduleId"
+      isGroupByField = true
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Product2Id"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "LowerBound"
+      isGroupByField = false
+      isRequired = false
+      operator = "GreaterOrEqual"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "TierType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "UpperBound"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessOrEqual"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductSellingModelId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "TierValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveFrom"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveTo"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 7
+      usage = "INPUT"
+    },
+  ]
+  description = "Price Adjustment Tier Decision Table"
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Volume Discount Entries"
+  sourceObject = "PriceAdjustmentTier"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultPricing"
+  fullName = "Price_Adjustment_Tier_Decision_Table"
+  _alias = "Price_Adjustment_Tier_Decision_Table"
+}

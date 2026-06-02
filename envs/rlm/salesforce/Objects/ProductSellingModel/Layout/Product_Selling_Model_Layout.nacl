@@ -1,0 +1,132 @@
+salesforce.Layout ProductSellingModel_Product_Selling_Model_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductSellingModel.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductSellingModel.field.PricingTerm
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductSellingModel.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductSellingModel.field.SellingModelType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductSellingModel.field.PricingTermUnit
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductSellingModel.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductSellingModel.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductSellingModel.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductSellingModel.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "TierType",
+        "TierValue",
+      ]
+      relatedList = "PriceAdjustmentTier"
+    },
+    {
+      fields = [
+        "Name",
+        "Product",
+        "AdjustmentType",
+        "AdjustmentValue",
+      ]
+      relatedList = "BundleBasedAdjustmentRelatedList"
+    },
+    {
+      fields = [
+        "Name",
+        "Product",
+        "AdjustmentType",
+        "AdjustmentValue",
+      ]
+      relatedList = "AttributeBasedAdjustmentRelatedList"
+    },
+    {
+      fields = [
+        "ProductSellingModelOption",
+        "ProductSellingModel",
+        "Product2",
+        "ProrationPolicy",
+      ]
+      relatedList = "ProductSellingModelOptionRelatedList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hO9000003Id2x"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "ProductSellingModel-Product Selling Model Layout"
+  _parent = [
+    salesforce.ProductSellingModel,
+  ]
+  _alias = "ProductSellingModel-Product Selling Model Layout"
+}

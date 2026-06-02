@@ -1,0 +1,627 @@
+salesforce.ExpressionSetDefinition Default_Rating_Discovery_Procedure {
+  contextDefinitions = "RatingDiscoveryContextExt"
+  interfaceSourceType = "RatingDiscoveryProcedure"
+  label = "Default Rating Discovery Procedure"
+  processType = "RatingDiscovery"
+  template = false
+  versions = [
+    {
+      fullName = "Default_Rating_Discovery_Procedure_V1"
+      decimalScale = 2
+      description = "Default Rating Discovery Procedure"
+      expressionSetDefinition = salesforce.ExpressionSetDefinition.instance.Default_Rating_Discovery_Procedure
+      interfaceSourceType = "RatingDiscoveryProcedure"
+      label = "Default Rating Discovery Procedure"
+      processType = "RatingDiscovery"
+      rank = 1
+      shouldShowExplExternally = false
+      startDate = "2024-10-01T22:30:00.000Z"
+      status = "Inactive"
+      steps = [
+        {
+          actionType = "RateCardEntryResolution"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "RateCardId"
+                output = false
+                type = "Parameter"
+                value = "RateCardId"
+              },
+              {
+                input = true
+                name = "EffectiveFrom"
+                output = false
+                type = "Parameter"
+                value = "FilterEffectiveFrom"
+              },
+              {
+                input = true
+                name = "UsageResourceId"
+                output = false
+                type = "Parameter"
+                value = "FilterUsageResource"
+              },
+              {
+                input = true
+                name = "ProductId"
+                output = false
+                type = "Parameter"
+                value = "FilterProduct"
+              },
+              {
+                input = true
+                name = "RateUnitOfMeasureId"
+                output = false
+                type = "Parameter"
+                value = "FilterRateUom"
+              },
+              {
+                input = true
+                name = "LookUpName"
+                output = false
+                type = "Literal"
+                value = "Rate Card Entry Resolution Entries"
+              },
+              {
+                input = true
+                name = "LookUpId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000Fsd5EAC"
+              },
+              {
+                input = true
+                name = "LookUpApiName"
+                output = false
+                type = "Literal"
+                value = "RateCardEntry_Resolution_Decision_Table"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = false
+                name = "DefaultUnitOfMeasureId"
+                output = true
+                type = "Parameter"
+                value = "DefaultUnitOfMeasure"
+              },
+              {
+                input = false
+                name = "Id"
+                output = true
+                type = "Parameter"
+                value = "RateCardEntryId"
+              },
+              {
+                input = false
+                name = "Rate"
+                output = true
+                type = "Parameter"
+                value = "Rate"
+              },
+              {
+                input = false
+                name = "RateUnitOfMeasureName"
+                output = true
+                type = "Parameter"
+                value = "RateUnitOfMeasureName"
+              },
+              {
+                input = false
+                name = "UsageProductId"
+                output = true
+                type = "Parameter"
+                value = "UsageProduct"
+              },
+              {
+                input = false
+                name = "RateCardEntryId"
+                output = true
+                type = "Parameter"
+                value = "RateCardEntryId"
+              },
+            ]
+          }
+          description = "Get Rate Card Entries"
+          label = "Get Rate Card Entries"
+          name = "GetRateCardEntries"
+          resultIncluded = false
+          sequenceNumber = 2
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+        {
+          actionType = "RateCardResolution"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "PriceBookId"
+                output = false
+                type = "Parameter"
+                value = "PricebookId"
+              },
+              {
+                input = true
+                name = "LookUpName"
+                output = false
+                type = "Literal"
+                value = "Pricebook Rate Card Entries"
+              },
+              {
+                input = true
+                name = "LookUpId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000Fsd8EAC"
+              },
+              {
+                input = true
+                name = "LookUpApiName"
+                output = false
+                type = "Literal"
+                value = "Pricebook_Rate_Card_Decision_Table"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = false
+                name = "RateCardId"
+                output = true
+                type = "Parameter"
+                value = "RateCardId"
+              },
+              {
+                input = false
+                name = "RateCardType"
+                output = true
+                type = "Parameter"
+                value = "RCType"
+              },
+            ]
+          }
+          description = "Get Rate Cards"
+          label = "Get Rate Cards"
+          name = "GetRateCards"
+          resultIncluded = false
+          sequenceNumber = 1
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+        {
+          actionType = "RateAdjustmentByTierResolution"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "RateCardEntryId"
+                output = false
+                type = "Parameter"
+                value = "RateCardEntryId"
+              },
+              {
+                input = true
+                name = "LookUpName"
+                output = false
+                type = "Literal"
+                value = "Rate Adjustment by Tier Resolution Entries"
+              },
+              {
+                input = true
+                name = "LookUpId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000Fsd7EAC"
+              },
+              {
+                input = true
+                name = "LookUpApiName"
+                output = false
+                type = "Literal"
+                value = "Rate_Adjustment_by_Tier_Resolution_Decision_Table"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = false
+                name = "AdjustmentType"
+                output = true
+                type = "Parameter"
+                value = "TierAdjustmentType"
+              },
+              {
+                input = false
+                name = "AdjustmentValue"
+                output = true
+                type = "Parameter"
+                value = "TierAdjustmentValue"
+              },
+              {
+                input = false
+                name = "Id"
+                output = true
+                type = "Parameter"
+                value = "RateAdjustmentByTierId"
+              },
+              {
+                input = false
+                name = "LowerBound"
+                output = true
+                type = "Parameter"
+                value = "TierLowerBound"
+              },
+              {
+                input = false
+                name = "UpperBound"
+                output = true
+                type = "Parameter"
+                value = "TierUpperBound"
+              },
+              {
+                input = false
+                name = "RateAdjustmentByTierId"
+                output = true
+                type = "Parameter"
+                value = "RateAdjustmentByTierId"
+              },
+            ]
+          }
+          label = "Get Tier-Based Rate Adjustments"
+          name = "GetTierBasedRateAdjustments"
+          resultIncluded = true
+          sequenceNumber = 3
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+      ]
+      versionNumber = 1
+    },
+    {
+      fullName = "Default_Rating_Discovery_Procedure_Default_Rating_Discovery_Procedure_v2"
+      decimalScale = 2
+      description = "Default Rating Discovery Procedure"
+      expressionSetDefinition = salesforce.ExpressionSetDefinition.instance.Default_Rating_Discovery_Procedure
+      interfaceSourceType = "RatingDiscoveryProcedure"
+      label = "Default Rating Discovery Procedure v2"
+      processType = "RatingDiscovery"
+      rank = 2
+      shouldShowExplExternally = false
+      startDate = "2025-02-25T20:28:03.000Z"
+      status = "Active"
+      steps = [
+        {
+          actionType = "RateCardEntryResolution"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "RateCardId"
+                output = false
+                type = "Parameter"
+                value = "RateCardId"
+              },
+              {
+                input = true
+                name = "EffectiveFrom"
+                output = false
+                type = "Parameter"
+                value = "FilterEffectiveFrom"
+              },
+              {
+                input = true
+                name = "UsageResourceId"
+                output = false
+                type = "Parameter"
+                value = "FilterUsageResource"
+              },
+              {
+                input = true
+                name = "ProductId"
+                output = false
+                type = "Parameter"
+                value = "FilterProduct"
+              },
+              {
+                input = true
+                name = "RateUnitOfMeasureId"
+                output = false
+                type = "Parameter"
+                value = "FilterRateUom"
+              },
+              {
+                input = true
+                name = "Status"
+                output = false
+                type = "Parameter"
+                value = "Constant_Rate_Card_Entry_Status"
+              },
+              {
+                input = true
+                name = "LookUpName"
+                output = false
+                type = "Literal"
+                value = "Rate Card Entry Resolution Entries 2"
+              },
+              {
+                input = true
+                name = "LookUpId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000FsdGEAS"
+              },
+              {
+                input = true
+                name = "LookUpApiName"
+                output = false
+                type = "Literal"
+                value = "Rate_Card_Entry_Resolution_Entries_2"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = false
+                name = "Id"
+                output = true
+                type = "Parameter"
+                value = "RateCardEntryId"
+              },
+              {
+                input = false
+                name = "Rate"
+                output = true
+                type = "Parameter"
+                value = "Rate"
+              },
+              {
+                input = false
+                name = "RateCardType"
+                output = true
+                type = "Parameter"
+                value = "RCType"
+              },
+              {
+                input = false
+                name = "RateUnitOfMeasureName"
+                output = true
+                type = "Parameter"
+                value = "RateUnitOfMeasureName"
+              },
+              {
+                input = false
+                name = "UsageProductId"
+                output = true
+                type = "Parameter"
+                value = "UsageProduct"
+              },
+              {
+                input = false
+                name = "RateCardEntryId"
+                output = true
+                type = "Parameter"
+                value = "RateCardEntryId"
+              },
+            ]
+          }
+          description = "Get Rate Card Entries"
+          label = "Get Rate Card Entries"
+          name = "GetRateCardEntries"
+          resultIncluded = false
+          sequenceNumber = 2
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+        {
+          actionType = "RateCardResolution"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "PriceBookId"
+                output = false
+                type = "Parameter"
+                value = "PricebookId"
+              },
+              {
+                input = true
+                name = "LookUpName"
+                output = false
+                type = "Literal"
+                value = "Pricebook Rate Card Entries"
+              },
+              {
+                input = true
+                name = "LookUpId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000Fsd8EAC"
+              },
+              {
+                input = true
+                name = "LookUpApiName"
+                output = false
+                type = "Literal"
+                value = "Pricebook_Rate_Card_Decision_Table"
+              },
+              {
+                input = true
+                name = "UsageType"
+                output = false
+                type = "Literal"
+                value = "RatingDiscovery"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = false
+                name = "RateCardId"
+                output = true
+                type = "Parameter"
+                value = "RateCardId"
+              },
+              {
+                input = false
+                name = "RateCardType"
+                output = true
+                type = "Parameter"
+                value = "RCType"
+              },
+            ]
+          }
+          description = "Get Rate Cards"
+          label = "Get Rate Cards"
+          name = "GetRateCards"
+          resultIncluded = false
+          sequenceNumber = 1
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+        {
+          actionType = "RateAdjustmentByTierResolution"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "RateCardEntryId"
+                output = false
+                type = "Parameter"
+                value = "RateCardEntryId"
+              },
+              {
+                input = true
+                name = "LookUpName"
+                output = false
+                type = "Literal"
+                value = "Rate Adjustment by Tier Resolution Entries"
+              },
+              {
+                input = true
+                name = "LookUpId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000Fsd7EAC"
+              },
+              {
+                input = true
+                name = "LookUpApiName"
+                output = false
+                type = "Literal"
+                value = "Rate_Adjustment_by_Tier_Resolution_Decision_Table"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = false
+                name = "AdjustmentType"
+                output = true
+                type = "Parameter"
+                value = "TierAdjustmentType"
+              },
+              {
+                input = false
+                name = "AdjustmentValue"
+                output = true
+                type = "Parameter"
+                value = "TierAdjustmentValue"
+              },
+              {
+                input = false
+                name = "Id"
+                output = true
+                type = "Parameter"
+                value = "RateAdjustmentByTierId"
+              },
+              {
+                input = false
+                name = "LowerBound"
+                output = true
+                type = "Parameter"
+                value = "TierLowerBound"
+              },
+              {
+                input = false
+                name = "UpperBound"
+                output = true
+                type = "Parameter"
+                value = "TierUpperBound"
+              },
+              {
+                input = false
+                name = "RateAdjustmentByTierId"
+                output = true
+                type = "Parameter"
+                value = "RateAdjustmentByTierId"
+              },
+            ]
+          }
+          description = "Get Tier-Based Rate Adjustments"
+          label = "Get Tier-Based Rate Adjustments"
+          name = "GetTierBasedRateAdjustments"
+          resultIncluded = true
+          sequenceNumber = 3
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+      ]
+      variables = [
+        {
+          collection = false
+          dataType = "Text"
+          decimalPlaces = 2
+          description = "Constant_Rate_Card_Entry_Status"
+          input = false
+          name = "Constant_Rate_Card_Entry_Status"
+          output = false
+          type = "Constant"
+          value = "Active"
+        },
+      ]
+      versionNumber = 2
+    },
+  ]
+  fullName = "Default_Rating_Discovery_Procedure"
+  _alias = "Default Rating Discovery Procedure"
+}

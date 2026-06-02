@@ -1,0 +1,950 @@
+salesforce.ContextDefinition BrowseProductsCtxDefinition {
+  canBeReferenceDefinition = false
+  contextDefinitionVersions = {
+    contextMappings = [
+      {
+        contextMappingIntents = [
+          {
+            mappingIntent = "hydration"
+          },
+          {
+            mappingIntent = "persistence"
+          },
+          {
+            mappingIntent = "association"
+          },
+          {
+            mappingIntent = "translation"
+          },
+        ]
+        contextNodeMappings = [
+          {
+            contextAttributeMappings = [
+              {
+                contextAttrHydrationDetails = {
+                  objectName = "Quote"
+                  queryAttribute = "ProposalDuration__c"
+                }
+                contextAttribute = "ProposedDuration"
+                contextInputAttributeName = "ProposedDuration"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  objectName = "Quote"
+                  queryAttribute = "ProposedACV__c"
+                }
+                contextAttribute = "ProposedACV"
+                contextInputAttributeName = "ProposedACV"
+              },
+            ]
+            contextNode = "Quote"
+            object = "Quote"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttrHydrationDetails = {
+                  objectName = "Account"
+                  queryAttribute = "Industry"
+                }
+                contextAttribute = "Industry"
+                contextInputAttributeName = "Industry"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  objectName = "Account"
+                  queryAttribute = "NumberOfEmployees"
+                }
+                contextAttribute = "NumberOfEmployees"
+                contextInputAttributeName = "NumberOfEmployees"
+              },
+              {
+                contextAttribute = "AccountId"
+                contextInputAttributeName = "AccountId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Account/AccountId"
+              },
+              {
+                contextAttribute = "CurrencyIsoCode"
+                contextInputAttributeName = "CurrencyIsoCode"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Account/CurrencyIsoCode"
+              },
+              {
+                contextAttribute = "ContactId"
+                contextInputAttributeName = "ContactId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Account/ContactId"
+              },
+            ]
+            contextNode = "Account"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Account"
+            object = "Account"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttribute = "CatalogId"
+                contextInputAttributeName = "CatalogId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Catalog/CatalogId"
+              },
+              {
+                contextAttribute = "CurrentDate"
+                contextInputAttributeName = "CurrentDate"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Catalog/CurrentDate"
+              },
+            ]
+            contextNode = "Catalog"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Catalog"
+            object = "Catalog"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttribute = "CategoryId"
+                contextInputAttributeName = "CategoryId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Category/CategoryId"
+              },
+              {
+                contextAttribute = "IsCategoryQualified"
+                contextInputAttributeName = "IsCategoryQualified"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Category/IsCategoryQualified"
+              },
+              {
+                contextAttribute = "CategoryDisqualifiedReason"
+                contextInputAttributeName = "CategoryDisqualifiedReason"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Category/CategoryDisqualifiedReason"
+              },
+            ]
+            contextNode = "Category"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/Category"
+            object = "Category"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttribute = "Id"
+                contextInputAttributeName = "Id"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/Id"
+              },
+              {
+                contextAttribute = "ProductId"
+                contextInputAttributeName = "ProductId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/ProductId"
+              },
+              {
+                contextAttribute = "RootProductId"
+                contextInputAttributeName = "RootProductId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/RootProductId"
+              },
+              {
+                contextAttribute = "ParentProductId"
+                contextInputAttributeName = "ParentProductId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/ParentProductId"
+              },
+              {
+                contextAttribute = "CategoryId"
+                contextInputAttributeName = "CategoryId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/CategoryId"
+              },
+              {
+                contextAttribute = "CatalogId"
+                contextInputAttributeName = "CatalogId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/CatalogId"
+              },
+              {
+                contextAttribute = "Name"
+                contextInputAttributeName = "Name"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/Name"
+              },
+              {
+                contextAttribute = "Code"
+                contextInputAttributeName = "Code"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/Code"
+              },
+              {
+                contextAttribute = "MaxQuantity"
+                contextInputAttributeName = "MaxQuantity"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/MaxQuantity"
+              },
+              {
+                contextAttribute = "MinQuantity"
+                contextInputAttributeName = "MinQuantity"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/MinQuantity"
+              },
+              {
+                contextAttribute = "Quantity"
+                contextInputAttributeName = "Quantity"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/Quantity"
+              },
+              {
+                contextAttribute = "IsQualified"
+                contextInputAttributeName = "IsQualified"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/IsQualified"
+              },
+              {
+                contextAttribute = "Reason"
+                contextInputAttributeName = "Reason"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/Reason"
+              },
+              {
+                contextAttribute = "AdditionalProductInformation"
+                contextInputAttributeName = "AdditionalProductInformation"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct/AdditionalProductInformation"
+              },
+            ]
+            contextNode = "CategoryProduct"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/CategoryProduct"
+            object = "CategoryProduct"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttribute = "PricingId"
+                contextInputAttributeName = "PricingId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/PricingId"
+              },
+              {
+                contextAttribute = "PricingProductId"
+                contextInputAttributeName = "PricingProductId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/PricingProductId"
+              },
+              {
+                contextAttribute = "ProductSellingModelId"
+                contextInputAttributeName = "ProductSellingModelId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/ProductSellingModelId"
+              },
+              {
+                contextAttribute = "ProductQuantity"
+                contextInputAttributeName = "ProductQuantity"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/ProductQuantity"
+              },
+              {
+                contextAttribute = "PricebookId"
+                contextInputAttributeName = "PricebookId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/PricebookId"
+              },
+              {
+                contextAttribute = "PricingCurrencyCode"
+                contextInputAttributeName = "PricingCurrencyCode"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/PricingCurrencyCode"
+              },
+              {
+                contextAttribute = "UnitPrice"
+                contextInputAttributeName = "UnitPrice"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/UnitPrice"
+              },
+              {
+                contextAttribute = "IsDerived"
+                contextInputAttributeName = "IsDerived"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/IsDerived"
+              },
+              {
+                contextAttribute = "NetUnitPrice"
+                contextInputAttributeName = "NetUnitPrice"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/NetUnitPrice"
+              },
+              {
+                contextAttribute = "SubTotal"
+                contextInputAttributeName = "SubTotal"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/SubTotal"
+              },
+              {
+                contextAttribute = "PriceBookEntryId"
+                contextInputAttributeName = "PriceBookEntryId"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/PriceBookEntryId"
+              },
+              {
+                contextAttribute = "PriceWaterFall"
+                contextInputAttributeName = "PriceWaterFall"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/PriceWaterFall"
+              },
+              {
+                contextAttribute = "PricingErrorMessage"
+                contextInputAttributeName = "PricingErrorMessage"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/PricingErrorMessage"
+              },
+              {
+                contextAttribute = "AdditionalPricingInformation"
+                contextInputAttributeName = "AdditionalPricingInformation"
+                inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct/AdditionalPricingInformation"
+              },
+            ]
+            contextNode = "PricingProduct"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping/PricingProduct"
+            object = "PricingProduct"
+          },
+        ]
+        default = true
+        description = "Mapping for Product Discovery flow"
+        inheritedFrom = "ProductDiscoveryContext__stdctx/version/ProductDiscoveryMapping"
+        title = "ProductDiscoveryMapping"
+      },
+    ]
+    contextNodes = [
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              title = "ProposedDuration"
+            }
+            customMappingAllowed = false
+            dataType = "picklist"
+            fieldType = "input"
+            key = false
+            title = "ProposedDuration"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              title = "ProposedACV"
+            }
+            customMappingAllowed = false
+            dataType = "picklist"
+            fieldType = "input"
+            key = false
+            title = "ProposedACV"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              title = "QuoteId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            key = false
+            title = "id"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          title = "Quote"
+        }
+        customMappingAllowed = false
+        displayName = "Quote"
+        title = "Quote"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              title = "Industry"
+            }
+            customMappingAllowed = false
+            dataType = "picklist"
+            fieldType = "input"
+            key = false
+            title = "Industry"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              title = "NumberOfEmployees"
+            }
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "input"
+            key = false
+            title = "NumberOfEmployees"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/AccountId/AccountId"
+              title = "AccountId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/AccountId"
+            key = false
+            title = "AccountId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/CurrencyIsoCode/CurrencyCode"
+              title = "CurrencyCode"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/CurrencyIsoCode"
+            key = false
+            title = "CurrencyIsoCode"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/ContactId/ContactId"
+              title = "ContactId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/ContactId"
+            key = false
+            title = "ContactId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/id/id"
+              title = "id"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/id"
+            key = false
+            title = "id"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account/Account"
+          title = "Account"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "ProductDiscoveryContext__stdctx/version/Account"
+        title = "Account"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/CatalogId/CatalogId"
+              title = "CatalogId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/CatalogId"
+            key = false
+            title = "CatalogId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/CurrentDate/CurrentDate"
+              title = "CurrentDate"
+            }
+            customMappingAllowed = false
+            dataType = "date"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/CurrentDate"
+            key = false
+            title = "CurrentDate"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Catalog"
+          title = "Catalog"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog"
+        title = "Catalog"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryId/CategoryId"
+              title = "CategoryId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryId"
+            key = false
+            title = "CategoryId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/IsCategoryQualified/IsCategoryQualified"
+              title = "IsCategoryQualified"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/IsCategoryQualified"
+            key = false
+            title = "IsCategoryQualified"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryDisqualifiedReason/CategoryDisqualifiedReason"
+              title = "CategoryDisqualifiedReason"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryDisqualifiedReason"
+            key = false
+            title = "CategoryDisqualifiedReason"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "reference"
+            domainSet = "Catalog"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/ParentReference"
+            key = false
+            title = "ParentReference"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/Category"
+          title = "Category"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category"
+        title = "Category"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/Id/Id"
+              title = "Id"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/Id"
+            key = false
+            title = "Id"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/ProductId/ProductId"
+              title = "ProductId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/ProductId"
+            key = false
+            title = "ProductId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/RootProductId/RootProductId"
+              title = "RootProductId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/RootProductId"
+            key = false
+            title = "RootProductId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/ParentProductId/ParentProductId"
+              title = "ParentProductId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/ParentProductId"
+            key = false
+            title = "ParentProductId"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/CategoryId"
+            key = false
+            title = "CategoryId"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/CatalogId"
+            key = false
+            title = "CatalogId"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/Name"
+            key = false
+            title = "Name"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/Code"
+            key = false
+            title = "Code"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/MaxQuantity"
+            key = false
+            title = "MaxQuantity"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/MinQuantity"
+            key = false
+            title = "MinQuantity"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/Quantity"
+            key = false
+            title = "Quantity"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/IsQualified/IsQualified"
+              title = "IsQualified"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/IsQualified"
+            key = false
+            title = "IsQualified"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/Reason/Reason"
+              title = "Reason"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/Reason"
+            key = false
+            title = "Reason"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/AdditionalProductInformation/AdditionalProductInformation"
+              title = "AdditionalProductInformation"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/AdditionalProductInformation"
+            key = false
+            title = "AdditionalProductInformation"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "reference"
+            domainSet = "Category"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/ParentReference"
+            key = false
+            title = "ParentReference"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct/CategoryProduct"
+          title = "CategoryProduct"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/CategoryProduct"
+        title = "CategoryProduct"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingId/PricingId"
+              title = "PricingId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingId"
+            key = false
+            title = "PricingId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingProductId/PricingProductId"
+              title = "PricingProductId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingProductId"
+            key = false
+            title = "PricingProductId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/ProductSellingModelId/ProductSellingModelId"
+              title = "ProductSellingModelId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/ProductSellingModelId"
+            key = false
+            title = "ProductSellingModelId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/ProductQuantity/ProductQuantity"
+              title = "ProductQuantity"
+            }
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/ProductQuantity"
+            key = false
+            title = "ProductQuantity"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricebookId/PricebookId"
+              title = "PricebookId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricebookId"
+            key = false
+            title = "PricebookId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingCurrencyCode/PricingCurrencyCode"
+              title = "PricingCurrencyCode"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingCurrencyCode"
+            key = false
+            title = "PricingCurrencyCode"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/UnitPrice/UnitPrice"
+              title = "UnitPrice"
+            }
+            customMappingAllowed = false
+            dataType = "currency"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/UnitPrice"
+            key = false
+            title = "UnitPrice"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/IsDerived/IsDerived"
+              title = "IsDerived"
+            }
+            customMappingAllowed = false
+            dataType = "boolean"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/IsDerived"
+            key = false
+            title = "IsDerived"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/NetUnitPrice/NetUnitPrice"
+              title = "NetUnitPrice"
+            }
+            customMappingAllowed = false
+            dataType = "currency"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/NetUnitPrice"
+            key = false
+            title = "NetUnitPrice"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/SubTotal/SubTotal"
+              title = "SubTotal"
+            }
+            customMappingAllowed = false
+            dataType = "currency"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/SubTotal"
+            key = false
+            title = "SubTotal"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PriceBookEntryId/PriceBookEntryId"
+              title = "PriceBookEntryId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PriceBookEntryId"
+            key = false
+            title = "PriceBookEntryId"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PriceWaterFall/price_water_fall"
+              title = "price_water_fall"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PriceWaterFall"
+            key = false
+            title = "PriceWaterFall"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingErrorMessage/PricingErrorMessage"
+              title = "PricingErrorMessage"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "output"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingErrorMessage"
+            key = false
+            title = "PricingErrorMessage"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/AdditionalPricingInformation/AdditionalPricingInformation"
+              title = "AdditionalPricingInformation"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/AdditionalPricingInformation"
+            key = false
+            title = "AdditionalPricingInformation"
+            transient = false
+            value = false
+          },
+          {
+            customMappingAllowed = false
+            dataType = "reference"
+            domainSet = "Category"
+            fieldType = "input"
+            inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/ParentReference"
+            key = false
+            title = "ParentReference"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct/PricingProduct"
+          title = "PricingProduct"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "ProductDiscoveryContext__stdctx/version/Catalog/Category/PricingProduct"
+        title = "PricingProduct"
+        transposable = false
+      },
+    ]
+    isActive = true
+    startDate = "2024-03-01 00:00:00"
+    versionNumber = 6
+  }
+  contextTtl = 10
+  hasSystemTags = false
+  inheritedFrom = "ProductDiscoveryContext__stdctx"
+  inheritedFromVersion = "0.5"
+  isProtected = false
+  masterLabel = "BrowseProductsCtxDefinition"
+  title = "BrowseProductsCtxDefinition"
+  fullName = "BrowseProductsCtxDefinition"
+  _alias = "BrowseProductsCtxDefinition"
+}

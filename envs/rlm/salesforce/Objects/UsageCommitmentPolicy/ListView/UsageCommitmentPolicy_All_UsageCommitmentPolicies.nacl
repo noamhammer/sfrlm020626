@@ -1,0 +1,9 @@
+salesforce.ListView UsageCommitmentPolicy_All_UsageCommitmentPolicies {
+  fullName = "UsageCommitmentPolicy.All_UsageCommitmentPolicies"
+  filterScope = "Everything"
+  label = "All Usage Commitment Policies"
+  _parent = [
+    salesforce.UsageCommitmentPolicy,
+  ]
+  _alias = "All Usage Commitment Policies"
+}

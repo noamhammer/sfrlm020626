@@ -1,0 +1,8 @@
+salesforce.AttributeAdjustmentCondition "12Fbm000000Uz30EAC" {
+  AttributeBasedAdjRuleId = salesforce.AttributeBasedAdjRule.instance.12Hbm000000O0jqEAC
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Storage
+  Operator = "equals"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUQAAZ
+  StringValue = "Cloud Storage Enterprise - 6 TB"
+  _alias = "CS001 Service Cloud Storage Storage equals Cloud Storage Enterprise - 6 TB"
+}

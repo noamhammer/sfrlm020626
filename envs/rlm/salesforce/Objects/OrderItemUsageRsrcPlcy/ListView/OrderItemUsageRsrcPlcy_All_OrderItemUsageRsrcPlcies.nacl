@@ -1,0 +1,9 @@
+salesforce.ListView OrderItemUsageRsrcPlcy_All_OrderItemUsageRsrcPlcies {
+  fullName = "OrderItemUsageRsrcPlcy.All_OrderItemUsageRsrcPlcies"
+  filterScope = "Everything"
+  label = "All Order Product Usage Resource Policies"
+  _parent = [
+    salesforce.OrderItemUsageRsrcPlcy,
+  ]
+  _alias = "All Order Product Usage Resource Policies"
+}

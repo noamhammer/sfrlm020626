@@ -1,0 +1,95 @@
+type salesforce.QuoteLineItemRecipient {
+  salesforce.Text Name {
+    apiName = "QuoteLineItemRecipient.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail QuoteId {
+    apiName = "QuoteLineItemRecipient.QuoteId"
+    label = "Quote ID"
+    _required = true
+    relationshipName = "Quote"
+  }
+  salesforce.Picklist RecipientType {
+    apiName = "QuoteLineItemRecipient.RecipientType"
+    label = "Recipient Type"
+    restricted = true
+  }
+  salesforce.Lookup ServiceAccountId {
+    apiName = "QuoteLineItemRecipient.ServiceAccountId"
+    label = "Account ID"
+    relationshipName = "ServiceAccount"
+  }
+  salesforce.DateTime ServiceAddrValidationDate {
+    apiName = "QuoteLineItemRecipient.ServiceAddrValidationDate"
+    label = "Service Address Validation Date"
+  }
+  salesforce.Text ServiceAddrValidationMsg {
+    apiName = "QuoteLineItemRecipient.ServiceAddrValidationMsg"
+    label = "Service Address Validation Message"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ServiceAddrValidationResult {
+    apiName = "QuoteLineItemRecipient.ServiceAddrValidationResult"
+    label = "Service Address Validation Result"
+    restricted = true
+  }
+  salesforce.Address ServiceAddress {
+    apiName = "QuoteLineItemRecipient.ServiceAddress"
+    label = "Service Address"
+    _required = true
+  }
+  salesforce.DateTime ServiceabilityCheckDate {
+    apiName = "QuoteLineItemRecipient.ServiceabilityCheckDate"
+    label = "Serviceability Check Date"
+  }
+  salesforce.LongTextArea ServiceabilityData {
+    apiName = "QuoteLineItemRecipient.ServiceabilityData"
+    label = "Serviceability Data"
+    length = 131072
+  }
+  serviceid Id {
+    apiName = "QuoteLineItemRecipient.Id"
+    label = "Quote Line Item Recipient ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLineItemRecipient.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLineItemRecipient.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLineItemRecipient.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLineItemRecipient.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLineItemRecipient.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLineItemRecipient.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

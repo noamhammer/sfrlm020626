@@ -1,0 +1,10 @@
+salesforce.ObjectStateDefinition "0o4bm000000J793AAC" {
+  AdditionalField = salesforce.Contract.field.ContractType
+  AdditionalFieldValue = "Default"
+  IsActive = true
+  Name = "Contract LifeCycle Management"
+  ReferenceField = salesforce.Contract.field.Status
+  ReferenceObject = salesforce.Contract.attr.label
+  VersionNumber = 1
+  _alias = "Contract LifeCycle Management"
+}

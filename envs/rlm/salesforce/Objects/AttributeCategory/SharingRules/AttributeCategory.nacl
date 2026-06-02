@@ -1,0 +1,7 @@
+salesforce.SharingRules AttributeCategory {
+  fullName = "AttributeCategory"
+  _parent = [
+    salesforce.AttributeCategory,
+  ]
+  _alias = "AttributeCategory"
+}

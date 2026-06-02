@@ -1,0 +1,101 @@
+type salesforce.OmniGlobalAutoNumber {
+  salesforce.Number Increment {
+    apiName = "OmniGlobalAutoNumber.Increment"
+    label = "Increment"
+    _required = true
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Number LastGeneratedNumber {
+    apiName = "OmniGlobalAutoNumber.LastGeneratedNumber"
+    label = "Last Generated Number"
+    _required = true
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text LeftPad {
+    apiName = "OmniGlobalAutoNumber.LeftPad"
+    label = "Left Pad"
+    _required = true
+    length = 1
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number MinimumLength {
+    apiName = "OmniGlobalAutoNumber.MinimumLength"
+    label = "Minimum Length"
+    _required = true
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "OmniGlobalAutoNumber.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Prefix {
+    apiName = "OmniGlobalAutoNumber.Prefix"
+    label = "Prefix"
+    length = 10
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Separator {
+    apiName = "OmniGlobalAutoNumber.Separator"
+    label = "Separator"
+    length = 1
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "OmniGlobalAutoNumber.Id"
+    label = "Omni Global Auto Number ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniGlobalAutoNumber.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniGlobalAutoNumber.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniGlobalAutoNumber.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniGlobalAutoNumber.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniGlobalAutoNumber.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniGlobalAutoNumber.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniGlobalAutoNumber.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

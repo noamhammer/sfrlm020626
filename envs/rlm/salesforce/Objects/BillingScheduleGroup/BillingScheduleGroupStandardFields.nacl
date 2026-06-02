@@ -1,0 +1,243 @@
+type salesforce.BillingScheduleGroup {
+  salesforce.Lookup AnchorProdtBillingSchdGrpId {
+    apiName = "BillingScheduleGroup.AnchorProdtBillingSchdGrpId"
+    label = "Billing Schedule Group ID"
+    relationshipName = "AnchorProdtBillingSchdGrp"
+  }
+  salesforce.Number BillDayOfMonth {
+    apiName = "BillingScheduleGroup.BillDayOfMonth"
+    inlineHelpText = "When the billing type is Arrears, changing the bill day of month automatically updates the next billing date of all the related billing schedules."
+    label = "Bill Day Of Month"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup BillToContactId {
+    apiName = "BillingScheduleGroup.BillToContactId"
+    label = "Contact ID"
+    relationshipName = "BillToContact"
+  }
+  salesforce.Lookup BillingAccountId {
+    apiName = "BillingScheduleGroup.BillingAccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "BillingAccount"
+  }
+  salesforce.Address BillingAddress {
+    apiName = "BillingScheduleGroup.BillingAddress"
+    label = "Billing Address"
+  }
+  salesforce.Lookup BillingArrangementId {
+    apiName = "BillingScheduleGroup.BillingArrangementId"
+  }
+  salesforce.Picklist BillingMethod {
+    apiName = "BillingScheduleGroup.BillingMethod"
+    label = "Billing Method"
+    _required = true
+    restricted = true
+  }
+  salesforce.Date BillingResumptionDate {
+    apiName = "BillingScheduleGroup.BillingResumptionDate"
+    label = "Billing Resumption Date"
+  }
+  salesforce.Picklist BillingStartMonth {
+    apiName = "BillingScheduleGroup.BillingStartMonth"
+    inlineHelpText = "The number of the month when billing starts, when the billing term unit is Quarter, Semi-Annual, or Year. For example, “1” is January, “2” is February, etc."
+    label = "Billing Start Month"
+    restricted = true
+  }
+  salesforce.Date BillingSuspensionDate {
+    apiName = "BillingScheduleGroup.BillingSuspensionDate"
+    label = "Billing Suspension Date"
+  }
+  salesforce.Number BillingTerm {
+    apiName = "BillingScheduleGroup.BillingTerm"
+    label = "Billing Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist BillingTermUnit {
+    apiName = "BillingScheduleGroup.BillingTermUnit"
+    label = "Billing Term Unit"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup BillingTreatmentId {
+    apiName = "BillingScheduleGroup.BillingTreatmentId"
+    label = "Billing Treatment ID"
+    relationshipName = "BillingTreatment"
+  }
+  salesforce.Picklist BillingType {
+    apiName = "BillingScheduleGroup.BillingType"
+    label = "Billing Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup BindingInstanceId {
+    apiName = "BillingScheduleGroup.BindingInstanceId"
+    label = "BindingInstance ID"
+    relationshipName = "BindingInstance"
+  }
+  salesforce.Date CancellationDate {
+    apiName = "BillingScheduleGroup.CancellationDate"
+    inlineHelpText = "Date on which the subscriber can no longer access the service. For example, if a service ends on August 31, then the cancellation date is September 1, because that's the date when the subscriber no longer has access to the service."
+    label = "Cancellation Date"
+  }
+  salesforce.Date EffectiveNextBillingDate {
+    apiName = "BillingScheduleGroup.EffectiveNextBillingDate"
+    label = "Effective Next Billing Date"
+  }
+  salesforce.Date EndDate {
+    apiName = "BillingScheduleGroup.EndDate"
+    inlineHelpText = "The latest end date among the group's billing schedules and their amendments."
+    label = "End Date"
+  }
+  salesforce.Text ExternalRefRecordIdentifier {
+    apiName = "BillingScheduleGroup.ExternalRefRecordIdentifier"
+    label = "External Reference Record Identifier"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "BillingScheduleGroup.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Date NextBillingDateOverride {
+    apiName = "BillingScheduleGroup.NextBillingDateOverride"
+    label = "Next Billing Date Override"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "BillingScheduleGroup.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup PaymentTermId {
+    apiName = "BillingScheduleGroup.PaymentTermId"
+    label = "Payment Term ID"
+    relationshipName = "PaymentTerm"
+  }
+  salesforce.Picklist PeriodBoundary {
+    apiName = "BillingScheduleGroup.PeriodBoundary"
+    label = "Period Boundary"
+    restricted = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "BillingScheduleGroup.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Text ProductName {
+    apiName = "BillingScheduleGroup.ProductName"
+    label = "Product Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ProrationPolicyId {
+    apiName = "BillingScheduleGroup.ProrationPolicyId"
+    label = "Proration Policy ID"
+    relationshipName = "ProrationPolicy"
+  }
+  salesforce.Lookup ReferenceEntityId {
+    apiName = "BillingScheduleGroup.ReferenceEntityId"
+    label = "Asset ID"
+    relationshipName = "ReferenceEntity"
+  }
+  salesforce.Lookup ReferenceRecordId {
+    apiName = "BillingScheduleGroup.ReferenceRecordId"
+    label = " ID"
+    relationshipName = "ReferenceRecord"
+  }
+  salesforce.Lookup SavedPaymentMethodId {
+    apiName = "BillingScheduleGroup.SavedPaymentMethodId"
+    label = "Saved Payment Method ID"
+    relationshipName = "SavedPaymentMethod"
+  }
+  salesforce.Address ShipFromAddress {
+    apiName = "BillingScheduleGroup.ShipFromAddress"
+    label = "Ship From Address"
+  }
+  salesforce.Address ShippingAddress {
+    apiName = "BillingScheduleGroup.ShippingAddress"
+    label = "Shipping Address"
+  }
+  salesforce.Date StartDate {
+    apiName = "BillingScheduleGroup.StartDate"
+    inlineHelpText = "The earliest start date among the group's billing schedules."
+    label = "Start Date"
+  }
+  salesforce.Lookup TaxTreatmentId {
+    apiName = "BillingScheduleGroup.TaxTreatmentId"
+    label = "Tax Treatment ID"
+    relationshipName = "TaxTreatment"
+  }
+  salesforce.Summary TotalBilledAmount {
+    apiName = "BillingScheduleGroup.TotalBilledAmount"
+    label = "Total Billed Amount"
+  }
+  salesforce.Summary TotalPendingAmount {
+    apiName = "BillingScheduleGroup.TotalPendingAmount"
+    label = "Total Pending Amount"
+  }
+  serviceid Id {
+    apiName = "BillingScheduleGroup.Id"
+    label = "Billing Schedule Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingScheduleGroup.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber BillingScheduleGroupNumber {
+    apiName = "BillingScheduleGroup.BillingScheduleGroupNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingScheduleGroup.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingScheduleGroup.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingScheduleGroup.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingScheduleGroup.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingScheduleGroup.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist Controller {
+    apiName = "BillingScheduleGroup.Controller"
+    label = "Controller"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text ExternalBindingInstance {
+    apiName = "BillingScheduleGroup.ExternalBindingInstance"
+    label = "External Binding Instance"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+}

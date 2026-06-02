@@ -1,0 +1,27 @@
+salesforce.ListView Invoice_failed {
+  fullName = "Invoice.failed"
+  columns = [
+    "Name",
+    "BillingAccount",
+    salesforce.Invoice.field.Status,
+    salesforce.Invoice.field.TotalAmount,
+    salesforce.Invoice.field.TotalChargeAmount,
+    salesforce.Invoice.field.TotalAdjustmentAmount,
+    salesforce.Invoice.field.TotalTaxAmount,
+    salesforce.Invoice.field.InvoiceDate,
+    salesforce.Invoice.field.DueDate,
+  ]
+  filterScope = "Everything"
+  filters = [
+    {
+      field = "Status"
+      operation = "equals"
+      value = "ER"
+    },
+  ]
+  label = "Failed Invoices"
+  _parent = [
+    salesforce.Invoice,
+  ]
+  _alias = "Failed Invoices"
+}

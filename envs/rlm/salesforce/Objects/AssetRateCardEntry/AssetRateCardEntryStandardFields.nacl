@@ -1,0 +1,104 @@
+type salesforce.AssetRateCardEntry {
+  salesforce.MasterDetail AssetId {
+    apiName = "AssetRateCardEntry.AssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "Asset"
+  }
+  salesforce.Lookup BindingObjectId {
+    apiName = "AssetRateCardEntry.BindingObjectId"
+    label = "Binding Object ID"
+    relationshipName = "BindingObject"
+  }
+  salesforce.DateTime EndDate {
+    apiName = "AssetRateCardEntry.EndDate"
+    label = "End Date"
+  }
+  salesforce.Number NegotiatedRate {
+    apiName = "AssetRateCardEntry.NegotiatedRate"
+    label = "Negotiated Rate"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup RateCardEntryId {
+    apiName = "AssetRateCardEntry.RateCardEntryId"
+    label = "Rate Card Entry ID"
+    relationshipName = "RateCardEntry"
+  }
+  salesforce.Lookup RateCardId {
+    apiName = "AssetRateCardEntry.RateCardId"
+    label = "Rate Card ID"
+    relationshipName = "RateCard"
+  }
+  salesforce.Lookup RateUnitOfMeasureId {
+    apiName = "AssetRateCardEntry.RateUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "RateUnitOfMeasure"
+  }
+  salesforce.DateTime StartDate {
+    apiName = "AssetRateCardEntry.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "AssetRateCardEntry.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "AssetRateCardEntry.Id"
+    label = "Asset Rate Card Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssetRateCardEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AssetRateCardEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssetRateCardEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssetRateCardEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssetRateCardEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssetRateCardEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssetRateCardEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Summary BindingObjectFormula {
+    apiName = "AssetRateCardEntry.BindingObjectFormula"
+    label = "Binding Object Formula"
+  }
+  salesforce.Number BindingObjectRateOrder {
+    apiName = "AssetRateCardEntry.BindingObjectRateOrder"
+    label = "Binding Object Rate Order"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+}

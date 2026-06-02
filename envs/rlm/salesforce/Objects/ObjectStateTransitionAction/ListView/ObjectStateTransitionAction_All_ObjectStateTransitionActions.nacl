@@ -1,0 +1,9 @@
+salesforce.ListView ObjectStateTransitionAction_All_ObjectStateTransitionActions {
+  fullName = "ObjectStateTransitionAction.All_ObjectStateTransitionActions"
+  filterScope = "Everything"
+  label = "All Object State Transition Actions"
+  _parent = [
+    salesforce.ObjectStateTransitionAction,
+  ]
+  _alias = "All Object State Transition Actions"
+}

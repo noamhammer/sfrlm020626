@@ -1,0 +1,20 @@
+salesforce.AssessmentQuestion Computer_Preference {
+  assessmentQuestionVersion = {
+    isActive = true
+    name = "Computer Preference"
+    optionSourceResponseValue = false
+    questionText = "What is your preferred choice for Computer?"
+    responseValues = '''
+Laptop
+Desktop
+'''
+    status = "Active"
+    versionNumber = 1
+  }
+  dataType = "Radio"
+  developerName = "Computer_Preference"
+  name = "Computer Preference"
+  questionCategory = "Demographic"
+  fullName = "Computer_Preference"
+  _alias = "Computer_Preference"
+}

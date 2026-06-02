@@ -1,0 +1,7 @@
+salesforce.ApplicationSubtypeDefinition DroPcmp {
+  applicationUsageType = "ExplainabilityService"
+  description = "ApplicationSubtypeDefinition Record for DRO"
+  masterLabel = "DroPcmp"
+  fullName = "DroPcmp"
+  _alias = "DroPcmp"
+}

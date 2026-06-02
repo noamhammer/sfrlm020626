@@ -1,0 +1,10 @@
+salesforce.UnitOfMeasure "0hEbm000000K077EAC" {
+  ConversionFactor = 1
+  Name = "ACCTS"
+  Sequence = 2
+  Status = "Active"
+  Type = "Count"
+  UnitCode = "ACCTS"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  _alias = "ACCTS"
+}

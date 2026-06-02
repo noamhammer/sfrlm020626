@@ -1,0 +1,8 @@
+salesforce.AttributeAdjustmentCondition "12Fbm000000Uz31EAC" {
+  AttributeBasedAdjRuleId = salesforce.AttributeBasedAdjRule.instance.12Hbm000000O0jrEAC
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Support_Level@s
+  Operator = "equals"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUSAAZ
+  StringValue = "Premium Plus Support"
+  _alias = "SP001 Service Support Support Level equals Premium Plus Support"
+}

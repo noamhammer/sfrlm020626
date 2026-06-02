@@ -1,0 +1,72 @@
+type salesforce.InvoiceBatchRunRecovery {
+  serviceid Id {
+    apiName = "InvoiceBatchRunRecovery.Id"
+    label = "Invoice Batch Run Recovery ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvoiceBatchRunRecovery.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber InvoiceBatchRunRecoveryNumber {
+    apiName = "InvoiceBatchRunRecovery.InvoiceBatchRunRecoveryNumber"
+    label = "Invoice Batch Run Recovery Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvoiceBatchRunRecovery.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvoiceBatchRunRecovery.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvoiceBatchRunRecovery.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvoiceBatchRunRecovery.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvoiceBatchRunRecovery.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup InvoiceBatchRunId {
+    apiName = "InvoiceBatchRunRecovery.InvoiceBatchRunId"
+    label = "Invoice Batch Run ID"
+    _required = true
+    relationshipName = "InvoiceBatchRun"
+  }
+  salesforce.Picklist Status {
+    apiName = "InvoiceBatchRunRecovery.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.DateTime StartTime {
+    apiName = "InvoiceBatchRunRecovery.StartTime"
+    label = "Start time"
+    _required = true
+  }
+  salesforce.DateTime CompletionTime {
+    apiName = "InvoiceBatchRunRecovery.CompletionTime"
+    label = "Completion time"
+  }
+  salesforce.LongTextArea Comments {
+    apiName = "InvoiceBatchRunRecovery.Comments"
+    label = "Comments"
+    length = 1000
+  }
+}

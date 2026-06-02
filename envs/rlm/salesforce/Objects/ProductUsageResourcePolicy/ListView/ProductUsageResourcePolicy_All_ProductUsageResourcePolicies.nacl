@@ -1,0 +1,9 @@
+salesforce.ListView ProductUsageResourcePolicy_All_ProductUsageResourcePolicies {
+  fullName = "ProductUsageResourcePolicy.All_ProductUsageResourcePolicies"
+  filterScope = "Everything"
+  label = "All Product Usage Resource Policies"
+  _parent = [
+    salesforce.ProductUsageResourcePolicy,
+  ]
+  _alias = "All Product Usage Resource Policies"
+}

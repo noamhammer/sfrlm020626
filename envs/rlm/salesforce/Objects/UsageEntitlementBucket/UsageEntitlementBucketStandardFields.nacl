@@ -1,0 +1,126 @@
+type salesforce.UsageEntitlementBucket {
+  salesforce.Number BucketBalance {
+    apiName = "UsageEntitlementBucket.BucketBalance"
+    label = "Bucket Balance"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup BucketBalanceUomId {
+    apiName = "UsageEntitlementBucket.BucketBalanceUomId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "BucketBalanceUom"
+  }
+  salesforce.Number CompletedRollovers {
+    apiName = "UsageEntitlementBucket.CompletedRollovers"
+    label = "Completed Rollovers"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number ConsumedEntitlement {
+    apiName = "UsageEntitlementBucket.ConsumedEntitlement"
+    label = "Consumed Entitlement"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime EffectiveEndDateTime {
+    apiName = "UsageEntitlementBucket.EffectiveEndDateTime"
+    label = "Effective End Date Time"
+  }
+  salesforce.DateTime EffectiveStartDateTime {
+    apiName = "UsageEntitlementBucket.EffectiveStartDateTime"
+    label = "Effective Start Date Time"
+    _required = true
+  }
+  salesforce.Lookup ParentId {
+    apiName = "UsageEntitlementBucket.ParentId"
+    label = "Parent ID"
+    _required = true
+    relationshipName = "Parent"
+  }
+  salesforce.Unknown ProvisionalBucketBalance {
+    apiName = "UsageEntitlementBucket.ProvisionalBucketBalance"
+  }
+  salesforce.Number TotalAsOfBalance {
+    apiName = "UsageEntitlementBucket.TotalAsOfBalance"
+    label = "Total As Of Balance"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Unknown TotalProvisionalBalance {
+    apiName = "UsageEntitlementBucket.TotalProvisionalBalance"
+  }
+  salesforce.Lookup TransactionUsageEntitlementId {
+    apiName = "UsageEntitlementBucket.TransactionUsageEntitlementId"
+    label = "Transaction Usage Entitlement ID"
+    relationshipName = "TransactionUsageEntitlement"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "UsageEntitlementBucket.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "UsageEntitlementBucket.Id"
+    label = "Usage Entitlement Bucket ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UsageEntitlementBucket.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageEntitlementBucket.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "UsageEntitlementBucket.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageEntitlementBucket.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageEntitlementBucket.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageEntitlementBucket.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageEntitlementBucket.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageEntitlementBucket.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Number TotalConsumedEntitlement {
+    apiName = "UsageEntitlementBucket.TotalConsumedEntitlement"
+    label = "Total Consumed Entitlement"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+}

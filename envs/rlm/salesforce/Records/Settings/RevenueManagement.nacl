@@ -1,0 +1,19 @@
+salesforce.RevenueManagementSettings {
+  enableAdvCreateOrdersFromQuote = true
+  enableAdvancedDetailLinePricing = false
+  enableAsIsRenewals = false
+  enableAutoAddDerivedAsset = true
+  enableCoreCPQ = true
+  enableDeltaPricing = false
+  enableGroupRampPref = false
+  enableRampDeal = true
+  enableRevUnifiedSetup = false
+  enableTransactionCloning = false
+  enableTransactionProcessor = false
+  groupsEnabled = true
+  hidePriceRefreshNtfcn = false
+  relaxUniqueCipValidation = false
+  skipOrgSttPricing = false
+  fullName = "RevenueManagement"
+  _alias = "RevenueManagement"
+}

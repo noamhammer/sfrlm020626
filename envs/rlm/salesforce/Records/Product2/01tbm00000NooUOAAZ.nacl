@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUOAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.TL001
+  BillingPolicyId = salesforce.BillingPolicy.instance.missing_1BPbm0000003IziGAE
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Family = "Service"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Basic Training"
+  ProductCode = "T001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "T001 Service Basic Training"
+}

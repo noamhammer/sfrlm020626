@@ -1,0 +1,9 @@
+salesforce.ListView ProductCategoryDisqual_All_ProductCategoryDisquals {
+  fullName = "ProductCategoryDisqual.All_ProductCategoryDisquals"
+  filterScope = "Everything"
+  label = "allProductCategoryDisquals"
+  _parent = [
+    salesforce.ProductCategoryDisqual,
+  ]
+  _alias = "allProductCategoryDisquals"
+}

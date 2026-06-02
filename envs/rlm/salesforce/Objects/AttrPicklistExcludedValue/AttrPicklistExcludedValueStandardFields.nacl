@@ -1,0 +1,67 @@
+type salesforce.AttrPicklistExcludedValue {
+  salesforce.Lookup AttributeId {
+    apiName = "AttrPicklistExcludedValue.AttributeId"
+    label = "Attribute ID"
+    _required = true
+    relationshipName = "Attribute"
+  }
+  salesforce.Lookup AttributePicklistValueId {
+    apiName = "AttrPicklistExcludedValue.AttributePicklistValueId"
+    label = "Attribute Picklist Value ID"
+    _required = true
+    relationshipName = "AttributePicklistValue"
+  }
+  salesforce.Text Name {
+    apiName = "AttrPicklistExcludedValue.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "AttrPicklistExcludedValue.Id"
+    label = "Attribute Picklist Excluded Value ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AttrPicklistExcludedValue.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AttrPicklistExcludedValue.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AttrPicklistExcludedValue.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AttrPicklistExcludedValue.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AttrPicklistExcludedValue.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AttrPicklistExcludedValue.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AttrPicklistExcludedValue.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

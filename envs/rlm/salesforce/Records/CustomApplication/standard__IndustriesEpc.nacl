@@ -1,0 +1,72 @@
+salesforce.CustomApplication standard__IndustriesEpc {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "IndustriesEpc"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+    "standard-Product2",
+    "standard-ProductClassification",
+    "standard-ProductSellingModel",
+    "standard-ProductConfigurationFlow",
+    "standard-AttributeDefinition",
+    "standard-AttributeCategory",
+    "standard-AttributePicklist",
+    "standard-ProductCatalog",
+    "standard-ProductCategory",
+    "standard-QualificationProcedure",
+    "standard-ProductConfigurationRule",
+    "standard-UsagePrdGrantBindingPolicy",
+  ]
+  uiType = "Lightning"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-AttributeCategory"
+      },
+      {
+        tab = "standard-AttributeDefinition"
+      },
+      {
+        tab = "standard-AttributePicklist"
+      },
+      {
+        tab = "standard-Product2"
+      },
+      {
+        tab = "standard-ProductCatalog"
+      },
+      {
+        tab = "standard-ProductCategory"
+      },
+      {
+        tab = "standard-ProductClassification"
+      },
+      {
+        tab = "standard-ProductConfigurationFlow"
+      },
+      {
+        tab = "standard-ProductConfigurationRule"
+      },
+      {
+        tab = "standard-ProductSellingModel"
+      },
+      {
+        tab = "standard-QualificationProcedure"
+      },
+      {
+        tab = "standard-UsagePrdGrantBindingPolicy"
+      },
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__IndustriesEpc"
+  _alias = "IndustriesEpc (standard)"
+}

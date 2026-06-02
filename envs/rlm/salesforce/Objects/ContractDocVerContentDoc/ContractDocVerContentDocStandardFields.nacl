@@ -1,0 +1,88 @@
+type salesforce.ContractDocVerContentDoc {
+  salesforce.Lookup ContentDocumentId {
+    apiName = "ContractDocVerContentDoc.ContentDocumentId"
+    label = "Content Document ID"
+    _required = true
+    relationshipName = "ContentDocument"
+  }
+  salesforce.Text ContentVersion {
+    apiName = "ContractDocVerContentDoc.ContentVersion"
+    label = "Latest Content Version"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail ContractDocumentVersionId {
+    apiName = "ContractDocVerContentDoc.ContractDocumentVersionId"
+    label = "Contract Document Version ID"
+    _required = true
+    relationshipName = "ContractDocumentVersion"
+  }
+  salesforce.Picklist DocumentSourceType {
+    apiName = "ContractDocVerContentDoc.DocumentSourceType"
+    label = "Document Source Type"
+    restricted = true
+  }
+  salesforce.Picklist DocumentType {
+    apiName = "ContractDocVerContentDoc.DocumentType"
+    label = "Document Type"
+    restricted = true
+  }
+  salesforce.Checkbox IsGeneratedDocCheckedIn {
+    apiName = "ContractDocVerContentDoc.IsGeneratedDocCheckedIn"
+    label = "Is Generated Document Checked In"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "ContractDocVerContentDoc.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup RelatedCntrDocVerContentDocId {
+    apiName = "ContractDocVerContentDoc.RelatedCntrDocVerContentDocId"
+    label = "Related Contract Document Version Content Document ID"
+    relationshipName = "RelatedCntrDocVerContentDoc"
+  }
+  serviceid Id {
+    apiName = "ContractDocVerContentDoc.Id"
+    label = "Contract Document Version Content Document ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractDocVerContentDoc.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractDocVerContentDoc.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractDocVerContentDoc.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractDocVerContentDoc.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractDocVerContentDoc.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractDocVerContentDoc.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

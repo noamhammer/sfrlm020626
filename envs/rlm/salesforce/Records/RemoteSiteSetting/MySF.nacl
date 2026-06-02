@@ -1,0 +1,7 @@
+salesforce.RemoteSiteSetting MySF {
+  disableProtocolSecurity = false
+  isActive = true
+  url = "https://rlm250pdeorg2-dev-ed.develop.my.salesforce.com"
+  fullName = "MySF"
+  _alias = "MySF"
+}

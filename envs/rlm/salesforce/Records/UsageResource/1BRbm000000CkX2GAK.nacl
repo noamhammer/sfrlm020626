@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkX2GAK" {
+  Category = "Usage"
+  Code = "URCALLS01"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07EEAS
+  Name = "Usage for Calls"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.CALLUNITS01
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNliAAG
+  _alias = "Usage for Calls"
+}

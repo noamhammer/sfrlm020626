@@ -1,0 +1,7 @@
+salesforce.BusinessProcessTypeDefinition DcmpEnrich {
+  applicationUsageType = "ExplainabilityService"
+  description = "BusinessProcessTypeDef Record for DRO"
+  masterLabel = "DcmpEnrich"
+  fullName = "DcmpEnrich"
+  _alias = "DcmpEnrich"
+}

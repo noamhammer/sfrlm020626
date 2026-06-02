@@ -1,0 +1,20 @@
+salesforce.AssessmentQuestion Processor_Preference {
+  assessmentQuestionVersion = {
+    isActive = true
+    name = "Processor Preference"
+    optionSourceResponseValue = false
+    questionText = "What is your preferred processor type for your Computer?"
+    responseValues = '''
+i5
+i7
+'''
+    status = "Active"
+    versionNumber = 1
+  }
+  dataType = "Radio"
+  developerName = "Processor_Preference"
+  name = "Processor Preference"
+  questionCategory = "Demographic"
+  fullName = "Processor_Preference"
+  _alias = "Processor_Preference"
+}

@@ -1,0 +1,75 @@
+type salesforce.OmniProcessAsmtQuestionVer {
+  salesforce.Lookup AssessmentQuestionVersionId {
+    apiName = "OmniProcessAsmtQuestionVer.AssessmentQuestionVersionId"
+    label = "Assessment Question Version ID"
+    _required = true
+    relationshipName = "AssessmentQuestionVersion"
+  }
+  salesforce.Checkbox IsPrefill {
+    apiName = "OmniProcessAsmtQuestionVer.IsPrefill"
+    label = "Prefill"
+    defaultValue = false
+  }
+  salesforce.Lookup OmniProcessElementId {
+    apiName = "OmniProcessAsmtQuestionVer.OmniProcessElementId"
+    label = "Omni Process Element ID"
+    _required = true
+    relationshipName = "OmniProcessElement"
+  }
+  salesforce.Lookup OmniProcessId {
+    apiName = "OmniProcessAsmtQuestionVer.OmniProcessId"
+    label = "Omni Process ID"
+    _required = true
+    relationshipName = "OmniProcess"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniProcessAsmtQuestionVer.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  serviceid Id {
+    apiName = "OmniProcessAsmtQuestionVer.Id"
+    label = "Omni Process Assessment Question Version ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniProcessAsmtQuestionVer.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "OmniProcessAsmtQuestionVer.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniProcessAsmtQuestionVer.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniProcessAsmtQuestionVer.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniProcessAsmtQuestionVer.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniProcessAsmtQuestionVer.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniProcessAsmtQuestionVer.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

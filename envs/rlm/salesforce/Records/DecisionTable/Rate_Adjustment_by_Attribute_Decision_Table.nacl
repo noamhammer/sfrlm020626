@@ -1,0 +1,112 @@
+salesforce.DecisionTable Rate_Adjustment_by_Attribute_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6 AND 7 AND 8"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "AdjustmentValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductSellingModelId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "AttributeAdjConditionsHash"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 8
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "UsageResourceId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateCardId"
+      isGroupByField = true
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateUnitOfMeasureId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveFrom"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveTo"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 7
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "AdjustmentType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Rate Adjustment by Attribute Decision Table"
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Rate Adjustment by Attribute Entries"
+  sourceObject = "RateAdjustmentByAttribute"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Rate_Adjustment_by_Attribute_Decision_Table"
+  _alias = "Rate_Adjustment_by_Attribute_Decision_Table"
+}

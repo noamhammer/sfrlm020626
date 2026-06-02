@@ -1,0 +1,9 @@
+salesforce.ListView ProductFulfillmentScenario_All_ProductFulfillmentScenarios {
+  fullName = "ProductFulfillmentScenario.All_ProductFulfillmentScenarios"
+  filterScope = "Everything"
+  label = "AllProductFulfillmentScenarios"
+  _parent = [
+    salesforce.ProductFulfillmentScenario,
+  ]
+  _alias = "AllProductFulfillmentScenarios"
+}

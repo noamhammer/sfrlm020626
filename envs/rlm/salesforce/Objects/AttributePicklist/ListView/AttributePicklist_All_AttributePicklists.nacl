@@ -1,0 +1,17 @@
+salesforce.ListView AttributePicklist_All_AttributePicklists {
+  fullName = "AttributePicklist.All_AttributePicklists"
+  columns = [
+    salesforce.AttributePicklist.field.Name,
+    salesforce.AttributePicklist.field.Code,
+    salesforce.AttributePicklist.field.Status,
+    salesforce.AttributePicklist.field.DataType,
+    salesforce.AttributePicklist.field.Description,
+    "UnitOfMeasure",
+  ]
+  filterScope = "Everything"
+  label = "All Attribute Picklists"
+  _parent = [
+    salesforce.AttributePicklist,
+  ]
+  _alias = "All Attribute Picklists"
+}

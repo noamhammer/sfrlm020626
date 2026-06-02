@@ -1,0 +1,6 @@
+salesforce.ProductClassification TIM0001 {
+  Code = "TIM0001"
+  Name = "Thermal Interface Materials"
+  Status = "Active"
+  _alias = "Thermal Interface Materials"
+}

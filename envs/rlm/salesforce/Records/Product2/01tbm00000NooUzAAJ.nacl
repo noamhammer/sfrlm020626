@@ -1,0 +1,15 @@
+salesforce.Product2 "01tbm00000NooUzAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Family = "Support"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Admin Certification"
+  ProductCode = "AC001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "AC001 Support Admin Certification"
+}

@@ -1,0 +1,36 @@
+salesforce.GlobalValueSet Proposal_Duration {
+  customValue = {
+    values = {
+      Short = {
+        fullName = "Short"
+        default = true
+        label = "Short Term (Less than 1 Year)"
+      }
+      Medium = {
+        fullName = "Medium"
+        default = false
+        label = "Medium Term (1 - 3 Years)"
+      }
+      Long = {
+        fullName = "Long"
+        default = false
+        label = "Long Term (4 - 5 Years)"
+      }
+      Evergreen = {
+        fullName = "Evergreen"
+        default = false
+        label = "Evergreen (Greater than 5 Years)"
+      }
+    }
+    order = [
+      salesforce.GlobalValueSet.instance.Proposal_Duration.customValue.values.Short,
+      salesforce.GlobalValueSet.instance.Proposal_Duration.customValue.values.Medium,
+      salesforce.GlobalValueSet.instance.Proposal_Duration.customValue.values.Long,
+      salesforce.GlobalValueSet.instance.Proposal_Duration.customValue.values.Evergreen,
+    ]
+  }
+  masterLabel = "Proposal Duration"
+  sorted = false
+  fullName = "Proposal_Duration"
+  _alias = "Proposal_Duration"
+}

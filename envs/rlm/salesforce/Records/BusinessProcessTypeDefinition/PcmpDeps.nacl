@@ -1,0 +1,7 @@
+salesforce.BusinessProcessTypeDefinition PcmpDeps {
+  applicationUsageType = "ExplainabilityService"
+  description = "BusinessProcessTypeDef Record for DRO"
+  masterLabel = "PcmpDeps"
+  fullName = "PcmpDeps"
+  _alias = "PcmpDeps"
+}

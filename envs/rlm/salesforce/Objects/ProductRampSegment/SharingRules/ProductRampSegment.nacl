@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductRampSegment {
+  fullName = "ProductRampSegment"
+  _parent = [
+    salesforce.ProductRampSegment,
+  ]
+  _alias = "ProductRampSegment"
+}

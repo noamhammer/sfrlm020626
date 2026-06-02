@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000KgnuGAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Cancel Contract"
+  IsSystem = true
+  Name = "cancelContract"
+  _alias = "cancelContract"
+}

@@ -1,0 +1,13 @@
+salesforce.ContextUseCaseMapping Opportunity_Persistence_1722537079724 {
+  contextDefinitionName = "ContractsContextDefinition__stdctx"
+  mappingName = "OppToCntrPersistenceMapping"
+  mappingType = "Persistence"
+  masterLabel = "Opportunity_Persistence_1722537079724"
+  referenceObjectName = "Opportunity"
+  targetObjectCustomFieldName = "SourceOpportunityId"
+  targetObjectName = "Contract"
+  targetObjectRecordType = "ContractLifecycleManagement"
+  useCaseType = "ContractCreationOrUpdation"
+  fullName = "Opportunity_Persistence_1722537079724"
+  _alias = "Opportunity_Persistence_1722537079724"
+}

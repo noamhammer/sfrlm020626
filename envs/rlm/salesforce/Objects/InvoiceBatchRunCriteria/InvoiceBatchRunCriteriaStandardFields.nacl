@@ -1,0 +1,100 @@
+type salesforce.InvoiceBatchRunCriteria {
+  serviceid Id {
+    apiName = "InvoiceBatchRunCriteria.Id"
+    label = "Invoice Batch Run Criteria ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "InvoiceBatchRunCriteria.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvoiceBatchRunCriteria.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber InvoiceBatchRunCriteriaNumber {
+    apiName = "InvoiceBatchRunCriteria.InvoiceBatchRunCriteriaNumber"
+    label = "Invoice Batch Run Criteria Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvoiceBatchRunCriteria.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvoiceBatchRunCriteria.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvoiceBatchRunCriteria.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvoiceBatchRunCriteria.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvoiceBatchRunCriteria.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist CriteriaMatchType {
+    apiName = "InvoiceBatchRunCriteria.CriteriaMatchType"
+    label = "Criteria Match Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist ExpectedInvoiceStatus {
+    apiName = "InvoiceBatchRunCriteria.ExpectedInvoiceStatus"
+    label = "Expected Invoice Status"
+    restricted = true
+  }
+  salesforce.Date InvoiceDate {
+    apiName = "InvoiceBatchRunCriteria.InvoiceDate"
+    label = "Invoice Date"
+  }
+  salesforce.Number InvoiceDateOffset {
+    apiName = "InvoiceBatchRunCriteria.InvoiceDateOffset"
+    label = "Invoice Date Offset"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Date TargetDate {
+    apiName = "InvoiceBatchRunCriteria.TargetDate"
+    label = "Target Date"
+  }
+  salesforce.Number TargetDateOffset {
+    apiName = "InvoiceBatchRunCriteria.TargetDateOffset"
+    label = "Target Date Offset"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Checkbox IsInvoiceDateFromRunDate {
+    apiName = "InvoiceBatchRunCriteria.IsInvoiceDateFromRunDate"
+    label = "Invoice Date From Run Date"
+    defaultValue = false
+  }
+  salesforce.LongTextArea CriteriaExpression {
+    apiName = "InvoiceBatchRunCriteria.CriteriaExpression"
+    label = "Criteria Expression"
+    length = 1000
+  }
+  salesforce.LongTextArea Comments {
+    apiName = "InvoiceBatchRunCriteria.Comments"
+    label = "Comments"
+    length = 1000
+  }
+}

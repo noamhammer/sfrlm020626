@@ -1,0 +1,128 @@
+type salesforce.QuoteLineDetail {
+  salesforce.Text BillingReference {
+    apiName = "QuoteLineDetail.BillingReference"
+    label = "Billing Reference"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "QuoteLineDetail.EffectiveFrom"
+    label = "Start Date"
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "QuoteLineDetail.EffectiveTo"
+    label = "End Date"
+  }
+  salesforce.Number LineNumber {
+    apiName = "QuoteLineDetail.LineNumber"
+    label = "Line Number"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.AutoNumber Name {
+    apiName = "QuoteLineDetail.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Currency NetUnitPrice {
+    apiName = "QuoteLineDetail.NetUnitPrice"
+    label = "Net Unit Price"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Text PriceWaterfallIdentifier {
+    apiName = "QuoteLineDetail.PriceWaterfallIdentifier"
+    label = "Price Waterfall Identifier"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number Quantity {
+    apiName = "QuoteLineDetail.Quantity"
+    label = "Quantity"
+    _required = true
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.MasterDetail QuoteLineItemId {
+    apiName = "QuoteLineDetail.QuoteLineItemId"
+    label = "Quote Line Item ID"
+    _required = true
+    relationshipName = "QuoteLineItem"
+  }
+  salesforce.Date ReferenceDate {
+    apiName = "QuoteLineDetail.ReferenceDate"
+    label = "Reference Date"
+  }
+  salesforce.Text ReferenceNumber {
+    apiName = "QuoteLineDetail.ReferenceNumber"
+    label = "Reference Number"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Currency TotalLineAmount {
+    apiName = "QuoteLineDetail.TotalLineAmount"
+    label = "Total Line Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalPrice {
+    apiName = "QuoteLineDetail.TotalPrice"
+    label = "Total Price"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "QuoteLineDetail.UnitPrice"
+    label = "Sales Price"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "QuoteLineDetail.Id"
+    label = "Quote Line Detail ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLineDetail.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLineDetail.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLineDetail.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLineDetail.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLineDetail.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLineDetail.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

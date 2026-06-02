@@ -1,0 +1,7 @@
+salesforce.SharingRules BindingObjectCustomExt {
+  fullName = "BindingObjectCustomExt"
+  _parent = [
+    salesforce.BindingObjectCustomExt,
+  ]
+  _alias = "BindingObjectCustomExt"
+}

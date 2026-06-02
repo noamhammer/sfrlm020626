@@ -1,0 +1,18 @@
+salesforce.ProductUsageGrant "1BXbm000000J6Y2GAK" {
+  DrawdownOrder = "ExpiringFirst"
+  EffectiveStartDate = "2025-01-01T08:00:00.000+0000"
+  Label = "Rate Limit Grant"
+  OverageChargeable = "Yes"
+  ProductUsageResourceId = salesforce.ProductUsageResource.instance.missing_1Trbm000000IRZgCAO
+  Quantity = 100
+  Status = "Active"
+  Type = "Grant"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07GEAS
+  UsageDefinitionProductId = salesforce.Product2.instance.01tbm00000NooVBAAZ
+  ValidityPeriodUnit = "None"
+  UsageModelType = "Anchor"
+  UsageRsrcId = salesforce.UsageResource.instance.1BRbm000000CkX0GAK
+  ProductId = salesforce.Product2.instance.01tbm00000NooUYAAZ
+  _alias = "Rate Limit Grant"
+}

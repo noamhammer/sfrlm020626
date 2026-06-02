@@ -1,0 +1,108 @@
+salesforce.DecisionTable Asset_Tier_based_Rate_Adjustment {
+  conditionCriteria = "1 AND 2 AND 3 AND 4"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "StartDate"
+      fieldPath = "AssetRateCardEntryId.StartDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "RateCardEntryId"
+      fieldPath = "AssetRateCardEntryId.RateCardEntryId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateAdjustment"
+      fieldName = "LowerBound"
+      fieldPath = "LowerBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateAdjustment"
+      fieldName = "AdjustmentValue"
+      fieldPath = "AdjustmentValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateUnitOfMeasureName"
+      fieldPath = "AssetRateCardEntryId.RateCardEntryId.RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateAdjustment"
+      fieldName = "UpperBound"
+      fieldPath = "UpperBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "AssetId"
+      fieldPath = "AssetRateCardEntryId.AssetId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "EndDate"
+      fieldPath = "AssetRateCardEntryId.EndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateAdjustment"
+      fieldName = "AdjustmentType"
+      fieldPath = "AdjustmentType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Fetch the negotiated tier-based rate adjustment with bound range based on input values specified in the decision table."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Asset Tier-based Rate Adjustment"
+  sourceObject = "AssetRateAdjustment"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Asset_Tier_based_Rate_Adjustment"
+  _alias = "Asset_Tier_based_Rate_Adjustment"
+}

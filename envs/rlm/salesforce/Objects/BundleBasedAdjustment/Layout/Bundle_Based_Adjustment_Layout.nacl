@@ -1,0 +1,148 @@
+salesforce.Layout BundleBasedAdjustment_Bundle_Based_Adjustment_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BundleBasedAdjustment.field.PricingTermUnit
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BundleBasedAdjustment.field.PricingTerm
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BundleBasedAdjustment.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BundleBasedAdjustment.field.RootBundleId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BundleBasedAdjustment.field.ParentProductId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BundleBasedAdjustment.field.ProductId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BundleBasedAdjustment.field.RootProductSellingModelId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BundleBasedAdjustment.field.ParentProductSellingModelId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BundleBasedAdjustment.field.ProductSellingModelId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "BundleBasedAdjustmentDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BundleBasedAdjustment.field.AdjustmentType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BundleBasedAdjustment.field.EffectiveFrom
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BundleBasedAdjustment.field.PriceAdjustmentScheduleId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BundleBasedAdjustment.field.AdjustmentValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BundleBasedAdjustment.field.EffectiveTo
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BundleBasedAdjustment.field.SellingModelType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BundleBasedAdjustment.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BundleBasedAdjustment.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BundleBasedAdjustment.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  miniLayout = {
+    fields = [
+      "PricingTermUnit",
+      "PricingTerm",
+    ]
+  }
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BundleBasedAdjustment-Bundle Based Adjustment Layout"
+  _parent = [
+    salesforce.BundleBasedAdjustment,
+  ]
+  _alias = "BundleBasedAdjustment-Bundle Based Adjustment Layout"
+}

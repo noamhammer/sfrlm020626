@@ -1,0 +1,126 @@
+type salesforce.RateAdjustmentByTier {
+  salesforce.Picklist AdjustmentType {
+    apiName = "RateAdjustmentByTier.AdjustmentType"
+    label = "Adjustment Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number AdjustmentValue {
+    apiName = "RateAdjustmentByTier.AdjustmentValue"
+    label = "Adjustment Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Number LowerBound {
+    apiName = "RateAdjustmentByTier.LowerBound"
+    label = "Lower Bound"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail RateCardEntryId {
+    apiName = "RateAdjustmentByTier.RateCardEntryId"
+    label = "Rate Card Entry ID"
+    _required = true
+    relationshipName = "RateCardEntry"
+  }
+  salesforce.Picklist RateCardEntryStatus {
+    apiName = "RateAdjustmentByTier.RateCardEntryStatus"
+    label = "Rate Card Entry Status"
+    restricted = true
+  }
+  salesforce.Number UpperBound {
+    apiName = "RateAdjustmentByTier.UpperBound"
+    label = "Upper Bound"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  serviceid Id {
+    apiName = "RateAdjustmentByTier.Id"
+    label = "Rate Adjustment By Tier ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RateAdjustmentByTier.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "RateAdjustmentByTier.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RateAdjustmentByTier.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RateAdjustmentByTier.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RateAdjustmentByTier.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RateAdjustmentByTier.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RateAdjustmentByTier.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup RateCardId {
+    apiName = "RateAdjustmentByTier.RateCardId"
+    label = "Rate Card ID"
+    relationshipName = "RateCard"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "RateAdjustmentByTier.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "RateAdjustmentByTier.ProductId"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "RateAdjustmentByTier.EffectiveFrom"
+    label = "Effective From"
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "RateAdjustmentByTier.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Lookup RateUnitOfMeasureId {
+    apiName = "RateAdjustmentByTier.RateUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "RateUnitOfMeasure"
+  }
+  salesforce.Text RateUnitOfMeasureName {
+    apiName = "RateAdjustmentByTier.RateUnitOfMeasureName"
+    label = "Rate Unit Of Measure Name"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "RateAdjustmentByTier.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+}

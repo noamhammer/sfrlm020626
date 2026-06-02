@@ -1,0 +1,21 @@
+salesforce.ListView BundleBasedAdjustment_All_BundleBasedAdjustments {
+  fullName = "BundleBasedAdjustment.All_BundleBasedAdjustments"
+  columns = [
+    salesforce.BundleBasedAdjustment.field.Name,
+    "PriceAdjustmentSchedule",
+    "RootBundle",
+    "ParentProduct",
+    "Product",
+    "ParentProductSellingModel",
+    "RootBundleSellingModel",
+    "ProductSellingModel",
+    salesforce.BundleBasedAdjustment.field.AdjustmentType,
+    salesforce.BundleBasedAdjustment.field.AdjustmentValue,
+  ]
+  filterScope = "Everything"
+  label = "All Bundle Based Adjustments"
+  _parent = [
+    salesforce.BundleBasedAdjustment,
+  ]
+  _alias = "All Bundle Based Adjustments"
+}

@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Product_Qualification_Default {
+  decisionTableName = "Product_Qualification"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "ProductQualification"
+  fullName = "Product_Qualification_Default"
+  _alias = "Product_Qualification_Default"
+}

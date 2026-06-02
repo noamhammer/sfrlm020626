@@ -1,0 +1,9 @@
+salesforce.ListView ProductDisqualification_All_ProductDisqualifications {
+  fullName = "ProductDisqualification.All_ProductDisqualifications"
+  filterScope = "Everything"
+  label = "allProductDisqualifications"
+  _parent = [
+    salesforce.ProductDisqualification,
+  ]
+  _alias = "allProductDisqualifications"
+}

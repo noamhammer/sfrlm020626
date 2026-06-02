@@ -1,0 +1,78 @@
+salesforce.CustomApplication standard__PriceManagement {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Price Management"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+    "standard-Pricebook2",
+    "standard-Product2",
+    "standard-PriceAdjustmentSchedule",
+    "standard-ProductSellingModel",
+    "standard-PricingProcedure",
+    "standard-DiscoveryProcedure",
+    "standard-CostBook",
+    "standard-PricingAdjBatchJob",
+    "standard-ProductPriceRange",
+    "standard-ProductPriceHistoryLog",
+    "standard-ProcedureOutputResolution",
+    "standard-PriceRevisionPolicy",
+  ]
+  uiType = "Lightning"
+  utilityBar = "PriceManagement_UtilityBar"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-CostBook"
+      },
+      {
+        tab = "standard-DiscoveryProcedure"
+      },
+      {
+        tab = "standard-PriceAdjustmentSchedule"
+      },
+      {
+        tab = "standard-PriceRevisionPolicy"
+      },
+      {
+        tab = "standard-Pricebook2"
+      },
+      {
+        tab = "standard-PricingAdjBatchJob"
+      },
+      {
+        tab = "standard-PricingProcedure"
+      },
+      {
+        tab = "standard-ProcedureOutputResolution"
+      },
+      {
+        tab = "standard-Product2"
+      },
+      {
+        tab = "standard-ProductPriceHistoryLog"
+      },
+      {
+        tab = "standard-ProductPriceRange"
+      },
+      {
+        tab = "standard-ProductSellingModel"
+      },
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__PriceManagement"
+  _generated_dependencies = [
+    {
+      reference = salesforce.LightningPage.instance.PriceManagement_UtilityBar
+    },
+  ]
+  _alias = "Price Management (standard)"
+}

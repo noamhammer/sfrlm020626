@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Contract_Pricing_Adjustment_Tiers_Default {
+  decisionTableName = "Contract_Pricing_Adjustment_Tiers"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "ContractItemPriceAdjTier"
+  fullName = "Contract_Pricing_Adjustment_Tiers_Default"
+  _alias = "Contract_Pricing_Adjustment_Tiers_Default"
+}

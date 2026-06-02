@@ -1,0 +1,5 @@
+salesforce.AttributeCategory Paste_Ratio@s {
+  Code = "PR098744"
+  Name = "Paste Ratio"
+  _alias = "Paste Ratio"
+}

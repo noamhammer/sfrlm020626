@@ -1,0 +1,9 @@
+salesforce.ListView PriceBookRateCard_All_PriceBookRateCards {
+  fullName = "PriceBookRateCard.All_PriceBookRateCards"
+  filterScope = "Everything"
+  label = "All Price Book Rate Cards"
+  _parent = [
+    salesforce.PriceBookRateCard,
+  ]
+  _alias = "All Price Book Rate Cards"
+}

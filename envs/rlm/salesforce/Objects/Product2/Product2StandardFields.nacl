@@ -1,0 +1,220 @@
+type salesforce.Product2 {
+  salesforce.DateTime AvailabilityDate {
+    apiName = "Product2.AvailabilityDate"
+    label = "Availability Date"
+  }
+  salesforce.Lookup BasedOnId {
+    apiName = "Product2.BasedOnId"
+    label = "Product Classification ID"
+    relationshipName = "BasedOn"
+  }
+  salesforce.Lookup BillingPolicyId {
+    apiName = "Product2.BillingPolicyId"
+    label = "Billing Policy ID"
+    relationshipName = "BillingPolicy"
+  }
+  salesforce.Checkbox CanRamp {
+    apiName = "Product2.CanRamp"
+    label = "Ramp"
+    defaultValue = false
+  }
+  salesforce.Picklist ConfigureDuringSale {
+    apiName = "Product2.ConfigureDuringSale"
+    label = "Configure During Sale"
+    restricted = true
+  }
+  salesforce.Text CustomDecompositionScope {
+    apiName = "Product2.CustomDecompositionScope"
+    label = "Custom Decomposition Scope"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist DecompositionScope {
+    apiName = "Product2.DecompositionScope"
+    label = "Decomposition Scope"
+    restricted = true
+  }
+  salesforce.LongTextArea Description {
+    apiName = "Product2.Description"
+    label = "Product Description"
+    length = 4000
+  }
+  salesforce.DateTime DiscontinuedDate {
+    apiName = "Product2.DiscontinuedDate"
+    label = "Discontinued Date"
+  }
+  salesforce.Url DisplayUrl {
+    apiName = "Product2.DisplayUrl"
+    label = "Display URL"
+  }
+  salesforce.DateTime EndOfLifeDate {
+    apiName = "Product2.EndOfLifeDate"
+    label = "End Of Life Date"
+  }
+  salesforce.Lookup ExternalDataSourceId {
+    apiName = "Product2.ExternalDataSourceId"
+    label = "External Data Source ID"
+  }
+  salesforce.Text ExternalId {
+    apiName = "Product2.ExternalId"
+    label = "External ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Family {
+    apiName = "Product2.Family"
+    label = "Product Family"
+    restricted = false
+    valueSetName = salesforce.StandardValueSet.instance.Product2Family
+  }
+  salesforce.Picklist FulfillmentQtyCalcMethod {
+    apiName = "Product2.FulfillmentQtyCalcMethod"
+    label = "Fulfillment Quantity Calculation Method"
+    restricted = true
+  }
+  salesforce.LongTextArea HelpText {
+    apiName = "Product2.HelpText"
+    label = "Help Text"
+    length = 32768
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "Product2.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsAssetizable {
+    apiName = "Product2.IsAssetizable"
+    label = "Is Assetizable"
+  }
+  salesforce.Checkbox IsSerialized {
+    apiName = "Product2.IsSerialized"
+    label = "Serialized"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSoldOnlyWithOtherProds {
+    apiName = "Product2.IsSoldOnlyWithOtherProds"
+    label = "Sell only with other products"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "Product2.Name"
+    label = "Product Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ProductCode {
+    apiName = "Product2.ProductCode"
+    label = "Product Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist QuantityUnitOfMeasure {
+    apiName = "Product2.QuantityUnitOfMeasure"
+    label = "Quantity Unit Of Measure"
+    restricted = false
+  }
+  salesforce.Lookup SellerId {
+    apiName = "Product2.SellerId"
+    label = "Seller ID"
+    relationshipName = "Seller"
+  }
+  salesforce.Lookup SourceProductId {
+    apiName = "Product2.SourceProductId"
+    label = "Product ID"
+    relationshipName = "SourceProduct"
+  }
+  salesforce.Text SpecificationType {
+    apiName = "Product2.SpecificationType"
+    label = "Specification Type"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text StockKeepingUnit {
+    apiName = "Product2.StockKeepingUnit"
+    label = "Product SKU"
+    length = 180
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup TaxPolicyId {
+    apiName = "Product2.TaxPolicyId"
+    label = "Tax Policy ID"
+    relationshipName = "TaxPolicy"
+  }
+  salesforce.Picklist TransferRecordMode {
+    apiName = "Product2.TransferRecordMode"
+    label = "Transfer Record Mode"
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "Product2.Type"
+    label = "Product Type"
+    restricted = true
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "Product2.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  salesforce.Picklist UsageModelType {
+    apiName = "Product2.UsageModelType"
+    label = "Usage Model Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "Product2.Id"
+    label = "Product ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Product2.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Product2.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Product2.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Product2.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Product2.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup RecordTypeId {
+    apiName = "Product2.RecordTypeId"
+    label = "Record Type ID"
+    relationshipName = "RecordType"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Product2.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsArchived {
+    apiName = "Product2.IsArchived"
+    label = "Archived"
+    defaultValue = false
+  }
+}

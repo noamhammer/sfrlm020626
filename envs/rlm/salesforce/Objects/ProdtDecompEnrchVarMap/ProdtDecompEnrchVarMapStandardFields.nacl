@@ -1,0 +1,85 @@
+type salesforce.ProdtDecompEnrchVarMap {
+  salesforce.Lookup AttributeDefinitionId {
+    apiName = "ProdtDecompEnrchVarMap.AttributeDefinitionId"
+    label = "Attribute Definition ID"
+    relationshipName = "AttributeDefinition"
+  }
+  salesforce.Text ExpressionSetVarName {
+    apiName = "ProdtDecompEnrchVarMap.ExpressionSetVarName"
+    label = "Expression Set Variable Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text FieldContextTagName {
+    apiName = "ProdtDecompEnrchVarMap.FieldContextTagName"
+    label = "Field Context Tag Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ProductAttributeIdentifier {
+    apiName = "ProdtDecompEnrchVarMap.ProductAttributeIdentifier"
+    label = "Product Attribute Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail ProductDecompEnrichmentRuleId {
+    apiName = "ProdtDecompEnrchVarMap.ProductDecompEnrichmentRuleId"
+    label = "Product Decomp Enrichment Rule ID"
+    _required = true
+    relationshipName = "ProductDecompEnrichmentRule"
+  }
+  salesforce.Picklist VariableType {
+    apiName = "ProdtDecompEnrchVarMap.VariableType"
+    label = "Variable Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProdtDecompEnrchVarMap.Id"
+    label = "Product Decomp Enrichment Variable Mapping ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProdtDecompEnrchVarMap.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProdtDecompEnrchVarMap.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProdtDecompEnrchVarMap.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProdtDecompEnrchVarMap.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProdtDecompEnrchVarMap.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProdtDecompEnrchVarMap.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProdtDecompEnrchVarMap.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

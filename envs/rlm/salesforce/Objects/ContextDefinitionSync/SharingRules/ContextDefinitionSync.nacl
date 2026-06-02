@@ -1,0 +1,7 @@
+salesforce.SharingRules ContextDefinitionSync {
+  fullName = "ContextDefinitionSync"
+  _parent = [
+    salesforce.ContextDefinitionSync,
+  ]
+  _alias = "ContextDefinitionSync"
+}

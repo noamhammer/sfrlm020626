@@ -1,0 +1,20 @@
+salesforce.IntegrationProviderDef DROBillingService {
+  active = true
+  apexClass = salesforce.ApexClass.instance.DFOApexMockService
+  description = "Process payment via Apex adapter and save payment reference id to an Order"
+  developerName = "DROBillingService"
+  integrationProviderAttributes = [
+    {
+      dataType = "String"
+      developerName = "Named_Credential"
+      label = "Named Credential"
+      required = true
+      stringValue = "BillingSystemNC"
+      trueOrFalseValue = false
+    },
+  ]
+  providerLabel = "DROBillingService"
+  type = "Apex"
+  fullName = "DROBillingService"
+  _alias = "DROBillingService"
+}

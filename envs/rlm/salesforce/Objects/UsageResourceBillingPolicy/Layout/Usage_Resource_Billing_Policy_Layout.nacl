@@ -1,0 +1,92 @@
+salesforce.Layout UsageResourceBillingPolicy_Usage_Resource_Billing_Policy_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageResourceBillingPolicy.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageResourceBillingPolicy.field.Code
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageResourceBillingPolicy.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageResourceBillingPolicy.field.UsageAccumulationMethod
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResourceBillingPolicy.field.UsageAccumulationPeriod
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourceBillingPolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourceBillingPolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourceBillingPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourceBillingPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageResourceBillingPolicy-Usage Resource Billing Policy Layout"
+  _parent = [
+    salesforce.UsageResourceBillingPolicy,
+  ]
+  _alias = "UsageResourceBillingPolicy-Usage Resource Billing Policy Layout"
+}

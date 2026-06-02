@@ -1,0 +1,16 @@
+salesforce.ListView ExpressionSet_All_RatingDiscoveryProcedures {
+  fullName = "ExpressionSet.All_RatingDiscoveryProcedures"
+  filterScope = "Everything"
+  filters = [
+    {
+      field = "UsageType"
+      operation = "equals"
+      value = "30"
+    },
+  ]
+  label = "All Rating Discovery Procedures"
+  _parent = [
+    salesforce.ExpressionSet,
+  ]
+  _alias = "All Rating Discovery Procedures"
+}

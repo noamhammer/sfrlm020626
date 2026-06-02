@@ -1,0 +1,9 @@
+salesforce.ListView SchedulingWorkspaceTerritory_All_SchedulingWorkspaceTerritories {
+  fullName = "SchedulingWorkspaceTerritory.All_SchedulingWorkspaceTerritories"
+  filterScope = "Everything"
+  label = "All Scheduling Workspace Territories"
+  _parent = [
+    salesforce.SchedulingWorkspaceTerritory,
+  ]
+  _alias = "All Scheduling Workspace Territories"
+}

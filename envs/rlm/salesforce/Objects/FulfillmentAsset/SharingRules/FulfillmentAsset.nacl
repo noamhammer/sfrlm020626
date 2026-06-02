@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentAsset {
+  fullName = "FulfillmentAsset"
+  _parent = [
+    salesforce.FulfillmentAsset,
+  ]
+  _alias = "FulfillmentAsset"
+}

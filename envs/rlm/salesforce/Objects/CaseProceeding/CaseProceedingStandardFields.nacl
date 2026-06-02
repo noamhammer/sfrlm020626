@@ -1,0 +1,124 @@
+type salesforce.CaseProceeding {
+  salesforce.Lookup AddressId {
+    apiName = "CaseProceeding.AddressId"
+    label = "Address ID"
+    relationshipName = "Address"
+  }
+  salesforce.DateTime CaseFilingDateTime {
+    apiName = "CaseProceeding.CaseFilingDateTime"
+    label = "Case Filing Date Time"
+  }
+  salesforce.MasterDetail CaseId {
+    apiName = "CaseProceeding.CaseId"
+    label = "Case ID"
+    _required = true
+    relationshipName = "Case"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "CaseProceeding.Description"
+    label = "Description"
+    length = 1000
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "CaseProceeding.EndDateTime"
+    label = "End Date Time"
+  }
+  salesforce.Text ExternalCaseIdentifier {
+    apiName = "CaseProceeding.ExternalCaseIdentifier"
+    label = "External Case Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ExternalIdentifier {
+    apiName = "CaseProceeding.ExternalIdentifier"
+    label = "External Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "CaseProceeding.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "CaseProceeding.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup RelatedCaseProceedingId {
+    apiName = "CaseProceeding.RelatedCaseProceedingId"
+    label = "Case Proceeding ID"
+    relationshipName = "RelatedCaseProceeding"
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "CaseProceeding.StartDateTime"
+    label = "Start Date Time"
+  }
+  salesforce.Picklist Status {
+    apiName = "CaseProceeding.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Picklist SubType {
+    apiName = "CaseProceeding.SubType"
+    label = "Sub Type"
+    restricted = false
+  }
+  salesforce.Currency TotalLegalExpenses {
+    apiName = "CaseProceeding.TotalLegalExpenses"
+    label = "Total Legal Expenses"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist Type {
+    apiName = "CaseProceeding.Type"
+    label = "Type"
+    _required = true
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "CaseProceeding.Id"
+    label = "Case Proceeding ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "CaseProceeding.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "CaseProceeding.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "CaseProceeding.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "CaseProceeding.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "CaseProceeding.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "CaseProceeding.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

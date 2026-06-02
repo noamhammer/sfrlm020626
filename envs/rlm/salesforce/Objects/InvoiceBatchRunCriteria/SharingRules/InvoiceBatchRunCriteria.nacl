@@ -1,0 +1,7 @@
+salesforce.SharingRules InvoiceBatchRunCriteria {
+  fullName = "InvoiceBatchRunCriteria"
+  _parent = [
+    salesforce.InvoiceBatchRunCriteria,
+  ]
+  _alias = "InvoiceBatchRunCriteria"
+}

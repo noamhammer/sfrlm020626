@@ -1,0 +1,91 @@
+type salesforce.ObjectStateActionDefinition {
+  salesforce.Picklist ActionType {
+    apiName = "ObjectStateActionDefinition.ActionType"
+    label = "Action Type"
+    restricted = true
+  }
+  salesforce.Text DisplayLabel {
+    apiName = "ObjectStateActionDefinition.DisplayLabel"
+    label = "Name"
+    _required = true
+    length = 100
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text InvocableClassName {
+    apiName = "ObjectStateActionDefinition.InvocableClassName"
+    label = "Invocable Class Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text InvocableMethodName {
+    apiName = "ObjectStateActionDefinition.InvocableMethodName"
+    label = "Invocable Method Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsSystem {
+    apiName = "ObjectStateActionDefinition.IsSystem"
+    label = "Is System"
+  }
+  salesforce.Text Name {
+    apiName = "ObjectStateActionDefinition.Name"
+    label = "API Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ReferenceObjectId {
+    apiName = "ObjectStateActionDefinition.ReferenceObjectId"
+    label = "Omni Process ID"
+    relationshipName = "ReferenceObject"
+  }
+  serviceid Id {
+    apiName = "ObjectStateActionDefinition.Id"
+    label = "Object State Action Definition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ObjectStateActionDefinition.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ObjectStateActionDefinition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ObjectStateActionDefinition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ObjectStateActionDefinition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ObjectStateActionDefinition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ObjectStateActionDefinition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ObjectStateActionDefinition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

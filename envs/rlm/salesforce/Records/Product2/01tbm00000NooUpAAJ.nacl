@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUpAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "NotAllowed"
+  Family = "Miscellaneous"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Laptop Accessories"
+  ProductCode = "LA001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  Type = "Bundle"
+  IsArchived = false
+  _alias = "LA001 Miscellaneous Laptop Accessories"
+}

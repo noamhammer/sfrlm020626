@@ -1,0 +1,217 @@
+type salesforce.TransactionUsageEntitlement {
+  salesforce.Lookup AccountId {
+    apiName = "TransactionUsageEntitlement.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Picklist ActionType {
+    apiName = "TransactionUsageEntitlement.ActionType"
+    label = "Action Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup AssetId {
+    apiName = "TransactionUsageEntitlement.AssetId"
+    label = "Asset ID"
+    relationshipName = "Asset"
+  }
+  salesforce.Picklist ChargeForOverage {
+    apiName = "TransactionUsageEntitlement.ChargeForOverage"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+    label = "Charge For Overage"
+    restricted = true
+  }
+  salesforce.Picklist DrawdownOrder {
+    apiName = "TransactionUsageEntitlement.DrawdownOrder"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+    label = "Drawdown Order"
+    restricted = true
+  }
+  salesforce.DateTime EffectiveEndDateTime {
+    apiName = "TransactionUsageEntitlement.EffectiveEndDateTime"
+    label = "Effective End Date Time"
+  }
+  salesforce.DateTime EffectiveStartDateTime {
+    apiName = "TransactionUsageEntitlement.EffectiveStartDateTime"
+    label = "Effective Start Date Time"
+    _required = true
+  }
+  salesforce.Picklist EntitlementProcessingStatus {
+    apiName = "TransactionUsageEntitlement.EntitlementProcessingStatus"
+    label = "Entitlement Processing Status"
+    restricted = true
+  }
+  salesforce.Number EntitlementQuantity {
+    apiName = "TransactionUsageEntitlement.EntitlementQuantity"
+    label = "Entitlement Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup EntitlementUomId {
+    apiName = "TransactionUsageEntitlement.EntitlementUomId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "EntitlementUom"
+  }
+  salesforce.Text ExternalOrderItem {
+    apiName = "TransactionUsageEntitlement.ExternalOrderItem"
+    label = "External Order Item"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup GrantBindingTargetId {
+    apiName = "TransactionUsageEntitlement.GrantBindingTargetId"
+    label = "Grant Binding Target ID"
+    _required = true
+    relationshipName = "GrantBindingTarget"
+  }
+  salesforce.Picklist GrantType {
+    apiName = "TransactionUsageEntitlement.GrantType"
+    label = "Grant Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number NetQuantity {
+    apiName = "TransactionUsageEntitlement.NetQuantity"
+    label = "Net Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup OrderItemId {
+    apiName = "TransactionUsageEntitlement.OrderItemId"
+    label = "Order Item ID"
+    relationshipName = "OrderItem"
+  }
+  salesforce.Lookup PricebookEntryId {
+    apiName = "TransactionUsageEntitlement.PricebookEntryId"
+    label = "Price Book Entry ID"
+    _required = true
+    relationshipName = "PricebookEntry"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "TransactionUsageEntitlement.ProductId"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  salesforce.Lookup RatingFrequencyPolicyId {
+    apiName = "TransactionUsageEntitlement.RatingFrequencyPolicyId"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+    label = "Rating Frequency Policy ID"
+    relationshipName = "RatingFrequencyPolicy"
+  }
+  salesforce.Lookup TokenResourceId {
+    apiName = "TransactionUsageEntitlement.TokenResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "TokenResource"
+  }
+  salesforce.Number TransactionQuantity {
+    apiName = "TransactionUsageEntitlement.TransactionQuantity"
+    label = "Transaction Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup UsageGrantRefreshPolicyId {
+    apiName = "TransactionUsageEntitlement.UsageGrantRefreshPolicyId"
+    label = "Usage Grant Refresh Policy ID"
+    relationshipName = "UsageGrantRefreshPolicy"
+  }
+  salesforce.Lookup UsageGrantRolloverPolicyId {
+    apiName = "TransactionUsageEntitlement.UsageGrantRolloverPolicyId"
+    label = "Usage Grant Rollover Policy ID"
+    relationshipName = "UsageGrantRolloverPolicy"
+  }
+  salesforce.Picklist UsageModelType {
+    apiName = "TransactionUsageEntitlement.UsageModelType"
+    label = "Usage Model Type"
+    restricted = true
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "TransactionUsageEntitlement.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  salesforce.Number ValidityPeriodTerm {
+    apiName = "TransactionUsageEntitlement.ValidityPeriodTerm"
+    label = "Validity Period Term"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist ValidityPeriodUnit {
+    apiName = "TransactionUsageEntitlement.ValidityPeriodUnit"
+    label = "Validity Period Unit"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "TransactionUsageEntitlement.Id"
+    label = "Transaction Usage Entitlement ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "TransactionUsageEntitlement.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "TransactionUsageEntitlement.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "TransactionUsageEntitlement.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "TransactionUsageEntitlement.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "TransactionUsageEntitlement.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "TransactionUsageEntitlement.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "TransactionUsageEntitlement.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "TransactionUsageEntitlement.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup EntitlementUomClassId {
+    apiName = "TransactionUsageEntitlement.EntitlementUomClassId"
+    label = "Unit of Measure Class ID"
+    relationshipName = "EntitlementUomClass"
+  }
+  salesforce.Lookup UsageAggregationPolicyId {
+    apiName = "TransactionUsageEntitlement.UsageAggregationPolicyId"
+    label = "Usage Aggregation Policy ID"
+    relationshipName = "UsageAggregationPolicy"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+  }
+}

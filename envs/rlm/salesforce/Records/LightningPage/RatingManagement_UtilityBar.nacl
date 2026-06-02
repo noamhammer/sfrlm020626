@@ -1,0 +1,24 @@
+salesforce.LightningPage RatingManagement_UtilityBar {
+  description = "The default utility bar for the Rating Management application."
+  flexiPageRegions = [
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentName = "notes:utilityBarNoteList"
+            identifier = "notes_utilityBarNoteList"
+          }
+        },
+      ]
+      name = "utilityItems"
+      type = "Region"
+    },
+  ]
+  masterLabel = "Rating Management App Utility Bar"
+  template = {
+    name = "one:utilityBarTemplateDesktop"
+  }
+  type = "UtilityBar"
+  fullName = "RatingManagement_UtilityBar"
+  _alias = "RatingManagement_UtilityBar"
+}

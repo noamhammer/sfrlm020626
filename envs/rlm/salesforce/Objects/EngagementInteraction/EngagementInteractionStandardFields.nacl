@@ -1,0 +1,138 @@
+type salesforce.EngagementInteraction {
+  salesforce.DateTime AttendeeVerificationTime {
+    apiName = "EngagementInteraction.AttendeeVerificationTime"
+    label = "Attendee Verification Time"
+  }
+  salesforce.Picklist CommunicationChannel {
+    apiName = "EngagementInteraction.CommunicationChannel"
+    label = "Communication Channel"
+    _required = true
+    restricted = false
+  }
+  salesforce.Lookup ContextId {
+    apiName = "EngagementInteraction.ContextId"
+    label = "Context ID"
+    relationshipName = "Context"
+  }
+  salesforce.Text Duration {
+    apiName = "EngagementInteraction.Duration"
+    label = "Duration"
+    length = 4000
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "EngagementInteraction.EndDateTime"
+    label = "End Date Time"
+  }
+  salesforce.Text ExternalIdentifier {
+    apiName = "EngagementInteraction.ExternalIdentifier"
+    label = "External Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup InitiatingAttendeeId {
+    apiName = "EngagementInteraction.InitiatingAttendeeId"
+    label = "InitiatingAttendee ID"
+    relationshipName = "InitiatingAttendee"
+  }
+  salesforce.Checkbox IsAttendeeAuthenticated {
+    apiName = "EngagementInteraction.IsAttendeeAuthenticated"
+    label = "Is Attendee Authenticated"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsAttendeeVerified {
+    apiName = "EngagementInteraction.IsAttendeeVerified"
+    label = "Is Attendee Verified"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "EngagementInteraction.OwnerId"
+    securityClassification = "Internal"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Phone PhoneNumber {
+    apiName = "EngagementInteraction.PhoneNumber"
+    securityClassification = "Confidential"
+    label = "Phone Number"
+  }
+  salesforce.Text Reason {
+    apiName = "EngagementInteraction.Reason"
+    label = "Reason"
+    length = 765
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Sentiment {
+    apiName = "EngagementInteraction.Sentiment"
+    label = "Sentiment"
+    restricted = false
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "EngagementInteraction.StartDateTime"
+    label = "Start Date Time"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "EngagementInteraction.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Picklist Type {
+    apiName = "EngagementInteraction.Type"
+    label = "Type"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "EngagementInteraction.Id"
+    label = "Engagement Interaction ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "EngagementInteraction.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "EngagementInteraction.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "EngagementInteraction.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "EngagementInteraction.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "EngagementInteraction.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "EngagementInteraction.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "EngagementInteraction.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist MappedState {
+    apiName = "EngagementInteraction.MappedState"
+    label = "Mapped State"
+    restricted = true
+  }
+}

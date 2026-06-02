@@ -1,0 +1,110 @@
+salesforce.Layout BillingTreatment_Billing_Treatment_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = true
+      detailHeading = true
+      editHeading = true
+      label = "Billing Treatment"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingTreatment.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatment.field.LegalEntityId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatment.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatment.field.IsMilestoneBilling
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatment.field.BillingPolicyId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingTreatment.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingTreatment.field.ExcludeFromBilling
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatment.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatment.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatment.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatment.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Status",
+        "Type",
+      ]
+      relatedList = "BillingTreatmentItems"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingTreatment-Billing Treatment Layout"
+  _parent = [
+    salesforce.BillingTreatment,
+  ]
+  _alias = "BillingTreatment-Billing Treatment Layout"
+}

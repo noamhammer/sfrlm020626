@@ -1,0 +1,7 @@
+salesforce.ApexClass UpdateContractController {
+  apiVersion = 57
+  status = "Active"
+  fullName = "UpdateContractController"
+  content = file("salesforce/Records/ApexClass/UpdateContractController.cls")
+  _alias = "UpdateContractController"
+}

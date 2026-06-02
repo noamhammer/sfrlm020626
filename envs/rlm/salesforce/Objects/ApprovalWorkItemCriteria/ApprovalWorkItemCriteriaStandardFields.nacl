@@ -1,0 +1,72 @@
+type salesforce.ApprovalWorkItemCriteria {
+  salesforce.Text ApprovalStepApiName {
+    apiName = "ApprovalWorkItemCriteria.ApprovalStepApiName"
+    label = "Approval Step API Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail ApprovalWorkItemId {
+    apiName = "ApprovalWorkItemCriteria.ApprovalWorkItemId"
+    label = "Approval Work Item ID"
+    _required = true
+    relationshipName = "ApprovalWorkItem"
+  }
+  salesforce.Picklist CriteriaType {
+    apiName = "ApprovalWorkItemCriteria.CriteriaType"
+    label = "Criteria Type"
+    restricted = true
+  }
+  salesforce.Text RequirementLogic {
+    apiName = "ApprovalWorkItemCriteria.RequirementLogic"
+    label = "Requirement Logic"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "ApprovalWorkItemCriteria.Id"
+    label = "Approval Work Item Criteria ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApprovalWorkItemCriteria.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ApprovalWorkItemCriteria.Name"
+    label = "Approval Work Item Criteria Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApprovalWorkItemCriteria.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApprovalWorkItemCriteria.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApprovalWorkItemCriteria.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApprovalWorkItemCriteria.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApprovalWorkItemCriteria.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

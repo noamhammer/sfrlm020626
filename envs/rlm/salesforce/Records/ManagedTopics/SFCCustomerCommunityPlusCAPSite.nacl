@@ -1,0 +1,4 @@
+salesforce.ManagedTopics SFCCustomerCommunityPlusCAPSite {
+  fullName = "SFCCustomerCommunityPlusCAPSite"
+  _alias = "SFCCustomerCommunityPlusCAPSite"
+}

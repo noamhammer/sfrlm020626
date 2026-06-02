@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Product_Disqualification_Default {
+  decisionTableName = "Product_Disqualification"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "ProductDisqualification"
+  fullName = "Product_Disqualification_Default"
+  _alias = "Product_Disqualification_Default"
+}

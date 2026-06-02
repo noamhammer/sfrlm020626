@@ -1,0 +1,54 @@
+salesforce.CustomApplication standard__RatingManagement {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Rating Management"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+    "standard-RateCard",
+    "standard-RateCardEntry",
+    "standard-RatingProcedure",
+    "standard-UsageResource",
+    "standard-Product2",
+    "standard-RatingDiscoveryProcedure",
+  ]
+  uiType = "Lightning"
+  utilityBar = "RatingManagement_UtilityBar"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-Product2"
+      },
+      {
+        tab = "standard-RateCard"
+      },
+      {
+        tab = "standard-RateCardEntry"
+      },
+      {
+        tab = "standard-RatingDiscoveryProcedure"
+      },
+      {
+        tab = "standard-RatingProcedure"
+      },
+      {
+        tab = "standard-UsageResource"
+      },
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__RatingManagement"
+  _generated_dependencies = [
+    {
+      reference = salesforce.LightningPage.instance.RatingManagement_UtilityBar
+    },
+  ]
+  _alias = "Rating Management (standard)"
+}

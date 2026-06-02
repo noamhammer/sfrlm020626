@@ -1,0 +1,11 @@
+salesforce.ContextUseCaseMapping OrderToCntrHydrationMapping {
+  contextDefinitionName = "ContractsContextDefinition__stdctx"
+  mappingName = "OrderToCntrHydrationMapping"
+  mappingType = "Hydration"
+  masterLabel = "OrderToCntrHydrationMapping"
+  referenceObjectName = "Order"
+  targetObjectName = "Contract"
+  useCaseType = "ContractCreationOrUpdation"
+  fullName = "OrderToCntrHydrationMapping"
+  _alias = "OrderToCntrHydrationMapping"
+}

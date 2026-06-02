@@ -1,0 +1,73 @@
+type salesforce.UsageResourcePolicy {
+  salesforce.Lookup RatingFrequencyPolicyId {
+    apiName = "UsageResourcePolicy.RatingFrequencyPolicyId"
+    label = "Rating Frequency Policy ID"
+    relationshipName = "RatingFrequencyPolicy"
+  }
+  salesforce.Lookup UsageAggregationPolicyId {
+    apiName = "UsageResourcePolicy.UsageAggregationPolicyId"
+    label = "Usage Aggregation Policy ID"
+    relationshipName = "UsageAggregationPolicy"
+  }
+  salesforce.Lookup UsageCommitmentPolicyId {
+    apiName = "UsageResourcePolicy.UsageCommitmentPolicyId"
+    label = "Usage Commitment Policy ID"
+    _required = true
+    relationshipName = "UsageCommitmentPolicy"
+  }
+  salesforce.Lookup UsageOveragePolicyId {
+    apiName = "UsageResourcePolicy.UsageOveragePolicyId"
+    label = "Usage Overage Policy ID"
+    relationshipName = "UsageOveragePolicy"
+  }
+  salesforce.MasterDetail UsageResourceId {
+    apiName = "UsageResourcePolicy.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "UsageResourcePolicy.Id"
+    label = "Usage Resource Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageResourcePolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber UsageResourcePolicyNum {
+    apiName = "UsageResourcePolicy.UsageResourcePolicyNum"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageResourcePolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageResourcePolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageResourcePolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageResourcePolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageResourcePolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

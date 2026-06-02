@@ -1,0 +1,135 @@
+salesforce.Layout BindingObjectRateCardEntry_Binding_Object_Rate_Card_Entry_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "BindingObjectRateCardEntryLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateCardEntry.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjectRateCardEntry.field.RateCardEntryId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjectRateCardEntry.field.BindingObjectId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateCardEntry.field.UsageResourceId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Rate"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjectRateCardEntry.field.NegotiatedRate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateCardEntry.field.RateUnitOfMeasureId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RateCardEntryDates"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjectRateCardEntry.field.EffectiveFrom
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjectRateCardEntry.field.EffectiveTo
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateCardEntry.field.CreatedById
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjectRateCardEntry.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateCardEntry.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateCardEntry.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BindingObjectRateCardEntry-Binding Object Rate Card Entry Layout"
+  _parent = [
+    salesforce.BindingObjectRateCardEntry,
+  ]
+  _alias = "BindingObjectRateCardEntry-Binding Object Rate Card Entry Layout"
+}

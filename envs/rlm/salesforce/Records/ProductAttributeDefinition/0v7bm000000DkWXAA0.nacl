@@ -1,0 +1,15 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWXAA0" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Printer
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Printer_Type@s
+  AttributeNameOverride = "Printer Type"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Printer Type"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUMAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqDEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "P001 Hardware Printer Printer Type"
+}

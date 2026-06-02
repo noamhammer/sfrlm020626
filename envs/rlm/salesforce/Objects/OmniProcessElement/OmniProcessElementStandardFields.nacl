@@ -1,0 +1,137 @@
+type salesforce.OmniProcessElement {
+  serviceid Id {
+    apiName = "OmniProcessElement.Id"
+    label = "Omni Process Element ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniProcessElement.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniProcessElement.Name"
+    label = "API Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniProcessElement.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniProcessElement.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniProcessElement.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniProcessElement.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniProcessElement.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup OmniProcessId {
+    apiName = "OmniProcessElement.OmniProcessId"
+    label = "Omni Process ID"
+    _required = true
+    relationshipName = "OmniProcess"
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "OmniProcessElement.IsActive"
+    label = "Active"
+  }
+  salesforce.TextArea Description {
+    apiName = "OmniProcessElement.Description"
+    label = "Description"
+  }
+  salesforce.Number Level {
+    apiName = "OmniProcessElement.Level"
+    label = "Level"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Number OmniProcessVersionNumber {
+    apiName = "OmniProcessElement.OmniProcessVersionNumber"
+    label = "Omni Process Version Number"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Number SequenceNumber {
+    apiName = "OmniProcessElement.SequenceNumber"
+    label = "Sequence Number"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup ParentElementId {
+    apiName = "OmniProcessElement.ParentElementId"
+    label = "Omni Process Element ID"
+    relationshipName = "ParentElement"
+  }
+  salesforce.Text ParentElementName {
+    apiName = "OmniProcessElement.ParentElementName"
+    label = "Parent Element Name"
+    length = 1300
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ParentElementType {
+    apiName = "OmniProcessElement.ParentElementType"
+    label = "Parent Element Type"
+    restricted = true
+  }
+  salesforce.LongTextArea PropertySetConfig {
+    apiName = "OmniProcessElement.PropertySetConfig"
+    label = "Property Set Configuration"
+    length = 131072
+  }
+  salesforce.Checkbox IsOmniScriptEmbeddable {
+    apiName = "OmniProcessElement.IsOmniScriptEmbeddable"
+    label = "OmniScript Embeddable"
+    defaultValue = false
+  }
+  salesforce.Text EmbeddedOmniScriptKey {
+    apiName = "OmniProcessElement.EmbeddedOmniScriptKey"
+    label = "Embedded OmniScript Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+    inlineHelpText = "Please do not manually modify this field."
+  }
+  salesforce.Picklist Type {
+    apiName = "OmniProcessElement.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text DesignerCustomizationType {
+    apiName = "OmniProcessElement.DesignerCustomizationType"
+    label = "Designer Customization Type"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist DiscoveryFrameworkUsageType {
+    apiName = "OmniProcessElement.DiscoveryFrameworkUsageType"
+    label = "Discovery Framework Usage Type"
+    restricted = true
+  }
+}

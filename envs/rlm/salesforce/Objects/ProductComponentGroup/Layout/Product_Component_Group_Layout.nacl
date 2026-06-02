@@ -1,0 +1,134 @@
+salesforce.Layout ProductComponentGroup_Product_Component_Group_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductComponentGroup.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductComponentGroup.field.ParentProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductComponentGroup.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductComponentGroup.field.MinBundleComponents
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductComponentGroup.field.Code
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductComponentGroup.field.ParentGroupId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductComponentGroup.field.Sequence
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductComponentGroup.field.MaxBundleComponents
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductComponentGroup.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductComponentGroup.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductComponentGroup.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "ChildProductName",
+        "ChildProductClassificationName",
+        "Quantity",
+        "ParentSellingModel",
+        "ChildSellingModel",
+        "ProductComponentGroup",
+        "MinQuantity",
+        "MaxQuantity",
+      ]
+      relatedList = "RelatedProductRelatedComponents"
+    },
+    {
+      fields = [
+        "Name",
+        "MinBundleComponents",
+        "MaxBundleComponents",
+        "Description",
+      ]
+      relatedList = "RelatedChildGroups"
+    },
+    {
+      fields = [
+        "Name",
+        "OverrideContext",
+        "IsExcluded",
+        "MinBundleComponents",
+        "MaxBundleComponents",
+      ]
+      relatedList = "RelatedProductComponentGroupOverride"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductComponentGroup-Product Component Group Layout"
+  _parent = [
+    salesforce.ProductComponentGroup,
+  ]
+  _alias = "ProductComponentGroup-Product Component Group Layout"
+}

@@ -1,0 +1,13 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEqWEAX" {
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Shipper
+  AttributeNameOverride = "Shipper"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Shipper"
+  ProductClassificationId = salesforce.ProductClassification.instance.SHIPR
+  Sequence = 0
+  Status = "Active"
+  _alias = "Shipper"
+}

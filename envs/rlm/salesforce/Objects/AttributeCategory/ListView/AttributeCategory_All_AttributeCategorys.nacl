@@ -1,0 +1,9 @@
+salesforce.ListView AttributeCategory_All_AttributeCategorys {
+  fullName = "AttributeCategory.All_AttributeCategorys"
+  filterScope = "Everything"
+  label = "allAttributeCategories"
+  _parent = [
+    salesforce.AttributeCategory,
+  ]
+  _alias = "allAttributeCategories"
+}

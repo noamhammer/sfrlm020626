@@ -1,0 +1,7 @@
+salesforce.ApplicationSubtypeDefinition Waterfall {
+  applicationUsageType = "ExplainabilityService"
+  description = "Pricing Waterfall Subtype Definition"
+  masterLabel = "Pricing Waterfall Subtype Definition"
+  fullName = "Waterfall"
+  _alias = "Waterfall"
+}

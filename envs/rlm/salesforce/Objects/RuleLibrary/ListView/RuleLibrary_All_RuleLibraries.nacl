@@ -1,0 +1,9 @@
+salesforce.ListView RuleLibrary_All_RuleLibraries {
+  fullName = "RuleLibrary.All_RuleLibraries"
+  filterScope = "Everything"
+  label = "All Rule Libraries"
+  _parent = [
+    salesforce.RuleLibrary,
+  ]
+  _alias = "All Rule Libraries"
+}

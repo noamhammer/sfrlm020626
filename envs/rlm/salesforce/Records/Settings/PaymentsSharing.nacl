@@ -1,0 +1,5 @@
+salesforce.PaymentsSharingSettings {
+  delegatePaymentSharingToAccount = false
+  fullName = "PaymentsSharing"
+  _alias = "PaymentsSharing"
+}

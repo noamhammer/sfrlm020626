@@ -1,0 +1,137 @@
+type salesforce.ReturnOrder {
+  salesforce.Lookup AccountId {
+    apiName = "ReturnOrder.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Lookup CaseId {
+    apiName = "ReturnOrder.CaseId"
+    label = "Case ID"
+    relationshipName = "Case"
+  }
+  salesforce.Lookup ContactId {
+    apiName = "ReturnOrder.ContactId"
+    label = "Contact ID"
+    relationshipName = "Contact"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "ReturnOrder.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Lookup DestinationLocationId {
+    apiName = "ReturnOrder.DestinationLocationId"
+    label = "Destination Location ID"
+    relationshipName = "DestinationLocation"
+  }
+  salesforce.DateTime ExpectedArrivalDate {
+    apiName = "ReturnOrder.ExpectedArrivalDate"
+    label = "Expected Arrival Date"
+  }
+  salesforce.DateTime ExpirationDate {
+    apiName = "ReturnOrder.ExpirationDate"
+    label = "Expiration Date"
+  }
+  salesforce.Lookup OrderId {
+    apiName = "ReturnOrder.OrderId"
+    label = "Order ID"
+    relationshipName = "Order"
+  }
+  salesforce.Lookup OrderSummaryId {
+    apiName = "ReturnOrder.OrderSummaryId"
+    label = "Order Summary ID"
+    relationshipName = "OrderSummary"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ReturnOrder.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Unknown ProcessType {
+    apiName = "ReturnOrder.ProcessType"
+  }
+  salesforce.Lookup ProductRequestId {
+    apiName = "ReturnOrder.ProductRequestId"
+    label = "Product Request ID"
+    relationshipName = "ProductRequest"
+  }
+  salesforce.Lookup ProductServiceCampaignId {
+    apiName = "ReturnOrder.ProductServiceCampaignId"
+    label = "Product Service Campaign ID"
+    relationshipName = "ProductServiceCampaign"
+  }
+  salesforce.Lookup ReturnedById {
+    apiName = "ReturnOrder.ReturnedById"
+    label = "Returned By ID"
+    relationshipName = "ReturnedBy"
+  }
+  salesforce.Address ShipFromAddress {
+    apiName = "ReturnOrder.ShipFromAddress"
+    label = "Ship From Address"
+  }
+  salesforce.Picklist ShipmentType {
+    apiName = "ReturnOrder.ShipmentType"
+    label = "Shipment Type"
+    restricted = false
+  }
+  salesforce.Lookup SourceLocationId {
+    apiName = "ReturnOrder.SourceLocationId"
+    label = "Source Location ID"
+    relationshipName = "SourceLocation"
+  }
+  salesforce.Picklist Status {
+    apiName = "ReturnOrder.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Picklist StatusCategory {
+    apiName = "ReturnOrder.StatusCategory"
+    label = "Status Category"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ReturnOrder.Id"
+    label = "Return Order ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ReturnOrder.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ReturnOrderNumber {
+    apiName = "ReturnOrder.ReturnOrderNumber"
+    label = "Return Order Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ReturnOrder.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ReturnOrder.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ReturnOrder.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ReturnOrder.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ReturnOrder.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

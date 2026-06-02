@@ -1,0 +1,105 @@
+salesforce.DecisionTable Product_Qualification {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6 AND 7"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "ParentProductId"
+      fieldPath = "ParentProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "IsQualified"
+      fieldPath = "IsQualified"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveFromDate"
+      fieldPath = "EffectiveFromDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RootProductId"
+      fieldPath = "RootProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 7
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveToDate"
+      fieldPath = "EffectiveToDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "LessThan"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "MaxNumberOfEmployees__c"
+      fieldPath = "MaxNumberOfEmployees__c"
+      isGroupByField = false
+      isRequired = true
+      operator = "LessThan"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductId"
+      fieldPath = "ProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "MinNumberOfEmployees__c"
+      fieldPath = "MinNumberOfEmployees__c"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 4
+      usage = "INPUT"
+    },
+  ]
+  description = "This is the decision table for Product Qualification Decision Table"
+  doesConsiderNullValue = true
+  filterResultBy = "OutputOrder"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Product Qualification"
+  sourceObject = "ProductQualification"
+  status = "Active"
+  type = "LowVolume"
+  usageType = "ProductQualification"
+  fullName = "Product_Qualification"
+  _generated_dependencies = [
+    {
+      reference = salesforce.ProductQualification.field.MaxNumberOfEmployees__c
+    },
+    {
+      reference = salesforce.ProductQualification.field.MinNumberOfEmployees__c
+    },
+  ]
+  _alias = "Product_Qualification"
+}

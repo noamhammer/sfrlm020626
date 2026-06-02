@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Rate_Adjustment_by_Attribute_Entries_2_Default {
+  decisionTableName = "Rate_Adjustment_by_Attribute_Entries_2"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "RateAdjustmentByAttribute"
+  fullName = "Rate_Adjustment_by_Attribute_Entries_2_Default"
+  _alias = "Rate_Adjustment_by_Attribute_Entries_2_Default"
+}

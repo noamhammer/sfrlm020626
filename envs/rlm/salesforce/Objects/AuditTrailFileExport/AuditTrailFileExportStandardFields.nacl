@@ -1,0 +1,103 @@
+type salesforce.AuditTrailFileExport {
+  serviceid Id {
+    apiName = "AuditTrailFileExport.Id"
+    label = "Audit Trail File Export ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AuditTrailFileExport.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AuditTrailFileExport.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AuditTrailFileExport.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AuditTrailFileExport.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AuditTrailFileExport.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AuditTrailFileExport.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AuditTrailFileExport.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AuditTrailFileExport.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text RequestIdentifier {
+    apiName = "AuditTrailFileExport.RequestIdentifier"
+    label = "Request Identifier"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text FileName {
+    apiName = "AuditTrailFileExport.FileName"
+    label = "File Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist RequestStatus {
+    apiName = "AuditTrailFileExport.RequestStatus"
+    label = "Request Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text FileIdentifier {
+    apiName = "AuditTrailFileExport.FileIdentifier"
+    label = "File Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CompletedDateTime {
+    apiName = "AuditTrailFileExport.CompletedDateTime"
+    label = "Completed Date Time"
+  }
+  salesforce.Checkbox IsEmailSent {
+    apiName = "AuditTrailFileExport.IsEmailSent"
+    label = "Is Email Sent"
+    defaultValue = false
+  }
+  salesforce.Picklist FileStatus {
+    apiName = "AuditTrailFileExport.FileStatus"
+    label = "File Status"
+    restricted = true
+  }
+  salesforce.DateTime FileDeletedDateTime {
+    apiName = "AuditTrailFileExport.FileDeletedDateTime"
+    label = "File Deleted Date Time"
+  }
+  salesforce.Lookup FileDeletedById {
+    apiName = "AuditTrailFileExport.FileDeletedById"
+    label = "User ID"
+    relationshipName = "FileDeletedBy"
+  }
+}

@@ -1,0 +1,345 @@
+salesforce.Flow MultiLevel_Quote_Apporval {
+  fullName = "MultiLevel_Quote_Apporval"
+  apiVersion = 62
+  areMetricsLoggedToDataCloud = false
+  decisions = [
+    {
+      description = "Decision Outcome"
+      name = "Copy_2_of_Decision_Outcome"
+      label = "Decision Outcome"
+      defaultConnector = {
+        targetReference = "Update_Quote_status_to_Approved"
+      }
+      defaultConnectorLabel = "Default Outcome"
+      rules = [
+        {
+          name = "Rejected_Admin"
+          conditionLogic = "and"
+          conditions = [
+            {
+              leftValueReference = "Admin_Approval_Step.Outputs.approvalDecision"
+              operator = "EqualTo"
+              rightValue = {
+                stringValue = "Reject"
+              }
+            },
+          ]
+          connector = {
+            targetReference = "Copy_4_of_Update_Quote_status_to_Rejected"
+          }
+          label = "Rejected"
+        },
+      ]
+    },
+    {
+      description = "Decision Outcome"
+      name = "Decision_1"
+      label = "Decision Outcome"
+      defaultConnector = {
+        targetReference = "Admin_Approval_Stage"
+      }
+      defaultConnectorLabel = "Default Outcome"
+      rules = [
+        {
+          name = "Rejected"
+          conditionLogic = "and"
+          conditions = [
+            {
+              leftValueReference = "Manager_Approval_Step.Outputs.approvalDecision"
+              operator = "EqualTo"
+              rightValue = {
+                stringValue = "Reject"
+              }
+            },
+          ]
+          connector = {
+            targetReference = "Update_Quote_status_to_Rejected_Stage"
+          }
+          label = "Rejected"
+        },
+      ]
+    },
+  ]
+  description = "Multilevel advance approval for quote"
+  environments = "Default"
+  interviewLabel = "MultiLevel Quote Apporval {!$Flow.CurrentDateTime}"
+  label = "MultiLevel Quote Approval"
+  orchestratedStages = [
+    {
+      description = "Admin Approval Stage"
+      name = "Admin_Approval_Stage"
+      label = "Admin Approval Stage"
+      connector = {
+        targetReference = "Copy_2_of_Decision_Outcome"
+      }
+      exitConditionLogic = "and"
+      stageSteps = {
+        description = "Admin Approval Step"
+        name = "Admin_Approval_Step"
+        actionName = "standard_approvals__EvaluateApproval"
+        actionType = "stepApproval"
+        assignees = {
+          assignee = {
+            stringValue = "Admin_Group"
+          }
+          assigneeType = "Group"
+        }
+        canAssigneeEdit = false
+        debugSimulateStep = false
+        entryConditionLogic = "and"
+        exitConditionLogic = "and"
+        inputParameters = [
+          {
+            name = "ActionInput__RecordId"
+            value = {
+              elementReference = "$Record.Id"
+            }
+          },
+          {
+            name = "ActionInput__ApprovalChainName"
+            value = {
+              stringValue = "Admin Approval "
+            }
+          },
+        ]
+        label = "Admin Approval Step"
+        requiresAsyncProcessing = false
+        runAsUser = false
+        shouldLock = false
+        stepSubtype = "ApprovalStep"
+      }
+    },
+    {
+      name = "Copy_4_of_Update_Quote_status_to_Rejected"
+      label = "Update Quote status to Rejected"
+      exitConditionLogic = "and"
+      stageSteps = {
+        name = "Copy_3_of_Update_Quote_status_to_Rejected"
+        actionName = "Update_Quote_Status"
+        actionType = "stepBackground"
+        canAssigneeEdit = false
+        debugSimulateStep = false
+        entryConditionLogic = "and"
+        exitConditionLogic = "and"
+        inputParameters = [
+          {
+            name = "quoteId"
+            value = {
+              elementReference = "$Record.Id"
+            }
+          },
+          {
+            name = "status"
+            value = {
+              stringValue = "Rejected"
+            }
+          },
+        ]
+        label = "Copy 3 of Update Quote status to Rejected"
+        requiresAsyncProcessing = false
+        runAsUser = false
+        shouldLock = false
+        stepSubtype = "BackgroundStep"
+      }
+    },
+    {
+      description = "Manager Approval Stage"
+      name = "Manager_Approval_Stage"
+      label = "Manager Approval Stage"
+      connector = {
+        targetReference = "Decision_1"
+      }
+      exitConditionLogic = "and"
+      stageSteps = {
+        description = "Manager Approval Step"
+        name = "Manager_Approval_Step"
+        actionName = "standard_approvals__EvaluateApproval"
+        actionType = "stepApproval"
+        assignees = {
+          assignee = {
+            elementReference = "$Record.Owner:User.Manager.Username"
+          }
+          assigneeType = "User"
+        }
+        canAssigneeEdit = false
+        debugSimulateStep = false
+        entryConditionLogic = "and"
+        exitConditionLogic = "and"
+        inputParameters = [
+          {
+            name = "ActionInput__RecordId"
+            value = {
+              elementReference = "$Record.Id"
+            }
+          },
+          {
+            name = "ActionInput__ApprovalChainName"
+            value = {
+              stringValue = "Manager Approval "
+            }
+          },
+        ]
+        label = "Manager Approval Step"
+        requiresAsyncProcessing = false
+        runAsUser = false
+        shouldLock = false
+        stepSubtype = "ApprovalStep"
+      }
+    },
+    {
+      name = "Quote_status_to_In_review_stage"
+      label = "Update Quote status to In review"
+      connector = {
+        targetReference = "Manager_Approval_Stage"
+      }
+      exitConditionLogic = "and"
+      stageSteps = {
+        name = "Quote_status_to_In_review"
+        actionName = "Update_Quote_Status"
+        actionType = "stepBackground"
+        canAssigneeEdit = false
+        debugSimulateStep = false
+        entryConditionLogic = "and"
+        exitConditionLogic = "and"
+        inputParameters = [
+          {
+            name = "quoteId"
+            value = {
+              elementReference = "$Record.Id"
+            }
+          },
+          {
+            name = "status"
+            value = {
+              stringValue = "In Review"
+            }
+          },
+        ]
+        label = "Update Quote status to In review"
+        requiresAsyncProcessing = false
+        runAsUser = false
+        shouldLock = false
+        stepSubtype = "BackgroundStep"
+      }
+    },
+    {
+      name = "Update_Quote_status_to_Approved"
+      label = "Update Quote status to Approved"
+      exitConditionLogic = "and"
+      stageSteps = {
+        name = "Update_Quote_status_to_Approved_Stage"
+        actionName = "Update_Quote_Status"
+        actionType = "stepBackground"
+        canAssigneeEdit = false
+        debugSimulateStep = false
+        entryConditionLogic = "and"
+        exitConditionLogic = "and"
+        inputParameters = [
+          {
+            name = "quoteId"
+            value = {
+              elementReference = "$Record.Id"
+            }
+          },
+          {
+            name = "status"
+            value = {
+              stringValue = "Approved"
+            }
+          },
+        ]
+        label = "Update Quote status to Approved"
+        requiresAsyncProcessing = false
+        runAsUser = false
+        shouldLock = false
+        stepSubtype = "BackgroundStep"
+      }
+    },
+    {
+      name = "Update_Quote_status_to_Rejected_Stage"
+      label = "Update Quote status to Rejected"
+      exitConditionLogic = "and"
+      stageSteps = {
+        name = "Update_Quote_status_to_Rejected"
+        actionName = "Update_Quote_Status"
+        actionType = "stepBackground"
+        canAssigneeEdit = false
+        debugSimulateStep = false
+        entryConditionLogic = "and"
+        exitConditionLogic = "and"
+        inputParameters = [
+          {
+            name = "quoteId"
+            value = {
+              elementReference = "$Record.Id"
+            }
+          },
+          {
+            name = "status"
+            value = {
+              stringValue = "Rejected"
+            }
+          },
+        ]
+        label = "Update Quote status to Rejected"
+        requiresAsyncProcessing = false
+        runAsUser = false
+        shouldLock = false
+        stepSubtype = "BackgroundStep"
+      }
+    },
+  ]
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "AUTO_LAYOUT_CANVAS"
+      }
+    },
+    {
+      name = "OriginBuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+  ]
+  processType = "ApprovalWorkflow"
+  runInMode = "SystemModeWithoutSharing"
+  start = {
+    connector = {
+      targetReference = "Quote_status_to_In_review_stage"
+    }
+    doesRequireRecordChangedToMeetCriteria = true
+    filterLogic = "and"
+    filters = [
+      {
+        field = salesforce.Quote.field.Status
+        operator = "EqualTo"
+        value = {
+          stringValue = "Needs Review"
+        }
+      },
+      {
+        field = salesforce.Quote.field.Discount
+        operator = "GreaterThan"
+        value = {
+          numberValue = 20
+        }
+      },
+    ]
+    object = salesforce.Quote
+    recordTriggerType = "CreateAndUpdate"
+    triggerType = "RecordAfterSave"
+  }
+  status = "Active"
+  _parent = [
+    salesforce.Quote,
+  ]
+  _alias = "MultiLevel Quote Approval"
+}

@@ -1,0 +1,68 @@
+type salesforce.QuoteAction {
+  salesforce.AutoNumber Name {
+    apiName = "QuoteAction.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.MasterDetail QuoteId {
+    apiName = "QuoteAction.QuoteId"
+    label = "Quote ID"
+    _required = true
+    relationshipName = "Quote"
+  }
+  salesforce.Lookup SourceAssetId {
+    apiName = "QuoteAction.SourceAssetId"
+    label = "Asset ID"
+    relationshipName = "SourceAsset"
+  }
+  salesforce.Picklist Subtype {
+    apiName = "QuoteAction.Subtype"
+    label = "Subtype"
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "QuoteAction.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "QuoteAction.Id"
+    label = "Quote Action ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteAction.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteAction.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteAction.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteAction.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteAction.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteAction.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

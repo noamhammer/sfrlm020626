@@ -1,0 +1,75 @@
+type salesforce.RecordAlertActionableTarget {
+  salesforce.Text Name {
+    apiName = "RecordAlertActionableTarget.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail RecordAlertId {
+    apiName = "RecordAlertActionableTarget.RecordAlertId"
+    label = "Record Alert ID"
+    _required = true
+    relationshipName = "RecordAlert"
+  }
+  salesforce.Text TargetObjectName {
+    apiName = "RecordAlertActionableTarget.TargetObjectName"
+    label = "Target Object Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text TargetRecordIdentifier {
+    apiName = "RecordAlertActionableTarget.TargetRecordIdentifier"
+    label = "Target Record ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Type {
+    apiName = "RecordAlertActionableTarget.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "RecordAlertActionableTarget.Id"
+    label = "Record Alert Actionable Target ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RecordAlertActionableTarget.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RecordAlertActionableTarget.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RecordAlertActionableTarget.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RecordAlertActionableTarget.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RecordAlertActionableTarget.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RecordAlertActionableTarget.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

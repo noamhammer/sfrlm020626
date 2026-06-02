@@ -1,0 +1,8 @@
+salesforce.ProductRampSegment "1FTbm000000eqPiGAI" {
+  DurationType = "Days"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUXAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm7EAC
+  SegmentType = "FreeTrial"
+  TrialDuration = 45
+  _alias = "FreeTrial QBO0021 Quickbooks Online Term Based - Yearly"
+}

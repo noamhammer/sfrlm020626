@@ -1,0 +1,27 @@
+salesforce.ContentSettings {
+  enableCMSC2CConnections = true
+  enableChatterFileLink = true
+  enableContent = true
+  enableContentAutoAssign = true
+  enableContentDistForPortalUsers = true
+  enableContentDistPwOptionsBit1 = true
+  enableContentDistPwOptionsBit2 = false
+  enableContentDistribution = true
+  enableContentSupportMultiLanguage = false
+  enableContentWorkspaceAccess = true
+  enableDeleteFileInContentPacks = false
+  enableFileIngestToDataCloud = true
+  enableFileShareSetByRecord = true
+  enableFilesUsrShareNetRestricted = false
+  enableJPGPreviews = false
+  enableLWCFileUpload = true
+  enableLWCFileUploadInFlows = false
+  enableLibraryManagedFiles = false
+  enableSiteGuestUserToUploadFiles = false
+  enableUploadFilesOnAttachments = true
+  setValidContentTypeForAtchDocDownload = true
+  skipContentAssetTriggers = true
+  skipContentAssetTriggersOnDeploy = true
+  fullName = "Content"
+  _alias = "Content"
+}

@@ -1,0 +1,22 @@
+salesforce.ListView RateCardEntry_All_RateCardEntries {
+  fullName = "RateCardEntry.All_RateCardEntries"
+  columns = [
+    salesforce.RateCardEntry.field.Name,
+    "UsageResource",
+    "Product",
+    "RateCard",
+    salesforce.RateCardEntry.field.EffectiveFrom,
+    salesforce.RateCardEntry.field.EffectiveTo,
+    salesforce.RateCardEntry.field.Rate,
+    "RateUnitOfMeasureClass",
+    salesforce.RateCardEntry.field.RateUnitOfMeasureName,
+    salesforce.RateCardEntry.field.RateNegotiation,
+    salesforce.RateCardEntry.field.Status,
+  ]
+  filterScope = "Everything"
+  label = "All Rate Card Entries"
+  _parent = [
+    salesforce.RateCardEntry,
+  ]
+  _alias = "All Rate Card Entries"
+}

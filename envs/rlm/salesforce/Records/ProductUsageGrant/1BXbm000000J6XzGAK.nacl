@@ -1,0 +1,15 @@
+salesforce.ProductUsageGrant "1BXbm000000J6XzGAK" {
+  DrawdownOrder = "ExpiringFirst"
+  EffectiveStartDate = "2025-01-01T08:00:00.000+0000"
+  ProductUsageResourceId = salesforce.ProductUsageResource.instance.missing_1Trbm000000IRZhCAO
+  Quantity = 1000
+  Status = "Active"
+  Type = "Grant"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.DAT005
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07BEAS
+  ValidityPeriodTerm = 1
+  ValidityPeriodUnit = "Month"
+  UsageModelType = "Pack"
+  UsageRsrcId = salesforce.UsageResource.instance.1BRbm000000CkWwGAK
+  ProductId = salesforce.Product2.instance.01tbm00000NooUhAAJ
+}

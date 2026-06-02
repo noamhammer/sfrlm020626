@@ -1,0 +1,22 @@
+salesforce.NamedCredential LogisticsSystemNC {
+  allowMergeFieldsInBody = false
+  allowMergeFieldsInHeader = false
+  calloutStatus = "Enabled"
+  generateAuthorizationHeader = true
+  label = "LogisticsSystemNC"
+  namedCredentialParameters = [
+    {
+      parameterName = "Url"
+      parameterType = "Url"
+      parameterValue = "https://callouts-mock.dev.vlocity.xom.vloc-dev.com"
+    },
+    {
+      externalCredential = salesforce.ExternalCredential.instance.BillingSystemExtCredentials
+      parameterName = "ExternalCredential"
+      parameterType = "Authentication"
+    },
+  ]
+  namedCredentialType = "SecuredEndpoint"
+  fullName = "LogisticsSystemNC"
+  _alias = "LogisticsSystemNC"
+}

@@ -1,0 +1,4415 @@
+salesforce.ExpressionSetDefinitionVersion Rev_Mgmt_Default_Pricing_Procedure2_V1 {
+  decimalScale = 2
+  description = "Revenue Management Default Pricing Procedure"
+  expressionSetDefinition = salesforce.ExpressionSetDefinition.instance.Rev_Mgmt_Default_Pricing_Procedure2
+  interfaceSourceType = "PricingProcedure"
+  label = "Revenue Management Default Pricing Procedure V1"
+  processType = "DefaultPricing"
+  rank = 1
+  shouldShowExplExternally = false
+  startDate = "2025-02-02T20:56:40.000Z"
+  status = "Active"
+  steps = [
+    {
+      actionType = "GroupingAndAggregatePricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-count"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "section-0-group-count"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func"
+            output = false
+            type = "Literal"
+            value = "SUM"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func-tag-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func-tag"
+            output = false
+            type = "Parameter"
+            value = "TotalLineAmount"
+          },
+          {
+            input = true
+            name = "section-0-output-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "condition-0-input"
+            output = false
+            type = "Parameter"
+            value = "TotalLineAmount"
+          },
+          {
+            input = true
+            name = "condition-0-operator"
+            output = false
+            type = "Literal"
+            value = "isNotNull"
+          },
+          {
+            input = true
+            name = "condition-0-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "condition-1-input"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "condition-1-operator"
+            output = false
+            type = "Literal"
+            value = "isNotNull"
+          },
+          {
+            input = true
+            name = "condition-1-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Boolean"
+          },
+          {
+            input = true
+            name = "condition-2-input"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "condition-2-operator"
+            output = false
+            type = "Literal"
+            value = "isFalse"
+          },
+          {
+            input = true
+            name = "condition-2-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Boolean"
+          },
+          {
+            input = true
+            name = "write-back-data-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "rollup-condition-data-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "where-condition-count"
+            output = false
+            type = "Literal"
+            value = "3"
+          },
+          {
+            input = true
+            name = "RollUpPrice"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "Subtotal"
+          },
+        ]
+      }
+      description = "Aggregate Price"
+      label = "Aggregate Price"
+      name = "AggregatePrice"
+      resultIncluded = false
+      sequenceNumber = 27
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "GroupingAndAggregatePricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-count"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "section-0-group-count"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func"
+            output = false
+            type = "Literal"
+            value = "SUM"
+          },
+          {
+            input = true
+            name = "section-0-group-0"
+            output = false
+            type = "Parameter"
+            value = "SalesTransactionItemGroup"
+          },
+          {
+            input = true
+            name = "section-0-group-0-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func-tag-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func-tag"
+            output = false
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = true
+            name = "section-0-output-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "condition-0-input"
+            output = false
+            type = "Parameter"
+            value = "SalesTransactionItemGroup"
+          },
+          {
+            input = true
+            name = "condition-0-operator"
+            output = false
+            type = "Literal"
+            value = "isNotNull"
+          },
+          {
+            input = true
+            name = "condition-0-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "condition-1-input"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "condition-1-operator"
+            output = false
+            type = "Literal"
+            value = "isNotNull"
+          },
+          {
+            input = true
+            name = "condition-1-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Boolean"
+          },
+          {
+            input = true
+            name = "condition-2-input"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "condition-2-operator"
+            output = false
+            type = "Literal"
+            value = "isFalse"
+          },
+          {
+            input = true
+            name = "condition-2-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Boolean"
+          },
+          {
+            input = true
+            name = "write-back-data-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "rollup-condition-data-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "where-condition-count"
+            output = false
+            type = "Literal"
+            value = "3"
+          },
+          {
+            input = true
+            name = "RollUpPrice"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "ItemGroupSummarySubtotal"
+          },
+        ]
+      }
+      description = "Aggregate Price"
+      label = "Aggregate Price"
+      name = "AggregatePrice75"
+      resultIncluded = false
+      sequenceNumber = 28
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "ManualDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "AdjustmentType"
+            output = false
+            type = "Parameter"
+            value = "AmountStringConstant"
+          },
+          {
+            input = true
+            name = "AdjustmentValue"
+            output = false
+            type = "Parameter"
+            value = "ItemDiscountAmount"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Manual Discount"
+      label = "Amount-Based (Line-Level)"
+      name = "AmountBasedLineLevel"
+      parentStep = "ListContainer45"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"DateTime\",\"name\":\"section-0-input1\",\"value\":\"EffectiveFrom\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"DateTime\",\"name\":\"section-0-output\",\"value\":\"PricingDate\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "PricingDate"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment"
+      resultIncluded = false
+      sequenceNumber = 4
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"NetUnitPrice\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"InputUnitPrice\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment10"
+      parentStep = "ListContainer8"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "ItemContractPrice"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"ItemContractPrice\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"InputUnitPrice\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment16"
+      parentStep = "ListContainer14"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "ListPrice"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"ListPrice\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"InputUnitPrice\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment19"
+      parentStep = "ListContainer17"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"InputUnitPrice\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"NetUnitPrice\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment22"
+      parentStep = "ListContainer20"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "OneTimePricingTermCountConstant"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"OneTimePricingTermCountConstant\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"PricingTermCount\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "PricingTermCount"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment62"
+      parentStep = "ListContainer60"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "EvergreenPricingTermCountConstant"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"EvergreenPricingTermCountConstant\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"PricingTermCount\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "PricingTermCount"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment66"
+      parentStep = "ListContainer64"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "EffectiveDate"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"DateTime\",\"name\":\"section-0-input1\",\"value\":\"EffectiveDate\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"DateTime\",\"name\":\"section-0-output\",\"value\":\"PricingDate\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "PricingDate"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment7"
+      parentStep = "ListContainer"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "InclusivePriceConstant"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"InclusivePriceConstant\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"TotalLineAmount\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "TotalLineAmount"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment72"
+      parentStep = "ListContainer70"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AssignmentElement"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-0-input1"
+            output = false
+            type = "Parameter"
+            value = "TotalLineAmount"
+          },
+          {
+            input = true
+            name = "section-1-input1"
+            output = false
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "2"
+          },
+          {
+            input = true
+            name = "sectionJsonString1"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString2"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-0-input1\",\"value\":\"TotalLineAmount\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-0-output\",\"value\":\"ItemSubtotal\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = true
+            name = "sectionJsonString3"
+            output = false
+            type = "Literal"
+            value = "{\"whereConditions\":[{\"field\":{\"dataType\":\"Currency\",\"name\":\"section-1-input1\",\"value\":\"ItemNetTotalPrice\",\"allowCompatibleDataTypes\":true},\"value\":{\"dataType\":\"Currency\",\"name\":\"section-1-output\",\"value\":\"ItemTotalPrice\",\"allowCompatibleDataTypes\":true}}]}"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "ItemSubtotal"
+          },
+          {
+            input = false
+            name = "section-1-output"
+            output = true
+            type = "Parameter"
+            value = "ItemTotalPrice"
+          },
+        ]
+      }
+      description = "Assignment"
+      label = "Assignment"
+      name = "Assignment76"
+      resultIncluded = false
+      sequenceNumber = 29
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AttributeDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "PriceAdjustmentScheduleId"
+            output = false
+            type = "Parameter"
+            value = "ItemContractAttributePasId"
+          },
+          {
+            input = true
+            name = "ProductId"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "PricingDate"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "PricingDate"
+          },
+          {
+            input = true
+            name = "AttributeName"
+            output = false
+            type = "Parameter"
+            value = "Attribute"
+          },
+          {
+            input = true
+            name = "AttributeValue"
+            output = false
+            type = "Parameter"
+            value = "AttributeValue"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "IsPriceImpacting"
+            output = false
+            type = "Parameter"
+            value = "PriceImpactingAttribute"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Attribute Discount Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscsEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Attribute_Based_Adjustment_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "true"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = false
+            name = "IsContracted"
+            output = true
+            type = "Parameter"
+            value = "IsContracted"
+          },
+        ]
+      }
+      description = "Attribute-Based Price"
+      label = "Attribute-Based Price"
+      name = "AttributeBasedPrice"
+      parentStep = "ListContainer24"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "AttributeDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "PriceAdjustmentScheduleId"
+            output = false
+            type = "Parameter"
+            value = "AttributePASIdConstant"
+          },
+          {
+            input = true
+            name = "ProductId"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "EffectiveDate"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "EffectiveDate"
+          },
+          {
+            input = true
+            name = "AttributeName"
+            output = false
+            type = "Parameter"
+            value = "Attribute"
+          },
+          {
+            input = true
+            name = "AttributeValue"
+            output = false
+            type = "Parameter"
+            value = "AttributeValue"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "IsPriceImpacting"
+            output = false
+            type = "Parameter"
+            value = "PriceImpactingAttribute"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Attribute Discount Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscsEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Attribute_Based_Adjustment_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Attribute-Based Price"
+      label = "Attribute Discount Entries"
+      name = "AttributeDiscountEntries"
+      parentStep = "ListContainer27"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "BundleDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "PriceAdjustmentScheduleId"
+            output = false
+            type = "Parameter"
+            value = "BundlePASIdConstant"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "EffectiveDate"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "EffectiveDate"
+          },
+          {
+            input = true
+            name = "ProductId"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "ParentProductId"
+            output = false
+            type = "Parameter"
+            value = "MainItemProduct"
+          },
+          {
+            input = true
+            name = "ParentProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "MainItemProductSellingModel"
+          },
+          {
+            input = true
+            name = "RootBundleId"
+            output = false
+            type = "Parameter"
+            value = "RootItemProduct"
+          },
+          {
+            input = true
+            name = "RootProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "RootProductSellingModel"
+          },
+          {
+            input = true
+            name = "InclusivePrice"
+            output = false
+            type = "Parameter"
+            value = "InclusivePrice"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Bundle Based Adjustment Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FsctEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Bundle_Based_Adjustment_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Bundle-Based Price"
+      label = "Bundle Based Adjustment Entries"
+      name = "BundleBasedAdjustmentEntries"
+      parentStep = "ListContainer30"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      label = "Copy 1 of List Container"
+      name = "Copy1ofListContainer"
+      resultIncluded = false
+      sequenceNumber = 16
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      actionType = "DerivedPricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ContributingNetUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "ContributorUnitPrice"
+          },
+          {
+            input = true
+            name = "ContributingSubTotal"
+            output = false
+            type = "Parameter"
+            value = "ContributorTotalPrice"
+          },
+          {
+            input = true
+            name = "ContributingSource"
+            output = false
+            type = "Parameter"
+            value = "ContributorSource"
+          },
+          {
+            input = true
+            name = "ContributingScope"
+            output = false
+            type = "Parameter"
+            value = "ContributorScope"
+          },
+          {
+            input = true
+            name = "TransactionalListPrice"
+            output = false
+            type = "Parameter"
+            value = "ListPrice"
+          },
+          {
+            input = true
+            name = "Non-TransactionalListPrice"
+            output = false
+            type = "Parameter"
+            value = "ContributorListPrice"
+          },
+          {
+            input = true
+            name = "DerivedFormula"
+            output = false
+            type = "Parameter"
+            value = "ContributorFormulaInput"
+          },
+          {
+            input = true
+            name = "ContributingId"
+            output = false
+            type = "Parameter"
+            value = "Contributor"
+          },
+          {
+            input = true
+            name = "ContributingProduct"
+            output = false
+            type = "Parameter"
+            value = "ContributorProduct"
+          },
+          {
+            input = true
+            name = "HeaderTotal"
+            output = false
+            type = "Parameter"
+            value = "TotalAmount"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Derived Price"
+      label = "Derived Price"
+      name = "DerivedPrice"
+      resultIncluded = false
+      sequenceNumber = 3
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      label = "Evergreen anytime proration filter (Line level)"
+      name = "EvergreenanytimeprorationfilterLinelevel"
+      resultIncluded = false
+      sequenceNumber = 21
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      actionType = "FormulaBasedPricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Calculation Formula"
+            output = false
+            type = "Formula"
+            value = "InputUnitPrice * LineItemQuantity"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "Output Variable"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Formula Based Pricing"
+      label = "Formula Based Pricing"
+      name = "FormulaBasedPricing"
+      parentStep = "ListContainer20"
+      resultIncluded = false
+      sequenceNumber = 3
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "FormulaBasedPricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Calculation Formula"
+            output = false
+            type = "Formula"
+            value = "NetUnitPrice * LineItemQuantity"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "Output Variable"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Formula Based Pricing"
+      label = "Formula Based Pricing"
+      name = "FormulaBasedPricing51"
+      parentStep = "ListContainer49"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer"
+      resultIncluded = false
+      sequenceNumber = 5
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer11"
+      resultIncluded = false
+      sequenceNumber = 7
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer14"
+      resultIncluded = false
+      sequenceNumber = 8
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer17"
+      resultIncluded = false
+      sequenceNumber = 9
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer20"
+      resultIncluded = false
+      sequenceNumber = 10
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer24"
+      resultIncluded = false
+      sequenceNumber = 11
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer27"
+      resultIncluded = false
+      sequenceNumber = 12
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer30"
+      resultIncluded = false
+      sequenceNumber = 13
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer33"
+      resultIncluded = false
+      sequenceNumber = 14
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer36"
+      resultIncluded = false
+      sequenceNumber = 15
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer42"
+      resultIncluded = false
+      sequenceNumber = 17
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer45"
+      resultIncluded = false
+      sequenceNumber = 18
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer49"
+      resultIncluded = false
+      sequenceNumber = 19
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer60"
+      resultIncluded = false
+      sequenceNumber = 22
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer64"
+      resultIncluded = false
+      sequenceNumber = 23
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer67"
+      resultIncluded = false
+      sequenceNumber = 24
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer70"
+      resultIncluded = false
+      sequenceNumber = 25
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      label = "List Container"
+      name = "ListContainer8"
+      resultIncluded = false
+      sequenceNumber = 6
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3"
+        criteria = [
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 1
+            sourceFieldName = "IsContracted"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "IsContracted"
+            value = "true"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNull"
+            sequenceNumber = 3
+            sourceFieldName = "PricingDate"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation"
+      parentStep = "ListContainer"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3"
+        criteria = [
+          {
+            operator = "IsNull"
+            sequenceNumber = 1
+            sourceFieldName = "ItemPricingSource"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 2
+            sourceFieldName = "IsContracted"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 3
+            sourceFieldName = "IsContracted"
+            value = "true"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation12"
+      parentStep = "ListContainer11"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND (2 OR (3 AND 4))"
+        criteria = [
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 1
+            sourceFieldName = "ItemContractPrice"
+          },
+          {
+            operator = "IsNull"
+            sequenceNumber = 2
+            sourceFieldName = "InputUnitPrice"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 3
+            sourceFieldName = "ListPrice"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 4
+            sourceFieldName = "InputUnitPrice"
+            value = "ListPrice"
+            valueType = "Parameter"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation15"
+      parentStep = "ListContainer14"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3 AND 4"
+        criteria = [
+          {
+            operator = "IsNull"
+            sequenceNumber = 1
+            sourceFieldName = "InputUnitPrice"
+          },
+          {
+            operator = "NotEquals"
+            sequenceNumber = 2
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 3
+            sourceFieldName = "DerivedPricingAttribute"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 4
+            sourceFieldName = "DerivedPricingAttribute"
+            value = "false"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation18"
+      parentStep = "ListContainer17"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3"
+        criteria = [
+          {
+            operator = "NotEquals"
+            sequenceNumber = 1
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 2
+            sourceFieldName = "DerivedPricingAttribute"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 3
+            sourceFieldName = "DerivedPricingAttribute"
+            value = "false"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation21"
+      parentStep = "ListContainer20"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3 AND 4"
+        criteria = [
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 1
+            sourceFieldName = "ItemContractAttributePasId"
+          },
+          {
+            operator = "NotEquals"
+            sequenceNumber = 2
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 3
+            sourceFieldName = "DerivedPricingAttribute"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 4
+            sourceFieldName = "DerivedPricingAttribute"
+            value = "false"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation25"
+      parentStep = "ListContainer24"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "(1 OR 2) AND 3"
+        criteria = [
+          {
+            operator = "IsNull"
+            sequenceNumber = 1
+            sourceFieldName = "IsContracted"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "IsContracted"
+            value = "false"
+            valueType = "Literal"
+          },
+          {
+            operator = "NotEquals"
+            sequenceNumber = 3
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation28"
+      parentStep = "ListContainer27"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1"
+        criteria = [
+          {
+            operator = "NotEquals"
+            sequenceNumber = 1
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation31"
+      parentStep = "ListContainer30"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3 AND 4 AND 5"
+        criteria = [
+          {
+            operator = "NotEquals"
+            sequenceNumber = 1
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 2
+            sourceFieldName = "DerivedPricingAttribute"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 3
+            sourceFieldName = "DerivedPricingAttribute"
+            value = "false"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 4
+            sourceFieldName = "IsContracted"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 5
+            sourceFieldName = "IsContracted"
+            value = "true"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation34"
+      parentStep = "ListContainer33"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "(1 OR 2) AND 3"
+        criteria = [
+          {
+            operator = "IsNull"
+            sequenceNumber = 1
+            sourceFieldName = "IsContracted"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "IsContracted"
+            value = "false"
+            valueType = "Literal"
+          },
+          {
+            operator = "NotEquals"
+            sequenceNumber = 3
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation37"
+      parentStep = "ListContainer36"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "(1 OR 2) AND 3"
+        criteria = [
+          {
+            operator = "IsNull"
+            sequenceNumber = 1
+            sourceFieldName = "IsContracted"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "IsContracted"
+            value = "false"
+            valueType = "Literal"
+          },
+          {
+            operator = "NotEquals"
+            sequenceNumber = 3
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation40"
+      parentStep = "Copy1ofListContainer"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3"
+        criteria = [
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 1
+            sourceFieldName = "DerivedPricingAttribute"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "DerivedPricingAttribute"
+            value = "false"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 3
+            sourceFieldName = "ItemContractDiscountValue"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation43"
+      parentStep = "ListContainer42"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1"
+        criteria = [
+          {
+            operator = "NotEquals"
+            sequenceNumber = 1
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation46"
+      parentStep = "ListContainer45"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1"
+        criteria = [
+          {
+            operator = "Equals"
+            sequenceNumber = 1
+            sourceFieldName = "ItemPricingSource"
+            value = "'LastTransaction'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation50"
+      parentStep = "ListContainer49"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1"
+        criteria = [
+          {
+            operator = "Equals"
+            sequenceNumber = 1
+            sourceFieldName = "SellingModelType"
+            value = "'TermDefined'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation53"
+      parentStep = "TermDefinedSubscriptionFilterontheSellingModelTypeLineLevel"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2 AND 3"
+        criteria = [
+          {
+            operator = "Equals"
+            sequenceNumber = 1
+            sourceFieldName = "SellingModelType"
+            value = "'Evergreen'"
+            valueType = "Literal"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "AllowPartialProrationPeriods"
+            value = "true"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 3
+            sourceFieldName = "itemTransientEndDate"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation57"
+      parentStep = "EvergreenanytimeprorationfilterLinelevel"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2"
+        criteria = [
+          {
+            operator = "NotEquals"
+            sequenceNumber = 1
+            sourceFieldName = "SellingModelType"
+            value = "'Evergreen'"
+            valueType = "Literal"
+          },
+          {
+            operator = "NotEquals"
+            sequenceNumber = 2
+            sourceFieldName = "SellingModelType"
+            value = "'TermDefined'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation61"
+      parentStep = "ListContainer60"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND (2 OR 3)"
+        criteria = [
+          {
+            operator = "Equals"
+            sequenceNumber = 1
+            sourceFieldName = "SellingModelType"
+            value = "'Evergreen'"
+            valueType = "Literal"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "AllowPartialProrationPeriods"
+            value = "false"
+            valueType = "Literal"
+          },
+          {
+            operator = "IsNull"
+            sequenceNumber = 3
+            sourceFieldName = "itemTransientEndDate"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation65"
+      parentStep = "ListContainer64"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 OR 2"
+        criteria = [
+          {
+            operator = "Equals"
+            sequenceNumber = 1
+            sourceFieldName = "SellingModelType"
+            value = "'TermDefined'"
+            valueType = "Literal"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "SellingModelType"
+            value = "'Evergreen'"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation68"
+      parentStep = "ListContainer67"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1"
+        criteria = [
+          {
+            operator = "Equals"
+            sequenceNumber = 1
+            sourceFieldName = "InclusivePrice"
+            value = "true"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation71"
+      parentStep = "ListContainer70"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      advancedCondition = {
+        conditionLogic = "1 AND 2"
+        criteria = [
+          {
+            operator = "IsNotNull"
+            sequenceNumber = 1
+            sourceFieldName = "DerivedPricingAttribute"
+          },
+          {
+            operator = "Equals"
+            sequenceNumber = 2
+            sourceFieldName = "DerivedPricingAttribute"
+            value = "true"
+            valueType = "Literal"
+          },
+        ]
+      }
+      label = "List Operation"
+      name = "ListOperation9"
+      parentStep = "ListContainer8"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "AdvancedListFilter"
+    },
+    {
+      actionType = "ListPrice"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "ContractId"
+            output = false
+            type = "Parameter"
+            value = "ItemContract"
+          },
+          {
+            input = true
+            name = "ItemId"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "SellingModelType"
+            output = false
+            type = "Parameter"
+            value = "SellingModelType"
+          },
+          {
+            input = true
+            name = "StartDate"
+            output = false
+            type = "Parameter"
+            value = "PricingDate"
+          },
+          {
+            input = true
+            name = "EndDate"
+            output = false
+            type = "Parameter"
+            value = "PricingDate"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ListPriceField"
+            output = false
+            type = "Parameter"
+            value = "Constant_UnitPrice_Contract_Pricing_Entries_Decision_Table_LP"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Contract Pricing Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscvEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Contract_Pricing_Entries_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "true"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "IsOutputResolutionEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "DiscountType"
+            output = true
+            type = "Parameter"
+            value = "ItemContractDiscountType"
+          },
+          {
+            input = false
+            name = "DiscountValue"
+            output = true
+            type = "Parameter"
+            value = "ItemContractDiscountValue"
+          },
+          {
+            input = false
+            name = "ListPrice"
+            output = true
+            type = "Parameter"
+            value = "ItemContractPrice"
+          },
+          {
+            input = false
+            name = "IsContracted"
+            output = true
+            type = "Parameter"
+            value = "IsContracted"
+          },
+        ]
+      }
+      description = "List Price"
+      label = "List Price"
+      name = "ListPrice"
+      parentStep = "ListContainer11"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "ManualDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "AdjustmentType"
+            output = false
+            type = "Parameter"
+            value = "ItemContractDiscountType"
+          },
+          {
+            input = true
+            name = "AdjustmentValue"
+            output = false
+            type = "Parameter"
+            value = "ItemContractDiscountValue"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Manual Discount"
+      label = "Manual Discount"
+      name = "ManualDiscount"
+      parentStep = "ListContainer42"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "ManualDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "AdjustmentType"
+            output = false
+            type = "Parameter"
+            value = "PercentageStringConstant"
+          },
+          {
+            input = true
+            name = "AdjustmentValue"
+            output = false
+            type = "Parameter"
+            value = "ItemDiscountPercentage"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Manual Discount"
+      label = "Percentage-Based (Line-Level)"
+      name = "PercentageBasedLineLevel"
+      parentStep = "ListContainer45"
+      resultIncluded = false
+      sequenceNumber = 3
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "ListPrice"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Product2Id"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "Pricebook2Id"
+            output = false
+            type = "Parameter"
+            value = "PriceBooks"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ListPriceField"
+            output = false
+            type = "Parameter"
+            value = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_v2_LP"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Price Book Entries V2"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscoEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Price_Book_Entry_Decision_Table_v2"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "IsOutputResolutionEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "ListPrice"
+            output = true
+            type = "Parameter"
+            value = "ListPrice"
+          },
+        ]
+      }
+      description = "List Price"
+      label = "Price Book Entries"
+      name = "PriceBookEntries"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "PricingSettings"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "LineItemId"
+            output = false
+            type = "Parameter"
+            value = "LineItem"
+          },
+          {
+            input = true
+            name = "IsDerived"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "ContractId"
+            output = false
+            type = "Parameter"
+            value = "ItemContract"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "PriceWaterfall"
+            output = true
+            type = "Parameter"
+            value = "price_water_fall"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Pricing Setting"
+      label = "Pricing Setting"
+      name = "PricingSetting"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "Proration"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "EffectiveTo"
+          },
+          {
+            input = true
+            name = "ProrationPeriod"
+            output = false
+            type = "Parameter"
+            value = "PricingTermUnit"
+          },
+          {
+            input = true
+            name = "StartProrationPeriod"
+            output = false
+            type = "Parameter"
+            value = "StartProrationPeriod"
+          },
+          {
+            input = true
+            name = "StartProrationPeriodDay"
+            output = false
+            type = "Parameter"
+            value = "StartProrationPeriodDay"
+          },
+          {
+            input = true
+            name = "StartProrationPeriodMonth"
+            output = false
+            type = "Parameter"
+            value = "StartProrationPeriodMonth"
+          },
+          {
+            input = true
+            name = "AllowPartialProrationPeriods"
+            output = false
+            type = "Parameter"
+            value = "AllowPartialProrationPeriods"
+          },
+          {
+            input = true
+            name = "SellingModelType"
+            output = false
+            type = "Parameter"
+            value = "SellingModelType"
+          },
+          {
+            input = true
+            name = "SubscriptionTermUnit"
+            output = false
+            type = "Parameter"
+            value = "PricingTermUnit"
+          },
+          {
+            input = true
+            name = "SubscriptionTerm"
+            output = false
+            type = "Parameter"
+            value = "ItemSubscriptionTerm"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "ProrationMultiplier"
+            output = true
+            type = "Parameter"
+            value = "PricingTermCount"
+          },
+        ]
+      }
+      description = "Proration"
+      label = "Proration"
+      name = "Proration"
+      parentStep = "TermDefinedSubscriptionFilterontheSellingModelTypeLineLevel"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "Proration"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "itemTransientEndDate"
+          },
+          {
+            input = true
+            name = "ProrationPeriod"
+            output = false
+            type = "Parameter"
+            value = "PricingTermUnit"
+          },
+          {
+            input = true
+            name = "StartProrationPeriod"
+            output = false
+            type = "Parameter"
+            value = "StartProrationPeriod"
+          },
+          {
+            input = true
+            name = "StartProrationPeriodDay"
+            output = false
+            type = "Parameter"
+            value = "StartProrationPeriodDay"
+          },
+          {
+            input = true
+            name = "StartProrationPeriodMonth"
+            output = false
+            type = "Parameter"
+            value = "StartProrationPeriodMonth"
+          },
+          {
+            input = true
+            name = "AllowPartialProrationPeriods"
+            output = false
+            type = "Parameter"
+            value = "AllowPartialProrationPeriods"
+          },
+          {
+            input = true
+            name = "SellingModelType"
+            output = false
+            type = "Parameter"
+            value = "SellingModelType"
+          },
+          {
+            input = true
+            name = "SubscriptionTermUnit"
+            output = false
+            type = "Parameter"
+            value = "PricingTermUnit"
+          },
+          {
+            input = true
+            name = "SubscriptionTerm"
+            output = false
+            type = "Parameter"
+            value = "ItemSubscriptionTerm"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "ProrationMultiplier"
+            output = true
+            type = "Parameter"
+            value = "PricingTermCount"
+          },
+        ]
+      }
+      description = "Proration"
+      label = "Proration"
+      name = "Proration58"
+      parentStep = "EvergreenanytimeprorationfilterLinelevel"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "SubscriptionPricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ProrationMultiplier"
+            output = false
+            type = "Parameter"
+            value = "PricingTermCount"
+          },
+          {
+            input = true
+            name = "NetUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "TotalSubscriptionPrice"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = false
+            name = "SubscriptionNetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+        ]
+      }
+      description = "Subscription Pricing"
+      label = "Subscription Pricing"
+      name = "SubscriptionPricing"
+      parentStep = "TermDefinedSubscriptionFilterontheSellingModelTypeLineLevel"
+      resultIncluded = true
+      sequenceNumber = 3
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "SubscriptionPricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ProrationMultiplier"
+            output = false
+            type = "Parameter"
+            value = "PricingTermCount"
+          },
+          {
+            input = true
+            name = "NetUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "TotalSubscriptionPrice"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = false
+            name = "SubscriptionNetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+        ]
+      }
+      description = "Subscription Pricing"
+      label = "Subscription Pricing"
+      name = "SubscriptionPricing59"
+      parentStep = "EvergreenanytimeprorationfilterLinelevel"
+      resultIncluded = true
+      sequenceNumber = 3
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "SubscriptionPricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ProrationMultiplier"
+            output = false
+            type = "Parameter"
+            value = "PricingTermCountValueOneConstant"
+          },
+          {
+            input = true
+            name = "NetUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "TotalSubscriptionPrice"
+            output = true
+            type = "Parameter"
+            value = "TotalLineAmount"
+          },
+          {
+            input = false
+            name = "SubscriptionNetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+        ]
+      }
+      description = "Subscription Pricing"
+      label = "Subscription Pricing"
+      name = "SubscriptionPricing63"
+      parentStep = "ListContainer60"
+      resultIncluded = false
+      sequenceNumber = 3
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "SubscriptionPricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ProrationMultiplier"
+            output = false
+            type = "Parameter"
+            value = "PricingTermCount"
+          },
+          {
+            input = true
+            name = "NetUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "TotalSubscriptionPrice"
+            output = true
+            type = "Parameter"
+            value = "TotalLineAmount"
+          },
+          {
+            input = false
+            name = "SubscriptionNetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "InputUnitPrice"
+          },
+        ]
+      }
+      description = "Subscription Pricing"
+      label = "Subscription Pricing"
+      name = "SubscriptionPricing69"
+      parentStep = "ListContainer67"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      label = "Term-Defined Subscription Filter on the Selling Model Type (Line-Level)"
+      name = "TermDefinedSubscriptionFilterontheSellingModelTypeLineLevel"
+      resultIncluded = false
+      sequenceNumber = 20
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "ListGroup"
+    },
+    {
+      actionType = "VolumeTierDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "PriceAdjustmentScheduleId"
+            output = false
+            type = "Parameter"
+            value = "TierPASIdConstant"
+          },
+          {
+            input = true
+            name = "Product2Id"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "EffectiveTo"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Tiered Adjustment Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscrEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Tiered_Adjustment_Tier_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Tier Discount"
+      label = "Tier Discount"
+      name = "TierDiscount"
+      parentStep = "Copy1ofListContainer"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "GroupingAndAggregatePricing"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "section-count"
+            output = false
+            type = "Literal"
+            value = "1"
+          },
+          {
+            input = true
+            name = "section-0-group-count"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func"
+            output = false
+            type = "Literal"
+            value = "SUM"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func-tag-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "section-0-aggr-func-tag"
+            output = false
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = true
+            name = "section-0-output-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "condition-0-input"
+            output = false
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = true
+            name = "condition-0-operator"
+            output = false
+            type = "Literal"
+            value = "isNotNull"
+          },
+          {
+            input = true
+            name = "condition-0-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Currency"
+          },
+          {
+            input = true
+            name = "condition-1-input"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "condition-1-operator"
+            output = false
+            type = "Literal"
+            value = "isNotNull"
+          },
+          {
+            input = true
+            name = "condition-1-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Boolean"
+          },
+          {
+            input = true
+            name = "condition-2-input"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "condition-2-operator"
+            output = false
+            type = "Literal"
+            value = "isFalse"
+          },
+          {
+            input = true
+            name = "condition-2-input-data-type"
+            output = false
+            type = "Literal"
+            value = "Boolean"
+          },
+          {
+            input = true
+            name = "write-back-data-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "rollup-condition-data-type"
+            output = false
+            type = "Literal"
+            value = "Text"
+          },
+          {
+            input = true
+            name = "where-condition-count"
+            output = false
+            type = "Literal"
+            value = "3"
+          },
+          {
+            input = true
+            name = "RollUpPrice"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "section-0-output"
+            output = true
+            type = "Parameter"
+            value = "TotalAmount"
+          },
+        ]
+      }
+      description = "Aggregate Price"
+      label = "Total Amount"
+      name = "TotalAmount"
+      resultIncluded = false
+      sequenceNumber = 26
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "VolumeDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Id"
+            output = false
+            type = "Parameter"
+            value = "ItemContract"
+          },
+          {
+            input = true
+            name = "ItemId"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "LowerBound"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "UpperBound"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "StartDate"
+            output = false
+            type = "Parameter"
+            value = "PricingDate"
+          },
+          {
+            input = true
+            name = "EndDate"
+            output = false
+            type = "Parameter"
+            value = "PricingDate"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Contract Pricing Volume Tiers"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FsdMEAS"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Contract_Pricing_Volume_Tiers"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "true"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+          {
+            input = false
+            name = "IsContracted"
+            output = true
+            type = "Parameter"
+            value = "IsContracted"
+          },
+        ]
+      }
+      description = "Volume Discount"
+      label = "Volume Discount"
+      name = "VolumeDiscount"
+      parentStep = "ListContainer33"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "VolumeDiscount"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "PriceAdjustmentScheduleId"
+            output = false
+            type = "Parameter"
+            value = "VolumePASIdConstant"
+          },
+          {
+            input = true
+            name = "LowerBound"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "UpperBound"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "Product2Id"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "EffectiveDate"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "EffectiveDate"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "InputUnitPrice"
+            output = false
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Volume Discount Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscqEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Price_Adjustment_Tier_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Volume Discount"
+      label = "Volume Discount Entries"
+      name = "VolumeDiscountEntries"
+      parentStep = "ListContainer36"
+      resultIncluded = true
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+  ]
+  variables = [
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "AmountStringConstant"
+      input = false
+      name = "AmountStringConstant"
+      output = false
+      type = "Constant"
+      value = "Amount"
+    },
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "AttributePASIdConstant"
+      input = false
+      name = "AttributePASIdConstant"
+      output = false
+      type = "Constant"
+      value = "84Xbm000000K3GHEA0"
+    },
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "BundlePASIdConstant"
+      input = false
+      name = "BundlePASIdConstant"
+      output = false
+      type = "Constant"
+      value = "84Xbm000000K3GIEA0"
+    },
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "Constant_UnitPrice_Contract_Pricing_Entries_Decision_Table_LP"
+      input = false
+      name = "Constant_UnitPrice_Contract_Pricing_Entries_Decision_Table_LP"
+      output = false
+      type = "Constant"
+      value = "Price"
+    },
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_v2_LP"
+      input = false
+      name = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_v2_LP"
+      output = false
+      type = "Constant"
+      value = "UnitPrice"
+    },
+    {
+      collection = false
+      dataType = "Numeric"
+      decimalPlaces = 2
+      description = "EvergreenPricingTermCountConstant"
+      input = false
+      name = "EvergreenPricingTermCountConstant"
+      output = false
+      type = "Constant"
+      value = "1"
+    },
+    {
+      collection = false
+      dataType = "Numeric"
+      decimalPlaces = 2
+      description = "InclusivePriceConstant"
+      input = false
+      name = "InclusivePriceConstant"
+      output = false
+      type = "Constant"
+      value = "0"
+    },
+    {
+      collection = false
+      dataType = "Numeric"
+      decimalPlaces = 2
+      description = "OneTimePricingTermCountConstant"
+      input = false
+      name = "OneTimePricingTermCountConstant"
+      output = false
+      type = "Constant"
+      value = "0"
+    },
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "PercentageStringConstant"
+      input = false
+      name = "PercentageStringConstant"
+      output = false
+      type = "Constant"
+      value = "Percentage"
+    },
+    {
+      collection = false
+      dataType = "Numeric"
+      decimalPlaces = 2
+      description = "PricingTermCountValueOneConstant"
+      input = false
+      name = "PricingTermCountValueOneConstant"
+      output = false
+      type = "Constant"
+      value = "1"
+    },
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "TierPASIdConstant"
+      input = false
+      name = "TierPASIdConstant"
+      output = false
+      type = "Constant"
+      value = "84Xbm000000K3GJEA0"
+    },
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "VolumePASIdConstant"
+      input = false
+      name = "VolumePASIdConstant"
+      output = false
+      type = "Constant"
+      value = "84Xbm000000K3GKEA0"
+    },
+  ]
+  versionNumber = 1
+  fullName = "Rev_Mgmt_Default_Pricing_Procedure2_V1"
+  _alias = "Revenue Management Default Pricing Procedure V1"
+}

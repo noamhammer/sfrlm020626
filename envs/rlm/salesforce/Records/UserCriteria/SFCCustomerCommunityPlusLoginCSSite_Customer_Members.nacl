@@ -1,0 +1,7 @@
+salesforce.UserCriteria SFCCustomerCommunityPlusLoginCSSite_Customer_Members@vu {
+  description = "Member criteria matches customer members"
+  masterLabel = "Customer Members"
+  userTypes = "Customer"
+  fullName = "SFCCustomerCommunityPlusLoginCSSite.Customer_Members"
+  _alias = "SFCCustomerCommunityPlusLoginCSSite.Customer_Members"
+}

@@ -1,0 +1,19 @@
+salesforce.Product2 "01tbm00000NooUUAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.CMP001
+  BillingPolicyId = salesforce.BillingPolicy.instance.missing_1BPbm0000003IzhGAE
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "A small, portable personal computer (PC)."
+  DisplayUrl = "https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  Family = "Hardware"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Laptop"
+  ProductCode = "LP001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "LP001 Hardware Laptop"
+}

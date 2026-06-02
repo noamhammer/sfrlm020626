@@ -1,0 +1,12 @@
+salesforce.ProductDiscoverySettings {
+  discoverProductsFlowNameOrgValue = "revenue_products__DiscoverProducts"
+  enableGuidedSelling = true
+  prodDiscBrowseContextDefOrgValue = "BrowseProductsCtxDefinition"
+  prodDiscPricingEnabledOrgValue = "true"
+  prodDiscProcedureOrgValue = "Product Discovery Pricing Procedure"
+  prodDiscQualEnabledOrgValue = "true"
+  prodDiscQualificationOrgValue = "Product Qualification"
+  promoContextMappingNameOrgValue = "ProductDiscoveryPromoMapping"
+  fullName = "ProductDiscovery"
+  _alias = "ProductDiscovery"
+}

@@ -1,0 +1,81 @@
+salesforce.Layout RuleLibraryVersion_Rule_Library_Version_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RuleLibraryVersion.field.ApiName
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RuleLibraryVersion.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RuleLibraryVersion.field.StartDateTime
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RuleLibraryVersion.field.Status
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RuleLibraryVersion.field.RuleLibraryId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RuleLibraryVersion.field.VersionNumber
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RuleLibraryVersion.field.EndDateTime
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RuleLibraryVersion.field.ContextDefinitionName
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  miniLayout = {
+    fields = [
+      "ApiName",
+    ]
+  }
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "RuleLibraryVersion-Rule Library Version Layout"
+  _parent = [
+    salesforce.RuleLibraryVersion,
+  ]
+  _alias = "RuleLibraryVersion-Rule Library Version Layout"
+}

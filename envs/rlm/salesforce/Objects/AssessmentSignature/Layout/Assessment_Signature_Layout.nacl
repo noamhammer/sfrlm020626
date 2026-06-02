@@ -1,0 +1,107 @@
+salesforce.Layout AssessmentSignature_Assessment_Signature_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentSignature.field.AssessmentId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentSignature.field.SigneeId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentSignature.field.SignedInitial
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentSignature.field.DateTime
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentSignature.field.SignedBy
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentSignature.field.Place
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Signature"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentSignature.field.DigitalSignatureId
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "TASK.STATUS",
+        "TASK.PRIORITY",
+        "CORE.USERS.FULL_NAME",
+      ]
+      relatedList = "RelatedActivityList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "CORE.USERS.FULL_NAME",
+        "TASK.LAST_UPDATE",
+      ]
+      relatedList = "RelatedHistoryList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AssessmentSignature-Assessment Signature Layout"
+  _parent = [
+    salesforce.AssessmentSignature,
+  ]
+  _alias = "AssessmentSignature-Assessment Signature Layout"
+}

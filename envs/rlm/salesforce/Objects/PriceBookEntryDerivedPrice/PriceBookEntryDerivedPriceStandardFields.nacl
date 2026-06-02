@@ -1,0 +1,108 @@
+type salesforce.PriceBookEntryDerivedPrice {
+  salesforce.Lookup ContributingProductId {
+    apiName = "PriceBookEntryDerivedPrice.ContributingProductId"
+    label = "Product ID"
+    relationshipName = "ContributingProduct"
+  }
+  salesforce.Picklist DerivedPricingScope {
+    apiName = "PriceBookEntryDerivedPrice.DerivedPricingScope"
+    label = "Derived Pricing Scope"
+    _required = true
+    restricted = true
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "PriceBookEntryDerivedPrice.EffectiveFrom"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "PriceBookEntryDerivedPrice.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Text Formula {
+    apiName = "PriceBookEntryDerivedPrice.Formula"
+    label = "Formula"
+    _required = true
+    length = 256
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PricebookEntryId {
+    apiName = "PriceBookEntryDerivedPrice.PricebookEntryId"
+    label = "Price Book Entry ID"
+    _required = true
+    relationshipName = "PricebookEntry"
+  }
+  salesforce.Lookup PricebookId {
+    apiName = "PriceBookEntryDerivedPrice.PricebookId"
+    label = "Price Book ID"
+    relationshipName = "Pricebook"
+  }
+  salesforce.Picklist PricingSource {
+    apiName = "PriceBookEntryDerivedPrice.PricingSource"
+    label = "Pricing Source"
+    restricted = true
+  }
+  salesforce.Lookup ProductId {
+    apiName = "PriceBookEntryDerivedPrice.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "PriceBookEntryDerivedPrice.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    _required = true
+    relationshipName = "ProductSellingModel"
+  }
+  serviceid Id {
+    apiName = "PriceBookEntryDerivedPrice.Id"
+    label = "Price Book Entry Derived Price ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PriceBookEntryDerivedPrice.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PriceBookEntryDerivedPrice.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "PriceBookEntryDerivedPrice.Name"
+    label = "Price Book Entry Derived Price Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PriceBookEntryDerivedPrice.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PriceBookEntryDerivedPrice.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PriceBookEntryDerivedPrice.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PriceBookEntryDerivedPrice.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PriceBookEntryDerivedPrice.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

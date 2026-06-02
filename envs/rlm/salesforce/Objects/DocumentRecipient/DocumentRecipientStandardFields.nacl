@@ -1,0 +1,134 @@
+type salesforce.DocumentRecipient {
+  salesforce.DateTime DeliveredDateTime {
+    apiName = "DocumentRecipient.DeliveredDateTime"
+    label = "Delivered Date Time"
+  }
+  salesforce.Text DocumentAccessKey {
+    apiName = "DocumentRecipient.DocumentAccessKey"
+    label = "Document Access Key"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup DocumentId {
+    apiName = "DocumentRecipient.DocumentId"
+    inlineHelpText = "The document sent to the recipient."
+    label = "Document ID"
+    relationshipName = "Document"
+  }
+  salesforce.Email Email {
+    apiName = "DocumentRecipient.Email"
+    label = "Email"
+    unique = false
+  }
+  salesforce.DateTime FinalStatusDateTime {
+    apiName = "DocumentRecipient.FinalStatusDateTime"
+    label = "Final Status Date Time"
+  }
+  salesforce.Text LegalName {
+    apiName = "DocumentRecipient.LegalName"
+    label = "Legal Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist LocaleCode {
+    apiName = "DocumentRecipient.LocaleCode"
+    label = "Locale Code"
+    restricted = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DocumentRecipient.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup RecipientId {
+    apiName = "DocumentRecipient.RecipientId"
+    inlineHelpText = "Enter the recipient whose signature is requested."
+    label = "Recipient ID"
+    relationshipName = "Recipient"
+  }
+  salesforce.Text RecipientName {
+    apiName = "DocumentRecipient.RecipientName"
+    label = "Recipient Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number RecipientSequence {
+    apiName = "DocumentRecipient.RecipientSequence"
+    label = "Recipient Sequence"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number RoutingOrder {
+    apiName = "DocumentRecipient.RoutingOrder"
+    label = "Routing Order"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist Status {
+    apiName = "DocumentRecipient.Status"
+    inlineHelpText = "Status"
+    label = "Status"
+    restricted = true
+  }
+  salesforce.LongTextArea StatusReason {
+    apiName = "DocumentRecipient.StatusReason"
+    inlineHelpText = "The reason for the entered status."
+    label = "Status Reason"
+    length = 1000
+  }
+  salesforce.Picklist Type {
+    apiName = "DocumentRecipient.Type"
+    label = "Type"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "DocumentRecipient.Id"
+    label = "Document Recipient ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentRecipient.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber DocumentRecipient {
+    apiName = "DocumentRecipient.DocumentRecipient"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentRecipient.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentRecipient.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentRecipient.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentRecipient.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentRecipient.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

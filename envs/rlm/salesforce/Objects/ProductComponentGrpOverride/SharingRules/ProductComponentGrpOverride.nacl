@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductComponentGrpOverride {
+  fullName = "ProductComponentGrpOverride"
+  _parent = [
+    salesforce.ProductComponentGrpOverride,
+  ]
+  _alias = "ProductComponentGrpOverride"
+}

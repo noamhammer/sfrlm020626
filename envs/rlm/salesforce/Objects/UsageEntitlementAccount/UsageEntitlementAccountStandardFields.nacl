@@ -1,0 +1,116 @@
+type salesforce.UsageEntitlementAccount {
+  salesforce.Lookup AccountId {
+    apiName = "UsageEntitlementAccount.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Number BillDayOfMonth {
+    apiName = "UsageEntitlementAccount.BillDayOfMonth"
+    label = "Bill Day of Month"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.DateTime BillingPeriodEndDateTime {
+    apiName = "UsageEntitlementAccount.BillingPeriodEndDateTime"
+    label = "Billing Period End Date Time"
+    _required = true
+  }
+  salesforce.DateTime BillingPeriodStartDateTime {
+    apiName = "UsageEntitlementAccount.BillingPeriodStartDateTime"
+    label = "Billing Period Start Date Time"
+    _required = true
+  }
+  salesforce.Number BillingPeriodTerm {
+    apiName = "UsageEntitlementAccount.BillingPeriodTerm"
+    label = "Billing Period Term"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist BillingPeriodUnit {
+    apiName = "UsageEntitlementAccount.BillingPeriodUnit"
+    label = "Billing Period Unit"
+    _required = true
+    restricted = true
+  }
+  salesforce.DateTime EffectiveEndDateTime {
+    apiName = "UsageEntitlementAccount.EffectiveEndDateTime"
+    label = "Effective End Date Time"
+  }
+  salesforce.DateTime EffectiveStartDateTime {
+    apiName = "UsageEntitlementAccount.EffectiveStartDateTime"
+    label = "Effective Start Date Time"
+    _required = true
+  }
+  salesforce.Lookup GrantBindingTargetId {
+    apiName = "UsageEntitlementAccount.GrantBindingTargetId"
+    label = "Grant Binding Target ID"
+    _required = true
+    relationshipName = "GrantBindingTarget"
+  }
+  salesforce.Lookup PricebookEntryId {
+    apiName = "UsageEntitlementAccount.PricebookEntryId"
+    label = "Price Book Entry ID"
+    _required = true
+    relationshipName = "PricebookEntry"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "UsageEntitlementAccount.ProductId"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  serviceid Id {
+    apiName = "UsageEntitlementAccount.Id"
+    label = "Usage Entitlement Account ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UsageEntitlementAccount.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageEntitlementAccount.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "UsageEntitlementAccount.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageEntitlementAccount.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageEntitlementAccount.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageEntitlementAccount.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageEntitlementAccount.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageEntitlementAccount.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

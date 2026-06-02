@@ -1,0 +1,883 @@
+salesforce.ContextDefinition RatingDiscoveryContextExt {
+  canBeReferenceDefinition = false
+  contextDefinitionVersions = {
+    contextMappings = [
+      {
+        contextMappingIntents = [
+          {
+            mappingIntent = "hydration"
+          },
+          {
+            mappingIntent = "persistence"
+          },
+          {
+            mappingIntent = "association"
+          },
+          {
+            mappingIntent = "translation"
+          },
+        ]
+        contextNodeMappings = [
+          {
+            contextAttributeMappings = [
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/Pricebook/id/hydrationInfo-1"
+                  objectName = "Pricebook2"
+                  queryAttribute = "Id"
+                }
+                contextAttribute = "id"
+                contextInputAttributeName = "id"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/Pricebook/id"
+              },
+            ]
+            contextNode = "Pricebook"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/Pricebook"
+            object = "Pricebook2"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/Type/hydrationInfo-1"
+                  objectName = "RateCard"
+                  queryAttribute = "Type"
+                }
+                contextAttribute = "Type"
+                contextInputAttributeName = "Type"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/Type"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/id/hydrationInfo-1"
+                  objectName = "RateCard"
+                  queryAttribute = "Id"
+                }
+                contextAttribute = "id"
+                contextInputAttributeName = "id"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/id"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/EffectiveFrom/hydrationInfo-1"
+                  objectName = "RateCard"
+                  queryAttribute = "EffectiveFrom"
+                }
+                contextAttribute = "EffectiveFrom"
+                contextInputAttributeName = "EffectiveFrom"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/EffectiveFrom"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/EffectiveTo/hydrationInfo-1"
+                  objectName = "RateCard"
+                  queryAttribute = "EffectiveTo"
+                }
+                contextAttribute = "EffectiveTo"
+                contextInputAttributeName = "EffectiveTo"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard/EffectiveTo"
+              },
+            ]
+            contextNode = "RateCard"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCard"
+            object = "RateCard"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateCard/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "RateCardId"
+                }
+                contextAttribute = "RateCard"
+                contextInputAttributeName = "RateCard"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateCard"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/id/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "Id"
+                }
+                contextAttribute = "id"
+                contextInputAttributeName = "id"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/id"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/Product/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "ProductId"
+                }
+                contextAttribute = "Product"
+                contextInputAttributeName = "Product"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/Product"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/UsageProduct/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "UsageProductId"
+                }
+                contextAttribute = "UsageProduct"
+                contextInputAttributeName = "UsageProduct"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/UsageProduct"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/ProductSellingModel/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "ProductSellingModelId"
+                }
+                contextAttribute = "ProductSellingModel"
+                contextInputAttributeName = "ProductSellingModel"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/ProductSellingModel"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/UsageResource/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "UsageResourceId"
+                }
+                contextAttribute = "UsageResource"
+                contextInputAttributeName = "UsageResource"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/UsageResource"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/DefaultUnitOfMeasure/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "DefaultUnitOfMeasureId"
+                }
+                contextAttribute = "DefaultUnitOfMeasure"
+                contextInputAttributeName = "DefaultUnitOfMeasure"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/DefaultUnitOfMeasure"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/DefaultUnitOfMeasureClass/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "DefaultUnitOfMeasureClassId"
+                }
+                contextAttribute = "DefaultUnitOfMeasureClass"
+                contextInputAttributeName = "DefaultUnitOfMeasureClass"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/DefaultUnitOfMeasureClass"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/EffectiveFrom/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "EffectiveFrom"
+                }
+                contextAttribute = "EffectiveFrom"
+                contextInputAttributeName = "EffectiveFrom"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/EffectiveFrom"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/EffectiveTo/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "EffectiveTo"
+                }
+                contextAttribute = "EffectiveTo"
+                contextInputAttributeName = "EffectiveTo"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/EffectiveTo"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/Rate/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "Rate"
+                }
+                contextAttribute = "Rate"
+                contextInputAttributeName = "Rate"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/Rate"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateUnitOfMeasure/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "RateUnitOfMeasureId"
+                }
+                contextAttribute = "RateUnitOfMeasure"
+                contextInputAttributeName = "RateUnitOfMeasure"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateUnitOfMeasure"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateUnitOfMeasureClass/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "RateUnitOfMeasureClassId"
+                }
+                contextAttribute = "RateUnitOfMeasureClass"
+                contextInputAttributeName = "RateUnitOfMeasureClass"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateUnitOfMeasureClass"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateUnitOfMeasureName/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "RateUnitOfMeasureName"
+                }
+                contextAttribute = "RateUnitOfMeasureName"
+                contextInputAttributeName = "RateUnitOfMeasureName"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateUnitOfMeasureName"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateNegotiation/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "RateNegotiation"
+                }
+                contextAttribute = "RateNegotiation"
+                contextInputAttributeName = "RateNegotiation"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateNegotiation"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateCardEntryStatus/hydrationInfo-1"
+                  objectName = "RateCardEntry"
+                  queryAttribute = "Status"
+                }
+                contextAttribute = "RateCardEntryStatus"
+                contextInputAttributeName = "RateCardEntryStatus"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry/RateCardEntryStatus"
+              },
+            ]
+            contextNode = "RateCardEntry"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateCardEntry"
+            object = "RateCardEntry"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/RateCardEntry/hydrationInfo-1"
+                  objectName = "RateAdjustmentByTier"
+                  queryAttribute = "RateCardEntryId"
+                }
+                contextAttribute = "RateCardEntry"
+                contextInputAttributeName = "RateCardEntry"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/RateCardEntry"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/id/hydrationInfo-1"
+                  objectName = "RateAdjustmentByTier"
+                  queryAttribute = "Id"
+                }
+                contextAttribute = "id"
+                contextInputAttributeName = "id"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/id"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/AdjustmentType/hydrationInfo-1"
+                  objectName = "RateAdjustmentByTier"
+                  queryAttribute = "AdjustmentType"
+                }
+                contextAttribute = "AdjustmentType"
+                contextInputAttributeName = "AdjustmentType"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/AdjustmentType"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/AdjustmentValue/hydrationInfo-1"
+                  objectName = "RateAdjustmentByTier"
+                  queryAttribute = "AdjustmentValue"
+                }
+                contextAttribute = "AdjustmentValue"
+                contextInputAttributeName = "AdjustmentValue"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/AdjustmentValue"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/LowerBound/hydrationInfo-1"
+                  objectName = "RateAdjustmentByTier"
+                  queryAttribute = "LowerBound"
+                }
+                contextAttribute = "LowerBound"
+                contextInputAttributeName = "LowerBound"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/LowerBound"
+              },
+              {
+                contextAttrHydrationDetails = {
+                  inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/UpperBound/hydrationInfo-1"
+                  objectName = "RateAdjustmentByTier"
+                  queryAttribute = "UpperBound"
+                }
+                contextAttribute = "UpperBound"
+                contextInputAttributeName = "UpperBound"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier/UpperBound"
+              },
+            ]
+            contextNode = "RateAdjustmentByTier"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/RateAdjustmentByTier"
+            object = "RateAdjustmentByTier"
+          },
+          {
+            contextAttributeMappings = [
+              {
+                contextAttribute = "ParentReference"
+                contextInputAttributeName = "ParentReference"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/UsageProduct/ParentReference"
+              },
+              {
+                contextAttribute = "Product"
+                contextInputAttributeName = "Product"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/UsageProduct/Product"
+              },
+              {
+                contextAttribute = "UsageResource"
+                contextInputAttributeName = "UsageResource"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/UsageProduct/UsageResource"
+              },
+              {
+                contextAttribute = "RateUnitOfMeasure"
+                contextInputAttributeName = "RateUnitOfMeasure"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/UsageProduct/RateUnitOfMeasure"
+              },
+              {
+                contextAttribute = "EffectiveFrom"
+                contextInputAttributeName = "EffectiveFrom"
+                inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/UsageProduct/EffectiveFrom"
+              },
+            ]
+            contextNode = "UsageProduct"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping/UsageProduct"
+            object = "usageProduct"
+          },
+        ]
+        default = true
+        description = "Catalog mapping for Rating Discovery context"
+        inheritedFrom = "RatingDiscoveryContext__stdctx/version/CatalogMapping"
+        title = "CatalogMapping"
+      },
+    ]
+    contextNodes = [
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/id/PricebookId"
+              title = "PricebookId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/id"
+            key = false
+            title = "id"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/Pricebook"
+          title = "Pricebook"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook"
+        title = "Pricebook"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/Type/RCType"
+              title = "RCType"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/Type"
+            key = false
+            title = "Type"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/id/RateCardId"
+              title = "RateCardId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/id"
+            key = false
+            title = "id"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/EffectiveFrom/RCEffectiveFrom"
+              title = "RCEffectiveFrom"
+            }
+            customMappingAllowed = false
+            dataType = "datetime"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/EffectiveFrom"
+            key = false
+            title = "EffectiveFrom"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/EffectiveTo/RCEffectiveTo"
+              title = "RCEffectiveTo"
+            }
+            customMappingAllowed = false
+            dataType = "datetime"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/EffectiveTo"
+            key = false
+            title = "EffectiveTo"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard/RateCard"
+          title = "RateCard"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCard"
+        title = "RateCard"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateCard/ParentRateCardId"
+              title = "ParentRateCardId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateCard"
+            key = false
+            title = "RateCard"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/id/RateCardEntryId"
+              title = "RateCardEntryId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/id"
+            key = false
+            title = "id"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/Product/Product"
+              title = "Product"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/Product"
+            key = false
+            title = "Product"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/UsageProduct/UsageProduct"
+              title = "UsageProduct"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/UsageProduct"
+            key = false
+            title = "UsageProduct"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/ProductSellingModel/ProductSellingModel"
+              title = "ProductSellingModel"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/ProductSellingModel"
+            key = false
+            title = "ProductSellingModel"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/UsageResource/UsageResource"
+              title = "UsageResource"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/UsageResource"
+            key = false
+            title = "UsageResource"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/DefaultUnitOfMeasure/DefaultUnitOfMeasure"
+              title = "DefaultUnitOfMeasure"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/DefaultUnitOfMeasure"
+            key = false
+            title = "DefaultUnitOfMeasure"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/DefaultUnitOfMeasureClass/DefaultUnitOfMeasureClass"
+              title = "DefaultUnitOfMeasureClass"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/DefaultUnitOfMeasureClass"
+            key = false
+            title = "DefaultUnitOfMeasureClass"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/EffectiveFrom/EffectiveFrom"
+              title = "EffectiveFrom"
+            }
+            customMappingAllowed = false
+            dataType = "datetime"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/EffectiveFrom"
+            key = false
+            title = "EffectiveFrom"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/EffectiveTo/EffectiveTo"
+              title = "EffectiveTo"
+            }
+            customMappingAllowed = false
+            dataType = "datetime"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/EffectiveTo"
+            key = false
+            title = "EffectiveTo"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/Rate/Rate"
+              title = "Rate"
+            }
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/Rate"
+            key = false
+            title = "Rate"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateUnitOfMeasure/RateUnitOfMeasure"
+              title = "RateUnitOfMeasure"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateUnitOfMeasure"
+            key = false
+            title = "RateUnitOfMeasure"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateUnitOfMeasureClass/RateUnitOfMeasureClass"
+              title = "RateUnitOfMeasureClass"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateUnitOfMeasureClass"
+            key = false
+            title = "RateUnitOfMeasureClass"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateUnitOfMeasureName/RateUnitOfMeasureName"
+              title = "RateUnitOfMeasureName"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateUnitOfMeasureName"
+            key = false
+            title = "RateUnitOfMeasureName"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateNegotiation/RateNegotiation"
+              title = "RateNegotiation"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateNegotiation"
+            key = false
+            title = "RateNegotiation"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateCardEntryStatus/RateCardEntryStatus"
+              title = "RateCardEntryStatus"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateCardEntryStatus"
+            key = false
+            title = "RateCardEntryStatus"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry/RateCardEntry"
+          title = "RateCardEntry"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateCardEntry"
+        title = "RateCardEntry"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/RateCardEntry/ParentRateCardEntryId"
+              title = "ParentRateCardEntryId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/RateCardEntry"
+            key = false
+            title = "RateCardEntry"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/id/RateAdjustmentByTierId"
+              title = "RateAdjustmentByTierId"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/id"
+            key = false
+            title = "id"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/AdjustmentType/TierAdjustmentType"
+              title = "TierAdjustmentType"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/AdjustmentType"
+            key = false
+            title = "AdjustmentType"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/AdjustmentValue/TierAdjustmentValue"
+              title = "TierAdjustmentValue"
+            }
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/AdjustmentValue"
+            key = false
+            title = "AdjustmentValue"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/LowerBound/TierLowerBound"
+              title = "TierLowerBound"
+            }
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/LowerBound"
+            key = false
+            title = "LowerBound"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/UpperBound/TierUpperBound"
+              title = "TierUpperBound"
+            }
+            customMappingAllowed = false
+            dataType = "number"
+            fieldType = "inputoutput"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/UpperBound"
+            key = false
+            title = "UpperBound"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier/RateAdjustmentByTier"
+          title = "RateAdjustmentByTier"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "RatingDiscoveryContext__stdctx/version/RateAdjustmentByTier"
+        title = "RateAdjustmentByTier"
+        transposable = false
+      },
+      {
+        contextAttributes = [
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/ParentReference/ParentReference"
+              title = "ParentReference"
+            }
+            customMappingAllowed = false
+            dataType = "reference"
+            domainSet = "Pricebook"
+            fieldType = "input"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/ParentReference"
+            key = false
+            title = "ParentReference"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/Product/FilterProduct"
+              title = "FilterProduct"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/Product"
+            key = false
+            title = "Product"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/UsageResource/FilterUsageResource"
+              title = "FilterUsageResource"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/UsageResource"
+            key = false
+            title = "UsageResource"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/RateUnitOfMeasure/FilterRateUom"
+              title = "FilterRateUom"
+            }
+            customMappingAllowed = false
+            dataType = "string"
+            fieldType = "input"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/RateUnitOfMeasure"
+            key = false
+            title = "RateUnitOfMeasure"
+            transient = false
+            value = false
+          },
+          {
+            contextTags = {
+              inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/EffectiveFrom/FilterEffectiveFrom"
+              title = "FilterEffectiveFrom"
+            }
+            customMappingAllowed = false
+            dataType = "datetime"
+            fieldType = "input"
+            inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/EffectiveFrom"
+            key = false
+            title = "EffectiveFrom"
+            transient = false
+            value = false
+          },
+        ]
+        contextTags = {
+          inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct/FilterUsageProduct"
+          title = "FilterUsageProduct"
+        }
+        customMappingAllowed = false
+        inheritedFrom = "RatingDiscoveryContext__stdctx/version/Pricebook/UsageProduct"
+        title = "UsageProduct"
+        transposable = false
+      },
+    ]
+    isActive = true
+    startDate = "2024-10-01 22:15:56"
+    versionNumber = 5
+  }
+  contextTtl = 10
+  description = "Rating Discovery Context definition extended from rating discovery context definition standard definition."
+  hasSystemTags = false
+  inheritedFrom = "RatingDiscoveryContext__stdctx"
+  inheritedFromVersion = "63.01"
+  isProtected = false
+  masterLabel = "RatingDiscoveryContextExt"
+  title = "RatingDiscoveryContextExt"
+  fullName = "RatingDiscoveryContextExt"
+  _alias = "RatingDiscoveryContextExt"
+}

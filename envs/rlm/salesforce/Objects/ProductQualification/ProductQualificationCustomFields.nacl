@@ -1,0 +1,18 @@
+type salesforce.ProductQualification {
+  salesforce.Number MaxNumberOfEmployees__c {
+    apiName = "ProductQualification.MaxNumberOfEmployees__c"
+    externalId = false
+    label = "Maximum Number of Employees"
+    precision = 6
+    scale = 0
+    unique = false
+  }
+  salesforce.Number MinNumberOfEmployees__c {
+    apiName = "ProductQualification.MinNumberOfEmployees__c"
+    externalId = false
+    label = "Minimum Number of Employees"
+    precision = 6
+    scale = 0
+    unique = false
+  }
+}

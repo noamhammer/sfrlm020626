@@ -1,0 +1,102 @@
+salesforce.Layout ProductCatalog_Catalog_Layout@bs {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductCatalog.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductCatalog.field.OwnerId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductCatalog.field.Code
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductCatalog.field.CatalogType
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductCatalog.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductCatalog.field.EffectiveStartDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductCatalog.field.EffectiveEndDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductCatalog.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductCatalog.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Description",
+        "ParentCategory",
+      ]
+      relatedList = "RelatedCategory"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductCatalog-Catalog Layout"
+  _parent = [
+    salesforce.ProductCatalog,
+  ]
+  _alias = "ProductCatalog-Catalog Layout"
+}

@@ -1,0 +1,59 @@
+salesforce.Layout ProductFulfillmentScenario_Product_Fulfillment_Scenario_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ProductFulfillmentScenarioLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductFulfillmentScenario.field.Name
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductFulfillmentScenario.field.ScenarioRuleId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductFulfillmentScenario.field.Action
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductFulfillmentScenario.field.FulfillmentStepDefnGroupId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductFulfillmentScenario.field.ProductId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductFulfillmentScenario-Product Fulfillment Scenario Layout"
+  _parent = [
+    salesforce.ProductFulfillmentScenario,
+  ]
+  _alias = "ProductFulfillmentScenario-Product Fulfillment Scenario Layout"
+}

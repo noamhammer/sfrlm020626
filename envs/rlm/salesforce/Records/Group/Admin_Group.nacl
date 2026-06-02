@@ -1,0 +1,6 @@
+salesforce.Group Admin_Group {
+  doesIncludeBosses = true
+  name = "Admin Group"
+  fullName = "Admin_Group"
+  _alias = "Admin_Group"
+}

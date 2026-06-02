@@ -1,0 +1,7 @@
+salesforce.UnitOfMeasureClass Litre {
+  Code = "Litre"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07LEAS
+  Name = "Litre"
+  Status = "Active"
+  _alias = "Litre"
+}

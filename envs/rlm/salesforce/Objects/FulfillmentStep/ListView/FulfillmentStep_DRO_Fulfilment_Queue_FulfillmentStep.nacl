@@ -1,0 +1,13 @@
+salesforce.ListView FulfillmentStep_DRO_Fulfilment_Queue_FulfillmentStep {
+  fullName = "FulfillmentStep.DRO_Fulfilment_Queue_FulfillmentStep"
+  filterScope = "Queue"
+  label = "DRO Fulfilment Queue"
+  queue = salesforce.Queue.instance.DRO_Fulfilment_Queue
+  sharedTo = {
+    allInternalUsers = ""
+  }
+  _parent = [
+    salesforce.FulfillmentStep,
+  ]
+  _alias = "DRO Fulfilment Queue"
+}

@@ -1,0 +1,112 @@
+type salesforce.BindingObjectRateCardEntry {
+  salesforce.Lookup BindingObjectId {
+    apiName = "BindingObjectRateCardEntry.BindingObjectId"
+    label = "Binding Object ID"
+    _required = true
+    relationshipName = "BindingObject"
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "BindingObjectRateCardEntry.EffectiveFrom"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "BindingObjectRateCardEntry.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Number NegotiatedRate {
+    apiName = "BindingObjectRateCardEntry.NegotiatedRate"
+    label = "Negotiated Rate"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "BindingObjectRateCardEntry.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup RateCardEntryId {
+    apiName = "BindingObjectRateCardEntry.RateCardEntryId"
+    label = "Rate Card Entry ID"
+    _required = true
+    relationshipName = "RateCardEntry"
+  }
+  salesforce.Lookup RateCardId {
+    apiName = "BindingObjectRateCardEntry.RateCardId"
+    label = "Rate Card ID"
+    relationshipName = "RateCard"
+  }
+  salesforce.Lookup RateUnitOfMeasureId {
+    apiName = "BindingObjectRateCardEntry.RateUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "RateUnitOfMeasure"
+  }
+  salesforce.Lookup SourceAssetId {
+    apiName = "BindingObjectRateCardEntry.SourceAssetId"
+    label = "Asset ID"
+    relationshipName = "SourceAsset"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "BindingObjectRateCardEntry.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "BindingObjectRateCardEntry.Id"
+    label = "Binding Object Rate Card Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BindingObjectRateCardEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "BindingObjectRateCardEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BindingObjectRateCardEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BindingObjectRateCardEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BindingObjectRateCardEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BindingObjectRateCardEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BindingObjectRateCardEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Number BindingObjectRateOrder {
+    apiName = "BindingObjectRateCardEntry.BindingObjectRateOrder"
+    label = "Binding Object Rate Order"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist RateCardType {
+    apiName = "BindingObjectRateCardEntry.RateCardType"
+    label = "Rate Card Type"
+    restricted = true
+  }
+}

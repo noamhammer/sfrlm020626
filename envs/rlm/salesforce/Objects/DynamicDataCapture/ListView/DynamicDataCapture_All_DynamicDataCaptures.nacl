@@ -1,0 +1,9 @@
+salesforce.ListView DynamicDataCapture_All_DynamicDataCaptures {
+  fullName = "DynamicDataCapture.All_DynamicDataCaptures"
+  filterScope = "Everything"
+  label = "All Form"
+  _parent = [
+    salesforce.DynamicDataCapture,
+  ]
+  _alias = "All Form"
+}

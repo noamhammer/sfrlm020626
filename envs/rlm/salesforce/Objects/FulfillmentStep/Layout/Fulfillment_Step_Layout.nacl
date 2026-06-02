@@ -1,0 +1,193 @@
+salesforce.Layout FulfillmentStep_Fulfillment_Step_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStep.field.State
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStep.field.FulfillmentPlanId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStep.field.FulfillmentStepDefinitionId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.FlowInterviewId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.ResumeOnRuleId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStep.field.IntegrationDefinitionNameId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStep.field.StepType
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.ExecuteOnRuleId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStep.field.AssignedToId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStep.field.RunAsUserId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStep.field.ExecutionMessage
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Jeopardy Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.JeopardyThreshold
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.RequestedStartDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.PlannedStartDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.ActualStartDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.JeopardyStatus
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.JeopardyThresholdUnit
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.RequestedCompletionDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.PlannedCompletionDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.ActualCompletionDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStep.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "DependsOnStep",
+        "DependentStep",
+        "DependencyDefinition",
+      ]
+      relatedList = "DependentSteps"
+    },
+    {
+      fields = [
+        "Name",
+        "DependentStep",
+        "DependsOnStep",
+        "DependencyDefinition",
+      ]
+      relatedList = "DependsOnSteps"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentStep-Fulfillment Step Layout"
+  _parent = [
+    salesforce.FulfillmentStep,
+  ]
+  _alias = "FulfillmentStep-Fulfillment Step Layout"
+}

@@ -1,0 +1,40 @@
+salesforce.Layout IframeWhiteListUrl_Trusted_Domain_for_Inline_Frames_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = true
+      detailHeading = true
+      editHeading = false
+      label = "Trusted Domains"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "Url"
+            },
+            {
+              behavior = "Required"
+              field = "Context"
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "IframeWhiteListUrl-Trusted Domain for Inline Frames Layout"
+  _alias = "IframeWhiteListUrl-Trusted Domain for Inline Frames Layout"
+}

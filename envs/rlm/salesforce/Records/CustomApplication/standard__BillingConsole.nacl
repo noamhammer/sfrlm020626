@@ -1,0 +1,98 @@
+salesforce.CustomApplication standard__BillingConsole {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Billing"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+    "standard-BillingCentralDashboard",
+    "standard-BillingBatchScheduler",
+    "standard-Account",
+    "standard-BillingScheduleGroup",
+    "standard-BillingSchedule",
+    "standard-Invoice",
+    "standard-CreditMemo",
+    "standard-Payment",
+    "standard-Refund",
+    "standard-InvoiceBatchRun",
+    "standard-BillingMilestonePlan",
+    "standard-TransactionJournal",
+    "standard-BillingPolicy",
+    "standard-TaxPolicy",
+    "standard-LegalEntity",
+    "standard-AccountingPeriod",
+    "standard-SavedPaymentMethod",
+  ]
+  uiType = "Lightning"
+  utilityBar = "BillingConsole_UtilityBar"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-Account"
+      },
+      {
+        tab = "standard-AccountingPeriod"
+      },
+      {
+        tab = "standard-BillingBatchScheduler"
+      },
+      {
+        tab = "standard-BillingCentralDashboard"
+      },
+      {
+        tab = "standard-BillingMilestonePlan"
+      },
+      {
+        tab = "standard-BillingPolicy"
+      },
+      {
+        tab = "standard-BillingSchedule"
+      },
+      {
+        tab = "standard-BillingScheduleGroup"
+      },
+      {
+        tab = "standard-CreditMemo"
+      },
+      {
+        tab = "standard-Invoice"
+      },
+      {
+        tab = "standard-InvoiceBatchRun"
+      },
+      {
+        tab = "standard-LegalEntity"
+      },
+      {
+        tab = "standard-Payment"
+      },
+      {
+        tab = "standard-Refund"
+      },
+      {
+        tab = "standard-SavedPaymentMethod"
+      },
+      {
+        tab = "standard-TaxPolicy"
+      },
+      {
+        tab = "standard-TransactionJournal"
+      },
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__BillingConsole"
+  _generated_dependencies = [
+    {
+      reference = salesforce.LightningPage.instance.BillingConsole_UtilityBar
+    },
+  ]
+  _alias = "Billing (standard)"
+}

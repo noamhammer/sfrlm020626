@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000KgnyGAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Update Envelope Status"
+  IsSystem = true
+  Name = "updateEnvelopeStatus"
+  _alias = "updateEnvelopeStatus"
+}

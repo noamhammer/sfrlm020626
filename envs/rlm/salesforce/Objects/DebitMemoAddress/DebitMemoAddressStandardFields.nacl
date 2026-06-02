@@ -1,0 +1,57 @@
+type salesforce.DebitMemoAddress {
+  salesforce.Address Address {
+    apiName = "DebitMemoAddress.Address"
+    label = "Address"
+    _required = true
+  }
+  salesforce.MasterDetail DebitMemoId {
+    apiName = "DebitMemoAddress.DebitMemoId"
+    label = "Debit Memo ID"
+    _required = true
+    relationshipName = "DebitMemo"
+  }
+  serviceid Id {
+    apiName = "DebitMemoAddress.Id"
+    label = "Debit Memo Address ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DebitMemoAddress.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber DebitMemoAddressNumber {
+    apiName = "DebitMemoAddress.DebitMemoAddressNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DebitMemoAddress.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DebitMemoAddress.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DebitMemoAddress.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DebitMemoAddress.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DebitMemoAddress.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

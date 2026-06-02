@@ -1,0 +1,87 @@
+type salesforce.PaymentScheduleTreatment {
+  serviceid Id {
+    apiName = "PaymentScheduleTreatment.Id"
+    label = "Payment Schedule Treatment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PaymentScheduleTreatment.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentScheduleTreatment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "PaymentScheduleTreatment.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentScheduleTreatment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentScheduleTreatment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentScheduleTreatment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentScheduleTreatment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentScheduleTreatment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup PaymentSchedulePolicyId {
+    apiName = "PaymentScheduleTreatment.PaymentSchedulePolicyId"
+    label = "Payment Schedule Policy ID"
+    relationshipName = "PaymentSchedulePolicy"
+  }
+  salesforce.Picklist Status {
+    apiName = "PaymentScheduleTreatment.Status"
+    label = "Payment Schedule Treatment Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist TriggerSource {
+    apiName = "PaymentScheduleTreatment.TriggerSource"
+    label = "Automation Trigger Source"
+    _required = true
+    restricted = true
+  }
+  salesforce.LongTextArea Description {
+    apiName = "PaymentScheduleTreatment.Description"
+    label = "Description"
+    length = 1000
+  }
+  salesforce.Checkbox IsApprovalRequired {
+    apiName = "PaymentScheduleTreatment.IsApprovalRequired"
+    label = "Approval Required"
+    defaultValue = false
+  }
+  salesforce.LongTextArea PaymentPlanTag {
+    apiName = "PaymentScheduleTreatment.PaymentPlanTag"
+    label = "Payment Plan Tag"
+    length = 1000
+  }
+}

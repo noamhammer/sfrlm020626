@@ -1,0 +1,9 @@
+salesforce.Role Administrator {
+  caseAccessLevel = "Edit"
+  contactAccessLevel = "Edit"
+  mayForecastManagerShare = false
+  name = "Administrator"
+  opportunityAccessLevel = "Edit"
+  fullName = "Administrator"
+  _alias = "Administrator"
+}

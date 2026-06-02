@@ -1,0 +1,7 @@
+salesforce.UnitOfMeasureClass Weight {
+  Code = "Weight"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07JEAS
+  Name = "Weight"
+  Status = "Active"
+  _alias = "Weight"
+}

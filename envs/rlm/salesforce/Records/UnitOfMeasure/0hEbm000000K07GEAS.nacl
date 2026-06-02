@@ -1,0 +1,10 @@
+salesforce.UnitOfMeasure "0hEbm000000K07GEAS" {
+  ConversionFactor = 1
+  Name = "TPS"
+  Sequence = 6
+  Status = "Active"
+  Type = "Count"
+  UnitCode = "TPS"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  _alias = "TPS"
+}

@@ -1,0 +1,17 @@
+salesforce.ListView UsageEntitlementBucket_mine {
+  fullName = "UsageEntitlementBucket.mine"
+  columns = [
+    salesforce.UsageEntitlementBucket.field.Name,
+    "UsageResource",
+    salesforce.UsageEntitlementBucket.field.BucketBalance,
+    "BucketBalanceUom",
+    "Parent",
+    salesforce.UsageEntitlementBucket.field.ConsumedEntitlement,
+  ]
+  filterScope = "Mine"
+  label = "My Usage Entitlement Buckets"
+  _parent = [
+    salesforce.UsageEntitlementBucket,
+  ]
+  _alias = "My Usage Entitlement Buckets"
+}

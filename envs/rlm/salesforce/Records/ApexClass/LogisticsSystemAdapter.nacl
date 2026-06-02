@@ -1,0 +1,12 @@
+salesforce.ApexClass LogisticsSystemAdapter {
+  apiVersion = 61
+  status = "Active"
+  fullName = "LogisticsSystemAdapter"
+  content = file("salesforce/Records/ApexClass/LogisticsSystemAdapter.cls")
+  _generated_dependencies = [
+    {
+      reference = salesforce.OrderItem
+    },
+  ]
+  _alias = "LogisticsSystemAdapter"
+}

@@ -1,0 +1,15 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWYAA0" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Graphics
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Graphics
+  AttributeNameOverride = "Graphics"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Graphics"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUUAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqEEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "LP001 Hardware Laptop Graphics"
+}

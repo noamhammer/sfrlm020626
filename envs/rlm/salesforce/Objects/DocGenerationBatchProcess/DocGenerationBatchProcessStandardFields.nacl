@@ -1,0 +1,99 @@
+type salesforce.DocGenerationBatchProcess {
+  salesforce.Picklist Category {
+    apiName = "DocGenerationBatchProcess.Category"
+    label = "Category"
+    restricted = false
+  }
+  salesforce.DateTime CompletionDate {
+    apiName = "DocGenerationBatchProcess.CompletionDate"
+    label = "Completion Date"
+  }
+  salesforce.TextArea Description {
+    apiName = "DocGenerationBatchProcess.Description"
+    label = "Description"
+  }
+  salesforce.Number FailedRequestCount {
+    apiName = "DocGenerationBatchProcess.FailedRequestCount"
+    label = "Failed Request Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number InProgressRequestCount {
+    apiName = "DocGenerationBatchProcess.InProgressRequestCount"
+    label = "In Progress Request Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist Status {
+    apiName = "DocGenerationBatchProcess.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number SuccessfulRequestCount {
+    apiName = "DocGenerationBatchProcess.SuccessfulRequestCount"
+    label = "Successful Request Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalRequestCount {
+    apiName = "DocGenerationBatchProcess.TotalRequestCount"
+    label = "Total Request Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "DocGenerationBatchProcess.Id"
+    label = "Document Generation Batch Process ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DocGenerationBatchProcess.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocGenerationBatchProcess.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "DocGenerationBatchProcess.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocGenerationBatchProcess.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocGenerationBatchProcess.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocGenerationBatchProcess.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocGenerationBatchProcess.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocGenerationBatchProcess.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

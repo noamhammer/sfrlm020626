@@ -1,0 +1,9 @@
+salesforce.IntegrationProviderDef DFOApexMockService {
+  active = true
+  apexClass = salesforce.ApexClass.instance.DFOApexMockService
+  developerName = "DFOApexMockService"
+  providerLabel = "DFOApexMockService"
+  type = "Apex"
+  fullName = "DFOApexMockService"
+  _alias = "DFOApexMockService"
+}

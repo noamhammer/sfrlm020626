@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugtAAC" {
+  Code = "SSD Hard Drive 256GB"
+  DisplayValue = "SSD Hard Drive 256GB"
+  IsDefault = false
+  Name = "SSD Hard Drive 256GB"
+  PicklistId = salesforce.AttributePicklist.instance.STR001
+  Sequence = 1
+  Status = "Draft"
+  Value = "SSD Hard Drive 256GB"
+  _alias = "Storage Picklist SSD Hard Drive 256GB"
+}

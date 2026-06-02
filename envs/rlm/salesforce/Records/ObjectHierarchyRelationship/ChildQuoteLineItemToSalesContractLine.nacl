@@ -1,0 +1,36 @@
+salesforce.ObjectHierarchyRelationship ChildQuoteLineItemToSalesContractLine {
+  mappingType = "ChildToChild"
+  masterLabel = "ObjectHierarchyRelationship"
+  outputPntRelationshipFieldName = "Contract"
+  parentObjectMapping = {
+    inputObject = salesforce.QuoteLineItem
+    mappingFields = [
+      {
+        inputField = salesforce.QuoteLineItem.field.Description
+        outputField = salesforce.SalesContractLine.field.Name
+      },
+      {
+        inputField = salesforce.QuoteLineItem.field.Quantity
+        outputField = salesforce.SalesContractLine.field.Quantity
+      },
+      {
+        inputField = salesforce.QuoteLineItem.field.ServiceDate
+        outputField = salesforce.SalesContractLine.field.EffectiveStartDateTime
+      },
+      {
+        inputField = salesforce.QuoteLineItem.field.TotalPrice
+        outputField = salesforce.SalesContractLine.field.TotalPrice
+      },
+      {
+        inputField = salesforce.QuoteLineItem.field.UnitPrice
+        outputField = salesforce.SalesContractLine.field.UnitPrice
+      },
+    ]
+    outputObject = salesforce.SalesContractLine
+  }
+  parentRecord = salesforce.ObjectHierarchyRelationship.instance.ParentQuotetoParentContract
+  parentRelationshipFieldName = "Quote"
+  usageType = "CLMFieldMapping"
+  fullName = "ChildQuoteLineItemToSalesContractLine"
+  _alias = "ChildQuoteLineItemToSalesContractLine"
+}

@@ -1,0 +1,20 @@
+type salesforce.BillingArrangementLine {
+  salesforce.Lookup AccountId {
+    apiName = "BillingArrangementLine.AccountId"
+  }
+  salesforce.Lookup BillingAccountId {
+    apiName = "BillingArrangementLine.BillingAccountId"
+  }
+  salesforce.MasterDetail BillingArrangementId {
+    apiName = "BillingArrangementLine.BillingArrangementId"
+  }
+  salesforce.Unknown BillingPercentage {
+    apiName = "BillingArrangementLine.BillingPercentage"
+  }
+  salesforce.Unknown ShouldBillRemainder {
+    apiName = "BillingArrangementLine.ShouldBillRemainder"
+  }
+  salesforce.Unknown VersionNumber {
+    apiName = "BillingArrangementLine.VersionNumber"
+  }
+}

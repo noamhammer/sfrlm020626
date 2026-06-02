@@ -1,0 +1,16 @@
+salesforce.ListView AssetFulfillmentDecomp_All_Asset_Fulfillment_Decompositions {
+  fullName = "AssetFulfillmentDecomp.All_Asset_Fulfillment_Decompositions"
+  columns = [
+    salesforce.AssetFulfillmentDecomp.field.Name,
+    "FulfillmentSourceAsset",
+    "FulfillmentTargetAsset",
+    salesforce.AssetFulfillmentDecomp.field.RelationshipType,
+    salesforce.AssetFulfillmentDecomp.field.Status,
+  ]
+  filterScope = "Everything"
+  label = "All Asset Fulfillment Decompositions"
+  _parent = [
+    salesforce.AssetFulfillmentDecomp,
+  ]
+  _alias = "All Asset Fulfillment Decompositions"
+}

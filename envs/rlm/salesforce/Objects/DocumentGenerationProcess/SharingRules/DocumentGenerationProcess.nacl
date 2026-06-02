@@ -1,0 +1,20 @@
+salesforce.SharingRules DocumentGenerationProcess {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "DocumentGenerationProcess"
+  _parent = [
+    salesforce.DocumentGenerationProcess,
+  ]
+  _alias = "DocumentGenerationProcess"
+}

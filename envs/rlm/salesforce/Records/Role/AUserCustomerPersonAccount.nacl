@@ -1,0 +1,11 @@
+salesforce.Role AUserCustomerPersonAccount {
+  caseAccessLevel = "None"
+  contactAccessLevel = "Edit"
+  description = "AUser Customer Person Account"
+  mayForecastManagerShare = false
+  name = "AUser Customer Person Account"
+  opportunityAccessLevel = "Edit"
+  parentRole = salesforce.Role.instance.Administrator
+  fullName = "AUserCustomerPersonAccount"
+  _alias = "AUserCustomerPersonAccount"
+}

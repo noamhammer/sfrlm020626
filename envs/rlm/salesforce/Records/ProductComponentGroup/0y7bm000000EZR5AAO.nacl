@@ -1,0 +1,6 @@
+salesforce.ProductComponentGroup "0y7bm000000EZR5AAO" {
+  Name = "Trainings"
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUmAAJ
+  Sequence = 0
+  _alias = "Trainings"
+}

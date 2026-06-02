@@ -1,0 +1,7 @@
+salesforce.BusinessProcessTypeDefinition DcmpScp {
+  applicationUsageType = "ExplainabilityService"
+  description = "BusinessProcessTypeDef Record for DRO"
+  masterLabel = "DcmpScp"
+  fullName = "DcmpScp"
+  _alias = "DcmpScp"
+}

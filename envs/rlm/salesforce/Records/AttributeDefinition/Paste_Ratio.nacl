@@ -1,0 +1,11 @@
+salesforce.AttributeDefinition Paste_Ratio@s {
+  Code = "PCR0090CD"
+  DataType = "Picklist"
+  DeveloperName = "PasteRatio"
+  IsActive = true
+  IsRequired = false
+  Label = "Paste Ratio"
+  Name = "Paste Ratio"
+  PicklistId = salesforce.AttributePicklist.instance.PCR0090345
+  _alias = "Paste Ratio"
+}

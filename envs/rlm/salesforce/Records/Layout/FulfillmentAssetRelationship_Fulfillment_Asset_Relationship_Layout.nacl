@@ -1,0 +1,93 @@
+salesforce.Layout FulfillmentAssetRelationship_Fulfillment_Asset_Relationship_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "Name"
+            },
+            {
+              behavior = "Required"
+              field = "AssociatedFulfillmentAssetId"
+            },
+            {
+              behavior = "Required"
+              field = "ProductRelationshipTypeId"
+            },
+            {
+              behavior = "Edit"
+              field = "MainFulfillmentAssetRole"
+            },
+            {
+              behavior = "Edit"
+              field = "AssociatedFulfillAssetRole"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "MainFulfillmentAssetId"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "CreatedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "CreatedDate"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "LastModifiedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "LastModifiedDate"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentAssetRelationship-Fulfillment Asset Relationship Layout"
+  _alias = "FulfillmentAssetRelationship-Fulfillment Asset Relationship Layout"
+}

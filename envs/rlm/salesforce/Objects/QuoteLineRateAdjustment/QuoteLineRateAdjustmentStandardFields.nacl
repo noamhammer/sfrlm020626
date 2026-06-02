@@ -1,0 +1,84 @@
+type salesforce.QuoteLineRateAdjustment {
+  salesforce.Picklist AdjustmentType {
+    apiName = "QuoteLineRateAdjustment.AdjustmentType"
+    label = "Adjustment Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number AdjustmentValue {
+    apiName = "QuoteLineRateAdjustment.AdjustmentValue"
+    label = "Adjustment Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Number LowerBound {
+    apiName = "QuoteLineRateAdjustment.LowerBound"
+    label = "Lower Bound"
+    _required = true
+    scale = 3
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "QuoteLineRateAdjustment.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail QuoteLineRateCardEntryId {
+    apiName = "QuoteLineRateAdjustment.QuoteLineRateCardEntryId"
+    label = "Quote Line Rate Card Entry ID"
+    _required = true
+    relationshipName = "QuoteLineRateCardEntry"
+  }
+  salesforce.Number UpperBound {
+    apiName = "QuoteLineRateAdjustment.UpperBound"
+    label = "Upper Bound"
+    scale = 3
+    precision = 18
+    unique = false
+  }
+  serviceid Id {
+    apiName = "QuoteLineRateAdjustment.Id"
+    label = "Quote Line Rate Adjustment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLineRateAdjustment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLineRateAdjustment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLineRateAdjustment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLineRateAdjustment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLineRateAdjustment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLineRateAdjustment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,15 @@
+salesforce.Product2 "01tbm00000NooUtAAJ" {
+  BasedOnId = salesforce.ProductClassification.instance.RETPOS
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Retail POS"
+  ProductCode = "POS01"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "POS01 Retail POS"
+}

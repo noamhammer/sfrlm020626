@@ -1,0 +1,9 @@
+salesforce.ListView FulfillmentWorkspace_All_FulfillmentWorkspaces {
+  fullName = "FulfillmentWorkspace.All_FulfillmentWorkspaces"
+  filterScope = "Everything"
+  label = "AllFulfillmentWorkspaces"
+  _parent = [
+    salesforce.FulfillmentWorkspace,
+  ]
+  _alias = "AllFulfillmentWorkspaces"
+}

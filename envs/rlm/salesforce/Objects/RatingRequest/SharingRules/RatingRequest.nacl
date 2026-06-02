@@ -1,0 +1,7 @@
+salesforce.SharingRules RatingRequest {
+  fullName = "RatingRequest"
+  _parent = [
+    salesforce.RatingRequest,
+  ]
+  _alias = "RatingRequest"
+}

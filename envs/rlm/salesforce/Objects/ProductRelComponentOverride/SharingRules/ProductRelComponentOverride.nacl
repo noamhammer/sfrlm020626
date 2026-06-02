@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductRelComponentOverride {
+  fullName = "ProductRelComponentOverride"
+  _parent = [
+    salesforce.ProductRelComponentOverride,
+  ]
+  _alias = "ProductRelComponentOverride"
+}

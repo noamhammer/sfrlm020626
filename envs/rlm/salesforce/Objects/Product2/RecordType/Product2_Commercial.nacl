@@ -1,0 +1,30 @@
+salesforce.RecordType Product2_Commercial {
+  fullName = "Product2.Commercial"
+  active = true
+  description = "Record type for Commercial Products"
+  label = "Commercial"
+  picklistValues = [
+    {
+      picklist = salesforce.Product2.field.Family
+      values = [
+        {
+          fullName = salesforce.StandardValueSet.instance.Product2Family.standardValue.values.None.fullName
+          default = false
+        },
+      ]
+    },
+    {
+      picklist = salesforce.Product2.field.QuantityUnitOfMeasure
+      values = [
+        {
+          fullName = "Each"
+          default = false
+        },
+      ]
+    },
+  ]
+  _parent = [
+    salesforce.Product2,
+  ]
+  _alias = "Commercial"
+}

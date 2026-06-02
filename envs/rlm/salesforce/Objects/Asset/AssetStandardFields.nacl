@@ -1,0 +1,362 @@
+type salesforce.Asset {
+  salesforce.Lookup AccountId {
+    apiName = "Asset.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Address Address {
+    apiName = "Asset.Address"
+    label = "Address"
+  }
+  salesforce.Number AssetLevel {
+    apiName = "Asset.AssetLevel"
+    label = "Asset Level"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup AssetProvidedById {
+    apiName = "Asset.AssetProvidedById"
+    label = "Asset Provided By ID"
+    relationshipName = "AssetProvidedBy"
+  }
+  salesforce.Lookup AssetServicedById {
+    apiName = "Asset.AssetServicedById"
+    label = "Asset Serviced By ID"
+    relationshipName = "AssetServicedBy"
+  }
+  salesforce.Percent Availability {
+    apiName = "Asset.Availability"
+    label = "Availability"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Number AverageUptimePerDay {
+    apiName = "Asset.AverageUptimePerDay"
+    label = "Average Uptime Per Day"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup BindingInstanceTargetId {
+    apiName = "Asset.BindingInstanceTargetId"
+    label = "BindingInstanceTarget ID"
+    relationshipName = "BindingInstanceTarget"
+  }
+  salesforce.Picklist ConsequenceOfFailure {
+    apiName = "Asset.ConsequenceOfFailure"
+    label = "Consequence Of Failure"
+    restricted = false
+  }
+  salesforce.Lookup ContactId {
+    apiName = "Asset.ContactId"
+    label = "Contact ID"
+    relationshipName = "Contact"
+  }
+  salesforce.Currency CurrentAmount {
+    apiName = "Asset.CurrentAmount"
+    label = "Current Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.DateTime CurrentLifecycleEndDate {
+    apiName = "Asset.CurrentLifecycleEndDate"
+    label = "Current Lifecycle End Date"
+  }
+  salesforce.Currency CurrentMrr {
+    apiName = "Asset.CurrentMrr"
+    label = "Current Monthly Recurring Revenue"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Number CurrentQuantity {
+    apiName = "Asset.CurrentQuantity"
+    label = "Current Quantity"
+    scale = 2
+    precision = 14
+    unique = false
+  }
+  salesforce.Lookup CurrentQuantityUnitId {
+    apiName = "Asset.CurrentQuantityUnitId"
+    inlineHelpText = "The current unit of measure for the quantity that's associated with the asset."
+    label = "Unit of Measure ID"
+    relationshipName = "CurrentQuantityUnit"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "Asset.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Picklist DigitalAssetStatus {
+    apiName = "Asset.DigitalAssetStatus"
+    label = "Digital Asset Status"
+    restricted = false
+  }
+  salesforce.Checkbox DoesAutomaticallyRenew {
+    apiName = "Asset.DoesAutomaticallyRenew"
+    label = "Automatically Renew"
+    defaultValue = false
+  }
+  salesforce.Text ExternalIdentifier {
+    apiName = "Asset.ExternalIdentifier"
+    inlineHelpText = "ID of matching record in an external system."
+    label = "External Id"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox HasLifecycleManagement {
+    apiName = "Asset.HasLifecycleManagement"
+    label = "Lifecycle-managed asset"
+    defaultValue = false
+  }
+  salesforce.Date InstallDate {
+    apiName = "Asset.InstallDate"
+    label = "Install Date"
+  }
+  salesforce.Checkbox IsCompetitorProduct {
+    apiName = "Asset.IsCompetitorProduct"
+    label = "Competitor Asset"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsInternal {
+    apiName = "Asset.IsInternal"
+    label = "Internal Asset"
+    defaultValue = false
+  }
+  salesforce.DateTime LifecycleEndDate {
+    apiName = "Asset.LifecycleEndDate"
+    label = "Lifecycle End Date"
+  }
+  salesforce.DateTime LifecycleStartDate {
+    apiName = "Asset.LifecycleStartDate"
+    label = "Lifecycle Start Date"
+  }
+  salesforce.Lookup LocationId {
+    apiName = "Asset.LocationId"
+    label = "Location ID"
+    relationshipName = "Location"
+  }
+  salesforce.Date ManufactureDate {
+    apiName = "Asset.ManufactureDate"
+    inlineHelpText = "Date when the asset was manufactured."
+    label = "Manufacture Date"
+  }
+  salesforce.Number MeanTimeBetweenFailures {
+    apiName = "Asset.MeanTimeBetweenFailures"
+    label = "Average Time Between Failures"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Number MeanTimeToRepair {
+    apiName = "Asset.MeanTimeToRepair"
+    label = "Average Time to Repair"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "Asset.Name"
+    label = "Asset Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Asset.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentId {
+    apiName = "Asset.ParentId"
+    label = "Parent Asset ID"
+    relationshipName = "Parent"
+  }
+  salesforce.Currency Price {
+    apiName = "Asset.Price"
+    label = "Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist PricingSource {
+    apiName = "Asset.PricingSource"
+    inlineHelpText = "Select the pricing source to use when amending or renewing an asset."
+    label = "Pricing Source"
+    restricted = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "Asset.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Text ProductCode {
+    apiName = "Asset.ProductCode"
+    label = "Product Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ProductDescription {
+    apiName = "Asset.ProductDescription"
+    label = "Product Description"
+    length = 4000
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ProductFamily {
+    apiName = "Asset.ProductFamily"
+    label = "Product Family"
+    restricted = false
+    valueSetName = salesforce.StandardValueSet.instance.Product2Family
+  }
+  salesforce.Date PurchaseDate {
+    apiName = "Asset.PurchaseDate"
+    label = "Purchase Date"
+  }
+  salesforce.Number Quantity {
+    apiName = "Asset.Quantity"
+    label = "Quantity"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Percent Reliability {
+    apiName = "Asset.Reliability"
+    label = "Reliability"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Number RenewalTerm {
+    apiName = "Asset.RenewalTerm"
+    inlineHelpText = "The default subscription term for renewal quotes. For example, if the Renewal Term Unit is months and you want a 6-month term, set the Renewal Term to 6."
+    label = "Renewal Term"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist RenewalTermUnit {
+    apiName = "Asset.RenewalTermUnit"
+    inlineHelpText = "The unit of time for a term."
+    label = "Renewal Term Unit"
+    restricted = true
+  }
+  salesforce.Lookup RootAssetId {
+    apiName = "Asset.RootAssetId"
+    label = "Root Asset ID"
+    relationshipName = "RootAsset"
+  }
+  salesforce.Text SerialNumber {
+    apiName = "Asset.SerialNumber"
+    label = "Serial Number"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "Asset.Status"
+    label = "Status"
+    restricted = false
+    valueSetName = salesforce.StandardValueSet.instance.AssetStatus
+  }
+  salesforce.Picklist StatusReason {
+    apiName = "Asset.StatusReason"
+    inlineHelpText = "Explanation of the device status."
+    label = "Status Reason"
+    restricted = false
+  }
+  salesforce.Text StockKeepingUnit {
+    apiName = "Asset.StockKeepingUnit"
+    label = "Product SKU"
+    length = 180
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number SumDowntime {
+    apiName = "Asset.SumDowntime"
+    label = "Cumulative Downtime"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Number SumUnplannedDowntime {
+    apiName = "Asset.SumUnplannedDowntime"
+    label = "Cumulative Unplanned Downtime"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Currency TotalLifecycleAmount {
+    apiName = "Asset.TotalLifecycleAmount"
+    label = "Total Lifecycle Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent UnitPriceUplift {
+    apiName = "Asset.UnitPriceUplift"
+    label = "Unit Price Uplift"
+    scale = 2
+    precision = 5
+  }
+  salesforce.DateTime UptimeRecordEnd {
+    apiName = "Asset.UptimeRecordEnd"
+    label = "Uptime Record End Date"
+  }
+  salesforce.DateTime UptimeRecordStart {
+    apiName = "Asset.UptimeRecordStart"
+    label = "Uptime Record Start Date"
+  }
+  salesforce.Date UsageEndDate {
+    apiName = "Asset.UsageEndDate"
+    label = "Usage End Date"
+  }
+  salesforce.Text Uuid {
+    apiName = "Asset.Uuid"
+    inlineHelpText = "Unique string identifying the asset."
+    label = "Unique Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "Asset.Id"
+    label = "Asset ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Asset.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Asset.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Asset.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Asset.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Asset.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Asset.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+}

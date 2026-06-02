@@ -1,0 +1,99 @@
+type salesforce.PaymentScheduleTreatmentDtl {
+  salesforce.Picklist PaymentRunMatchingValue {
+    apiName = "PaymentScheduleTreatmentDtl.PaymentRunMatchingValue"
+    label = "Payment Run Matching Value"
+  }
+  serviceid Id {
+    apiName = "PaymentScheduleTreatmentDtl.Id"
+    label = "Payment Schedule Treatment Detail ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentScheduleTreatmentDtl.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber PaymentScheduleTreatmentDetailNumber {
+    apiName = "PaymentScheduleTreatmentDtl.PaymentScheduleTreatmentDetailNumber"
+    label = "Payment Schedule Treatment Detail Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentScheduleTreatmentDtl.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentScheduleTreatmentDtl.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentScheduleTreatmentDtl.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentScheduleTreatmentDtl.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentScheduleTreatmentDtl.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup PaymentScheduleTreatmentId {
+    apiName = "PaymentScheduleTreatmentDtl.PaymentScheduleTreatmentId"
+    label = "Payment Schedule Treatment ID"
+    _required = true
+    relationshipName = "PaymentScheduleTreatment"
+  }
+  salesforce.Picklist InstallmentPaymentType {
+    apiName = "PaymentScheduleTreatmentDtl.InstallmentPaymentType"
+    label = "Installment Payment Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Percent Percentage {
+    apiName = "PaymentScheduleTreatmentDtl.Percentage"
+    label = "Percentage"
+    scale = 0
+    precision = 3
+  }
+  salesforce.Picklist ProcessingDateReference {
+    apiName = "PaymentScheduleTreatmentDtl.ProcessingDateReference"
+    label = "Processing Date Reference"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number DateOffset {
+    apiName = "PaymentScheduleTreatmentDtl.DateOffset"
+    label = "Date Offset"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist PaymentMethodSelectionType {
+    apiName = "PaymentScheduleTreatmentDtl.PaymentMethodSelectionType"
+    label = "Payment Method Selection Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup PymtSchdDistributionMethodId {
+    apiName = "PaymentScheduleTreatmentDtl.PymtSchdDistributionMethodId"
+    label = "Payment Schedule Distribution Method ID"
+    _required = true
+    relationshipName = "PymtSchdDistributionMethod"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "PaymentScheduleTreatmentDtl.Description"
+    label = "Description"
+    length = 1000
+  }
+}

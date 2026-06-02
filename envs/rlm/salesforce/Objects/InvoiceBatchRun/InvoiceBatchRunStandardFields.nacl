@@ -1,0 +1,218 @@
+type salesforce.InvoiceBatchRun {
+  salesforce.Lookup BillingBatchSchedulerId {
+    apiName = "InvoiceBatchRun.BillingBatchSchedulerId"
+    label = "Billing Batch Scheduler ID"
+    _required = true
+    relationshipName = "BillingBatchScheduler"
+  }
+  salesforce.LongTextArea Comments {
+    apiName = "InvoiceBatchRun.Comments"
+    label = "Comments"
+    length = 1000
+  }
+  salesforce.DateTime CompletionTime {
+    apiName = "InvoiceBatchRun.CompletionTime"
+    label = "Completion time"
+  }
+  salesforce.Picklist CreditApplicationStatus {
+    apiName = "InvoiceBatchRun.CreditApplicationStatus"
+    label = "Credits Application Status"
+    restricted = true
+  }
+  salesforce.DateTime DocGenCompletionTime {
+    apiName = "InvoiceBatchRun.DocGenCompletionTime"
+    label = "Invoice Document Generation Completion Time"
+  }
+  salesforce.DateTime DocGenStartTime {
+    apiName = "InvoiceBatchRun.DocGenStartTime"
+    label = "Invoice Document Generation Start Time"
+  }
+  salesforce.Picklist DocGenStatus {
+    apiName = "InvoiceBatchRun.DocGenStatus"
+    label = "Invoice Document Generation Status"
+    restricted = true
+  }
+  salesforce.Number InvoiceDocsGenFailed {
+    apiName = "InvoiceBatchRun.InvoiceDocsGenFailed"
+    label = "Invoice Document Generation Failures"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number InvoiceDocsGenerated {
+    apiName = "InvoiceBatchRun.InvoiceDocsGenerated"
+    label = "Invoice Documents Generated"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "InvoiceBatchRun.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist RecoveryStatus {
+    apiName = "InvoiceBatchRun.RecoveryStatus"
+    label = "Recovery Status"
+    restricted = true
+  }
+  salesforce.DateTime StartTime {
+    apiName = "InvoiceBatchRun.StartTime"
+    label = "Start time"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "InvoiceBatchRun.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist StatusSubtype {
+    apiName = "InvoiceBatchRun.StatusSubtype"
+    label = "Status Subtype"
+    restricted = true
+  }
+  salesforce.Number TotBillSchdUpdtDurDrftToPost {
+    apiName = "InvoiceBatchRun.TotBillSchdUpdtDurDrftToPost"
+    label = "Total Billing Schedules Updated During Draft to Posted"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalBillSchedRecovered {
+    apiName = "InvoiceBatchRun.TotalBillSchedRecovered"
+    label = "Total Billing Schedules Recovered"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalBillSchedUnrecovered {
+    apiName = "InvoiceBatchRun.TotalBillSchedUnrecovered"
+    label = "Total Billing Schedules Unrecovered"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalBillingSchedulesFailed {
+    apiName = "InvoiceBatchRun.TotalBillingSchedulesFailed"
+    label = "Total Billing Schedules Failed"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalBsSuccessfullyProcessed {
+    apiName = "InvoiceBatchRun.TotalBsSuccessfullyProcessed"
+    label = "Total Billing Schedules Successfully Processed"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Currency TotalDraftInvoiceAmount {
+    apiName = "InvoiceBatchRun.TotalDraftInvoiceAmount"
+    inlineHelpText = "The total draft invoice amount can’t be summarised for the invoice batch run if multiple currencies are processed."
+    label = "Total Draft Invoice Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Number TotalDraftInvoices {
+    apiName = "InvoiceBatchRun.TotalDraftInvoices"
+    label = "Total Draft Invoices"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalFilteredBillingSchedules {
+    apiName = "InvoiceBatchRun.TotalFilteredBillingSchedules"
+    label = "Total Matching Billing Schedules"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalInvSuccessfullyProcessed {
+    apiName = "InvoiceBatchRun.TotalInvSuccessfullyProcessed"
+    label = "Total Invoices Successfully Processed"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Currency TotalInvoicedAmount {
+    apiName = "InvoiceBatchRun.TotalInvoicedAmount"
+    inlineHelpText = "The total invoiced amount can’t be summarised for the invoice batch run if multiple currencies are processed."
+    label = "Total Invoiced Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Number TotalInvoicesCanceled {
+    apiName = "InvoiceBatchRun.TotalInvoicesCanceled"
+    label = "Total Invoices Canceled"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalInvoicesFailed {
+    apiName = "InvoiceBatchRun.TotalInvoicesFailed"
+    label = "Total Invoices Failed"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalInvoicesGenerated {
+    apiName = "InvoiceBatchRun.TotalInvoicesGenerated"
+    label = "Total Invoices Generated"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalPostedInvoices {
+    apiName = "InvoiceBatchRun.TotalPostedInvoices"
+    label = "Total Posted Invoices"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "InvoiceBatchRun.Id"
+    label = "Invoice Batch Run ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvoiceBatchRun.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber InvoiceBatchRunNumber {
+    apiName = "InvoiceBatchRun.InvoiceBatchRunNumber"
+    label = "Invoice Batch Run Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvoiceBatchRun.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvoiceBatchRun.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvoiceBatchRun.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvoiceBatchRun.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvoiceBatchRun.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

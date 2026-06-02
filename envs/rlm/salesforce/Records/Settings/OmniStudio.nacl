@@ -1,0 +1,14 @@
+salesforce.OmniStudioSettings {
+  disableRollbackFlagsPref = false
+  enableOaEventInternalWrites = false
+  enableOaEventNotifications = false
+  enableOaForCore = false
+  enableOmniGlobalAutoNumberPref = false
+  enableOmniReplaceFileBasedApex = false
+  enableOmniStudioContentTest = false
+  enableOmniStudioDrVersion = false
+  enableOmniStudioMetadata = true
+  enableStandardOmniStudioRuntime = true
+  fullName = "OmniStudio"
+  _alias = "OmniStudio"
+}

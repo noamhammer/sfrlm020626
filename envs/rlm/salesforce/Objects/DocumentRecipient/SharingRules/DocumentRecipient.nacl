@@ -1,0 +1,7 @@
+salesforce.SharingRules DocumentRecipient {
+  fullName = "DocumentRecipient"
+  _parent = [
+    salesforce.DocumentRecipient,
+  ]
+  _alias = "DocumentRecipient"
+}

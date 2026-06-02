@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWgAAK" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Storage
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Storage
+  AttributeNameOverride = "Storage"
+  DefaultValue = "Cloud Storage Enterprise - 2 TB"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = true
+  Name = "Storage"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUQAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqMEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "CS001 Service Cloud Storage Storage"
+}

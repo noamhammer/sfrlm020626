@@ -1,0 +1,100 @@
+type salesforce.FulfillmentFalloutRule {
+  salesforce.Text ErrorCode {
+    apiName = "FulfillmentFalloutRule.ErrorCode"
+    label = "Error Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup FalloutQueueId {
+    apiName = "FulfillmentFalloutRule.FalloutQueueId"
+    label = "Group ID"
+    relationshipName = "FalloutQueue"
+  }
+  salesforce.Text FlowDefinitionName {
+    apiName = "FulfillmentFalloutRule.FlowDefinitionName"
+    label = "Flow Definition Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup IntegrationDefinitionId {
+    apiName = "FulfillmentFalloutRule.IntegrationDefinitionId"
+    label = "Integration Provider Definition ID"
+    relationshipName = "IntegrationDefinition"
+  }
+  salesforce.AutoNumber Name {
+    apiName = "FulfillmentFalloutRule.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Number RetriesAllowed {
+    apiName = "FulfillmentFalloutRule.RetriesAllowed"
+    label = "Retries Allowed"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text RetryIntervals {
+    apiName = "FulfillmentFalloutRule.RetryIntervals"
+    label = "Retry Intervals (in Minutes)"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist RetryPolicy {
+    apiName = "FulfillmentFalloutRule.RetryPolicy"
+    label = "Retry Policy"
+    restricted = true
+  }
+  salesforce.Picklist StepType {
+    apiName = "FulfillmentFalloutRule.StepType"
+    label = "Fulfillment Step Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "FulfillmentFalloutRule.Id"
+    label = "Fulfillment Fallout Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "FulfillmentFalloutRule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentFalloutRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentFalloutRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentFalloutRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentFalloutRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentFalloutRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentFalloutRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

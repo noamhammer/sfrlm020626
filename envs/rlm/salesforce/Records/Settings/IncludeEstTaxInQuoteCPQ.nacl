@@ -1,0 +1,5 @@
+salesforce.IncludeEstTaxInQuoteCPQSettings {
+  enableQuoteEstimatedTaxCPQ = true
+  fullName = "IncludeEstTaxInQuoteCPQ"
+  _alias = "IncludeEstTaxInQuoteCPQ"
+}

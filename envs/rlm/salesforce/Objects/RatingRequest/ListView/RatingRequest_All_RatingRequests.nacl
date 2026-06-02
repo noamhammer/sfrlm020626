@@ -1,0 +1,9 @@
+salesforce.ListView RatingRequest_All_RatingRequests {
+  fullName = "RatingRequest.All_RatingRequests"
+  filterScope = "Everything"
+  label = "All Rating Requests"
+  _parent = [
+    salesforce.RatingRequest,
+  ]
+  _alias = "All Rating Requests"
+}

@@ -1,0 +1,158 @@
+type salesforce.ContractDocVersionSection {
+  salesforce.MasterDetail ContractDocumentVersionId {
+    apiName = "ContractDocVersionSection.ContractDocumentVersionId"
+    label = "Contract Document Version ID"
+    _required = true
+    relationshipName = "ContractDocumentVersion"
+  }
+  salesforce.Picklist CreationProcessType {
+    apiName = "ContractDocVersionSection.CreationProcessType"
+    label = "Creation Process Type"
+    restricted = true
+  }
+  salesforce.LongTextArea DisplayHeaderFontStyle {
+    apiName = "ContractDocVersionSection.DisplayHeaderFontStyle"
+    label = "Display Header Font Style"
+    length = 131072
+  }
+  salesforce.Lookup DocumentClauseId {
+    apiName = "ContractDocVersionSection.DocumentClauseId"
+    label = "Document Clause ID"
+    relationshipName = "DocumentClause"
+  }
+  salesforce.Lookup DocumentTemplateSectionId {
+    apiName = "ContractDocVersionSection.DocumentTemplateSectionId"
+    label = "Document Template Section ID"
+    _required = true
+    relationshipName = "DocumentTemplateSection"
+  }
+  salesforce.Checkbox HasReconciledRedlines {
+    apiName = "ContractDocVersionSection.HasReconciledRedlines"
+    label = "Has Reconciled Redlines"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsBeginSplitSection {
+    apiName = "ContractDocVersionSection.IsBeginSplitSection"
+    label = "Begin Split Section"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsEndSplitSection {
+    apiName = "ContractDocVersionSection.IsEndSplitSection"
+    label = "End Split Section"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsRedlinedSection {
+    apiName = "ContractDocVersionSection.IsRedlinedSection"
+    label = "Is Redlined Section"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSectionStandard {
+    apiName = "ContractDocVersionSection.IsSectionStandard"
+    label = "Is Standard"
+    defaultValue = false
+  }
+  salesforce.Number Level {
+    apiName = "ContractDocVersionSection.Level"
+    label = "Level"
+    scale = 0
+    precision = 4
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "ContractDocVersionSection.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ReconciledSectionContent {
+    apiName = "ContractDocVersionSection.ReconciledSectionContent"
+    label = "Reconciled Section Content"
+    length = 32000
+  }
+  salesforce.LongTextArea SectionContent {
+    apiName = "ContractDocVersionSection.SectionContent"
+    label = "Section Content"
+    length = 32000
+  }
+  salesforce.Number Sequence {
+    apiName = "ContractDocVersionSection.Sequence"
+    label = "Sequence"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.LongTextArea SignatureContent {
+    apiName = "ContractDocVersionSection.SignatureContent"
+    label = "Signature Content"
+    length = 32768
+  }
+  salesforce.Number SubSequence {
+    apiName = "ContractDocVersionSection.SubSequence"
+    label = "Sub Sequence"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.LongTextArea TemplateSectionContent {
+    apiName = "ContractDocVersionSection.TemplateSectionContent"
+    label = "Template Section Content"
+    length = 32000
+  }
+  salesforce.LongTextArea TokenList {
+    apiName = "ContractDocVersionSection.TokenList"
+    label = "Token List"
+    length = 32000
+  }
+  salesforce.Picklist Type {
+    apiName = "ContractDocVersionSection.Type"
+    label = "Type"
+    restricted = true
+  }
+  salesforce.LongTextArea XmlContent {
+    apiName = "ContractDocVersionSection.XmlContent"
+    label = "XML Content"
+    length = 32000
+  }
+  serviceid Id {
+    apiName = "ContractDocVersionSection.Id"
+    label = "Contract Document Version Section ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractDocVersionSection.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractDocVersionSection.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractDocVersionSection.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractDocVersionSection.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractDocVersionSection.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractDocVersionSection.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

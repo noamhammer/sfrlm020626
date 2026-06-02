@@ -1,0 +1,144 @@
+type salesforce.PaymentScheduleItem {
+  salesforce.Picklist PaymentRunMatchingValue {
+    apiName = "PaymentScheduleItem.PaymentRunMatchingValue"
+    label = "Payment Run Matching Value"
+  }
+  serviceid Id {
+    apiName = "PaymentScheduleItem.Id"
+    label = "Payment Schedule Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentScheduleItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber PaymentScheduleItemNumber {
+    apiName = "PaymentScheduleItem.PaymentScheduleItemNumber"
+    label = "Payment Schedule Item Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentScheduleItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentScheduleItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentScheduleItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentScheduleItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentScheduleItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup PaymentScheduleId {
+    apiName = "PaymentScheduleItem.PaymentScheduleId"
+    label = "Payment Schedule ID"
+    _required = true
+    relationshipName = "PaymentSchedule"
+  }
+  salesforce.Currency RequestedAmount {
+    apiName = "PaymentScheduleItem.RequestedAmount"
+    label = "Requested Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency ProcessedAmount {
+    apiName = "PaymentScheduleItem.ProcessedAmount"
+    label = "Processed Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup PaymentAccountId {
+    apiName = "PaymentScheduleItem.PaymentAccountId"
+    label = "Payment Account ID"
+    relationshipName = "PaymentAccount"
+  }
+  salesforce.Lookup PaymentMethodId {
+    apiName = "PaymentScheduleItem.PaymentMethodId"
+    label = "Payment Method ID"
+    relationshipName = "PaymentMethod"
+  }
+  salesforce.Date TargetPaymentProcessingDate {
+    apiName = "PaymentScheduleItem.TargetPaymentProcessingDate"
+    label = "Target Payment Processing Date"
+    _required = true
+  }
+  salesforce.Currency AppliedAmount {
+    apiName = "PaymentScheduleItem.AppliedAmount"
+    label = "Applied Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist Status {
+    apiName = "PaymentScheduleItem.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup LastPaymentGatewayLogId {
+    apiName = "PaymentScheduleItem.LastPaymentGatewayLogId"
+    label = "Payment Gateway Log ID"
+    relationshipName = "LastPaymentGatewayLog"
+  }
+  salesforce.Lookup PaymentId {
+    apiName = "PaymentScheduleItem.PaymentId"
+    label = "Payment ID"
+    relationshipName = "Payment"
+  }
+  salesforce.Picklist PaymentSource {
+    apiName = "PaymentScheduleItem.PaymentSource"
+    label = "Payment Source"
+    restricted = true
+  }
+  salesforce.Lookup PaymentBatchRunId {
+    apiName = "PaymentScheduleItem.PaymentBatchRunId"
+    label = "Payment Batch Run ID"
+    relationshipName = "PaymentBatchRun"
+  }
+  salesforce.Text PaymentProcessingMessage {
+    apiName = "PaymentScheduleItem.PaymentProcessingMessage"
+    label = "Payment Processing Message"
+    length = 1000
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Comments {
+    apiName = "PaymentScheduleItem.Comments"
+    label = "Comments"
+    length = 1000
+  }
+  salesforce.Picklist UsageType {
+    apiName = "PaymentScheduleItem.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  salesforce.Currency PaymentsReceived {
+    apiName = "PaymentScheduleItem.PaymentsReceived"
+    label = "Payments Received"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist PaymentGatewayRespStatus {
+    apiName = "PaymentScheduleItem.PaymentGatewayRespStatus"
+    label = "Payment Gateway Response Status"
+    restricted = true
+  }
+}

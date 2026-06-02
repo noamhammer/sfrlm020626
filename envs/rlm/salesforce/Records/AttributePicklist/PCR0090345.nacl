@@ -1,0 +1,8 @@
+salesforce.AttributePicklist PCR0090345 {
+  Code = "PCR0090345"
+  DataType = "Number"
+  Name = "Paste Color Ratio"
+  Status = "Active"
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07MEAS
+  _alias = "Paste Color Ratio"
+}

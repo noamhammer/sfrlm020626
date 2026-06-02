@@ -1,0 +1,27 @@
+salesforce.ListView RevenueTransactionErrorLog_billing {
+  fullName = "RevenueTransactionErrorLog.billing"
+  columns = [
+    "RTEL.NAME",
+    "RTEL.PRIMARY_RECORD",
+    "RTEL.RELATED_RECORD",
+    "RTEL.PRIMARY_RECORD_2",
+    "RTEL.RELATED_RECORD_2",
+    "RTEL.ERROR_CODE",
+    "RTEL.ERROR_MESSAGE",
+    "RTEL.CATEGORY",
+    "RTEL.REQUEST_IDENTIFIER",
+  ]
+  filterScope = "Everything"
+  filters = [
+    {
+      field = "RTEL.CATEGORY"
+      operation = "equals"
+      value = "IA,IBRSS,IBRPP,IBREHDS,IBRIG,IBRTP,IBRPOP,IBRS,IBRR,IRF,IBDTPR,IBDTPRSS,IBDPRTPP,IBRCA,ANILC,SCA,CI,VPI,IGF,CNILTC,IDP,IETC"
+    },
+  ]
+  label = "Billing Revenue Transaction Error Logs"
+  _parent = [
+    salesforce.RevenueTransactionErrorLog,
+  ]
+  _alias = "Billing Revenue Transaction Error Logs"
+}

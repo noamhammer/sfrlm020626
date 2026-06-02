@@ -1,0 +1,20 @@
+salesforce.SharingRules OmniProcess {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "OmniProcess"
+  _parent = [
+    salesforce.OmniProcess,
+  ]
+  _alias = "OmniProcess"
+}

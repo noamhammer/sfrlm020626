@@ -1,0 +1,9 @@
+salesforce.ListView AccountingPeriod_mine {
+  fullName = "AccountingPeriod.mine"
+  filterScope = "Mine"
+  label = "My Accounting Periods"
+  _parent = [
+    salesforce.AccountingPeriod,
+  ]
+  _alias = "My Accounting Periods"
+}

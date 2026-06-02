@@ -1,0 +1,82 @@
+type salesforce.RatingFrequencyPolicy {
+  salesforce.Lookup OwnerId {
+    apiName = "RatingFrequencyPolicy.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProductId {
+    apiName = "RatingFrequencyPolicy.ProductId"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  salesforce.Number RatingDelayDuration {
+    apiName = "RatingFrequencyPolicy.RatingDelayDuration"
+    label = "Rating Delay Duration"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist RatingDelayDurationUnit {
+    apiName = "RatingFrequencyPolicy.RatingDelayDurationUnit"
+    label = "Rating Delay Duration Unit"
+    restricted = true
+  }
+  salesforce.Picklist RatingPeriod {
+    apiName = "RatingFrequencyPolicy.RatingPeriod"
+    label = "Rating Period"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "RatingFrequencyPolicy.UsageResourceId"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "RatingFrequencyPolicy.Id"
+    label = "Rating Frequency Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RatingFrequencyPolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "RatingFrequencyPolicy.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RatingFrequencyPolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RatingFrequencyPolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RatingFrequencyPolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RatingFrequencyPolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RatingFrequencyPolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

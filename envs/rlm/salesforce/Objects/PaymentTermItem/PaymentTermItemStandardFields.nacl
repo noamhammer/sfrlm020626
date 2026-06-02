@@ -1,0 +1,83 @@
+type salesforce.PaymentTermItem {
+  salesforce.TextArea Description {
+    apiName = "PaymentTermItem.Description"
+    label = "Description"
+  }
+  salesforce.MasterDetail PaymentTermId {
+    apiName = "PaymentTermItem.PaymentTermId"
+    label = "Payment Term ID"
+    _required = true
+    relationshipName = "PaymentTerm"
+  }
+  salesforce.Picklist PaymentTimeframe {
+    apiName = "PaymentTermItem.PaymentTimeframe"
+    inlineHelpText = "Set the timeframe for the payment term item"
+    label = "Payment Timeframe"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number Period {
+    apiName = "PaymentTermItem.Period"
+    inlineHelpText = "Period when the payment term item is applied."
+    label = "Period"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist PeriodUnit {
+    apiName = "PaymentTermItem.PeriodUnit"
+    label = "Period Unit"
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "PaymentTermItem.Type"
+    inlineHelpText = "Determines the calculation of the invoice due date. Select Period-Based to calculate the invoice due date by adding the period to the invoice date. Select Derive End of Month and Add Period to calculate the invoice due date by adding the period to the last day of the month in which the invoice date falls."
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "PaymentTermItem.Id"
+    label = "Payment Term Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentTermItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "PaymentTermItem.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentTermItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentTermItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentTermItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentTermItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentTermItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

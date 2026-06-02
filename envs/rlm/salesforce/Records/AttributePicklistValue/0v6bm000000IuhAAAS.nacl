@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IuhAAAS" {
+  Code = "South"
+  DisplayValue = "South"
+  IsDefault = true
+  Name = "South"
+  PicklistId = salesforce.AttributePicklist.instance.RG0001
+  Sequence = 3
+  Status = "Active"
+  Value = "South"
+  _alias = "Region South"
+}

@@ -1,0 +1,5 @@
+salesforce.SequenceServiceSettings {
+  enableSequenceService = false
+  fullName = "SequenceService"
+  _alias = "SequenceService"
+}

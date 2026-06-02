@@ -1,0 +1,72 @@
+type salesforce.BillingPolicy {
+  salesforce.Picklist BillingTreatmentSelection {
+    apiName = "BillingPolicy.BillingTreatmentSelection"
+    inlineHelpText = "Select whether you want to use the default Billing Treatment or the Billing Treatment that's applied to assets related to the Billing Policy."
+    label = "Billing Treatment Selection"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup DefaultBillingTreatmentId {
+    apiName = "BillingPolicy.DefaultBillingTreatmentId"
+    label = "Billing Treatment ID"
+    relationshipName = "DefaultBillingTreatment"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "BillingPolicy.Description"
+    label = "Description"
+    length = 1000
+  }
+  salesforce.Text Name {
+    apiName = "BillingPolicy.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "BillingPolicy.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "BillingPolicy.Id"
+    label = "Billing Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingPolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingPolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingPolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingPolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingPolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingPolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

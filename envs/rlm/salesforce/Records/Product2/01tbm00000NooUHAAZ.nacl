@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUHAAZ" {
+  BillingPolicyId = salesforce.BillingPolicy.instance.missing_1BPbm0000003IzhGAE
+  CanRamp = false
+  ConfigureDuringSale = "NotAllowed"
+  Family = "Service"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Warranty"
+  ProductCode = "W001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "W001 Service Warranty"
+}

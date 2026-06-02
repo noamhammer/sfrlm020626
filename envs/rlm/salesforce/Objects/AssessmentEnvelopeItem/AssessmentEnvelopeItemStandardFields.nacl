@@ -1,0 +1,71 @@
+type salesforce.AssessmentEnvelopeItem {
+  salesforce.MasterDetail AssessmentEnvelopeId {
+    apiName = "AssessmentEnvelopeItem.AssessmentEnvelopeId"
+    label = "Assessment Envelope ID"
+    _required = true
+    relationshipName = "AssessmentEnvelope"
+  }
+  salesforce.Lookup AssessmentId {
+    apiName = "AssessmentEnvelopeItem.AssessmentId"
+    label = "Assessment ID"
+    relationshipName = "Assessment"
+  }
+  salesforce.Text Name {
+    apiName = "AssessmentEnvelopeItem.Name"
+    label = "Assessment Envelope Item Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OmniProcessId {
+    apiName = "AssessmentEnvelopeItem.OmniProcessId"
+    label = "Omni Process ID"
+    relationshipName = "OmniProcess"
+  }
+  salesforce.Picklist Status {
+    apiName = "AssessmentEnvelopeItem.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "AssessmentEnvelopeItem.Id"
+    label = "Assessment Envelope Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssessmentEnvelopeItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssessmentEnvelopeItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssessmentEnvelopeItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssessmentEnvelopeItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssessmentEnvelopeItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssessmentEnvelopeItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

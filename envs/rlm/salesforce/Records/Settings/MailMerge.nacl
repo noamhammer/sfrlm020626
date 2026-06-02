@@ -1,0 +1,6 @@
+salesforce.MailMergeSettings {
+  enableExtendedMailMerge = true
+  saveMailMergeDocsAsSalesforceDocs = false
+  fullName = "MailMerge"
+  _alias = "MailMerge"
+}

@@ -1,0 +1,291 @@
+salesforce.Flow Submit_Sales_Transaction_Flow {
+  fullName = "Submit_Sales_Transaction_Flow"
+  actionCalls = {
+    name = "Submit_Sales_Transaction_Action"
+    label = "Submit Sales Transaction Action"
+    actionName = "submitSalesTransaction"
+    actionType = "submitSalesTransaction"
+    connector = {
+      targetReference = "Output_Screen"
+    }
+    faultConnector = {
+      targetReference = "Error_Screen2"
+    }
+    flowTransactionModel = "CurrentTransaction"
+    inputParameters = [
+      {
+        name = "salesTransactionId"
+        value = {
+          elementReference = "Order_Id"
+        }
+      },
+      {
+        name = "intakeRequestType"
+        value = {
+          stringValue = "Synchronous"
+        }
+      },
+      {
+        name = "fulfillmentAdapter"
+        value = {
+          elementReference = "FulnAdapVal"
+        }
+      },
+      {
+        name = "fulfillmentPriority"
+        value = {
+          elementReference = "Fulfillment_Priority"
+        }
+      },
+      {
+        name = "allowOverrideOfPointOfNoReturn"
+        value = {
+          elementReference = "Allow_Override_Of_Point_Of_No_Return"
+        }
+      },
+    ]
+    nameSegment = "submitSalesTransaction"
+    offset = 0
+    storeOutputAutomatically = true
+  }
+  apiVersion = 63
+  areMetricsLoggedToDataCloud = false
+  constants = [
+    {
+      name = "False_Constant"
+      dataType = "Boolean"
+      value = {
+        booleanValue = false
+      }
+    },
+    {
+      name = "FulnAdapVal"
+      dataType = "String"
+      value = {
+        stringValue = "StandardOrder"
+      }
+    },
+  ]
+  customProperties = {
+    name = "ScreenProgressIndicator"
+    value = {
+      stringValue = "{\"location\":\"top\",\"type\":\"simple\"}"
+    }
+  }
+  environments = "Default"
+  interviewLabel = "Submit Sales Transaction Flow {!$Flow.CurrentDateTime}"
+  label = "Submit Sales Transaction Flow"
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "AUTO_LAYOUT_CANVAS"
+      }
+    },
+    {
+      name = "OriginBuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+  ]
+  processType = "Flow"
+  screens = [
+    {
+      name = "Error_Screen2"
+      label = "Error Screen 2"
+      allowBack = true
+      allowFinish = true
+      allowPause = true
+      fields = [
+        {
+          name = "Error"
+          fieldText = "<p>Error Message: {!$Flow.FaultMessage}</p>"
+          fieldType = "DisplayText"
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      showFooter = true
+      showHeader = true
+    },
+    {
+      name = "Input_Screen"
+      label = "Input Screen"
+      allowBack = false
+      allowFinish = true
+      allowPause = false
+      connector = {
+        targetReference = "Submit_Sales_Transaction_Action"
+      }
+      fields = [
+        {
+          name = "Order_Id"
+          dataType = "String"
+          defaultValue = {
+            elementReference = "order.Id"
+          }
+          fieldText = "Order Id"
+          fieldType = "InputField"
+          inputsOnNextNavToAssocScrn = "UseStoredValues"
+          isRequired = true
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+        {
+          name = "Allow_Override_Of_Point_Of_No_Return"
+          dataType = "Boolean"
+          defaultValue = {
+            elementReference = "AllowOverrideOfPointOfNoReturnValue2"
+          }
+          fieldText = "Allow Override Of Point Of No Return"
+          fieldType = "InputField"
+          inputsOnNextNavToAssocScrn = "UseStoredValues"
+          isRequired = true
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+        {
+          name = "Fulfillment_Priority"
+          dataType = "String"
+          defaultValue = {
+            elementReference = "fulfillmentPriortyValue"
+          }
+          fieldText = "Fulfillment Priority"
+          fieldType = "InputField"
+          inputsOnNextNavToAssocScrn = "UseStoredValues"
+          isRequired = false
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+        {
+          name = "FlowInfo"
+          fieldText = "<p><strong style=\"background-color: rgb(255, 255, 255); color: rgb(68, 68, 68);\">Note</strong><span style=\"background-color: rgb(255, 255, 255); color: rgb(68, 68, 68);\">: Please make sure before you use Submit Order Flow, the Custom flow to create Assets from Order - </span><em style=\"background-color: rgb(255, 255, 255); color: rgb(68, 68, 68);\">Custom Assetize Order Flow</em><span style=\"background-color: rgb(255, 255, 255); color: rgb(68, 68, 68);\"> is de-activated. This will enable Assets to be created by DRO.</span></p>"
+          fieldType = "DisplayText"
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      nextOrFinishButtonLabel = "Submit"
+      showFooter = true
+      showHeader = true
+    },
+    {
+      name = "Output_Screen"
+      label = "Output Screen"
+      allowBack = false
+      allowFinish = true
+      allowPause = false
+      fields = [
+        {
+          name = "Submitted_Status"
+          fieldText = "<p>Submit Status: {!Submit_Sales_Transaction_Action.submitStatus}</p>"
+          fieldType = "DisplayText"
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      showFooter = true
+      showHeader = true
+    },
+  ]
+  start = {
+    connector = {
+      targetReference = "Input_Screen"
+    }
+  }
+  status = "Active"
+  variables = [
+    {
+      name = "allowOverrideOfPointOfNoReturnValue"
+      dataType = "Boolean"
+      isCollection = false
+      isInput = false
+      isOutput = false
+      value = {
+        booleanValue = false
+      }
+    },
+    {
+      name = "AllowOverrideOfPointOfNoReturnValue2"
+      dataType = "Boolean"
+      isCollection = false
+      isInput = true
+      isOutput = false
+      value = {
+        booleanValue = false
+      }
+    },
+    {
+      name = "fulfillmentAdapterValue"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+      value = {
+        stringValue = "StandardOrder"
+      }
+    },
+    {
+      name = "fulfillmentPriortyValue"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+      value = {
+        stringValue = "Default"
+      }
+    },
+    {
+      name = "order"
+      dataType = "SObject"
+      isCollection = false
+      isInput = true
+      isOutput = false
+      objectType = salesforce.Order
+    },
+  ]
+  _alias = "Submit Sales Transaction Flow"
+}

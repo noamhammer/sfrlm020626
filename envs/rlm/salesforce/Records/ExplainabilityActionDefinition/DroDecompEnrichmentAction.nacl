@@ -1,0 +1,11 @@
+salesforce.ExplainabilityActionDefinition DroDecompEnrichmentAction {
+  actionLogSchemaType = "Other"
+  applicationSubtype = salesforce.ApplicationSubtypeDefinition.instance.DroDcmp
+  applicationType = "IndustriesDroOrderProcess"
+  description = "Action def record for DRO"
+  internal = false
+  masterLabel = "DroDecompEnrichmentAction"
+  processType = salesforce.BusinessProcessTypeDefinition.instance.DcmpEnrich
+  fullName = "DroDecompEnrichmentAction"
+  _alias = "DroDecompEnrichmentAction"
+}

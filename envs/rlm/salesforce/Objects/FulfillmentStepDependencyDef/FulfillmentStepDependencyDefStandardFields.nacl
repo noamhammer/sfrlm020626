@@ -1,0 +1,66 @@
+type salesforce.FulfillmentStepDependencyDef {
+  salesforce.Picklist DependencyScope {
+    apiName = "FulfillmentStepDependencyDef.DependencyScope"
+    label = "Dependency Scope"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup DependsOnStepDefinitionId {
+    apiName = "FulfillmentStepDependencyDef.DependsOnStepDefinitionId"
+    label = "Fulfillment Step Definition ID"
+    relationshipName = "DependsOnStepDefinition"
+  }
+  salesforce.MasterDetail FulfillmentStepDefinitionId {
+    apiName = "FulfillmentStepDependencyDef.FulfillmentStepDefinitionId"
+    label = "Fulfillment Step Definition ID"
+    _required = true
+    relationshipName = "FulfillmentStepDefinition"
+  }
+  salesforce.Text Name {
+    apiName = "FulfillmentStepDependencyDef.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "FulfillmentStepDependencyDef.Id"
+    label = "Fulfillment Step Dependency Def ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentStepDependencyDef.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentStepDependencyDef.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentStepDependencyDef.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentStepDependencyDef.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentStepDependencyDef.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentStepDependencyDef.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

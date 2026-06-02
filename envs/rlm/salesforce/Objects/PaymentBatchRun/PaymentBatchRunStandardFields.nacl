@@ -1,0 +1,114 @@
+type salesforce.PaymentBatchRun {
+  salesforce.Lookup BillingBatchSchedulerId {
+    apiName = "PaymentBatchRun.BillingBatchSchedulerId"
+    label = "Billing Batch Scheduler ID"
+    relationshipName = "BillingBatchScheduler"
+  }
+  salesforce.LongTextArea Comments {
+    apiName = "PaymentBatchRun.Comments"
+    label = "Comments"
+    length = 1000
+  }
+  salesforce.DateTime CompletionTime {
+    apiName = "PaymentBatchRun.CompletionTime"
+    label = "Completion time"
+  }
+  salesforce.Unknown IsPaymentRetry {
+    apiName = "PaymentBatchRun.IsPaymentRetry"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PaymentBatchRun.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.DateTime StartTime {
+    apiName = "PaymentBatchRun.StartTime"
+    label = "Start time"
+  }
+  salesforce.Picklist Status {
+    apiName = "PaymentBatchRun.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number TotalFailedScheduleItems {
+    apiName = "PaymentBatchRun.TotalFailedScheduleItems"
+    label = "Total Failed Schedule Items"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalFilteredScheduleItems {
+    apiName = "PaymentBatchRun.TotalFilteredScheduleItems"
+    label = "Total Filtered Schedule Items"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalProcessedScheduleItems {
+    apiName = "PaymentBatchRun.TotalProcessedScheduleItems"
+    label = "Total Processed Schedule Items"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalScheduleItemsApplied {
+    apiName = "PaymentBatchRun.TotalScheduleItemsApplied"
+    label = "Total Schedule Items Applied"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalScheduleItemsApplyFailed {
+    apiName = "PaymentBatchRun.TotalScheduleItemsApplyFailed"
+    label = "Total Schedule Items Apply Failed"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "PaymentBatchRun.Id"
+    label = "Payment Batch Run ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentBatchRun.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber PaymentBatchRunNumber {
+    apiName = "PaymentBatchRun.PaymentBatchRunNumber"
+    label = "Payment Batch Run Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentBatchRun.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentBatchRun.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentBatchRun.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentBatchRun.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentBatchRun.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

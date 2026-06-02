@@ -1,0 +1,9 @@
+salesforce.ListView ProductConfigurationFlow_All_ProductConfigurationFlows {
+  fullName = "ProductConfigurationFlow.All_ProductConfigurationFlows"
+  filterScope = "Everything"
+  label = "allProductConfigurationFlows"
+  _parent = [
+    salesforce.ProductConfigurationFlow,
+  ]
+  _alias = "allProductConfigurationFlows"
+}

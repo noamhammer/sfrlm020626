@@ -1,0 +1,4 @@
+salesforce.SharingRules PaymentBatchRunCriteria {
+  fullName = "PaymentBatchRunCriteria"
+  _alias = "PaymentBatchRunCriteria"
+}

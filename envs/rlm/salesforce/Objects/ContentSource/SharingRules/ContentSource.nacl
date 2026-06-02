@@ -1,0 +1,7 @@
+salesforce.SharingRules ContentSource {
+  fullName = "ContentSource"
+  _parent = [
+    salesforce.ContentSource,
+  ]
+  _alias = "ContentSource"
+}

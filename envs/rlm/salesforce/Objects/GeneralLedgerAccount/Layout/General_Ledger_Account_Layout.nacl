@@ -1,0 +1,127 @@
+salesforce.Layout GeneralLedgerAccount_General_Ledger_Account_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAccount.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLedgerAccount.field.AccountingName
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.GeneralLedgerAccount.field.FinancialStatement
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.GeneralLedgerAccount.field.Description
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLedgerAccount.field.AccountingCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.GeneralLedgerAccount.field.AccountingType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLedgerAccount.field.LegalEntityId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAccount.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAccount.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAccount.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAccount.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "TransactionType",
+        "DebitGeneralLedgerAccount",
+        "CreditGeneralLedgerAccount",
+        "LegalEntity",
+        "Status",
+      ]
+      relatedList = "GLAARCredit"
+    },
+    {
+      fields = [
+        "Name",
+        "TransactionType",
+        "DebitGeneralLedgerAccount",
+        "CreditGeneralLedgerAccount",
+        "LegalEntity",
+        "Status",
+      ]
+      relatedList = "GLAARDebit"
+    },
+    {
+      relatedList = "RelatedEntityHistoryList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "GeneralLedgerAccount-General Ledger Account Layout"
+  _parent = [
+    salesforce.GeneralLedgerAccount,
+  ]
+  _alias = "GeneralLedgerAccount-General Ledger Account Layout"
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentPlan {
+  fullName = "FulfillmentPlan"
+  _parent = [
+    salesforce.FulfillmentPlan,
+  ]
+  _alias = "FulfillmentPlan"
+}

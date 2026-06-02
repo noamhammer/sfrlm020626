@@ -1,0 +1,229 @@
+salesforce.ExpressionSetDefinitionVersion Pricing_Procedure_Demo_2_V1 {
+  decimalScale = 2
+  expressionSetDefinition = salesforce.ExpressionSetDefinition.instance.Pricing_Procedure_Demo_2
+  interfaceSourceType = "PricingProcedure"
+  label = "Pricing Procedure Demo_2 V1"
+  processType = "DefaultPricing"
+  rank = 1
+  shouldShowExplExternally = false
+  startDate = "2025-07-04T04:10:11.000Z"
+  status = "Draft"
+  steps = [
+    {
+      actionType = "ListPrice"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "Product2Id"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "Pricebook2Id"
+            output = false
+            type = "Parameter"
+            value = "PriceBooks"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "Quantity"
+            output = false
+            type = "Parameter"
+            value = "LineItemQuantity"
+          },
+          {
+            input = true
+            name = "ListPriceField"
+            output = false
+            type = "Parameter"
+            value = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_LP"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Price Book Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscpEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Price_Book_Entry_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsContractEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "HideWaterfall"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "IsOutputResolutionEnabled"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "Id"
+            output = true
+            type = "Parameter"
+            value = "ItemPricebookEntry"
+          },
+          {
+            input = false
+            name = "ListPrice"
+            output = true
+            type = "Parameter"
+            value = "ListPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "List Price"
+      label = "List Price"
+      name = "ListPrice"
+      resultIncluded = true
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "PricingSettings"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "LineItemId"
+            output = false
+            type = "Parameter"
+            value = "LineItem"
+          },
+          {
+            input = true
+            name = "sectionCount"
+            output = false
+            type = "Literal"
+            value = "0"
+          },
+          {
+            input = true
+            name = "selectedFunction"
+            output = false
+            type = "Literal"
+            value = "Get"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "PriceWaterfall"
+            output = true
+            type = "Parameter"
+            value = "price_water_fall"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "NetUnitPrice"
+          },
+          {
+            input = false
+            name = "Subtotal"
+            output = true
+            type = "Parameter"
+            value = "ItemNetTotalPrice"
+          },
+        ]
+      }
+      description = "Pricing Setting"
+      label = "Pricing Setting"
+      name = "PricingSetting"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+  ]
+  variables = [
+    {
+      collection = false
+      dataType = "Text"
+      decimalPlaces = 2
+      description = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_LP"
+      input = false
+      name = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_LP"
+      output = false
+      type = "Constant"
+      value = "UnitPrice"
+    },
+  ]
+  versionNumber = 1
+  fullName = "Pricing_Procedure_Demo_2_V1"
+  _alias = "Pricing Procedure Demo_2 V1"
+}

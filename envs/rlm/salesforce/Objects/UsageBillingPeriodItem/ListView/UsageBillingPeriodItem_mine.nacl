@@ -1,0 +1,19 @@
+salesforce.ListView UsageBillingPeriodItem_mine {
+  fullName = "UsageBillingPeriodItem.mine"
+  columns = [
+    "Name",
+    salesforce.UsageBillingPeriodItem.field.StartDateTime,
+    salesforce.UsageBillingPeriodItem.field.EndDateTime,
+    salesforce.UsageBillingPeriodItem.field.OverageAmount,
+    salesforce.UsageBillingPeriodItem.field.Status,
+    salesforce.UsageBillingPeriodItem.field.TotalUsedQuantity,
+    "Account",
+    "Asset",
+  ]
+  filterScope = "Mine"
+  label = "My Liable Summaries"
+  _parent = [
+    salesforce.UsageBillingPeriodItem,
+  ]
+  _alias = "My Liable Summaries"
+}

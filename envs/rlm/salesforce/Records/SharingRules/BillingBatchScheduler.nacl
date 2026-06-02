@@ -1,0 +1,4 @@
+salesforce.SharingRules BillingBatchScheduler {
+  fullName = "BillingBatchScheduler"
+  _alias = "BillingBatchScheduler"
+}

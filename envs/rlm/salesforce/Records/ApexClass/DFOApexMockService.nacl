@@ -1,0 +1,7 @@
+salesforce.ApexClass DFOApexMockService {
+  apiVersion = 61
+  status = "Active"
+  fullName = "DFOApexMockService"
+  content = file("salesforce/Records/ApexClass/DFOApexMockService.cls")
+  _alias = "DFOApexMockService"
+}

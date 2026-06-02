@@ -1,0 +1,13 @@
+salesforce.UnitOfMeasure "0hEbm000000K07JEAS" {
+  ConversionFactor = 1000
+  Description = "Weight in grams"
+  Name = "Weight"
+  RoundingMethod = "Up"
+  Scale = 5
+  Sequence = 1
+  Status = "Active"
+  Type = "Weight"
+  UnitCode = "Weight"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.Weight
+  _alias = "Weight"
+}

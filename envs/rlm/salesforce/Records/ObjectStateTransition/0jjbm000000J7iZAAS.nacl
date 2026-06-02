@@ -1,0 +1,7 @@
+salesforce.ObjectStateTransition "0jjbm000000J7iZAAS" {
+  FromStateId = salesforce.ObjectStateValue.instance.2p3bm000000JEldAAG
+  Name = "InApproval_To_Rejected"
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ToStateId = salesforce.ObjectStateValue.instance.2p3bm000000JElgAAG
+  _alias = "Contract LifeCycle Management InApproval_To_Rejected"
+}

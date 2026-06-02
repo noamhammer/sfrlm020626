@@ -1,0 +1,100 @@
+salesforce.Layout PaymentTerm_Payment_Term_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentTerm.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentTerm.field.IsDefault
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PaymentTerm.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentTerm.field.Description
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTerm.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTerm.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTerm.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTerm.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "PaymentTimeframe",
+        "Type",
+        "Period",
+        "PeriodUnit",
+      ]
+      relatedList = "PaymentTermItems"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PaymentTerm-Payment Term Layout"
+  _parent = [
+    salesforce.PaymentTerm,
+  ]
+  _alias = "PaymentTerm-Payment Term Layout"
+}

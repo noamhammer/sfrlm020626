@@ -1,0 +1,93 @@
+type salesforce.AssessmentDefinition {
+  salesforce.DateTime ApprovalDateTime {
+    apiName = "AssessmentDefinition.ApprovalDateTime"
+    label = "Approval Date"
+  }
+  salesforce.Picklist DisplayType {
+    apiName = "AssessmentDefinition.DisplayType"
+    label = "Display Type"
+  }
+  salesforce.DateTime EffectiveFromDate {
+    apiName = "AssessmentDefinition.EffectiveFromDate"
+    label = "Effective From"
+  }
+  salesforce.DateTime EffectiveToDate {
+    apiName = "AssessmentDefinition.EffectiveToDate"
+    label = "Effective To"
+  }
+  salesforce.DateTime LastRevisedDateTime {
+    apiName = "AssessmentDefinition.LastRevisedDateTime"
+    label = "Last Revised Date"
+  }
+  salesforce.Lookup OmniProcessId {
+    apiName = "AssessmentDefinition.OmniProcessId"
+    label = "Omni Process ID"
+    relationshipName = "OmniProcess"
+  }
+  salesforce.Picklist PerformerType {
+    apiName = "AssessmentDefinition.PerformerType"
+    label = "Performer Type"
+  }
+  salesforce.Lookup PublisherId {
+    apiName = "AssessmentDefinition.PublisherId"
+    label = "Publisher ID"
+    relationshipName = "Publisher"
+  }
+  salesforce.Text Purpose {
+    apiName = "AssessmentDefinition.Purpose"
+    label = "Purpose"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "AssessmentDefinition.Id"
+    label = "Assessment Definition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AssessmentDefinition.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssessmentDefinition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AssessmentDefinition.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssessmentDefinition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssessmentDefinition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssessmentDefinition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssessmentDefinition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssessmentDefinition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

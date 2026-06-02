@@ -1,0 +1,88 @@
+salesforce.Layout ProductDecompEnrichmentRule_Product_Decomposition_Enrichment_Rule_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductDecompEnrichmentRule.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductDecompEnrichmentRule.field.DestinationType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductDecompEnrichmentRule.field.SourceType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductDecompEnrichmentRule.field.CalculationMethod
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.SourceContextTag
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.SourceAttributeDefinitionId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.ListMappingGroupId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductDecompEnrichmentRule.field.DecompositionRuleId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.DestinationApiName
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.SourceApiName
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.CalculationDefinitionId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.DestinationContextTag
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDecompEnrichmentRule.field.DestinationAttributeDefinitionId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductDecompEnrichmentRule-Product Decomposition Enrichment Rule Layout"
+  _parent = [
+    salesforce.ProductDecompEnrichmentRule,
+  ]
+  _alias = "ProductDecompEnrichmentRule-Product Decomposition Enrichment Rule Layout"
+}

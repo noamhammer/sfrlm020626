@@ -1,0 +1,9 @@
+salesforce.ListView OperatingHours_My_OperatingHours {
+  fullName = "OperatingHours.My_OperatingHours"
+  filterScope = "Mine"
+  label = "My Operating Hours"
+  _parent = [
+    salesforce.OperatingHours,
+  ]
+  _alias = "My Operating Hours"
+}

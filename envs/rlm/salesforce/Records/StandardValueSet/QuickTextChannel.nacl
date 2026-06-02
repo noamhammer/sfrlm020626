@@ -1,0 +1,59 @@
+salesforce.StandardValueSet QuickTextChannel {
+  fullName = "QuickTextChannel"
+  sorted = false
+  standardValue = {
+    values = {
+      Portal = {
+        fullName = "Portal"
+        default = true
+        label = "Portal"
+      }
+      Phone = {
+        fullName = "Phone"
+        default = false
+        label = "Phone"
+      }
+      Internal = {
+        fullName = "Internal"
+        default = false
+        label = "Internal"
+      }
+      Email = {
+        fullName = "Email"
+        default = false
+        label = "Email"
+      }
+      Messaging = {
+        fullName = "Messaging"
+        default = false
+        label = "Messaging"
+      }
+      Event = {
+        fullName = "Event"
+        default = false
+        label = "Event"
+      }
+      Task = {
+        fullName = "Task"
+        default = false
+        label = "Task"
+      }
+      CaseComment = {
+        fullName = "CaseComment"
+        default = false
+        label = "CaseComment"
+      }
+    }
+    order = [
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.Portal,
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.Phone,
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.Internal,
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.Email,
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.Messaging,
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.Event,
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.Task,
+      salesforce.StandardValueSet.instance.QuickTextChannel.standardValue.values.CaseComment,
+    ]
+  }
+  _alias = "QuickTextChannel"
+}

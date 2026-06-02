@@ -1,0 +1,12 @@
+salesforce.DocumentGenerationSetting DocGen {
+  batchDocGnrnPctLimitPerHour = 0
+  documentTemplateLibraryName = "DocgenDocumentTemplateLibrary"
+  generationMechanism = "ClientSide"
+  isBatchDocGnrnEnabled = false
+  isInProgRqstTmotEnab = false
+  isServerSideDocGenEnabled = true
+  masterLabel = "DocGen"
+  previewType = "PDF"
+  fullName = "DocGen"
+  _alias = "DocGen"
+}

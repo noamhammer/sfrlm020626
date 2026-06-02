@@ -1,0 +1,20 @@
+salesforce.SharingRules ObjectStateDefinition {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Read"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "ObjectStateDefinition"
+  _parent = [
+    salesforce.ObjectStateDefinition,
+  ]
+  _alias = "ObjectStateDefinition"
+}

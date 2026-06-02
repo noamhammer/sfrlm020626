@@ -1,0 +1,128 @@
+type salesforce.RevenueTransactionErrorLog {
+  serviceid Id {
+    apiName = "RevenueTransactionErrorLog.Id"
+    label = "Revenue Transaction Error Log ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "RevenueTransactionErrorLog.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RevenueTransactionErrorLog.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ErrorLogNumber {
+    apiName = "RevenueTransactionErrorLog.ErrorLogNumber"
+    label = "Error Log Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RevenueTransactionErrorLog.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RevenueTransactionErrorLog.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RevenueTransactionErrorLog.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RevenueTransactionErrorLog.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RevenueTransactionErrorLog.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup PrimaryRecordId {
+    apiName = "RevenueTransactionErrorLog.PrimaryRecordId"
+    label = "Primary Record ID"
+    relationshipName = "PrimaryRecord"
+  }
+  salesforce.Lookup RelatedRecordId {
+    apiName = "RevenueTransactionErrorLog.RelatedRecordId"
+    label = "Related Record ID"
+    relationshipName = "RelatedRecord"
+  }
+  salesforce.Text ErrorCode {
+    apiName = "RevenueTransactionErrorLog.ErrorCode"
+    label = "Error Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ErrorMessage {
+    apiName = "RevenueTransactionErrorLog.ErrorMessage"
+    label = "Error Message"
+    length = 2000
+  }
+  salesforce.Picklist Category {
+    apiName = "RevenueTransactionErrorLog.Category"
+    label = "Category"
+    restricted = true
+  }
+  salesforce.Text RequestIdentifier {
+    apiName = "RevenueTransactionErrorLog.RequestIdentifier"
+    label = "Request Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PrimaryRecord2Id {
+    apiName = "RevenueTransactionErrorLog.PrimaryRecord2Id"
+    label = "Primary Record 2 ID"
+    relationshipName = "PrimaryRecord2"
+  }
+  salesforce.Lookup AsyncOperationTrackerId {
+    apiName = "RevenueTransactionErrorLog.AsyncOperationTrackerId"
+    label = "Revenue Async Operation ID"
+    relationshipName = "AsyncOperationTracker"
+  }
+  salesforce.Lookup RelatedRecord2Id {
+    apiName = "RevenueTransactionErrorLog.RelatedRecord2Id"
+    label = "Related Record 2 ID"
+    relationshipName = "RelatedRecord2"
+  }
+  salesforce.Text PrimaryTextRecord {
+    apiName = "RevenueTransactionErrorLog.PrimaryTextRecord"
+    label = "Primary Text Record ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Request {
+    apiName = "RevenueTransactionErrorLog.Request"
+    label = "Request"
+    length = 131072
+  }
+  salesforce.LongTextArea ConfiguratorErrorMessage {
+    apiName = "RevenueTransactionErrorLog.ConfiguratorErrorMessage"
+    label = "Configurator Error Message"
+    length = 131072
+  }
+  salesforce.Picklist Severity {
+    apiName = "RevenueTransactionErrorLog.Severity"
+    label = "Severity"
+    restricted = true
+  }
+  salesforce.Lookup BillingScheduleGroupId {
+    apiName = "RevenueTransactionErrorLog.BillingScheduleGroupId"
+    label = "Billing Schedule Group ID"
+    relationshipName = "BillingScheduleGroup"
+  }
+}

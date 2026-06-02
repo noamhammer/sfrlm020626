@@ -1,0 +1,128 @@
+type salesforce.OrderItemDetail {
+  salesforce.Text BillingReference {
+    apiName = "OrderItemDetail.BillingReference"
+    label = "Billing Reference"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "OrderItemDetail.EffectiveFrom"
+    label = "Start Date"
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "OrderItemDetail.EffectiveTo"
+    label = "End Date"
+  }
+  salesforce.Number LineNumber {
+    apiName = "OrderItemDetail.LineNumber"
+    label = "Line Number"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.AutoNumber Name {
+    apiName = "OrderItemDetail.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Currency NetUnitPrice {
+    apiName = "OrderItemDetail.NetUnitPrice"
+    label = "Net Unit Price"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.MasterDetail OrderItemId {
+    apiName = "OrderItemDetail.OrderItemId"
+    label = "Order Product ID"
+    _required = true
+    relationshipName = "OrderItem"
+  }
+  salesforce.Text PriceWaterfallIdentifier {
+    apiName = "OrderItemDetail.PriceWaterfallIdentifier"
+    label = "Price Waterfall Identifier"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number Quantity {
+    apiName = "OrderItemDetail.Quantity"
+    label = "Quantity"
+    _required = true
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Date ReferenceDate {
+    apiName = "OrderItemDetail.ReferenceDate"
+    label = "Reference Date"
+  }
+  salesforce.Text ReferenceNumber {
+    apiName = "OrderItemDetail.ReferenceNumber"
+    label = "Reference Number"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Currency TotalLineAmount {
+    apiName = "OrderItemDetail.TotalLineAmount"
+    label = "Product Subtotal"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalPrice {
+    apiName = "OrderItemDetail.TotalPrice"
+    label = "Total Price"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "OrderItemDetail.UnitPrice"
+    label = "Unit Price"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "OrderItemDetail.Id"
+    label = "Order Product Detail ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItemDetail.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItemDetail.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItemDetail.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItemDetail.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItemDetail.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItemDetail.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

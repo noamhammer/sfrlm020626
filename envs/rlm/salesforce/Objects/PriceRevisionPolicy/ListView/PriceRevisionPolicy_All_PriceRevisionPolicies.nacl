@@ -1,0 +1,9 @@
+salesforce.ListView PriceRevisionPolicy_All_PriceRevisionPolicies {
+  fullName = "PriceRevisionPolicy.All_PriceRevisionPolicies"
+  filterScope = "Everything"
+  label = "All Price Revision Policies"
+  _parent = [
+    salesforce.PriceRevisionPolicy,
+  ]
+  _alias = "All Price Revision Policies"
+}

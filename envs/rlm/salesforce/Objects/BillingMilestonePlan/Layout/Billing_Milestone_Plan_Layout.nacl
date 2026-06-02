@@ -1,0 +1,109 @@
+salesforce.Layout BillingMilestonePlan_Billing_Milestone_Plan_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Billing Milestone Plan"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingMilestonePlan.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingMilestonePlan.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingMilestonePlan.field.ReferenceItemId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingMilestonePlan.field.BillingTreatmentId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingMilestonePlan.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingMilestonePlan.field.ReferenceItemAmount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingMilestonePlan.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingMilestonePlan.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingMilestonePlan.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingMilestonePlan.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Type",
+        "MilestoneType",
+        "MilestoneAmount",
+        "Percentage",
+        "FlatAmount",
+      ]
+      relatedList = "BillingMilestonePlanItems"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingMilestonePlan-Billing Milestone Plan Layout"
+  _parent = [
+    salesforce.BillingMilestonePlan,
+  ]
+  _alias = "BillingMilestonePlan-Billing Milestone Plan Layout"
+}

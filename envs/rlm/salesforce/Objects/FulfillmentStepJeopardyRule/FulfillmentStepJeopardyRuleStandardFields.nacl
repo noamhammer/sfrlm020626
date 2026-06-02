@@ -1,0 +1,98 @@
+type salesforce.FulfillmentStepJeopardyRule {
+  salesforce.Number EstimatedDuration {
+    apiName = "FulfillmentStepJeopardyRule.EstimatedDuration"
+    label = "Estimated Duration"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist EstimatedDurationUnit {
+    apiName = "FulfillmentStepJeopardyRule.EstimatedDurationUnit"
+    label = "Estimated Duration Unit"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text FlowDefinition {
+    apiName = "FulfillmentStepJeopardyRule.FlowDefinition"
+    label = "Flow Definition"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup IntegrationDefinitionId {
+    apiName = "FulfillmentStepJeopardyRule.IntegrationDefinitionId"
+    label = "Integration Provider Definition ID"
+    relationshipName = "IntegrationDefinition"
+  }
+  salesforce.Number JeopardyThreshold {
+    apiName = "FulfillmentStepJeopardyRule.JeopardyThreshold"
+    label = "Jeopardy Threshold"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist JeopardyThresholdUnit {
+    apiName = "FulfillmentStepJeopardyRule.JeopardyThresholdUnit"
+    label = "Jeopardy Threshold Unit"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist StepType {
+    apiName = "FulfillmentStepJeopardyRule.StepType"
+    label = "Fulfillment Step Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "FulfillmentStepJeopardyRule.Id"
+    label = "Fulfillment Step Jeopardy Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "FulfillmentStepJeopardyRule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentStepJeopardyRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "FulfillmentStepJeopardyRule.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentStepJeopardyRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentStepJeopardyRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentStepJeopardyRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentStepJeopardyRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentStepJeopardyRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

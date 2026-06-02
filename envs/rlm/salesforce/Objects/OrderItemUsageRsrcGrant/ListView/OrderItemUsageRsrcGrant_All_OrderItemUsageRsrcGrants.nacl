@@ -1,0 +1,9 @@
+salesforce.ListView OrderItemUsageRsrcGrant_All_OrderItemUsageRsrcGrants {
+  fullName = "OrderItemUsageRsrcGrant.All_OrderItemUsageRsrcGrants"
+  filterScope = "Everything"
+  label = "All Order Product Usage Resource Grants"
+  _parent = [
+    salesforce.OrderItemUsageRsrcGrant,
+  ]
+  _alias = "All Order Product Usage Resource Grants"
+}

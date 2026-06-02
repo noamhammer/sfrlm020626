@@ -1,0 +1,148 @@
+type salesforce.BillingTreatmentItem {
+  salesforce.MasterDetail BillingTreatmentId {
+    apiName = "BillingTreatmentItem.BillingTreatmentId"
+    label = "Billing Treatment ID"
+    _required = true
+    relationshipName = "BillingTreatment"
+  }
+  salesforce.Picklist BillingType {
+    apiName = "BillingTreatmentItem.BillingType"
+    inlineHelpText = "Specify whether you want to bill in advance or arrears."
+    label = "Billing Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Controller {
+    apiName = "BillingTreatmentItem.Controller"
+    inlineHelpText = "Specify whether to use the field value of the billing schedule group or the billing schedule when they have a shared field that has different values."
+    label = "Controller"
+    _required = true
+    restricted = true
+  }
+  salesforce.LongTextArea Description {
+    apiName = "BillingTreatmentItem.Description"
+    label = "Description"
+    length = 1000
+  }
+  salesforce.Currency FlatAmount {
+    apiName = "BillingTreatmentItem.FlatAmount"
+    label = "Flat Amount"
+    scale = 0
+    precision = 18
+  }
+  salesforce.Picklist Handling0Amount {
+    apiName = "BillingTreatmentItem.Handling0Amount"
+    inlineHelpText = "Select Create Invoice to create an invoice line if the billing amount is 0."
+    label = "Zero Amount Behavior"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist MilestoneStartDate {
+    apiName = "BillingTreatmentItem.MilestoneStartDate"
+    inlineHelpText = "The action that triggers the start of the billing milestone plan for a date-based milestone."
+    label = "Milestone Commencement Trigger"
+    restricted = true
+  }
+  salesforce.Number MilestoneStartDateOffset {
+    apiName = "BillingTreatmentItem.MilestoneStartDateOffset"
+    inlineHelpText = "The offset applied to the milestone commencement trigger to determine the milestone achievement date for a date-based milestone."
+    label = "Milestone Commencement Offset"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist MilestoneStartDateOffsetUnit {
+    apiName = "BillingTreatmentItem.MilestoneStartDateOffsetUnit"
+    inlineHelpText = "The unit of time for the milestone commencement offset."
+    label = "Milestone Commencement Offset Unit"
+    restricted = true
+  }
+  salesforce.Picklist MilestoneType {
+    apiName = "BillingTreatmentItem.MilestoneType"
+    inlineHelpText = "Specify whether the milestone is based on a specific date or triggered by an event."
+    label = "Milestone Type"
+    restricted = true
+  }
+  salesforce.Text Name {
+    apiName = "BillingTreatmentItem.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Percent Percentage {
+    apiName = "BillingTreatmentItem.Percentage"
+    label = "Percentage"
+    scale = 0
+    precision = 3
+  }
+  salesforce.Number ProcessingOrder {
+    apiName = "BillingTreatmentItem.ProcessingOrder"
+    inlineHelpText = "Define the order in which you want to create billing schedules for the treatment item."
+    label = "Processing Order"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist Sequencing {
+    apiName = "BillingTreatmentItem.Sequencing"
+    inlineHelpText = "Enter the number that’s used to start invoice numbers on invoices generated from the billing treatment item."
+    label = "Sequencing"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Status {
+    apiName = "BillingTreatmentItem.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "BillingTreatmentItem.Type"
+    inlineHelpText = "Specifies the type of billing treatment item."
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "BillingTreatmentItem.Id"
+    label = "Billing Treatment Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingTreatmentItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingTreatmentItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingTreatmentItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingTreatmentItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingTreatmentItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingTreatmentItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

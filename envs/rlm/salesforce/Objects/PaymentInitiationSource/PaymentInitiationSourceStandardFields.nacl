@@ -1,0 +1,131 @@
+type salesforce.PaymentInitiationSource {
+  salesforce.Lookup AccountId {
+    apiName = "PaymentInitiationSource.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Picklist Application {
+    apiName = "PaymentInitiationSource.Application"
+    label = "Application"
+    restricted = true
+  }
+  salesforce.Text Channel {
+    apiName = "PaymentInitiationSource.Channel"
+    label = "Channel"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup CollectionPlanId {
+    apiName = "PaymentInitiationSource.CollectionPlanId"
+  }
+  salesforce.Lookup ContactId {
+    apiName = "PaymentInitiationSource.ContactId"
+    label = "Contact ID"
+    relationshipName = "Contact"
+  }
+  salesforce.Lookup InvoiceId {
+    apiName = "PaymentInitiationSource.InvoiceId"
+    label = "Invoice ID"
+    relationshipName = "Invoice"
+  }
+  salesforce.Text Name {
+    apiName = "PaymentInitiationSource.Name"
+    label = "Payment Initiation Source Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OpportunityId {
+    apiName = "PaymentInitiationSource.OpportunityId"
+    label = "Opportunity ID"
+    relationshipName = "Opportunity"
+  }
+  salesforce.Lookup OrderSummaryId {
+    apiName = "PaymentInitiationSource.OrderSummaryId"
+    label = "Order Summary ID"
+    relationshipName = "OrderSummary"
+  }
+  salesforce.Lookup PaymentScheduleItemId {
+    apiName = "PaymentInitiationSource.PaymentScheduleItemId"
+    label = "Payment Schedule Item ID"
+    relationshipName = "PaymentScheduleItem"
+  }
+  salesforce.Text Process {
+    apiName = "PaymentInitiationSource.Process"
+    label = "Process"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup QuoteId {
+    apiName = "PaymentInitiationSource.QuoteId"
+    label = "Quote ID"
+    relationshipName = "Quote"
+  }
+  salesforce.Lookup ServiceAppointmentId {
+    apiName = "PaymentInitiationSource.ServiceAppointmentId"
+    label = "Service Appointment ID"
+    relationshipName = "ServiceAppointment"
+  }
+  salesforce.Lookup SiteId {
+    apiName = "PaymentInitiationSource.SiteId"
+    label = "Site ID"
+    relationshipName = "Site"
+  }
+  salesforce.Lookup WebStoreId {
+    apiName = "PaymentInitiationSource.WebStoreId"
+    label = "Store ID"
+    relationshipName = "WebStore"
+  }
+  salesforce.Lookup WorkOrderId {
+    apiName = "PaymentInitiationSource.WorkOrderId"
+    label = "Work Order ID"
+    relationshipName = "WorkOrder"
+  }
+  salesforce.Lookup WorkOrderLineItemId {
+    apiName = "PaymentInitiationSource.WorkOrderLineItemId"
+    label = "Work Order Line Item ID"
+    relationshipName = "WorkOrderLineItem"
+  }
+  serviceid Id {
+    apiName = "PaymentInitiationSource.Id"
+    label = "Payment Initiation Source ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentInitiationSource.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentInitiationSource.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentInitiationSource.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentInitiationSource.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentInitiationSource.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentInitiationSource.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

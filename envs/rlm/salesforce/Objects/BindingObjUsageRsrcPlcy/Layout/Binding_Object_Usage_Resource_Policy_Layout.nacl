@@ -1,0 +1,120 @@
+salesforce.Layout BindingObjUsageRsrcPlcy_Binding_Object_Usage_Resource_Policy_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.BindingObjectId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.EffectiveStartDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.RatingFrequencyPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.UsageAggregationPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.UsageCommitmentPolicyId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.UsageResourceId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.EffectiveEndDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.UsageOveragePolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.DrawdownOrder
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjUsageRsrcPlcy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BindingObjUsageRsrcPlcy-Binding Object Usage Resource Policy Layout"
+  _parent = [
+    salesforce.BindingObjUsageRsrcPlcy,
+  ]
+  _alias = "BindingObjUsageRsrcPlcy-Binding Object Usage Resource Policy Layout"
+}

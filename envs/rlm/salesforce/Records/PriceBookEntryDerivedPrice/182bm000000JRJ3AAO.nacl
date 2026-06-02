@@ -1,0 +1,12 @@
+salesforce.PriceBookEntryDerivedPrice "182bm000000JRJ3AAO" {
+  ContributingProductId = salesforce.Product2.instance.01tbm00000NooUJAAZ
+  DerivedPricingScope = "Both"
+  EffectiveFrom = "2024-08-01T08:27:00.000+0000"
+  Formula = "TotalPrice * 0.20"
+  PricebookEntryId = salesforce.PricebookEntry.instance.01ubm000006Mi5QAAS
+  PricebookId = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  PricingSource = "Product"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUKAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
+  _alias = "Standard Price Book GPT for Workspace"
+}

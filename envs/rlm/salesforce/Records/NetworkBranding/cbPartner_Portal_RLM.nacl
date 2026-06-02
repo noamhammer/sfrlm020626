@@ -1,0 +1,15 @@
+salesforce.NetworkBranding cbPartner_Portal_RLM {
+  network = "Partner Portal RLM"
+  primaryColor = "#1797C0"
+  primaryComplementColor = "#FFFFFF"
+  quaternaryColor = "#B1BAC1"
+  quaternaryComplementColor = "#222222"
+  secondaryColor = "#51606E"
+  tertiaryColor = "#DDE4E9"
+  tertiaryComplementColor = "#222222"
+  zeronaryColor = "#51606E"
+  zeronaryComplementColor = "#FFFFFF"
+  fullName = "cbPartner_Portal_RLM"
+  content = file("salesforce/Records/NetworkBranding/cbPartner_Portal_RLM.networkBranding")
+  _alias = "cbPartner_Portal_RLM"
+}

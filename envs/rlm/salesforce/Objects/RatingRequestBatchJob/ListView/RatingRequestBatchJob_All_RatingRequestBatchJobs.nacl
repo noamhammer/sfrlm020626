@@ -1,0 +1,9 @@
+salesforce.ListView RatingRequestBatchJob_All_RatingRequestBatchJobs {
+  fullName = "RatingRequestBatchJob.All_RatingRequestBatchJobs"
+  filterScope = "Everything"
+  label = "All Rating Request Batch Jobs"
+  _parent = [
+    salesforce.RatingRequestBatchJob,
+  ]
+  _alias = "All Rating Request Batch Jobs"
+}

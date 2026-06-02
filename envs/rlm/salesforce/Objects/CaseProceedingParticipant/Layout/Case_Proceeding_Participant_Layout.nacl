@@ -1,0 +1,127 @@
+salesforce.Layout CaseProceedingParticipant_Case_Proceeding_Participant_Layout@bsss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "CaseProceedingParticipantDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceedingParticipant.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.CaseProceedingParticipant.field.ParticipantId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceedingParticipant.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceedingParticipant.field.ParticipationType
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.CaseProceedingParticipant.field.CaseProceedingId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceedingParticipant.field.Role
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceedingParticipant.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceedingParticipant.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceedingParticipant.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceedingParticipant.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "CORE.USERS.FULL_NAME",
+        "TASK.LAST_UPDATE",
+      ]
+      relatedList = "RelatedHistoryList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "TASK.STATUS",
+        "TASK.PRIORITY",
+        "CORE.USERS.FULL_NAME",
+      ]
+      relatedList = "RelatedActivityList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "CaseProceedingParticipant-Case Proceeding Participant Layout"
+  _parent = [
+    salesforce.CaseProceedingParticipant,
+  ]
+  _alias = "CaseProceedingParticipant-Case Proceeding Participant Layout"
+}

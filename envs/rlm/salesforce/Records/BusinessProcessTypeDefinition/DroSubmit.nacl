@@ -1,0 +1,7 @@
+salesforce.BusinessProcessTypeDefinition DroSubmit {
+  applicationUsageType = "ExplainabilityService"
+  description = "BusinessProcessTypeDef Record for DRO"
+  masterLabel = "DroSubmit"
+  fullName = "DroSubmit"
+  _alias = "DroSubmit"
+}

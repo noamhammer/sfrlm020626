@@ -1,0 +1,44 @@
+salesforce.Layout AssessmentSavedSession_Assessment_Saved_Session_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentSavedSession.field.AssessmentId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentSavedSession.field.UsageType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AssessmentSavedSession-Assessment Saved Session Layout"
+  _parent = [
+    salesforce.AssessmentSavedSession,
+  ]
+  _alias = "AssessmentSavedSession-Assessment Saved Session Layout"
+}

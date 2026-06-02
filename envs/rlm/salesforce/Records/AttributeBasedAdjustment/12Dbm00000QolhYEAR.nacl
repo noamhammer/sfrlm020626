@@ -1,0 +1,16 @@
+salesforce.AttributeBasedAdjustment "12Dbm00000QolhYEAR" {
+  AdjustmentType = "Override"
+  AdjustmentValue = 14.99
+  AttributeBasedAdjRuleId = salesforce.AttributeBasedAdjRule.instance.12Hbm000000O0jgEAC
+  AttributeCount = 1
+  EffectiveFrom = "2024-07-10T07:07:00.000+0000"
+  PriceAdjustmentScheduleId = salesforce.PriceAdjustmentSchedule.instance.84Xbm000000K3GHEA0
+  PricingTerm = 1
+  PricingTermUnit = "Months"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUSAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
+  SellingModelType = "TermDefined"
+  AttributeAdjConditionsHash = "41531ce46d5f89ee0cb22a8b7700dc0a"
+  ScheduleType = "Attribute"
+  _alias = "SP001 Service Support Term Based - Monthly Override"
+}

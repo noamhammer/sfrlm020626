@@ -1,0 +1,7 @@
+salesforce.SharingRules SetupDataSynchronization {
+  fullName = "SetupDataSynchronization"
+  _parent = [
+    salesforce.SetupDataSynchronization,
+  ]
+  _alias = "SetupDataSynchronization"
+}

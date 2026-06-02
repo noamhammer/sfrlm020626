@@ -1,0 +1,7 @@
+salesforce.SharingRules BindingObjUsageRsrcPlcy {
+  fullName = "BindingObjUsageRsrcPlcy"
+  _parent = [
+    salesforce.BindingObjUsageRsrcPlcy,
+  ]
+  _alias = "BindingObjUsageRsrcPlcy"
+}

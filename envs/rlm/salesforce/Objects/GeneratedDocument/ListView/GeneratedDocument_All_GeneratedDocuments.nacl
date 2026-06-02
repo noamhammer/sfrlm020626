@@ -1,0 +1,9 @@
+salesforce.ListView GeneratedDocument_All_GeneratedDocuments {
+  fullName = "GeneratedDocument.All_GeneratedDocuments"
+  filterScope = "Everything"
+  label = "allGeneratedDocuments"
+  _parent = [
+    salesforce.GeneratedDocument,
+  ]
+  _alias = "allGeneratedDocuments"
+}

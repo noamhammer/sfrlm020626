@@ -1,0 +1,134 @@
+type salesforce.PaymentLineInvoiceLine {
+  salesforce.Lookup AccountId {
+    apiName = "PaymentLineInvoiceLine.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Currency Amount {
+    apiName = "PaymentLineInvoiceLine.Amount"
+    label = "Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.DateTime AppliedDateTime {
+    apiName = "PaymentLineInvoiceLine.AppliedDateTime"
+    label = "Applied Date Time"
+  }
+  salesforce.Summary AppliedImpactAmount {
+    apiName = "PaymentLineInvoiceLine.AppliedImpactAmount"
+    label = "Applied Impact Amount"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "PaymentLineInvoiceLine.Description"
+    label = "Description"
+    length = 1000
+  }
+  salesforce.DateTime EffectiveDateTime {
+    apiName = "PaymentLineInvoiceLine.EffectiveDateTime"
+    label = "Effective Date Time"
+  }
+  salesforce.Summary ImpactAmount {
+    apiName = "PaymentLineInvoiceLine.ImpactAmount"
+    label = "Impact Amount"
+  }
+  salesforce.Currency InvoiceLineBalance {
+    apiName = "PaymentLineInvoiceLine.InvoiceLineBalance"
+    label = "Invoice Line Balance"
+    scale = 2
+    precision = 18
+  }
+  salesforce.MasterDetail InvoiceLineId {
+    apiName = "PaymentLineInvoiceLine.InvoiceLineId"
+    label = "Invoice Line ID"
+    _required = true
+    relationshipName = "InvoiceLine"
+  }
+  salesforce.Lookup LegalEntityAccountingPeriodId {
+    apiName = "PaymentLineInvoiceLine.LegalEntityAccountingPeriodId"
+    label = "Legal Entity Accounting Period ID"
+    relationshipName = "LegalEntityAccountingPeriod"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "PaymentLineInvoiceLine.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Currency PaymentBalance {
+    apiName = "PaymentLineInvoiceLine.PaymentBalance"
+    label = "Payment Balance"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup PaymentId {
+    apiName = "PaymentLineInvoiceLine.PaymentId"
+    label = "Payment ID"
+    _required = true
+    relationshipName = "Payment"
+  }
+  salesforce.Lookup RelatedPaymentLineInvcLineId {
+    apiName = "PaymentLineInvoiceLine.RelatedPaymentLineInvcLineId"
+    label = "Payment Line Invoice Line ID"
+    relationshipName = "RelatedPaymentLineInvcLine"
+  }
+  salesforce.Picklist Type {
+    apiName = "PaymentLineInvoiceLine.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.DateTime UnappliedDateTime {
+    apiName = "PaymentLineInvoiceLine.UnappliedDateTime"
+    label = "Unapplied Date Time"
+  }
+  salesforce.Picklist UnappliedStatus {
+    apiName = "PaymentLineInvoiceLine.UnappliedStatus"
+    label = "Unapplied Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "PaymentLineInvoiceLine.Id"
+    label = "Payment Line Invoice Line ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentLineInvoiceLine.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber PaymentLineInvoiceLineNumber {
+    apiName = "PaymentLineInvoiceLine.PaymentLineInvoiceLineNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentLineInvoiceLine.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentLineInvoiceLine.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentLineInvoiceLine.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentLineInvoiceLine.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentLineInvoiceLine.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

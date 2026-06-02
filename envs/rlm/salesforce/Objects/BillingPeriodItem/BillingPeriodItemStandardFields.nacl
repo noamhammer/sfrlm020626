@@ -1,0 +1,128 @@
+type salesforce.BillingPeriodItem {
+  serviceid Id {
+    apiName = "BillingPeriodItem.Id"
+    label = "Billing Period Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingPeriodItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber BillingPeriodItemNumber {
+    apiName = "BillingPeriodItem.BillingPeriodItemNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingPeriodItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingPeriodItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingPeriodItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingPeriodItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingPeriodItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup BillingScheduleId {
+    apiName = "BillingPeriodItem.BillingScheduleId"
+    label = "Billing Schedule ID"
+    _required = true
+    relationshipName = "BillingSchedule"
+  }
+  salesforce.Lookup InvoiceLineId {
+    apiName = "BillingPeriodItem.InvoiceLineId"
+    label = "Invoice Line ID"
+    relationshipName = "InvoiceLine"
+  }
+  salesforce.Date BillingPeriodStartDate {
+    apiName = "BillingPeriodItem.BillingPeriodStartDate"
+    label = "Billing Period Start Date"
+  }
+  salesforce.Date BillingPeriodEndDate {
+    apiName = "BillingPeriodItem.BillingPeriodEndDate"
+    label = "Billing Period End Date"
+  }
+  salesforce.Currency Amount {
+    apiName = "BillingPeriodItem.Amount"
+    label = "Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist Status {
+    apiName = "BillingPeriodItem.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist InvoiceStatus {
+    apiName = "BillingPeriodItem.InvoiceStatus"
+    label = "Invoice Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup InvoiceBatchRunId {
+    apiName = "BillingPeriodItem.InvoiceBatchRunId"
+    label = "Invoice Batch Run ID"
+    relationshipName = "InvoiceBatchRun"
+  }
+  salesforce.Number OverageQuantity {
+    apiName = "BillingPeriodItem.OverageQuantity"
+    label = "Overage Quantity"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "BillingPeriodItem.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  salesforce.Lookup RelatedUsageBillPeriodItemId {
+    apiName = "BillingPeriodItem.RelatedUsageBillPeriodItemId"
+    label = "Liable Summary ID"
+    relationshipName = "RelatedUsageBillPeriodItem"
+  }
+  salesforce.Lookup InvoiceId {
+    apiName = "BillingPeriodItem.InvoiceId"
+    label = "Invoice ID"
+    relationshipName = "Invoice"
+  }
+  salesforce.Number TotalUsedQuantity {
+    apiName = "BillingPeriodItem.TotalUsedQuantity"
+    label = "Total Used Quantity"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup RelatedMilestonePlanItemId {
+    apiName = "BillingPeriodItem.RelatedMilestonePlanItemId"
+    label = "Billing Milestone Plan Item ID"
+    relationshipName = "RelatedMilestonePlanItem"
+  }
+  salesforce.Lookup BillingScheduleGroupId {
+    apiName = "BillingPeriodItem.BillingScheduleGroupId"
+    label = "Billing Schedule Group ID"
+    relationshipName = "BillingScheduleGroup"
+  }
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules PymtSchdDistributionMethod {
+  fullName = "PymtSchdDistributionMethod"
+  _parent = [
+    salesforce.PymtSchdDistributionMethod,
+  ]
+  _alias = "PymtSchdDistributionMethod"
+}

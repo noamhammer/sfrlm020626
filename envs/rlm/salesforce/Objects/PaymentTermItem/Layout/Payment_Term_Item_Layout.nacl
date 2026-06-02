@@ -1,0 +1,100 @@
+salesforce.Layout PaymentTermItem_Payment_Term_Item_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTermItem.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PaymentTermItem.field.Type
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentTermItem.field.Period
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentTermItem.field.Description
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PaymentTermItem.field.PaymentTermId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PaymentTermItem.field.PaymentTimeframe
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentTermItem.field.PeriodUnit
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTermItem.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTermItem.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTermItem.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PaymentTermItem.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PaymentTermItem-Payment Term Item Layout"
+  _parent = [
+    salesforce.PaymentTermItem,
+  ]
+  _alias = "PaymentTermItem-Payment Term Item Layout"
+}

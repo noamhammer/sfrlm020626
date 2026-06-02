@@ -1,0 +1,105 @@
+salesforce.Layout GeneralLdgrAcctPrdSummary_General_Ledger_Accounting_Period_Summary_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.LegalEntityAccountingPeriodId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.TotalDebitAmount
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.ClosingBalanceAmount
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.GeneralLedgerAccountId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.TotalCreditAmount
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.OpeningBalanceAmount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLdgrAcctPrdSummary.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedEntityHistoryList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "GeneralLdgrAcctPrdSummary-General Ledger Accounting Period Summary Layout"
+  _parent = [
+    salesforce.GeneralLdgrAcctPrdSummary,
+  ]
+  _alias = "GeneralLdgrAcctPrdSummary-General Ledger Accounting Period Summary Layout"
+}

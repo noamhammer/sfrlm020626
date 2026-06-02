@@ -1,0 +1,137 @@
+type salesforce.FulfillmentStepDefinition {
+  salesforce.Lookup AssignedToId {
+    apiName = "FulfillmentStepDefinition.AssignedToId"
+    label = "Assigned To ID"
+    relationshipName = "AssignedTo"
+  }
+  salesforce.Text CustomFulfillmentScope {
+    apiName = "FulfillmentStepDefinition.CustomFulfillmentScope"
+    label = "Custom Fulfillment Scope"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ExecuteOnConditionData {
+    apiName = "FulfillmentStepDefinition.ExecuteOnConditionData"
+    label = "Execute On Condition"
+    length = 131072
+  }
+  salesforce.Lookup ExecuteOnRuleId {
+    apiName = "FulfillmentStepDefinition.ExecuteOnRuleId"
+    label = "Execute On Rule ID"
+    relationshipName = "ExecuteOnRule"
+  }
+  salesforce.Text FlowDefinitionName {
+    apiName = "FulfillmentStepDefinition.FlowDefinitionName"
+    label = "Flow Definition Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup IntegrationDefinitionNameId {
+    apiName = "FulfillmentStepDefinition.IntegrationDefinitionNameId"
+    label = "Integration Provider Definition ID"
+    relationshipName = "IntegrationDefinitionName"
+  }
+  salesforce.Checkbox IsSkipBranch {
+    apiName = "FulfillmentStepDefinition.IsSkipBranch"
+    label = "Skip Branch"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "FulfillmentStepDefinition.Name"
+    label = "Fulfillment Step Definition Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text OmniscriptName {
+    apiName = "FulfillmentStepDefinition.OmniscriptName"
+    inlineHelpText = "Specify a unique name in the format, Type_SubType_Language of the OmniScript that's used by the Manual Task type in the fulfillment step."
+    label = "Omniscript Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ResumeOnConditionData {
+    apiName = "FulfillmentStepDefinition.ResumeOnConditionData"
+    label = "Resume On Condition"
+    length = 131072
+  }
+  salesforce.Lookup ResumeOnRuleId {
+    apiName = "FulfillmentStepDefinition.ResumeOnRuleId"
+    label = "Resume On Rule ID"
+    relationshipName = "ResumeOnRule"
+  }
+  salesforce.Lookup RunAsUserId {
+    apiName = "FulfillmentStepDefinition.RunAsUserId"
+    label = "User ID"
+    relationshipName = "RunAsUser"
+  }
+  salesforce.Picklist Scope {
+    apiName = "FulfillmentStepDefinition.Scope"
+    label = "Scope"
+    restricted = true
+  }
+  salesforce.MasterDetail StepDefinitionGroupId {
+    apiName = "FulfillmentStepDefinition.StepDefinitionGroupId"
+    label = "Fulfillment Step Definition Group ID"
+    _required = true
+    relationshipName = "StepDefinitionGroup"
+  }
+  salesforce.Picklist StepType {
+    apiName = "FulfillmentStepDefinition.StepType"
+    label = "Step Type"
+    restricted = true
+  }
+  salesforce.Picklist TaskAllocationType {
+    apiName = "FulfillmentStepDefinition.TaskAllocationType"
+    label = "Step Assignment Method"
+    restricted = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "FulfillmentStepDefinition.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "FulfillmentStepDefinition.Id"
+    label = "Fulfillment Step Definition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentStepDefinition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentStepDefinition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentStepDefinition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentStepDefinition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentStepDefinition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentStepDefinition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

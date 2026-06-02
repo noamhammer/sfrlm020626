@@ -1,0 +1,104 @@
+salesforce.Layout TaxPolicy_Tax_Policy_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.TaxPolicy.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TaxPolicy.field.TreatmentSelection
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxPolicy.field.DefaultTaxTreatmentId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.TaxPolicy.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxPolicy.field.Description
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.TaxPolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.TaxPolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.TaxPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.TaxPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "TaxEngine",
+        "TaxCode",
+        "ProductCode",
+        "Status",
+      ]
+      relatedList = "TaxTreatments"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "TaxPolicy-Tax Policy Layout"
+  _parent = [
+    salesforce.TaxPolicy,
+  ]
+  _alias = "TaxPolicy-Tax Policy Layout"
+}

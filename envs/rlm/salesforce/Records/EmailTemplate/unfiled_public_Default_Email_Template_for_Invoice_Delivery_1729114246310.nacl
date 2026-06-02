@@ -1,0 +1,14 @@
+salesforce.EmailTemplate unfiled_public_Default_Email_Template_for_Invoice_Delivery_1729114246310@zcduuuuuu {
+  available = true
+  description = "The default template to email an invoice."
+  encodingKey = "UTF-8"
+  name = "Default Email Template for Invoice Delivery"
+  relatedEntityType = "Invoice"
+  style = "none"
+  subject = "{{{Organization.Name}}}:: Invoice {{{Invoice.DocumentNumber}}} For {{{Invoice.InvoiceDate}}}"
+  type = "custom"
+  uiType = "SFX"
+  fullName = "unfiled$public/Default_Email_Template_for_Invoice_Delivery_1729114246310"
+  content = file("salesforce/Records/EmailTemplate/unfiled$public/Default_Email_Template_for_Invoice_Delivery_1729114246310/Default_Email_Template_for_Invoice_Delivery_1729114246310.email")
+  _alias = "unfiled$public/Default_Email_Template_for_Invoice_Delivery_1729114246310"
+}

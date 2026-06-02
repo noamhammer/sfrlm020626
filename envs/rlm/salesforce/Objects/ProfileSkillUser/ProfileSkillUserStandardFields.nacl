@@ -1,0 +1,62 @@
+type salesforce.ProfileSkillUser {
+  salesforce.Summary EndorsementCount {
+    apiName = "ProfileSkillUser.EndorsementCount"
+    label = "Endorsements"
+    precision = 9
+  }
+  salesforce.MasterDetail ProfileSkillId {
+    apiName = "ProfileSkillUser.ProfileSkillId"
+    label = "Skill ID"
+    _required = true
+    relationshipName = "ProfileSkill"
+  }
+  salesforce.Lookup UserId {
+    apiName = "ProfileSkillUser.UserId"
+    label = "User ID"
+    relationshipName = "User"
+  }
+  serviceid Id {
+    apiName = "ProfileSkillUser.Id"
+    label = "Skill User ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProfileSkillUser.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProfileSkillUser.Name"
+    label = "Skill User Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProfileSkillUser.CreatedDate"
+    label = "Added Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProfileSkillUser.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProfileSkillUser.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProfileSkillUser.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProfileSkillUser.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

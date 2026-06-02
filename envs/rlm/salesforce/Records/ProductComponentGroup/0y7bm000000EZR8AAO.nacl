@@ -1,0 +1,5 @@
+salesforce.ProductComponentGroup "0y7bm000000EZR8AAO" {
+  Name = "Software"
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUWAAZ
+  _alias = "Software"
+}

@@ -1,0 +1,19 @@
+salesforce.Queue DRO_Fulfilment_Queue {
+  doesSendEmailToMembers = false
+  name = "DRO Fulfilment Queue"
+  queueMembers = {
+    users = {
+      user = "noam.hammer@salto.io"
+    }
+  }
+  queueSobject = [
+    {
+      sobjectType = "FulfillmentStep"
+    },
+    {
+      sobjectType = "Task"
+    },
+  ]
+  fullName = "DRO_Fulfilment_Queue"
+  _alias = "DRO_Fulfilment_Queue"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView RateAdjustmentByTier_All_RateAdjustmentByTiers {
+  fullName = "RateAdjustmentByTier.All_RateAdjustmentByTiers"
+  filterScope = "Everything"
+  label = "All Rate Adjustments By Tier"
+  _parent = [
+    salesforce.RateAdjustmentByTier,
+  ]
+  _alias = "All Rate Adjustments By Tier"
+}

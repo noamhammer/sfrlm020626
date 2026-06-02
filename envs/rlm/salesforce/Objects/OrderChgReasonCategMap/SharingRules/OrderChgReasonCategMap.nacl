@@ -1,0 +1,7 @@
+salesforce.SharingRules OrderChgReasonCategMap {
+  fullName = "OrderChgReasonCategMap"
+  _parent = [
+    salesforce.OrderChgReasonCategMap,
+  ]
+  _alias = "OrderChgReasonCategMap"
+}

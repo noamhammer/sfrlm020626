@@ -1,0 +1,65 @@
+salesforce.Layout ProductConfigurationFlow_Product_Configuration_Flow_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ProductConfigurationFlowLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductConfigurationFlow.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductConfigurationFlow.field.FlowIdentifier
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductConfigurationFlow.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductConfigurationFlow.field.IsDefault
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "ProductClassification",
+        "Product",
+      ]
+      relatedList = "ProductConfigFlowAssignment"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductConfigurationFlow-Product Configuration Flow Layout"
+  _parent = [
+    salesforce.ProductConfigurationFlow,
+  ]
+  _alias = "ProductConfigurationFlow-Product Configuration Flow Layout"
+}

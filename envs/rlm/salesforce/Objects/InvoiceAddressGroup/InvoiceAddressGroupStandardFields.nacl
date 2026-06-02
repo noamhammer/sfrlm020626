@@ -1,0 +1,56 @@
+type salesforce.InvoiceAddressGroup {
+  serviceid Id {
+    apiName = "InvoiceAddressGroup.Id"
+    label = "Invoice Address Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvoiceAddressGroup.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber InvoiceAddressGroupNumber {
+    apiName = "InvoiceAddressGroup.InvoiceAddressGroupNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvoiceAddressGroup.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvoiceAddressGroup.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvoiceAddressGroup.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvoiceAddressGroup.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvoiceAddressGroup.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup InvoiceId {
+    apiName = "InvoiceAddressGroup.InvoiceId"
+    label = "Invoice ID"
+    _required = true
+    relationshipName = "Invoice"
+  }
+  salesforce.Address Address {
+    apiName = "InvoiceAddressGroup.Address"
+    label = "Address"
+  }
+}

@@ -1,0 +1,108 @@
+type salesforce.GeneralLedgerAcctAsgntRule {
+  salesforce.Lookup CreditGeneralLedgerAccountId {
+    apiName = "GeneralLedgerAcctAsgntRule.CreditGeneralLedgerAccountId"
+    label = "General Ledger Account ID"
+    relationshipName = "CreditGeneralLedgerAccount"
+  }
+  salesforce.Lookup DebitGeneralLedgerAccountId {
+    apiName = "GeneralLedgerAcctAsgntRule.DebitGeneralLedgerAccountId"
+    label = "General Ledger Account ID"
+    relationshipName = "DebitGeneralLedgerAccount"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "GeneralLedgerAcctAsgntRule.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Text Name {
+    apiName = "GeneralLedgerAcctAsgntRule.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number Priority {
+    apiName = "GeneralLedgerAcctAsgntRule.Priority"
+    label = "Priority"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist Status {
+    apiName = "GeneralLedgerAcctAsgntRule.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text TransactionAmountField {
+    apiName = "GeneralLedgerAcctAsgntRule.TransactionAmountField"
+    label = "Transaction Amount Field"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist TransactionType {
+    apiName = "GeneralLedgerAcctAsgntRule.TransactionType"
+    label = "Transaction Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "GeneralLedgerAcctAsgntRule.Id"
+    label = "General Ledger Account Assignment Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "GeneralLedgerAcctAsgntRule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "GeneralLedgerAcctAsgntRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "GeneralLedgerAcctAsgntRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "GeneralLedgerAcctAsgntRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "GeneralLedgerAcctAsgntRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "GeneralLedgerAcctAsgntRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "GeneralLedgerAcctAsgntRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist FilterCriteria {
+    apiName = "GeneralLedgerAcctAsgntRule.FilterCriteria"
+    label = "Filter Criteria"
+    restricted = true
+  }
+  salesforce.Text FilterLogic {
+    apiName = "GeneralLedgerAcctAsgntRule.FilterLogic"
+    label = "Filter Logic"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+}

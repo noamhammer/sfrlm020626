@@ -1,0 +1,164 @@
+type salesforce.DebitMemoLine {
+  salesforce.Lookup BillingAddressId {
+    apiName = "DebitMemoLine.BillingAddressId"
+    label = "Debit Memo Address ID"
+    relationshipName = "BillingAddress"
+  }
+  salesforce.Unknown CalculationStatus {
+    apiName = "DebitMemoLine.CalculationStatus"
+  }
+  salesforce.Currency ChargeAmount {
+    apiName = "DebitMemoLine.ChargeAmount"
+    label = "Charge Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Number CorpCurrencyCnvChargeAmt {
+    apiName = "DebitMemoLine.CorpCurrencyCnvChargeAmt"
+    label = "Corporate Currency Converted Charge Amount"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Unknown CorpCurrencyCnvTotalTaxAmt {
+    apiName = "DebitMemoLine.CorpCurrencyCnvTotalTaxAmt"
+  }
+  salesforce.Date CorporateCurrencyCvsnDate {
+    apiName = "DebitMemoLine.CorporateCurrencyCvsnDate"
+    label = "Corporate Currency Conversion Date"
+  }
+  salesforce.Number CorporateCurrencyCvsnRate {
+    apiName = "DebitMemoLine.CorporateCurrencyCvsnRate"
+    label = "Corporate Currency Conversion Rate"
+    scale = 10
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail DebitMemoId {
+    apiName = "DebitMemoLine.DebitMemoId"
+    label = "Debit Memo ID"
+    _required = true
+    relationshipName = "DebitMemo"
+  }
+  salesforce.Text Description {
+    apiName = "DebitMemoLine.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date EndDate {
+    apiName = "DebitMemoLine.EndDate"
+    inlineHelpText = "Select an end date that's on or after the start date. If you don't select an end date, today's date is considered."
+    label = "End Date"
+  }
+  salesforce.Unknown FuncCrcyCnvChargeAmount {
+    apiName = "DebitMemoLine.FuncCrcyCnvChargeAmount"
+  }
+  salesforce.Unknown FuncCrcyCnvTotalTaxAmt {
+    apiName = "DebitMemoLine.FuncCrcyCnvTotalTaxAmt"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnDate {
+    apiName = "DebitMemoLine.FunctionalCurrencyCvsnDate"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnRate {
+    apiName = "DebitMemoLine.FunctionalCurrencyCvsnRate"
+  }
+  salesforce.Lookup LegalEntityAccountingPeriodId {
+    apiName = "DebitMemoLine.LegalEntityAccountingPeriodId"
+    label = "Legal Entity Accounting Period ID"
+    relationshipName = "LegalEntityAccountingPeriod"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "DebitMemoLine.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Unknown LineAmount {
+    apiName = "DebitMemoLine.LineAmount"
+  }
+  salesforce.Text Name {
+    apiName = "DebitMemoLine.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "DebitMemoLine.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Lookup ReferenceRecordId {
+    apiName = "DebitMemoLine.ReferenceRecordId"
+    label = "Reference Record ID"
+    relationshipName = "ReferenceRecord"
+  }
+  salesforce.Lookup ShipFromAddressId {
+    apiName = "DebitMemoLine.ShipFromAddressId"
+  }
+  salesforce.Lookup ShippingAddressId {
+    apiName = "DebitMemoLine.ShippingAddressId"
+    label = "Debit Memo Address ID"
+    relationshipName = "ShippingAddress"
+  }
+  salesforce.Date StartDate {
+    apiName = "DebitMemoLine.StartDate"
+    label = "Start Date"
+  }
+  salesforce.Unknown TaxAmount {
+    apiName = "DebitMemoLine.TaxAmount"
+  }
+  salesforce.Unknown TaxDocumentNumber {
+    apiName = "DebitMemoLine.TaxDocumentNumber"
+  }
+  salesforce.Unknown TaxEffectiveDate {
+    apiName = "DebitMemoLine.TaxEffectiveDate"
+  }
+  salesforce.Lookup TaxTreatmentId {
+    apiName = "DebitMemoLine.TaxTreatmentId"
+    label = "Tax Treatment ID"
+    relationshipName = "TaxTreatment"
+  }
+  serviceid Id {
+    apiName = "DebitMemoLine.Id"
+    label = "Debit Memo Line ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DebitMemoLine.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DebitMemoLine.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DebitMemoLine.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DebitMemoLine.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DebitMemoLine.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DebitMemoLine.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

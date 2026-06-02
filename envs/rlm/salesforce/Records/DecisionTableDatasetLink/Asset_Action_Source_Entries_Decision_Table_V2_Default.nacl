@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Asset_Action_Source_Entries_Decision_Table_V2_Default {
+  decisionTableName = "Asset_Action_Source_Entries_Decision_Table_V2"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "AssetActionSource"
+  fullName = "Asset_Action_Source_Entries_Decision_Table_V2_Default"
+  _alias = "Asset_Action_Source_Entries_Decision_Table_V2_Default"
+}

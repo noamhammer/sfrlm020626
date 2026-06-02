@@ -1,0 +1,88 @@
+salesforce.Layout UsagePrdGrantBindingPolicy_Usage_Product_Grant_Binding_Policy_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.GrantBindingType
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.Product2Id
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.GrantBindingTargetType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsagePrdGrantBindingPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsagePrdGrantBindingPolicy-Usage Product Grant Binding Policy Layout"
+  _parent = [
+    salesforce.UsagePrdGrantBindingPolicy,
+  ]
+  _alias = "UsagePrdGrantBindingPolicy-Usage Product Grant Binding Policy Layout"
+}

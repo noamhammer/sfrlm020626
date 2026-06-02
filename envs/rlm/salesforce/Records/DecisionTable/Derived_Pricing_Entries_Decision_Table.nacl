@@ -1,0 +1,92 @@
+salesforce.DecisionTable Derived_Pricing_Entries_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "Formula"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "DerivedPricingScope"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ContributingProductId"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "PricebookEntryId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductSellingModelId"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveFrom"
+      isGroupByField = false
+      isRequired = false
+      operator = "GreaterOrEqual"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "PricingSource"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveTo"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 5
+      usage = "INPUT"
+    },
+  ]
+  description = "Derived Pricing Entries Decision Table"
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Derived Pricing Entries"
+  sourceObject = "PricebookEntryDerivedPrice"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "PricingDiscovery"
+  fullName = "Derived_Pricing_Entries_Decision_Table"
+  _alias = "Derived_Pricing_Entries_Decision_Table"
+}

@@ -1,0 +1,71 @@
+salesforce.Layout BindingObjectCustomExt_Binding_Object_Custom_Extension_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "BindingObjectCustomExtLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjectCustomExt.field.Name
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectCustomExt.field.CreatedById
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjectCustomExt.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectCustomExt.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectCustomExt.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BindingObjectCustomExt-Binding Object Custom Extension Layout"
+  _parent = [
+    salesforce.BindingObjectCustomExt,
+  ]
+  _alias = "BindingObjectCustomExt-Binding Object Custom Extension Layout"
+}

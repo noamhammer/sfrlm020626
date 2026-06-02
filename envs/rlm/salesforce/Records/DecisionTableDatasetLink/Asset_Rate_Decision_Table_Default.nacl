@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Asset_Rate_Decision_Table_Default {
+  decisionTableName = "Asset_Rate_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "AssetRateCardEntry"
+  fullName = "Asset_Rate_Decision_Table_Default"
+  _alias = "Asset_Rate_Decision_Table_Default"
+}

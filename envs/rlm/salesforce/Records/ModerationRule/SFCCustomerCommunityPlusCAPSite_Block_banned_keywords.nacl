@@ -1,0 +1,37 @@
+salesforce.ModerationRule SFCCustomerCommunityPlusCAPSite_Block_banned_keywords@vuu {
+  action = "Block"
+  active = false
+  description = "Posts or comments with banned words aren't saved to the community feed"
+  entitiesAndFields = [
+    {
+      entityName = "FeedComment"
+      fieldName = "RawCommentBody"
+      keywordList = "SFCCustomerCommunityPlusCAPSite.Banned"
+    },
+    {
+      entityName = "FeedItem"
+      fieldName = "LinkUrl"
+      keywordList = "SFCCustomerCommunityPlusCAPSite.Banned"
+    },
+    {
+      entityName = "FeedItem"
+      fieldName = "RawBody"
+      keywordList = "SFCCustomerCommunityPlusCAPSite.Banned"
+    },
+    {
+      entityName = "FeedItem"
+      fieldName = "Title"
+      keywordList = "SFCCustomerCommunityPlusCAPSite.Banned"
+    },
+    {
+      entityName = "FeedPollChoice"
+      fieldName = "ChoiceBody"
+      keywordList = "SFCCustomerCommunityPlusCAPSite.Banned"
+    },
+  ]
+  masterLabel = "Block posts or comments containing banned keywords"
+  type = "Content"
+  userMessage = "You can't use %BLOCKED_KEYWORD% or other inappropriate words in this community. Review your content and try again."
+  fullName = "SFCCustomerCommunityPlusCAPSite.Block_banned_keywords"
+  _alias = "SFCCustomerCommunityPlusCAPSite.Block_banned_keywords"
+}

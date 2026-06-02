@@ -1,0 +1,97 @@
+type salesforce.AssessmentSignature {
+  salesforce.MasterDetail AssessmentId {
+    apiName = "AssessmentSignature.AssessmentId"
+    label = "Assessment ID"
+    _required = true
+    relationshipName = "Assessment"
+  }
+  salesforce.DateTime DateTime {
+    apiName = "AssessmentSignature.DateTime"
+    label = "Date Time"
+    _required = true
+  }
+  salesforce.Lookup DigitalSignatureId {
+    apiName = "AssessmentSignature.DigitalSignatureId"
+    label = "Digital Signature ID"
+    relationshipName = "DigitalSignature"
+  }
+  salesforce.Text Place {
+    apiName = "AssessmentSignature.Place"
+    label = "Place"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SignedBy {
+    apiName = "AssessmentSignature.SignedBy"
+    label = "Signed By"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SignedInitial {
+    apiName = "AssessmentSignature.SignedInitial"
+    label = "Signed Initial"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup SigneeId {
+    apiName = "AssessmentSignature.SigneeId"
+    label = "Signee ID"
+    relationshipName = "Signee"
+  }
+  serviceid Id {
+    apiName = "AssessmentSignature.Id"
+    label = "Assessment Signature ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssessmentSignature.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AssessmentSignature.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssessmentSignature.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssessmentSignature.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssessmentSignature.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssessmentSignature.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssessmentSignature.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text OmniscriptIdentifier {
+    apiName = "AssessmentSignature.OmniscriptIdentifier"
+    label = "Omniscript Identifier"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+}

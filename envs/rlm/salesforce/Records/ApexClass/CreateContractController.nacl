@@ -1,0 +1,12 @@
+salesforce.ApexClass CreateContractController {
+  apiVersion = 57
+  status = "Active"
+  fullName = "CreateContractController"
+  content = file("salesforce/Records/ApexClass/CreateContractController.cls")
+  _generated_dependencies = [
+    {
+      reference = salesforce.Contract
+    },
+  ]
+  _alias = "CreateContractController"
+}

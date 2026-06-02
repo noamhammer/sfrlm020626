@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Asset_Volume_based_Rate_Adjustment_Default {
+  decisionTableName = "Asset_Volume_based_Rate_Adjustment"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "AssetRateAdjustment"
+  fullName = "Asset_Volume_based_Rate_Adjustment_Default"
+  _alias = "Asset_Volume_based_Rate_Adjustment_Default"
+}

@@ -1,0 +1,10 @@
+salesforce.UnitOfMeasure "0hEbm000000K07FEAS" {
+  ConversionFactor = 1
+  Name = "SESH"
+  Sequence = 5
+  Status = "Active"
+  Type = "Count"
+  UnitCode = "SESH"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  _alias = "SESH"
+}

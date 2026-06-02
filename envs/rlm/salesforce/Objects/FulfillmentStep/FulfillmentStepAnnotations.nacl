@@ -1,0 +1,250 @@
+type salesforce.FulfillmentStep {
+  annotations {
+    serviceid apiName {
+    }
+    serviceid metadataType {
+    }
+    string label {
+    }
+    string description {
+    }
+    hidden_string keyPrefix {
+    }
+    salesforce.ActionOverride actionOverrides {
+    }
+    string compactLayoutAssignment {
+    }
+    boolean enableDataTranslation {
+    }
+    boolean enableDivisions {
+    }
+    boolean enableEnhancedLookup {
+    }
+    boolean enableFeeds {
+    }
+    boolean enableHistory {
+    }
+    boolean enableLicensing {
+    }
+    boolean enablePublishStatusTracking {
+    }
+    string externalDataSource {
+    }
+    string externalName {
+    }
+    string externalRepository {
+    }
+    salesforce.HistoryRetentionPolicy historyRetentionPolicy {
+    }
+    salesforce.MktDataLakeAttributes mktDataLakeAttributes {
+    }
+    salesforce.MktDataModelAttributes mktDataModelAttributes {
+    }
+    salesforce.ProfileSearchLayouts profileSearchLayouts {
+    }
+    boolean recordTypeTrackFeedHistory {
+    }
+    boolean recordTypeTrackHistory {
+    }
+    salesforce.SearchLayouts searchLayouts {
+    }
+    salesforce.SharingRecalculation sharingRecalculations {
+    }
+    string externalSharingModel {
+    }
+    hidden_string internalId {
+    }
+  }
+  apiName = "FulfillmentStep"
+  metadataType = "CustomObject"
+  label = "Fulfillment Step"
+  description = ""
+  actionOverrides = [
+    {
+      actionName = "CancelEdit"
+      type = "Default"
+    },
+    {
+      actionName = "CancelEdit"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "CancelEdit"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "CompleteFulfillmentStep"
+      type = "Default"
+    },
+    {
+      actionName = "CompleteFulfillmentStep"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "CompleteFulfillmentStep"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "Edit"
+      type = "Default"
+    },
+    {
+      actionName = "Edit"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "Edit"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "ExecuteNowFulfillmentStepAction"
+      type = "Default"
+    },
+    {
+      actionName = "ExecuteNowFulfillmentStepAction"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "ExecuteNowFulfillmentStepAction"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "LaunchFlowForManualTask"
+      type = "Default"
+    },
+    {
+      actionName = "LaunchFlowForManualTask"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "LaunchFlowForManualTask"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "LaunchOmniForManualTask"
+      type = "Default"
+    },
+    {
+      actionName = "LaunchOmniForManualTask"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "LaunchOmniForManualTask"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "List"
+      type = "Default"
+    },
+    {
+      actionName = "List"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "List"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "RetryFulfillmentStep"
+      type = "Default"
+    },
+    {
+      actionName = "RetryFulfillmentStep"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "RetryFulfillmentStep"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "SaveEdit"
+      type = "Default"
+    },
+    {
+      actionName = "SaveEdit"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "SaveEdit"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "Tab"
+      type = "Default"
+    },
+    {
+      actionName = "Tab"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "Tab"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "View"
+      type = "Default"
+    },
+    {
+      actionName = "View"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "View"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "ViewExecuteOnRuleAction"
+      type = "Default"
+    },
+    {
+      actionName = "ViewExecuteOnRuleAction"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "ViewExecuteOnRuleAction"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "ViewResumeOnRuleAction"
+      type = "Default"
+    },
+    {
+      actionName = "ViewResumeOnRuleAction"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "ViewResumeOnRuleAction"
+      formFactor = "Small"
+      type = "Default"
+    },
+  ]
+  compactLayoutAssignment = "SYSTEM"
+  enableFeeds = false
+  externalSharingModel = "Private"
+  _alias = "Fulfillment Step"
+}

@@ -1,0 +1,7 @@
+salesforce.ObjectStateTransition "0jjbm000000J7ipAAC" {
+  FromStateId = salesforce.ObjectStateValue.instance.2p3bm000000JEllAAG
+  Name = "Activated_To_Expired"
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ToStateId = salesforce.ObjectStateValue.instance.2p3bm000000JElmAAG
+  _alias = "Contract LifeCycle Management Activated_To_Expired"
+}

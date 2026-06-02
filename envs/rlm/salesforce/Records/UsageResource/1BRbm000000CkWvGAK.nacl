@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkWvGAK" {
+  Category = "Usage"
+  Code = "API001"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K078EAC
+  Name = "API Calls"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNldAAG
+  _alias = "API Calls"
+}

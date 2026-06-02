@@ -1,0 +1,22 @@
+salesforce.NamedCredential BillingSystemNC {
+  allowMergeFieldsInBody = false
+  allowMergeFieldsInHeader = false
+  calloutStatus = "Enabled"
+  generateAuthorizationHeader = true
+  label = "Billing System NC"
+  namedCredentialParameters = [
+    {
+      parameterName = "Url"
+      parameterType = "Url"
+      parameterValue = "https://callouts-mock.dev.vlocity.xom.vloc-dev.com"
+    },
+    {
+      externalCredential = salesforce.ExternalCredential.instance.BillingSystemExtCredentials
+      parameterName = "ExternalCredential"
+      parameterType = "Authentication"
+    },
+  ]
+  namedCredentialType = "SecuredEndpoint"
+  fullName = "BillingSystemNC"
+  _alias = "Billing System NC"
+}

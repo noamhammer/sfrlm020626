@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000Kgo1GAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Terminate Contract"
+  IsSystem = true
+  Name = "terminateContract"
+  _alias = "terminateContract"
+}

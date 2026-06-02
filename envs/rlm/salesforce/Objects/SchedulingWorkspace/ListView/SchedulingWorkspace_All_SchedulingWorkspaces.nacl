@@ -1,0 +1,9 @@
+salesforce.ListView SchedulingWorkspace_All_SchedulingWorkspaces {
+  fullName = "SchedulingWorkspace.All_SchedulingWorkspaces"
+  filterScope = "Everything"
+  label = "All Scheduling Workspaces"
+  _parent = [
+    salesforce.SchedulingWorkspace,
+  ]
+  _alias = "All Scheduling Workspaces"
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductUsageGrant {
+  fullName = "ProductUsageGrant"
+  _parent = [
+    salesforce.ProductUsageGrant,
+  ]
+  _alias = "ProductUsageGrant"
+}

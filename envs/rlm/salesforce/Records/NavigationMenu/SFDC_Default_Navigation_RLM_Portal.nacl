@@ -1,0 +1,7 @@
+salesforce.NavigationMenu SFDC_Default_Navigation_RLM_Portal {
+  container = "RLM Portal"
+  containerType = "Network"
+  label = "Default Navigation"
+  fullName = "SFDC_Default_Navigation_RLM_Portal"
+  _alias = "Default Navigation"
+}

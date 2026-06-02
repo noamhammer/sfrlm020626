@@ -1,0 +1,67 @@
+type salesforce.UsageCmtAssetRelatedObj {
+  salesforce.MasterDetail AssetId {
+    apiName = "UsageCmtAssetRelatedObj.AssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "Asset"
+  }
+  salesforce.DateTime EffectiveEndDateTime {
+    apiName = "UsageCmtAssetRelatedObj.EffectiveEndDateTime"
+    label = "Effective End Date Time"
+  }
+  salesforce.DateTime EffectiveStartDateTime {
+    apiName = "UsageCmtAssetRelatedObj.EffectiveStartDateTime"
+    label = "Effective Start Date Time"
+    _required = true
+  }
+  salesforce.Lookup RelatedObjectId {
+    apiName = "UsageCmtAssetRelatedObj.RelatedObjectId"
+    label = "Related Object ID"
+    _required = true
+    relationshipName = "RelatedObject"
+  }
+  serviceid Id {
+    apiName = "UsageCmtAssetRelatedObj.Id"
+    label = "Usage Commitment Asset Related Object ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageCmtAssetRelatedObj.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber UsageCmtAssetRelatedObjNumber {
+    apiName = "UsageCmtAssetRelatedObj.UsageCmtAssetRelatedObjNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageCmtAssetRelatedObj.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageCmtAssetRelatedObj.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageCmtAssetRelatedObj.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageCmtAssetRelatedObj.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageCmtAssetRelatedObj.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

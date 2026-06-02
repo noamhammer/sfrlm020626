@@ -1,0 +1,4 @@
+salesforce.SharingRules BillingBatchFilterCriteria {
+  fullName = "BillingBatchFilterCriteria"
+  _alias = "BillingBatchFilterCriteria"
+}

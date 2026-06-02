@@ -1,0 +1,55 @@
+salesforce.Layout FulfillmentLineSourceRel_Fulfillment_Line_Source_Rel_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentLineSourceRel.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentLineSourceRel.field.SourceLineItemId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentLineSourceRel.field.FulfilmentOrderLineId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentLineSourceRel.field.SourceType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentLineSourceRel-Fulfillment Line Source Rel Layout"
+  _parent = [
+    salesforce.FulfillmentLineSourceRel,
+  ]
+  _alias = "FulfillmentLineSourceRel-Fulfillment Line Source Rel Layout"
+}

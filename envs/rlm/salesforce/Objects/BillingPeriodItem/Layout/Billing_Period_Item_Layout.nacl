@@ -1,0 +1,100 @@
+salesforce.Layout BillingPeriodItem_Billing_Period_Item_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingPeriodItem.field.BillingScheduleId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPeriodItem.field.BillingPeriodItemNumber
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingPeriodItem.field.BillingPeriodStartDate
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingPeriodItem.field.BillingPeriodEndDate
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingPeriodItem.field.Amount
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingPeriodItem.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPeriodItem.field.InvoiceLineId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPeriodItem.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPeriodItem.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPeriodItem.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPeriodItem.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingPeriodItem-Billing Period Item Layout"
+  _parent = [
+    salesforce.BillingPeriodItem,
+  ]
+  _alias = "BillingPeriodItem-Billing Period Item Layout"
+}

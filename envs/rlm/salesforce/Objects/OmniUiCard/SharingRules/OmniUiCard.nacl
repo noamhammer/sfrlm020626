@@ -1,0 +1,7 @@
+salesforce.SharingRules OmniUiCard {
+  fullName = "OmniUiCard"
+  _parent = [
+    salesforce.OmniUiCard,
+  ]
+  _alias = "OmniUiCard"
+}

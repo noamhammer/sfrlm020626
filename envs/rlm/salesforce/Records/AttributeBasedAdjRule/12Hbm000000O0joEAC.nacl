@@ -1,0 +1,5 @@
+salesforce.AttributeBasedAdjRule "12Hbm000000O0joEAC" {
+  Name = "Rule_1700199112947"
+  AttributeCount = 1
+  _alias = "Rule_1700199112947"
+}

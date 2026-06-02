@@ -1,0 +1,89 @@
+salesforce.Layout BindingObjectRateAdjustment_Binding_Object_Rate_Adjustment_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "BindingObjectRateAdjustmentLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateAdjustment.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjectRateAdjustment.field.LowerBound
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjectRateAdjustment.field.AdjustmentType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjectRateAdjustment.field.BindingObjectRateCardEntryId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BindingObjectRateAdjustment.field.UpperBound
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BindingObjectRateAdjustment.field.AdjustmentValue
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateAdjustment.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateAdjustment.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BindingObjectRateAdjustment.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BindingObjectRateAdjustment-Binding Object Rate Adjustment Layout"
+  _parent = [
+    salesforce.BindingObjectRateAdjustment,
+  ]
+  _alias = "BindingObjectRateAdjustment-Binding Object Rate Adjustment Layout"
+}

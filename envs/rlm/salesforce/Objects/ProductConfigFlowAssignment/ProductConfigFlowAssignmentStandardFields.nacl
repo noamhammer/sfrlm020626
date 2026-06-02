@@ -1,0 +1,67 @@
+type salesforce.ProductConfigFlowAssignment {
+  salesforce.Picklist AssignmentType {
+    apiName = "ProductConfigFlowAssignment.AssignmentType"
+    label = "Assignment Type"
+    restricted = true
+  }
+  salesforce.Lookup ProductClassificationId {
+    apiName = "ProductConfigFlowAssignment.ProductClassificationId"
+    label = "Product Classification ID"
+    relationshipName = "ProductClassification"
+  }
+  salesforce.MasterDetail ProductConfigurationFlowId {
+    apiName = "ProductConfigFlowAssignment.ProductConfigurationFlowId"
+    label = "Product Configuration Flow ID"
+    _required = true
+    relationshipName = "ProductConfigurationFlow"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "ProductConfigFlowAssignment.ProductId"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  serviceid Id {
+    apiName = "ProductConfigFlowAssignment.Id"
+    label = "Product Configuration Flow Assignment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductConfigFlowAssignment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductConfigFlowAssignment.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductConfigFlowAssignment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductConfigFlowAssignment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductConfigFlowAssignment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductConfigFlowAssignment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductConfigFlowAssignment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

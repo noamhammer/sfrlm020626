@@ -1,0 +1,10 @@
+salesforce.ExplainabilityActionVersion PlanCompStepDepsActionVersion1 {
+  actionSpecification = "{}"
+  active = true
+  definitionVersion = 1
+  description = "Action def version record for DRO"
+  explainabilityActionDef = salesforce.ExplainabilityActionDefinition.instance.DroPlanCompStepDepsAction
+  masterLabel = "PlanCompStepDepsActionVersion1"
+  fullName = "PlanCompStepDepsActionVersion1"
+  _alias = "PlanCompStepDepsActionVersion1"
+}

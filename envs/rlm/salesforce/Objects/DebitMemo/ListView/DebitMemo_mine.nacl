@@ -1,0 +1,18 @@
+salesforce.ListView DebitMemo_mine {
+  fullName = "DebitMemo.mine"
+  columns = [
+    "Name",
+    "Account",
+    salesforce.DebitMemo.field.Status,
+    salesforce.DebitMemo.field.TotalChargeAmount,
+    salesforce.DebitMemo.field.InvoiceGenerationStatus,
+    "LegalEntity",
+    salesforce.DebitMemo.field.NextBillingDate,
+  ]
+  filterScope = "Mine"
+  label = "My Debit Memos"
+  _parent = [
+    salesforce.DebitMemo,
+  ]
+  _alias = "My Debit Memos"
+}

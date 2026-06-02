@@ -1,0 +1,16 @@
+salesforce.ListView ExpressionSet_All_RatingProcedures {
+  fullName = "ExpressionSet.All_RatingProcedures"
+  filterScope = "Everything"
+  filters = [
+    {
+      field = "UsageType"
+      operation = "equals"
+      value = "16"
+    },
+  ]
+  label = "All Rating Procedures"
+  _parent = [
+    salesforce.ExpressionSet,
+  ]
+  _alias = "All Rating Procedures"
+}

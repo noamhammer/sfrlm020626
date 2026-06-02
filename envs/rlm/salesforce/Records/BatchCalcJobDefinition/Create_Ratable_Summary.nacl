@@ -1,0 +1,427 @@
+salesforce.BatchCalcJobDefinition Create_Ratable_Summary {
+  aggregates = [
+    {
+      fields = [
+        {
+          aggregateFunction = "Sum"
+          alias = "DrawdownCompleteSummarySum"
+          sourceFieldName = "DrawdownCompleteStatusUS"
+        },
+        {
+          aggregateFunction = "Sum"
+          alias = "RatableSummaryCompleteSummarySum"
+          sourceFieldName = "RatableSummaryCompleteStatusUS"
+        },
+        {
+          aggregateFunction = "Sum"
+          alias = "SelfOverageSum"
+          sourceFieldName = "OverageUnits"
+        },
+        {
+          aggregateFunction = "Count"
+          alias = "TotalUsageSummaryCount"
+          sourceFieldName = "UsageSummaryId"
+        },
+      ]
+      groupBy = [
+        "RatableSummaryId",
+      ]
+      label = "Total US and Drawdown Complete US in RS along with overages Aggregation"
+      name = "Total_US_and_Drawdown_Complete_US_in_RS_along_with_overages_Aggregation"
+      sourceName = "Usage_Summary_Drawdown_Status_Compute"
+    },
+  ]
+  appends = {
+    isDisjointedSchema = true
+    label = "Ratable Summary Append"
+    name = "Ratable_Summary_Append"
+    sources = [
+      "Rating_Failed_Ratable_Summary_Fields_Compute",
+      "Ratable_Summary_Fields_Compute",
+    ]
+  }
+  dataSpaceApiName = "default"
+  datasources = [
+    {
+      fields = [
+        {
+          alias = "RatableSummaryStatus"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Status"
+        },
+        {
+          alias = "RatableSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+        {
+          alias = "TierQuantity"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "TierQuantity"
+        },
+        {
+          alias = "OverageQuantity"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "OverageQuantity"
+        },
+      ]
+      label = "Ratable Summary"
+      name = "Ratable_Summary"
+      sourceName = "UsageRatableSummary"
+      type = "StandardObject"
+    },
+    {
+      description = "Usage Summary Records."
+      fields = [
+        {
+          alias = "RefRatableSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "RatableSummaryId"
+        },
+        {
+          alias = "OverageUnits"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "OverageUnits"
+        },
+        {
+          alias = "Status"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Status"
+        },
+        {
+          alias = "UsageSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+      ]
+      label = "Usage Summary"
+      name = "Usage_Summary"
+      sourceName = "UsageSummary"
+      type = "StandardObject"
+    },
+  ]
+  definitionRunMode = "Batch"
+  doesGenAllFailedRecords = false
+  executionPlatformObjectType = "None"
+  executionPlatformType = "CRMA"
+  filters = [
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "RatableSummaryStatusComputed"
+          value = "SummaryCreated"
+        },
+      ]
+      filterCondition = "1"
+      isDynamicFilter = false
+      label = "Ratable Summary Complete Status filter"
+      name = "Ratable_Summary_Complete_Status_filter"
+      sourceName = "Validate_Ratable_Summaries_to_Compute_Status"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "RatableSummaryStatus"
+          value = "New"
+        },
+        {
+          operator = "Equals"
+          sequence = 2
+          sourceFieldName = "RatableSummaryStatus"
+          value = "SummaryCreated"
+        },
+      ]
+      filterCondition = "1 OR 2"
+      isDynamicFilter = false
+      label = "Ratable Summary Filter"
+      name = "Ratable_Summary_Filter"
+      sourceName = "Ratable_Summary"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "RatableSummaryStatus"
+          value = "RatingFailed"
+        },
+      ]
+      filterCondition = "1"
+      isDynamicFilter = false
+      label = "Ratable Summary Rating Failed"
+      name = "Ratable_Summary_Rating_Failed"
+      sourceName = "Ratable_Summary"
+    },
+  ]
+  isTemplate = false
+  joins = [
+    {
+      fields = [
+        {
+          alias = "RatableSummaryId"
+          sourceFieldName = "RatableSummaryId"
+          sourceName = "Ratable_Summary_Complete_Status_filter"
+        },
+        {
+          alias = "UsageSummaryId"
+          sourceFieldName = "UsageSummaryId"
+          sourceName = "Usage_Summary"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "RatableSummaryId"
+          secondarySourceFieldName = "RefRatableSummaryId"
+        },
+      ]
+      label = "Ratable Summary Completed Usage Summary Join"
+      name = "Ratable_Summary_Completed_Usage_Summary_Join"
+      primarySourceName = "Ratable_Summary_Complete_Status_filter"
+      secondarySourceName = "Usage_Summary"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "OverageUnits"
+          sourceFieldName = "OverageUnits"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "RatableSummaryId"
+          sourceFieldName = "RatableSummaryId"
+          sourceName = "Ratable_Summary_Filter"
+        },
+        {
+          alias = "UsageSummaryId"
+          sourceFieldName = "UsageSummaryId"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "UsageSummaryStatus"
+          sourceFieldName = "Status"
+          sourceName = "Usage_Summary"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "RatableSummaryId"
+          secondarySourceFieldName = "RefRatableSummaryId"
+        },
+      ]
+      label = "US RS Join"
+      name = "US_RS_Join"
+      primarySourceName = "Ratable_Summary_Filter"
+      secondarySourceName = "Usage_Summary"
+      type = "Inner"
+    },
+  ]
+  label = "Create Ratable Summary"
+  parameters = [
+    {
+      dataType = "Text"
+      isMultiValue = false
+      label = "RatingRequestId"
+      name = "RatingRequestId"
+    },
+  ]
+  processType = "UsageManagement"
+  status = "Active"
+  transforms = [
+    {
+      expressionFields = [
+        {
+          alias = "RatingRequestId"
+          dataType = "Text"
+          expression = "{$RatingRequestId}"
+          length = 40
+        },
+        {
+          alias = "TierQuantityComputed"
+          dataType = "Numeric"
+          decimalPlaces = 6
+          expression = "{SelfOverageSum}"
+          length = 12
+        },
+      ]
+      label = "Ratable Summary Fields Compute"
+      name = "Ratable_Summary_Fields_Compute"
+      sourceName = "Ratable_Summary_Complete_Status_filter"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "RatableSummaryStatusComputed"
+          dataType = "Text"
+          expression = "\"SummaryCreated\""
+          length = 40
+        },
+        {
+          alias = "RatingRequestId"
+          dataType = "Text"
+          expression = "{$RatingRequestId}"
+          length = 40
+        },
+        {
+          alias = "SelfOverageSum"
+          dataType = "Numeric"
+          decimalPlaces = 6
+          expression = "{OverageQuantity}"
+          length = 12
+        },
+        {
+          alias = "TierQuantityComputed"
+          dataType = "Numeric"
+          decimalPlaces = 6
+          expression = "{TierQuantity}"
+          length = 12
+        },
+      ]
+      label = "Rating Failed Ratable Summary Fields Compute"
+      name = "Rating_Failed_Ratable_Summary_Fields_Compute"
+      sourceName = "Ratable_Summary_Rating_Failed"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "DrawdownCompleteStatusUS"
+          dataType = "Numeric"
+          decimalPlaces = 0
+          expression = "IF({UsageSummaryStatus} == \"DrawdownComplete\" , 1, 0)"
+          length = 12
+        },
+        {
+          alias = "RatableSummaryCompleteStatusUS"
+          dataType = "Numeric"
+          decimalPlaces = 0
+          expression = "IF({UsageSummaryStatus} == \"RatableSummaryComplete\" , 1, 0)"
+          length = 12
+        },
+      ]
+      label = "Usage Summary Drawdown Status Compute"
+      name = "Usage_Summary_Drawdown_Status_Compute"
+      sourceName = "US_RS_Join"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "UsageSummaryStatus"
+          dataType = "Text"
+          expression = "\"RatableSummaryComplete\""
+          length = 40
+        },
+      ]
+      label = "Usage Summary Status Compute"
+      name = "Usage_Summary_Status_Compute"
+      sourceName = "Ratable_Summary_Completed_Usage_Summary_Join"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "RatableSummaryStatusComputed"
+          dataType = "Text"
+          expression = "IF(({DrawdownCompleteSummarySum} ==  {TotalUsageSummaryCount}) || ({RatableSummaryCompleteSummarySum} ==  {TotalUsageSummaryCount}) , \"SummaryCreated\", \"SummaryCreationFailed\")"
+          length = 40
+        },
+      ]
+      label = "Validate Ratable Summaries to Compute Status"
+      name = "Validate_Ratable_Summaries_to_Compute_Status"
+      sourceName = "Total_US_and_Drawdown_Complete_US_in_RS_along_with_overages_Aggregation"
+      transformationType = "Expression"
+    },
+  ]
+  writebacks = [
+    {
+      canWrtbckToNonEditableFields = false
+      fields = [
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "RatableSummaryId"
+          targetFieldName = "Id"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "SelfOverageSum"
+          targetFieldName = "OverageQuantity"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "TierQuantityComputed"
+          targetFieldName = "TierQuantity"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "RatableSummaryStatusComputed"
+          targetFieldName = "Status"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "RatingRequestId"
+          targetFieldName = "RatingRequestId"
+        },
+      ]
+      isChangedRow = false
+      isExistingDataset = false
+      label = "Ratable Summary Update"
+      name = "Ratable_Summary_Update"
+      operationType = "Update"
+      shouldCreateTargetObject = false
+      sourceName = "Ratable_Summary_Append"
+      storageType = "sObject"
+      targetObjectName = "UsageRatableSummary"
+      writebackSequence = 1
+      writebackUser = "005bm00000QKE6HAAX"
+    },
+    {
+      canWrtbckToNonEditableFields = false
+      fields = [
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "UsageSummaryId"
+          targetFieldName = "Id"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "UsageSummaryStatus"
+          targetFieldName = "Status"
+        },
+      ]
+      isChangedRow = false
+      isExistingDataset = false
+      label = "Usage Summary Update"
+      name = "Usage_Summary_Update"
+      operationType = "Update"
+      shouldCreateTargetObject = false
+      sourceName = "Usage_Summary_Status_Compute"
+      storageType = "sObject"
+      targetObjectName = "UsageSummary"
+      writebackSequence = 2
+      writebackUser = "005bm00000QKE6HAAX"
+    },
+  ]
+  fullName = "Create_Ratable_Summary"
+  _alias = "Create Ratable Summary"
+}

@@ -1,0 +1,102 @@
+type salesforce.MerchantAccount {
+  salesforce.LongTextArea AccountDescription {
+    apiName = "MerchantAccount.AccountDescription"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Text CountryIsoCode {
+    apiName = "MerchantAccount.CountryIsoCode"
+    label = "Country"
+    _required = true
+    length = 2
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Mode {
+    apiName = "MerchantAccount.Mode"
+    label = "Mode"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text Name {
+    apiName = "MerchantAccount.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "MerchantAccount.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist PaymentStatus {
+    apiName = "MerchantAccount.PaymentStatus"
+    inlineHelpText = "Indicates whether the account is active and can receive payments."
+    label = "Payment Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist PayoutStatus {
+    apiName = "MerchantAccount.PayoutStatus"
+    inlineHelpText = "Indicates whether the merchant can receive payouts."
+    label = "Payout Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Status {
+    apiName = "MerchantAccount.Status"
+    inlineHelpText = "State of the payments merchant account setup"
+    label = "Account Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "MerchantAccount.Id"
+    label = "Merchant Account ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "MerchantAccount.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "MerchantAccount.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "MerchantAccount.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "MerchantAccount.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "MerchantAccount.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "MerchantAccount.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text DefaultTapToPayLocation {
+    apiName = "MerchantAccount.DefaultTapToPayLocation"
+    label = "Tap To Pay Location"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+}

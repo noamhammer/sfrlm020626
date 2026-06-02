@@ -1,0 +1,7 @@
+salesforce.IndustriesRatingSettings {
+  enableRating = true
+  enableRatingWaterfall = true
+  enableRatingWaterfallPersistence = true
+  fullName = "IndustriesRating"
+  _alias = "IndustriesRating"
+}

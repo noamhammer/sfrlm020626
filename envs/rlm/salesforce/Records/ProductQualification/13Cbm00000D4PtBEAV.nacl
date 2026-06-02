@@ -1,0 +1,10 @@
+salesforce.ProductQualification "13Cbm00000D4PtBEAV" {
+  EffectiveFromDate = "2024-08-01"
+  EffectiveToDate = "2026-11-01"
+  IsQualified = true
+  MinNumberOfEmployees__c = 1000
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUGAAZ
+  ProductId = salesforce.Product2.instance.01tbm00000NooUVAAZ
+  RootProductId = salesforce.Product2.instance.01tbm00000NooUFAAZ
+  _alias = "PP001 Hardware Printer Paper"
+}

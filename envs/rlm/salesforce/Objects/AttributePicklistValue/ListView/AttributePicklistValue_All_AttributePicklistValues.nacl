@@ -1,0 +1,9 @@
+salesforce.ListView AttributePicklistValue_All_AttributePicklistValues {
+  fullName = "AttributePicklistValue.All_AttributePicklistValues"
+  filterScope = "Everything"
+  label = "allAttributePicklistValues"
+  _parent = [
+    salesforce.AttributePicklistValue,
+  ]
+  _alias = "allAttributePicklistValues"
+}

@@ -1,0 +1,20 @@
+salesforce.SharingRules OmniESignatureTemplate {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "OmniESignatureTemplate"
+  _parent = [
+    salesforce.OmniESignatureTemplate,
+  ]
+  _alias = "OmniESignatureTemplate"
+}

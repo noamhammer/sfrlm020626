@@ -1,0 +1,9 @@
+salesforce.ListView AssessmentDefinition_All_AssessmentDefinitions {
+  fullName = "AssessmentDefinition.All_AssessmentDefinitions"
+  filterScope = "Everything"
+  label = "All Assessment Definitions"
+  _parent = [
+    salesforce.AssessmentDefinition,
+  ]
+  _alias = "All Assessment Definitions"
+}

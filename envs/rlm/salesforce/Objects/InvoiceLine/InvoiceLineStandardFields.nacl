@@ -1,0 +1,363 @@
+type salesforce.InvoiceLine {
+  salesforce.Currency AdjustmentAmount {
+    apiName = "InvoiceLine.AdjustmentAmount"
+    label = "Adjustment Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency AdjustmentAmountWithTax {
+    apiName = "InvoiceLine.AdjustmentAmountWithTax"
+    label = "Adjustment Amount with Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency AdjustmentTaxAmount {
+    apiName = "InvoiceLine.AdjustmentTaxAmount"
+    label = "Adjustment Tax Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency Balance {
+    apiName = "InvoiceLine.Balance"
+    label = "Balance"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup BillingAddressId {
+    apiName = "InvoiceLine.BillingAddressId"
+    label = "Invoice Address Group ID"
+    relationshipName = "BillingAddress"
+  }
+  salesforce.Lookup BillingScheduleGroupId {
+    apiName = "InvoiceLine.BillingScheduleGroupId"
+    label = "Billing Schedule Group ID"
+    relationshipName = "BillingScheduleGroup"
+  }
+  salesforce.Lookup BillingScheduleId {
+    apiName = "InvoiceLine.BillingScheduleId"
+    label = "Billing Schedule ID"
+    relationshipName = "BillingSchedule"
+  }
+  salesforce.Currency ChargeAmount {
+    apiName = "InvoiceLine.ChargeAmount"
+    label = "Charge Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency ChargeAmountWithTax {
+    apiName = "InvoiceLine.ChargeAmountWithTax"
+    label = "Charge Amount with Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency ChargeConvertedNegAmount {
+    apiName = "InvoiceLine.ChargeConvertedNegAmount"
+    label = "Charge Converted Negative Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency ChargeTaxAmount {
+    apiName = "InvoiceLine.ChargeTaxAmount"
+    label = "Charge Tax Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency ConvertedNegAmount {
+    apiName = "InvoiceLine.ConvertedNegAmount"
+    label = "Converted Negative Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Number CorpCurrencyCnvChargeAmt {
+    apiName = "InvoiceLine.CorpCurrencyCnvChargeAmt"
+    label = "Corporate Currency Converted Total Charge Amount"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Number CorpCurrencyCnvTotalTaxAmt {
+    apiName = "InvoiceLine.CorpCurrencyCnvTotalTaxAmt"
+    label = "Corporate Currency Converted Total Tax Amount"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Date CorporateCurrencyCvsnDate {
+    apiName = "InvoiceLine.CorporateCurrencyCvsnDate"
+    label = "Corporate Currency Conversion Date"
+  }
+  salesforce.Number CorporateCurrencyCvsnRate {
+    apiName = "InvoiceLine.CorporateCurrencyCvsnRate"
+    label = "Corporate Currency Conversion Rate"
+    scale = 10
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Description {
+    apiName = "InvoiceLine.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown FuncCrcyCnvTotalTaxAmt {
+    apiName = "InvoiceLine.FuncCrcyCnvTotalTaxAmt"
+  }
+  salesforce.Unknown FuncCurrencyCnvChargeAmt {
+    apiName = "InvoiceLine.FuncCurrencyCnvChargeAmt"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnDate {
+    apiName = "InvoiceLine.FunctionalCurrencyCvsnDate"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnRate {
+    apiName = "InvoiceLine.FunctionalCurrencyCvsnRate"
+  }
+  salesforce.Currency GrossUnitPrice {
+    apiName = "InvoiceLine.GrossUnitPrice"
+    label = "Gross Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Checkbox HasMultipleItems {
+    apiName = "InvoiceLine.HasMultipleItems"
+    label = "Has Multiple Items"
+    defaultValue = false
+  }
+  salesforce.MasterDetail InvoiceId {
+    apiName = "InvoiceLine.InvoiceId"
+    label = "Invoice ID"
+    _required = true
+    relationshipName = "Invoice"
+  }
+  salesforce.Date InvoiceLineEndDate {
+    apiName = "InvoiceLine.InvoiceLineEndDate"
+    label = "Invoice Line End Date"
+    _required = true
+  }
+  salesforce.Date InvoiceLineStartDate {
+    apiName = "InvoiceLine.InvoiceLineStartDate"
+    label = "Invoice Line Start Date"
+    _required = true
+  }
+  salesforce.Text InvoiceStatus {
+    apiName = "InvoiceLine.InvoiceStatus"
+    label = "Status"
+    length = 50
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsUsageBasedInvoiceLine {
+    apiName = "InvoiceLine.IsUsageBasedInvoiceLine"
+    label = "Usage Based Invoice Line"
+    defaultValue = false
+  }
+  salesforce.Lookup LegalEntityAccountingPeriodId {
+    apiName = "InvoiceLine.LegalEntityAccountingPeriodId"
+    label = "Legal Entity Accounting Period ID"
+    relationshipName = "LegalEntityAccountingPeriod"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "InvoiceLine.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Summary LineAmount {
+    apiName = "InvoiceLine.LineAmount"
+    label = "Line Amount"
+  }
+  salesforce.Text Name {
+    apiName = "InvoiceLine.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Summary NetCreditsApplied {
+    apiName = "InvoiceLine.NetCreditsApplied"
+    label = "Net Credits Applied"
+  }
+  salesforce.Summary NetPaymentsApplied {
+    apiName = "InvoiceLine.NetPaymentsApplied"
+    label = "Net Payments Applied"
+  }
+  salesforce.Lookup ParentInvoiceLineId {
+    apiName = "InvoiceLine.ParentInvoiceLineId"
+    label = "Invoice Line ID"
+    relationshipName = "ParentInvoiceLine"
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "InvoiceLine.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Number Quantity {
+    apiName = "InvoiceLine.Quantity"
+    label = "Quantity"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup ReferenceEntityItemId {
+    apiName = "InvoiceLine.ReferenceEntityItemId"
+    label = "ReferenceEntityItem ID"
+    relationshipName = "ReferenceEntityItem"
+  }
+  salesforce.Picklist ReferenceEntityItemTypeCode {
+    apiName = "InvoiceLine.ReferenceEntityItemTypeCode"
+    label = "Reference Entity Item Type Code"
+    restricted = true
+  }
+  salesforce.Lookup RelatedLineId {
+    apiName = "InvoiceLine.RelatedLineId"
+    label = "Invoice Line ID"
+    relationshipName = "RelatedLine"
+  }
+  salesforce.Lookup ShipFromAddressId {
+    apiName = "InvoiceLine.ShipFromAddressId"
+    label = "Invoice Address Group ID"
+    relationshipName = "ShipFromAddress"
+  }
+  salesforce.Lookup ShippingAddressId {
+    apiName = "InvoiceLine.ShippingAddressId"
+    label = "Invoice Address Group ID"
+    relationshipName = "ShippingAddress"
+  }
+  salesforce.Currency TaxAmount {
+    apiName = "InvoiceLine.TaxAmount"
+    label = "Tax Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Text TaxCode {
+    apiName = "InvoiceLine.TaxCode"
+    label = "Tax Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text TaxDocumentNumber {
+    apiName = "InvoiceLine.TaxDocumentNumber"
+    label = "Tax Document Number"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date TaxEffectiveDate {
+    apiName = "InvoiceLine.TaxEffectiveDate"
+    label = "Tax Effective Date"
+  }
+  salesforce.Text TaxName {
+    apiName = "InvoiceLine.TaxName"
+    label = "Tax Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist TaxProcessingStatus {
+    apiName = "InvoiceLine.TaxProcessingStatus"
+    label = "Tax Processing Status"
+    restricted = true
+  }
+  salesforce.Percent TaxRate {
+    apiName = "InvoiceLine.TaxRate"
+    label = "Tax Rate"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Text TaxTransactionNumber {
+    apiName = "InvoiceLine.TaxTransactionNumber"
+    label = "Tax Transaction Number"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup TaxTreatmentId {
+    apiName = "InvoiceLine.TaxTreatmentId"
+    label = "Tax Treatment ID"
+    relationshipName = "TaxTreatment"
+  }
+  salesforce.Picklist Type {
+    apiName = "InvoiceLine.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "InvoiceLine.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "InvoiceLine.UnitPrice"
+    label = "Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Number UsageOverageQuantity {
+    apiName = "InvoiceLine.UsageOverageQuantity"
+    label = "Usage Overage Quantity"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup UsageProductBillSchdGrpId {
+    apiName = "InvoiceLine.UsageProductBillSchdGrpId"
+    label = "Billing Schedule Group ID"
+    relationshipName = "UsageProductBillSchdGrp"
+  }
+  salesforce.Lookup UsageProductId {
+    apiName = "InvoiceLine.UsageProductId"
+    label = "Product ID"
+    relationshipName = "UsageProduct"
+  }
+  serviceid Id {
+    apiName = "InvoiceLine.Id"
+    label = "Invoice Line ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvoiceLine.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvoiceLine.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvoiceLine.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvoiceLine.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvoiceLine.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvoiceLine.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup GroupReferenceEntityItemId {
+    apiName = "InvoiceLine.GroupReferenceEntityItemId"
+    label = "GroupReferenceEntityItem ID"
+    relationshipName = "GroupReferenceEntityItem"
+  }
+  salesforce.Picklist ReferenceEntityItemType {
+    apiName = "InvoiceLine.ReferenceEntityItemType"
+    label = "Reference Entity Item Type"
+    restricted = true
+  }
+}

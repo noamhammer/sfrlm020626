@@ -1,0 +1,7 @@
+salesforce.SharingRules DocGenerationQueryResult {
+  fullName = "DocGenerationQueryResult"
+  _parent = [
+    salesforce.DocGenerationQueryResult,
+  ]
+  _alias = "DocGenerationQueryResult"
+}

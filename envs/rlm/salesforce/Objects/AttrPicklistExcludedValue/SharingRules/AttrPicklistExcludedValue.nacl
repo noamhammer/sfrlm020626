@@ -1,0 +1,7 @@
+salesforce.SharingRules AttrPicklistExcludedValue {
+  fullName = "AttrPicklistExcludedValue"
+  _parent = [
+    salesforce.AttrPicklistExcludedValue,
+  ]
+  _alias = "AttrPicklistExcludedValue"
+}

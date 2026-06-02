@@ -1,0 +1,214 @@
+type salesforce.SavedPaymentMethod {
+  salesforce.Text AccountHolderEmail {
+    apiName = "SavedPaymentMethod.AccountHolderEmail"
+    label = "Account Holder Email"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text AccountHolderName {
+    apiName = "SavedPaymentMethod.AccountHolderName"
+    label = "Account Holder Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown AsyncGatewayRefNumber {
+    apiName = "SavedPaymentMethod.AsyncGatewayRefNumber"
+  }
+  salesforce.Picklist BankAccountHolderType {
+    apiName = "SavedPaymentMethod.BankAccountHolderType"
+    label = "Account Ownership Type"
+    restricted = true
+  }
+  salesforce.Text BankAccountType {
+    apiName = "SavedPaymentMethod.BankAccountType"
+    label = "Bank Account Type"
+    length = 25
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text BankCode {
+    apiName = "SavedPaymentMethod.BankCode"
+    label = "Bank Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text BankName {
+    apiName = "SavedPaymentMethod.BankName"
+    label = "Bank Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number ExpiryMonth {
+    apiName = "SavedPaymentMethod.ExpiryMonth"
+    label = "Expiration Month"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number ExpiryYear {
+    apiName = "SavedPaymentMethod.ExpiryYear"
+    label = "Expiration Year"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Unknown ExtendedPaymentMethodType {
+    apiName = "SavedPaymentMethod.ExtendedPaymentMethodType"
+  }
+  salesforce.Text GatewayReference {
+    apiName = "SavedPaymentMethod.GatewayReference"
+    label = "Gateway Reference"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsDefault {
+    apiName = "SavedPaymentMethod.IsDefault"
+    label = "Default"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsMerchantCreated {
+    apiName = "SavedPaymentMethod.IsMerchantCreated"
+    label = "Saved By Merchant"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSharedWithinSameAccount {
+    apiName = "SavedPaymentMethod.IsSharedWithinSameAccount"
+    label = "Shared within same Account"
+    defaultValue = false
+  }
+  salesforce.Text Issuer {
+    apiName = "SavedPaymentMethod.Issuer"
+    label = "Issuer"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Last4 {
+    apiName = "SavedPaymentMethod.Last4"
+    label = "Last 4 Characters "
+    length = 4
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup MerchantAccountId {
+    apiName = "SavedPaymentMethod.MerchantAccountId"
+    label = "Merchant Account ID"
+    _required = true
+    relationshipName = "MerchantAccount"
+  }
+  salesforce.Text Name {
+    apiName = "SavedPaymentMethod.Name"
+    label = "Saved Payment Method Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Network {
+    apiName = "SavedPaymentMethod.Network"
+    label = "Network"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text NickName {
+    apiName = "SavedPaymentMethod.NickName"
+    label = "Saved Payment Method Nick Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PaymentGatewayId {
+    apiName = "SavedPaymentMethod.PaymentGatewayId"
+    label = "Payment Gateway ID"
+    _required = true
+    relationshipName = "PaymentGateway"
+  }
+  salesforce.Unknown PaymentMethodSubType {
+    apiName = "SavedPaymentMethod.PaymentMethodSubType"
+  }
+  salesforce.Unknown ProcessingMode {
+    apiName = "SavedPaymentMethod.ProcessingMode"
+  }
+  salesforce.Lookup ReferenceOwnerId {
+    apiName = "SavedPaymentMethod.ReferenceOwnerId"
+    label = "Reference Owner ID"
+    _required = true
+    relationshipName = "ReferenceOwner"
+  }
+  salesforce.Picklist StandardEntryClassCode {
+    apiName = "SavedPaymentMethod.StandardEntryClassCode"
+    label = "Standard Entry Class Code (ACH)"
+    restricted = true
+  }
+  salesforce.Picklist Status {
+    apiName = "SavedPaymentMethod.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "SavedPaymentMethod.Type"
+    label = "Type"
+    restricted = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "SavedPaymentMethod.UsageType"
+    label = "Usage Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "SavedPaymentMethod.Id"
+    label = "Saved Payment Method ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SavedPaymentMethod.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SavedPaymentMethod.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SavedPaymentMethod.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SavedPaymentMethod.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SavedPaymentMethod.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SavedPaymentMethod.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.EncryptedText GatewayToken {
+    apiName = "SavedPaymentMethod.GatewayToken"
+    label = "Gateway Token"
+    length = 175
+  }
+  salesforce.Address BillingAddress {
+    apiName = "SavedPaymentMethod.BillingAddress"
+    label = "Billing Address"
+  }
+}

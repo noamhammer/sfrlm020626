@@ -1,0 +1,76 @@
+salesforce.DecisionTable Binding_Object_Rate_Decision_Table_V2 {
+  conditionCriteria = "1"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "NegotiatedRate"
+      fieldPath = "NegotiatedRate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateUnitOfMeasureName"
+      fieldPath = "RateCardEntryId.RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "Rate"
+      fieldPath = "RateCardEntryId.Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "RateUnitOfMeasureId"
+      fieldPath = "RateUnitOfMeasureId"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "Id"
+      fieldPath = "Id"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+  ]
+  decisionTableSourceCriterias = [
+    {
+      operator = "Equals"
+      sequenceNumber = 1
+      sourceFieldName = "RateCardType"
+      value = "Base"
+      valueType = "Literal"
+    },
+  ]
+  description = "Fetch the base rate, rate, and the related rate unit of measure related to the binding object ID specified in this decision table along with other input values."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Binding Object Rate 2"
+  sourceConditionLogic = "1"
+  sourceObject = "BindingObjectRateCardEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Binding_Object_Rate_Decision_Table_V2"
+  _alias = "Binding_Object_Rate_Decision_Table_V2"
+}

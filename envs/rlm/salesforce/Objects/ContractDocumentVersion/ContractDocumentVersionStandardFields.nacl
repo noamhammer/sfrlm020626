@@ -1,0 +1,166 @@
+type salesforce.ContractDocumentVersion {
+  salesforce.MasterDetail ContractId {
+    apiName = "ContractDocumentVersion.ContractId"
+    label = "Contract ID"
+    _required = true
+    relationshipName = "Contract"
+  }
+  salesforce.Text CreatedByFullName {
+    apiName = "ContractDocumentVersion.CreatedByFullName"
+    label = "Created By Full Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist CreationProcessType {
+    apiName = "ContractDocumentVersion.CreationProcessType"
+    label = "Creation Process Type"
+    restricted = true
+  }
+  salesforce.Text DocConversionResourceName {
+    apiName = "ContractDocumentVersion.DocConversionResourceName"
+    label = "Document Conversion Resource Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup DocumentTemplateId {
+    apiName = "ContractDocumentVersion.DocumentTemplateId"
+    label = "Document Template ID"
+    relationshipName = "DocumentTemplate"
+  }
+  salesforce.Checkbox HasNewTemplateVersionAvl {
+    apiName = "ContractDocumentVersion.HasNewTemplateVersionAvl"
+    label = "New Template Version Available"
+    defaultValue = false
+  }
+  salesforce.Checkbox HasReconRedlinedSection {
+    apiName = "ContractDocumentVersion.HasReconRedlinedSection"
+    label = "Contains Reconciled Redlined Section"
+    defaultValue = false
+  }
+  salesforce.Checkbox HasRedlinedSection {
+    apiName = "ContractDocumentVersion.HasRedlinedSection"
+    label = "Contains Redlined Section"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsDocumentVersionLocked {
+    apiName = "ContractDocumentVersion.IsDocumentVersionLocked"
+    label = "Document Version Locked"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsLockedByCurrentUser {
+    apiName = "ContractDocumentVersion.IsLockedByCurrentUser"
+    label = "Locked By Current User"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSectionInfoStoredInDoc {
+    apiName = "ContractDocumentVersion.IsSectionInfoStoredInDoc"
+    label = "Is Section Info Stored In Doc"
+    defaultValue = false
+  }
+  salesforce.Picklist LockType {
+    apiName = "ContractDocumentVersion.LockType"
+    label = "Lock Type"
+    restricted = true
+  }
+  salesforce.Lookup LockedById {
+    apiName = "ContractDocumentVersion.LockedById"
+    label = "User ID"
+    relationshipName = "LockedBy"
+  }
+  salesforce.Text LockedByUserName {
+    apiName = "ContractDocumentVersion.LockedByUserName"
+    label = "Locked By User Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "ContractDocumentVersion.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number NonStandardSectionCount {
+    apiName = "ContractDocumentVersion.NonStandardSectionCount"
+    label = "Non Standard Section Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number ReconRedlinedSectionCount {
+    apiName = "ContractDocumentVersion.ReconRedlinedSectionCount"
+    label = "Reconciled Redlined Section Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number RedlinedSectionCount {
+    apiName = "ContractDocumentVersion.RedlinedSectionCount"
+    label = "Redlined Section Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Checkbox ShouldBypassStateMdlTrnst {
+    apiName = "ContractDocumentVersion.ShouldBypassStateMdlTrnst"
+    label = "Bypass State Model Transition"
+    defaultValue = false
+  }
+  salesforce.Picklist Status {
+    apiName = "ContractDocumentVersion.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number VersionNumber {
+    apiName = "ContractDocumentVersion.VersionNumber"
+    label = "Version Number"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "ContractDocumentVersion.Id"
+    label = "Contract Document Version ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractDocumentVersion.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractDocumentVersion.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractDocumentVersion.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractDocumentVersion.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractDocumentVersion.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractDocumentVersion.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,63 @@
+salesforce.Layout ProductRampSegment_Product_Ramp_Segment_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ProductRampSegmentLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRampSegment.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductRampSegment.field.ProductSellingModelId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRampSegment.field.TrialDuration
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductRampSegment.field.ProductId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductRampSegment.field.SegmentType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRampSegment.field.DurationType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductRampSegment-Product Ramp Segment Layout"
+  _parent = [
+    salesforce.ProductRampSegment,
+  ]
+  _alias = "ProductRampSegment-Product Ramp Segment Layout"
+}

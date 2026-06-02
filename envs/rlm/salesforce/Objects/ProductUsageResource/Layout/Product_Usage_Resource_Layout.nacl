@@ -1,0 +1,109 @@
+salesforce.Layout ProductUsageResource_Product_Usage_Resource_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResource.field.ProductUsageResourceNum
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageResource.field.ProductId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageResource.field.EffectiveStartDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageResource.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageResource.field.UsageResourceId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageResource.field.EffectiveEndDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResource.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResource.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResource.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResource.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Status",
+        "Quantity",
+        "UnitOfMeasure",
+        "EffectiveStartDate",
+        "EffectiveEndDate",
+      ]
+      relatedList = "ProductUsageGrant"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductUsageResource-Product Usage Resource Layout"
+  _parent = [
+    salesforce.ProductUsageResource,
+  ]
+  _alias = "ProductUsageResource-Product Usage Resource Layout"
+}

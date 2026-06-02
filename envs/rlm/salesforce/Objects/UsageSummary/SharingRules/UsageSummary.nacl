@@ -1,0 +1,7 @@
+salesforce.SharingRules UsageSummary {
+  fullName = "UsageSummary"
+  _parent = [
+    salesforce.UsageSummary,
+  ]
+  _alias = "UsageSummary"
+}

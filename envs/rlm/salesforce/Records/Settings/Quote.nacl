@@ -1,0 +1,6 @@
+salesforce.QuoteSettings {
+  enableQuote = true
+  enableQuotesWithoutOppEnabled = true
+  fullName = "Quote"
+  _alias = "Quote"
+}

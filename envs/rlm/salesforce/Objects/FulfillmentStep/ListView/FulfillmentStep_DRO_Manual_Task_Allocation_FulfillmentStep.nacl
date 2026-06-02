@@ -1,0 +1,13 @@
+salesforce.ListView FulfillmentStep_DRO_Manual_Task_Allocation_FulfillmentStep {
+  fullName = "FulfillmentStep.DRO_Manual_Task_Allocation_FulfillmentStep"
+  filterScope = "Queue"
+  label = "DRO Manual Task Allocation"
+  queue = salesforce.Queue.instance.DRO_Manual_Task_Allocation
+  sharedTo = {
+    allInternalUsers = ""
+  }
+  _parent = [
+    salesforce.FulfillmentStep,
+  ]
+  _alias = "DRO Manual Task Allocation"
+}

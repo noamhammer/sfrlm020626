@@ -1,0 +1,19 @@
+salesforce.Product2 "01tbm00000NooUPAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.M001
+  BillingPolicyId = salesforce.BillingPolicy.instance.missing_1BPbm0000003IzhGAE
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "A handheld input device with a choice of USB or Wireless connectivity."
+  DisplayUrl = "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?q=80&w=2067&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  Family = "Hardware"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Mouse"
+  ProductCode = "MO001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "MO001 Hardware Mouse"
+}

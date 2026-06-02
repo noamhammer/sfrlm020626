@@ -1,0 +1,151 @@
+type salesforce.OmniUiCard {
+  serviceid Id {
+    apiName = "OmniUiCard.Id"
+    label = "Omni UI Card ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniUiCard.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniUiCard.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniUiCard.Name"
+    label = "API Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniUiCard.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniUiCard.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniUiCard.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniUiCard.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniUiCard.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "OmniUiCard.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Text AuthorName {
+    apiName = "OmniUiCard.AuthorName"
+    label = "Author"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ClonedFromOmniUiCardKey {
+    apiName = "OmniUiCard.ClonedFromOmniUiCardKey"
+    label = "Cloned From Omni UI Card Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea DataSourceConfig {
+    apiName = "OmniUiCard.DataSourceConfig"
+    label = "Data Source Configuration"
+    length = 131072
+  }
+  salesforce.TextArea Description {
+    apiName = "OmniUiCard.Description"
+    label = "Description"
+  }
+  salesforce.Text OmniUiCardKey {
+    apiName = "OmniUiCard.OmniUiCardKey"
+    label = "Omni UI Card Key"
+    length = 255
+    unique = true
+    caseSensitive = true
+  }
+  salesforce.LongTextArea PropertySetConfig {
+    apiName = "OmniUiCard.PropertySetConfig"
+    label = "Property Set Configuration"
+    length = 131072
+  }
+  salesforce.LongTextArea SampleDataSourceResponse {
+    apiName = "OmniUiCard.SampleDataSourceResponse"
+    label = "Sample Data Source Response"
+    length = 131072
+  }
+  salesforce.LongTextArea StylingConfiguration {
+    apiName = "OmniUiCard.StylingConfiguration"
+    label = "Styling Configuration"
+    length = 131072
+  }
+  salesforce.Checkbox IsTrackingEnabled {
+    apiName = "OmniUiCard.IsTrackingEnabled"
+    label = "Tracking Enabled"
+    defaultValue = false
+  }
+  salesforce.Picklist OmniUiCardType {
+    apiName = "OmniUiCard.OmniUiCardType"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number VersionNumber {
+    apiName = "OmniUiCard.VersionNumber"
+    label = "Version Number"
+    _required = true
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text UniqueName {
+    apiName = "OmniUiCard.UniqueName"
+    label = "Unique Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Namespace {
+    apiName = "OmniUiCard.Namespace"
+    label = "Namespace"
+    length = 15
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text OverrideKey {
+    apiName = "OmniUiCard.OverrideKey"
+    label = "Override Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsManagedUsingStdDesigner {
+    apiName = "OmniUiCard.IsManagedUsingStdDesigner"
+    label = "Managed Using Standard Designer"
+    defaultValue = false
+  }
+}

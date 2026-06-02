@@ -1,0 +1,22 @@
+salesforce.ListView CalculationMatrix_Org_PCM_Decision_Table {
+  fullName = "CalculationMatrix.Org_PCM_Decision_Table"
+  columns = [
+    salesforce.CalculationMatrix.field.Name,
+    salesforce.CalculationMatrix.field.Type,
+    salesforce.CalculationMatrix.field.DecisionMatrixType,
+    salesforce.CalculationMatrix.field.UsageType,
+  ]
+  filterScope = "Everything"
+  filters = [
+    {
+      field = "UsageType"
+      operation = "equals"
+      value = "11,12"
+    },
+  ]
+  label = "Qualification Decision Tables"
+  _parent = [
+    salesforce.CalculationMatrix,
+  ]
+  _alias = "Qualification Decision Tables"
+}

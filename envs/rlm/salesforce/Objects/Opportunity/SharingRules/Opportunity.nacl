@@ -1,0 +1,20 @@
+salesforce.SharingRules Opportunity {
+  sharingOwnerRules = {
+    PartnerUser = {
+      fullName = "PartnerUser"
+      accessLevel = "Edit"
+      label = "PartnerUser"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "Opportunity"
+  _parent = [
+    salesforce.Opportunity,
+  ]
+  _alias = "Opportunity"
+}

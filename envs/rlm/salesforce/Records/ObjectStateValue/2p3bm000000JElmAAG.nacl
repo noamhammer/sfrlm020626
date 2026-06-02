@@ -1,0 +1,6 @@
+salesforce.ObjectStateValue "2p3bm000000JElmAAG" {
+  Name = "Contract Expired"
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  RefRecordLayoutFieldValue = "ReadOnly"
+  _alias = "Contract LifeCycle Management Contract Expired"
+}

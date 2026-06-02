@@ -1,0 +1,8 @@
+salesforce.AttributeAdjustmentCondition "12Fbm000000Uz2zEAC" {
+  AttributeBasedAdjRuleId = salesforce.AttributeBasedAdjRule.instance.12Hbm000000O0jpEAC
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Wireless
+  BooleanValue = "True"
+  Operator = "equals"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUPAAZ
+  _alias = "MO001 Hardware Mouse Wireless equals True"
+}

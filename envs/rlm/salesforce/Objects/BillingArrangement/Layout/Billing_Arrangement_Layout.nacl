@@ -1,0 +1,131 @@
+salesforce.Layout BillingArrangement_Billing_Arrangement_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingArrangement.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingArrangement.field.ShouldBillRemainderToAccount
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingArrangement.field.RemainderBillingPercentage
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingArrangement.field.Status
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingArrangement.field.VersionNumber
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "CreatedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "CreatedDate"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "LastModifiedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "LastModifiedDate"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Account",
+        "BillingAccount",
+        "BillingPercentage",
+        "ShouldBillRemainder",
+        "VersionNumber",
+      ]
+      relatedList = "BillingArrangementLines"
+    },
+    {
+      fields = [
+        "Name",
+        "BillingAccount",
+        "ReferenceEntity",
+        "TotalBilledAmount",
+        "TotalPendingAmount",
+        "EffectiveNextBillingDate",
+        "BillingMethod",
+        "BillingType",
+      ]
+      relatedList = "BillingScheduleGroups"
+    },
+    {
+      fields = [
+        "Name",
+        "BillingAccount",
+        "InvoiceDate",
+        "TotalAmountWithTax",
+        "TotalTaxAmount",
+        "Balance",
+        "Status",
+        "BillToContact",
+      ]
+      relatedList = "Invoices"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingArrangement-Billing Arrangement Layout"
+  _parent = [
+    salesforce.BillingArrangement,
+  ]
+  _alias = "BillingArrangement-Billing Arrangement Layout"
+}

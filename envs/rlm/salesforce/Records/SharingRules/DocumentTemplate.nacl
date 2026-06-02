@@ -1,0 +1,17 @@
+salesforce.SharingRules DocumentTemplate {
+  sharingOwnerRules = {
+    PartnerUser = {
+      fullName = "PartnerUser"
+      accessLevel = "Edit"
+      label = "PartnerUser"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "DocumentTemplate"
+  _alias = "DocumentTemplate"
+}

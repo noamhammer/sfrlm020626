@@ -1,0 +1,206 @@
+salesforce.Layout ProductClassificationAttr_Product_Classification_Attribute_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RelatedInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductClassificationAttr.field.ProductClassificationId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductClassificationAttr.field.AttributeDefinitionId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.AttributeCategoryId
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PCAInformationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductClassificationAttr.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.AttributeNameOverride
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.DefaultValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.DisplayType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.MinimumValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.MinimumCharacterCount
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.Sequence
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.StepValue
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.HelpText
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.UnitOfMeasureId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.ValueDescription
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.IsPriceImpacting
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.MaximumValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.MaximumCharacterCount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RunTimeControls"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.IsRequired
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.IsHidden
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.IsReadOnly
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PADPCASystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassificationAttr.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductClassificationAttr.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductClassificationAttr.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Product2",
+        "DefaultValue",
+        "Status",
+        "OverrideContext",
+      ]
+      relatedList = "RelatedProductAttributeDefinition"
+    },
+    {
+      fields = [
+        "Attribute",
+        "AttributePicklistValue",
+        "Name",
+      ]
+      relatedList = "AttrPicklistExcludedValues"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductClassificationAttr-Product Classification Attribute Layout"
+  _parent = [
+    salesforce.ProductClassificationAttr,
+  ]
+  _alias = "ProductClassificationAttr-Product Classification Attribute Layout"
+}

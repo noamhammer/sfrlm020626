@@ -1,0 +1,124 @@
+salesforce.Layout UsageEntitlementEntry_Usage_Entitlement_Entry_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementEntry.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.TransactionType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.TransactionDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementEntry.field.TransactionalBucketId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.OpeningBalance
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.ClosingBalance
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.EffectiveStartDateTime
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementEntry.field.TransactionUsageEntitlementId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.TransactionReason
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.EntitlementBucketId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.TransactionQuantity
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementEntry.field.UomId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementEntry.field.EffectiveEndDateTime
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementEntry.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementEntry.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementEntry.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementEntry.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageEntitlementEntry-Usage Entitlement Entry Layout"
+  _parent = [
+    salesforce.UsageEntitlementEntry,
+  ]
+  _alias = "UsageEntitlementEntry-Usage Entitlement Entry Layout"
+}

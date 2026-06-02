@@ -1,0 +1,9 @@
+salesforce.ListView FulfillmentPlan_All_FulfillmentPlans {
+  fullName = "FulfillmentPlan.All_FulfillmentPlans"
+  filterScope = "Everything"
+  label = "AllFulfillmentPlans"
+  _parent = [
+    salesforce.FulfillmentPlan,
+  ]
+  _alias = "AllFulfillmentPlans"
+}

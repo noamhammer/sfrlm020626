@@ -1,0 +1,42 @@
+salesforce.CustomApplication standard__SalesforceContracts {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Salesforce Contracts"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+    "standard-Contract",
+    "standard-DocumentClauseSet",
+    "standard-DocumentClause",
+  ]
+  uiType = "Lightning"
+  utilityBar = "SalesforceContracts_UtilityBar"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-Contract"
+      },
+      {
+        tab = "standard-DocumentClause"
+      },
+      {
+        tab = "standard-DocumentClauseSet"
+      },
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__SalesforceContracts"
+  _generated_dependencies = [
+    {
+      reference = salesforce.LightningPage.instance.SalesforceContracts_UtilityBar
+    },
+  ]
+  _alias = "Salesforce Contracts (standard)"
+}

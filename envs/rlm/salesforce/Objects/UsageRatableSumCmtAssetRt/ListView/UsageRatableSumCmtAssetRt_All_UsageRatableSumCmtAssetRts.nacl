@@ -1,0 +1,9 @@
+salesforce.ListView UsageRatableSumCmtAssetRt_All_UsageRatableSumCmtAssetRts {
+  fullName = "UsageRatableSumCmtAssetRt.All_UsageRatableSumCmtAssetRts"
+  filterScope = "Everything"
+  label = "All Usage Ratable Sum Cmt Asset Rates"
+  _parent = [
+    salesforce.UsageRatableSumCmtAssetRt,
+  ]
+  _alias = "All Usage Ratable Sum Cmt Asset Rates"
+}

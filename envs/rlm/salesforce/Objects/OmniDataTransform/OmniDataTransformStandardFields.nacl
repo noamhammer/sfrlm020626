@@ -1,0 +1,302 @@
+type salesforce.OmniDataTransform {
+  serviceid Id {
+    apiName = "OmniDataTransform.Id"
+    label = "Omni Data Transformations ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniDataTransform.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniDataTransform.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniDataTransform.Name"
+    label = "API Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniDataTransform.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniDataTransform.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniDataTransform.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniDataTransform.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniDataTransform.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Number BatchSize {
+    apiName = "OmniDataTransform.BatchSize"
+    label = "Batch Size"
+    scale = 0
+    precision = 4
+    unique = false
+    inlineHelpText = "The number of records processed per batch transaction (1-2000)"
+  }
+  salesforce.Checkbox IsFieldLevelSecurityEnabled {
+    apiName = "OmniDataTransform.IsFieldLevelSecurityEnabled"
+    label = "Field Level Security Enabled"
+  }
+  salesforce.Checkbox IsDeletedOnSuccess {
+    apiName = "OmniDataTransform.IsDeletedOnSuccess"
+    label = "Deleted On Success"
+    defaultValue = false
+    inlineHelpText = "Delete records from bulk-loading the Object on success"
+  }
+  salesforce.Text Description {
+    apiName = "OmniDataTransform.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsErrorIgnored {
+    apiName = "OmniDataTransform.IsErrorIgnored"
+    label = "Error Ignored"
+    defaultValue = false
+  }
+  salesforce.Text InputParsingClass {
+    apiName = "OmniDataTransform.InputParsingClass"
+    label = "Input Parsing Class"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ExpectedInputJson {
+    apiName = "OmniDataTransform.ExpectedInputJson"
+    label = "Expected Input JSON"
+    length = 131072
+  }
+  salesforce.Picklist InputType {
+    apiName = "OmniDataTransform.InputType"
+    label = "Input Type"
+    restricted = true
+  }
+  salesforce.LongTextArea ExpectedInputXml {
+    apiName = "OmniDataTransform.ExpectedInputXml"
+    label = "Expected Input XML"
+    length = 131072
+  }
+  salesforce.LongTextArea ExpectedInputOtherData {
+    apiName = "OmniDataTransform.ExpectedInputOtherData"
+    label = "Expected Input Other Data"
+    length = 131072
+  }
+  salesforce.Text SourceObject {
+    apiName = "OmniDataTransform.SourceObject"
+    label = "Source Object"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsSourceObjectDefault {
+    apiName = "OmniDataTransform.IsSourceObjectDefault"
+    label = "Source Object Default"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsProcessSuperBulk {
+    apiName = "OmniDataTransform.IsProcessSuperBulk"
+    label = "Process Super Bulk"
+    defaultValue = false
+    inlineHelpText = "Use batch Apex for processing. Prevents exceeding SFDC governor limits for complex process."
+  }
+  salesforce.Text OutputParsingClass {
+    apiName = "OmniDataTransform.OutputParsingClass"
+    label = "Output Parsing Class"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist OutputType {
+    apiName = "OmniDataTransform.OutputType"
+    label = "Output Type"
+    restricted = true
+  }
+  salesforce.Checkbox IsNullInputsIncludedInOutput {
+    apiName = "OmniDataTransform.IsNullInputsIncludedInOutput"
+    label = "Null Inputs Included in Output"
+    defaultValue = false
+  }
+  salesforce.Text PreprocessorClassName {
+    apiName = "OmniDataTransform.PreprocessorClassName"
+    label = "Preprocessor Class Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+    inlineHelpText = "Adapter Apex class that implements the IDRPreprocess Apex interface"
+  }
+  salesforce.Number SynchronousProcessThreshold {
+    apiName = "OmniDataTransform.SynchronousProcessThreshold"
+    label = "Synchronous Process Threshold"
+    scale = 0
+    precision = 3
+    unique = false
+    inlineHelpText = "Number of records processed immediately (between 0-199)"
+  }
+  salesforce.Text RequiredPermission {
+    apiName = "OmniDataTransform.RequiredPermission"
+    label = "Required Permission"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsRollbackOnError {
+    apiName = "OmniDataTransform.IsRollbackOnError"
+    label = "Rollback On Error"
+    defaultValue = false
+  }
+  salesforce.Picklist ResponseCacheType {
+    apiName = "OmniDataTransform.ResponseCacheType"
+    label = "Response Cache Type"
+    restricted = true
+  }
+  salesforce.LongTextArea PreviewJsonData {
+    apiName = "OmniDataTransform.PreviewJsonData"
+    label = "Preview JSON Data"
+    length = 131072
+  }
+  salesforce.LongTextArea PreviewSourceObjectData {
+    apiName = "OmniDataTransform.PreviewSourceObjectData"
+    label = "Preview Source Object Data"
+    length = 131072
+  }
+  salesforce.LongTextArea PreviewXmlData {
+    apiName = "OmniDataTransform.PreviewXmlData"
+    label = "Preview XML Data"
+    length = 131072
+  }
+  salesforce.LongTextArea PreviewOtherData {
+    apiName = "OmniDataTransform.PreviewOtherData"
+    label = "Preview Other Data"
+    length = 131072
+  }
+  salesforce.Text TargetOutputDocumentIdentifier {
+    apiName = "OmniDataTransform.TargetOutputDocumentIdentifier"
+    label = "Target Output Document ID"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ExpectedOutputJson {
+    apiName = "OmniDataTransform.ExpectedOutputJson"
+    label = "Expected Output JSON"
+    length = 131072
+  }
+  salesforce.Text TargetOutputFileName {
+    apiName = "OmniDataTransform.TargetOutputFileName"
+    label = "Target Output File Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ExpectedOutputXml {
+    apiName = "OmniDataTransform.ExpectedOutputXml"
+    label = "Expected Output XML"
+    length = 131072
+  }
+  salesforce.LongTextArea ExpectedOutputOtherData {
+    apiName = "OmniDataTransform.ExpectedOutputOtherData"
+    label = "Expected Output Other Data"
+    length = 131072
+  }
+  salesforce.Picklist Type {
+    apiName = "OmniDataTransform.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number ResponseCacheTtlMinutes {
+    apiName = "OmniDataTransform.ResponseCacheTtlMinutes"
+    label = "Response Cache Time-to-Live In Minutes"
+    scale = 0
+    precision = 4
+    unique = false
+  }
+  salesforce.Checkbox IsAssignmentRulesUsed {
+    apiName = "OmniDataTransform.IsAssignmentRulesUsed"
+    label = "Assignment Rules Used"
+    defaultValue = false
+  }
+  salesforce.LongTextArea XmlOutputTagsOrder {
+    apiName = "OmniDataTransform.XmlOutputTagsOrder"
+    label = "XML Output Tags Order"
+    length = 131072
+  }
+  salesforce.Checkbox IsXmlDeclarationRemoved {
+    apiName = "OmniDataTransform.IsXmlDeclarationRemoved"
+    label = "XML Declaration Removed"
+    defaultValue = false
+  }
+  salesforce.Text GlobalKey {
+    apiName = "OmniDataTransform.GlobalKey"
+    label = "Global Key"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text UniqueName {
+    apiName = "OmniDataTransform.UniqueName"
+    label = "Unique Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Namespace {
+    apiName = "OmniDataTransform.Namespace"
+    label = "Namespace"
+    length = 15
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number VersionNumber {
+    apiName = "OmniDataTransform.VersionNumber"
+    label = "Version"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "OmniDataTransform.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Text OverrideKey {
+    apiName = "OmniDataTransform.OverrideKey"
+    label = "Override Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsManagedUsingStdDesigner {
+    apiName = "OmniDataTransform.IsManagedUsingStdDesigner"
+    label = "Managed Using Standard Designer"
+    defaultValue = false
+  }
+}

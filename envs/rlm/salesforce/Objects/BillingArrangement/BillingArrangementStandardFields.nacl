@@ -1,0 +1,18 @@
+type salesforce.BillingArrangement {
+  salesforce.Unknown Name {
+    apiName = "BillingArrangement.Name"
+  }
+  salesforce.Unknown RemainderBillingPercentage {
+    apiName = "BillingArrangement.RemainderBillingPercentage"
+  }
+  salesforce.Unknown ShouldBillRemainderToAccount {
+    apiName = "BillingArrangement.ShouldBillRemainderToAccount"
+    inlineHelpText = "Select to indicate that the remainder billing percentage should be billed to the owning account."
+  }
+  salesforce.Unknown Status {
+    apiName = "BillingArrangement.Status"
+  }
+  salesforce.Unknown VersionNumber {
+    apiName = "BillingArrangement.VersionNumber"
+  }
+}

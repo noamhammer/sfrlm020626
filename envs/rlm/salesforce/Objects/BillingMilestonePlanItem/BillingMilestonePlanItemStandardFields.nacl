@@ -1,0 +1,148 @@
+type salesforce.BillingMilestonePlanItem {
+  salesforce.MasterDetail BillingMilestonePlanId {
+    apiName = "BillingMilestonePlanItem.BillingMilestonePlanId"
+    label = "Billing Milestone Plan ID"
+    _required = true
+    relationshipName = "BillingMilestonePlan"
+  }
+  salesforce.Picklist CommencementDate {
+    apiName = "BillingMilestonePlanItem.CommencementDate"
+    inlineHelpText = "The action that triggers the start of the billing milestone plan for a date-based milestone."
+    label = "Milestone Commencement Trigger"
+    restricted = true
+  }
+  salesforce.Number CommencementDateOffset {
+    apiName = "BillingMilestonePlanItem.CommencementDateOffset"
+    inlineHelpText = "The offset applied to the milestone commencement trigger to determine the milestone achievement date for a date-based milestone."
+    label = "Milestone Commencement Offset"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist CommencementDateOffsetUnit {
+    apiName = "BillingMilestonePlanItem.CommencementDateOffsetUnit"
+    inlineHelpText = "The unit of time for the milestone commencement offset."
+    label = "Milestone Commencement Offset Unit"
+    restricted = true
+  }
+  salesforce.Text Description {
+    apiName = "BillingMilestonePlanItem.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Currency FlatAmount {
+    apiName = "BillingMilestonePlanItem.FlatAmount"
+    label = "Flat Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Checkbox IsMilestoneAccomplished {
+    apiName = "BillingMilestonePlanItem.IsMilestoneAccomplished"
+    label = "Milestone accomplished"
+    defaultValue = false
+  }
+  salesforce.Date MilestoneAccomplishmentDate {
+    apiName = "BillingMilestonePlanItem.MilestoneAccomplishmentDate"
+    label = "Milestone Accomplishment Date"
+  }
+  salesforce.Currency MilestoneAmount {
+    apiName = "BillingMilestonePlanItem.MilestoneAmount"
+    label = "Milestone Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist MilestoneType {
+    apiName = "BillingMilestonePlanItem.MilestoneType"
+    inlineHelpText = "Specify whether the milestone is based on a specific date or triggered by an event."
+    label = "Milestone Type"
+    restricted = true
+  }
+  salesforce.Text Name {
+    apiName = "BillingMilestonePlanItem.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Percent Percentage {
+    apiName = "BillingMilestonePlanItem.Percentage"
+    label = "Percentage"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Picklist Status {
+    apiName = "BillingMilestonePlanItem.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "BillingMilestonePlanItem.Type"
+    label = "Distribution Method"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "BillingMilestonePlanItem.Id"
+    label = "Billing Milestone Plan Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingMilestonePlanItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingMilestonePlanItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingMilestonePlanItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingMilestonePlanItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingMilestonePlanItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingMilestonePlanItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Summary MilestoneAmountDerived {
+    apiName = "BillingMilestonePlanItem.MilestoneAmountDerived"
+    label = "Milestone Amount Derived"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist ServicePeriodStart {
+    apiName = "BillingMilestonePlanItem.ServicePeriodStart"
+    label = "Service Period Start"
+    restricted = true
+  }
+  salesforce.Picklist ServicePeriodEnd {
+    apiName = "BillingMilestonePlanItem.ServicePeriodEnd"
+    label = "Service Period End"
+    restricted = true
+  }
+  salesforce.Lookup BillingScheduleGroupId {
+    apiName = "BillingMilestonePlanItem.BillingScheduleGroupId"
+    label = "Billing Schedule Group ID"
+    relationshipName = "BillingScheduleGroup"
+  }
+}

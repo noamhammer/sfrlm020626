@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooV7AAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Family = "Service"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Laptop Care Package"
+  ProductCode = "LCP001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  Type = "Bundle"
+  IsArchived = false
+  _alias = "LCP001 Service Laptop Care Package"
+}

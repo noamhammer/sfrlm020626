@@ -1,0 +1,104 @@
+type salesforce.OrderItemRelationship {
+  salesforce.Lookup AssociatedOrderItemId {
+    apiName = "OrderItemRelationship.AssociatedOrderItemId"
+    label = "Associated Order Product ID"
+    relationshipName = "AssociatedOrderItem"
+  }
+  salesforce.Picklist AssociatedOrderItemInventory {
+    apiName = "OrderItemRelationship.AssociatedOrderItemInventory"
+    label = "Associated Order Product Inventory"
+    restricted = true
+  }
+  salesforce.Picklist AssociatedOrderItemPricing {
+    apiName = "OrderItemRelationship.AssociatedOrderItemPricing"
+    label = "Associated Order Product Pricing"
+    restricted = true
+  }
+  salesforce.Picklist AssociatedOrderItemRole {
+    apiName = "OrderItemRelationship.AssociatedOrderItemRole"
+    label = "Associated Order Product Role"
+    restricted = true
+  }
+  salesforce.Picklist AssociatedQuantScaleMethod {
+    apiName = "OrderItemRelationship.AssociatedQuantScaleMethod"
+    label = "Associated Quantity Scale Method"
+    restricted = true
+  }
+  salesforce.Unknown IsPriceInclusive {
+    apiName = "OrderItemRelationship.IsPriceInclusive"
+  }
+  salesforce.MasterDetail MainOrderItemId {
+    apiName = "OrderItemRelationship.MainOrderItemId"
+    label = "Main Order Product ID"
+    _required = true
+    relationshipName = "MainOrderItem"
+  }
+  salesforce.Picklist MainOrderItemRole {
+    apiName = "OrderItemRelationship.MainOrderItemRole"
+    label = "Main Order Product Role"
+    restricted = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "OrderItemRelationship.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Lookup OrderId {
+    apiName = "OrderItemRelationship.OrderId"
+    label = "Order ID"
+    relationshipName = "Order"
+  }
+  salesforce.Lookup ProductRelatedComponentId {
+    apiName = "OrderItemRelationship.ProductRelatedComponentId"
+    label = "Product Related Component ID"
+    relationshipName = "ProductRelatedComponent"
+  }
+  salesforce.Lookup ProductRelationshipTypeId {
+    apiName = "OrderItemRelationship.ProductRelationshipTypeId"
+    label = "Product Relationship Type ID"
+    _required = true
+    relationshipName = "ProductRelationshipType"
+  }
+  salesforce.Lookup RootOrderItemId {
+    apiName = "OrderItemRelationship.RootOrderItemId"
+  }
+  serviceid Id {
+    apiName = "OrderItemRelationship.Id"
+    label = "Order Product Relationship ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItemRelationship.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItemRelationship.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItemRelationship.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItemRelationship.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItemRelationship.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItemRelationship.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

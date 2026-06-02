@@ -1,0 +1,8 @@
+salesforce.UnitOfMeasureClass STORAGE {
+  Code = "STORAGE"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07NEAS
+  Name = "Storage"
+  Status = "Active"
+  Type = "Usage"
+  _alias = "Storage"
+}

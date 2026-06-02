@@ -1,0 +1,67 @@
+type salesforce.AssetContractRelationship {
+  salesforce.MasterDetail AssetId {
+    apiName = "AssetContractRelationship.AssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "Asset"
+  }
+  salesforce.Lookup ContractId {
+    apiName = "AssetContractRelationship.ContractId"
+    label = "Contract ID"
+    _required = true
+    relationshipName = "Contract"
+  }
+  salesforce.DateTime EndDate {
+    apiName = "AssetContractRelationship.EndDate"
+    label = "End Date"
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AssetContractRelationship.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime StartDate {
+    apiName = "AssetContractRelationship.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  serviceid Id {
+    apiName = "AssetContractRelationship.Id"
+    label = "Asset Contract Relationship ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssetContractRelationship.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssetContractRelationship.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssetContractRelationship.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssetContractRelationship.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssetContractRelationship.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssetContractRelationship.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

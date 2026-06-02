@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Fulfillment_Step_Jeopardy_Rule_Decision_Table_Default {
+  decisionTableName = "Fulfillment_Step_Jeopardy_Rule_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "FulfillmentStepJeopardyRule"
+  fullName = "Fulfillment_Step_Jeopardy_Rule_Decision_Table_Default"
+  _alias = "Fulfillment_Step_Jeopardy_Rule_Decision_Table_Default"
+}

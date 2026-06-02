@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWUAA0" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Storage
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Storage
+  AttributeNameOverride = "Storage"
+  DefaultValue = "SSD Hard Drive 256GB"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = true
+  Name = "Storage"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUUAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqBEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "LP001 Hardware Laptop Storage"
+}

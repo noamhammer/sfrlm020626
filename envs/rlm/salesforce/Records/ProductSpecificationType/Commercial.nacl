@@ -1,0 +1,6 @@
+salesforce.ProductSpecificationType Commercial {
+  description = "This is Specification Type for Commercial Products"
+  masterLabel = "Commercial"
+  fullName = "Commercial"
+  _alias = "Commercial"
+}

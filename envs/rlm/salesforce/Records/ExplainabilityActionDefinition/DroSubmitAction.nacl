@@ -1,0 +1,11 @@
+salesforce.ExplainabilityActionDefinition DroSubmitAction {
+  actionLogSchemaType = "Other"
+  applicationSubtype = salesforce.ApplicationSubtypeDefinition.instance.DroSubmit
+  applicationType = "IndustriesDroOrderProcess"
+  description = "Action def record for DRO"
+  internal = false
+  masterLabel = "DroSubmitAction"
+  processType = salesforce.BusinessProcessTypeDefinition.instance.DroSubmit
+  fullName = "DroSubmitAction"
+  _alias = "DroSubmitAction"
+}

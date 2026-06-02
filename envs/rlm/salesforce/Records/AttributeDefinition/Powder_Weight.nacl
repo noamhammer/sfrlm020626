@@ -1,0 +1,10 @@
+salesforce.AttributeDefinition Powder_Weight@s {
+  DataType = "Picklist"
+  DeveloperName = "Powderweight"
+  IsActive = true
+  IsRequired = false
+  Label = "Powder Weight"
+  Name = "Powder Weight"
+  PicklistId = salesforce.AttributePicklist.instance.CW00902
+  _alias = "Powder Weight"
+}

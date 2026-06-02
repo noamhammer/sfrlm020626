@@ -1,0 +1,249 @@
+salesforce.Layout DebitMemo_Debit_Memo_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.DebitMemo.field.AccountId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.ReasonCode
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.InvoiceGenerationStatus
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.ReferenceRecordId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.IsManuallyProcessed
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.DebitMemo.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.LegalEntityId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.PostedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "DebitMemoAmountInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.TotalChargeAmount
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.TotalAmount
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.TotalTaxAmount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "InvoiceMatchingInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.InvoiceMatchingRefKeyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.NextBillingDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.InvoiceMatchingRefName
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "CorporateCurrencyInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.CorporateCurrencyCvsnDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.CorporateCurrencyCvsnRate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.CorpCrcyCnvTotAmt
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FunctionalCurrencyInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.FunctionalCurrencyCvsnDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.FunctionalCurrencyCvsnRate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemo.field.FuncCrcyCnvTotAmt
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemo.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "ReferenceRecord",
+        "ChargeAmount",
+      ]
+      relatedList = "DebitMemoLines"
+    },
+    {
+      fields = [
+        "Name",
+      ]
+      relatedList = "DebitMemoAddresses"
+    },
+    {
+      fields = [
+        "RTEL.NAME",
+        "RTEL.ERROR_MESSAGE",
+        "RTEL.RELATED_RECORD",
+        "RTEL.RELATED_RECORD_2",
+      ]
+      relatedList = "RevenueTransactionErrorLogs"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "DebitMemo-Debit Memo Layout"
+  _parent = [
+    salesforce.DebitMemo,
+  ]
+  _alias = "DebitMemo-Debit Memo Layout"
+}

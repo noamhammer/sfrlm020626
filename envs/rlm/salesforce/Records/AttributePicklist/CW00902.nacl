@@ -1,0 +1,8 @@
+salesforce.AttributePicklist CW00902 {
+  Code = "CW00902"
+  DataType = "Number"
+  Name = "Compound Weight"
+  Status = "Active"
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07KEAS
+  _alias = "Compound Weight"
+}

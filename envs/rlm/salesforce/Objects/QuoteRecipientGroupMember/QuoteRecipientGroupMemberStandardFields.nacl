@@ -1,0 +1,62 @@
+type salesforce.QuoteRecipientGroupMember {
+  salesforce.AutoNumber Name {
+    apiName = "QuoteRecipientGroupMember.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Lookup QuoteLineItemRecipientId {
+    apiName = "QuoteRecipientGroupMember.QuoteLineItemRecipientId"
+    label = "Quote Line Item Recipient ID"
+    relationshipName = "QuoteLineItemRecipient"
+  }
+  salesforce.Lookup QuoteRecipientGroupId {
+    apiName = "QuoteRecipientGroupMember.QuoteRecipientGroupId"
+    label = "Quote Recipient Group ID"
+    relationshipName = "QuoteRecipientGroup"
+  }
+  serviceid Id {
+    apiName = "QuoteRecipientGroupMember.Id"
+    label = "Quote Recipient Group Member ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "QuoteRecipientGroupMember.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteRecipientGroupMember.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteRecipientGroupMember.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteRecipientGroupMember.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteRecipientGroupMember.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteRecipientGroupMember.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteRecipientGroupMember.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

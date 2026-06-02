@@ -1,0 +1,64 @@
+type salesforce.AttributeCategoryAttribute {
+  salesforce.Lookup AttributeCategoryId {
+    apiName = "AttributeCategoryAttribute.AttributeCategoryId"
+    label = "Attribute Category ID"
+    _required = true
+    relationshipName = "AttributeCategory"
+  }
+  salesforce.Lookup AttributeDefinitionId {
+    apiName = "AttributeCategoryAttribute.AttributeDefinitionId"
+    label = "Attribute Definition ID"
+    _required = true
+    relationshipName = "AttributeDefinition"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AttributeCategoryAttribute.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  serviceid Id {
+    apiName = "AttributeCategoryAttribute.Id"
+    label = "Attribute Category Attribute ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AttributeCategoryAttribute.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AttributeCategoryAttribute.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AttributeCategoryAttribute.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AttributeCategoryAttribute.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AttributeCategoryAttribute.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AttributeCategoryAttribute.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AttributeCategoryAttribute.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

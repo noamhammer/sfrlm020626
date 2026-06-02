@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUbAAJ" {
+  BasedOnId = salesforce.ProductClassification.instance.TIM0001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Corrosion Inhibitor, Non Toxic, Amber, Metal Pail, Oily Amber Transparent Liquid, 10.3 pH, Flash Point (F) 315 Degrees F, .903 - .913 Specific Gravity, Ford Cup No. 4 / 30-45 Seconds, 70 Degrees F Viscosity Index, VOC Content 0.1, 10"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Fluid Film Corrosion Inhibitor"
+  ProductCode = "FFCI987897A"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07LEAS
+  IsArchived = false
+  _alias = "FFCI987897A Fluid Film Corrosion Inhibitor"
+}

@@ -1,0 +1,65 @@
+type salesforce.ProdtAttrScope {
+  salesforce.Text Name {
+    apiName = "ProdtAttrScope.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProdtAttrScope.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Scope {
+    apiName = "ProdtAttrScope.Scope"
+    label = "Scope"
+    restricted = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "ProdtAttrScope.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProdtAttrScope.Id"
+    label = "ProdtAttrScope ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProdtAttrScope.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProdtAttrScope.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProdtAttrScope.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProdtAttrScope.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProdtAttrScope.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProdtAttrScope.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

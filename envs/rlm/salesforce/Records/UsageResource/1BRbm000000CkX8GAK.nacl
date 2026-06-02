@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkX8GAK" {
+  Category = "Usage"
+  Code = "URSMS01"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K079EAC
+  Name = "Usage for SMS"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.SMS006
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNliAAG
+  _alias = "Usage for SMS"
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules LegalEntyAccountingPeriod {
+  fullName = "LegalEntyAccountingPeriod"
+  _parent = [
+    salesforce.LegalEntyAccountingPeriod,
+  ]
+  _alias = "LegalEntyAccountingPeriod"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView SchedulingWorkspaceTerritory_My_SchedulingWorkspaceTerritories {
+  fullName = "SchedulingWorkspaceTerritory.My_SchedulingWorkspaceTerritories"
+  filterScope = "Mine"
+  label = "My Scheduling Workspace Territories"
+  _parent = [
+    salesforce.SchedulingWorkspaceTerritory,
+  ]
+  _alias = "My Scheduling Workspace Territories"
+}

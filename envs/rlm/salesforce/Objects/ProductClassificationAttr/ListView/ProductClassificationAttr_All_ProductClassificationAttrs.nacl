@@ -1,0 +1,9 @@
+salesforce.ListView ProductClassificationAttr_All_ProductClassificationAttrs {
+  fullName = "ProductClassificationAttr.All_ProductClassificationAttrs"
+  filterScope = "Everything"
+  label = "allProductClassificationAttrs"
+  _parent = [
+    salesforce.ProductClassificationAttr,
+  ]
+  _alias = "allProductClassificationAttrs"
+}

@@ -1,0 +1,15 @@
+salesforce.Product2 "01tbm00000NooUyAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "NotAllowed"
+  Family = "Support"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "LLM Certification"
+  ProductCode = "LLM001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "LLM001 Support LLM Certification"
+}

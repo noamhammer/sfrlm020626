@@ -1,0 +1,10 @@
+salesforce.ProfileSessionSetting Revenue_Cloud_Standard_User_profileSessionSetting1720678884534 {
+  externalCommunityUserIdentityVerif = false
+  forceLogout = false
+  profile = "revenue cloud standard user"
+  sessionPersistence = false
+  sessionTimeout = 0
+  sessionTimeoutWarning = false
+  fullName = "Revenue_Cloud_Standard_User_profileSessionSetting1720678884534"
+  _alias = "Revenue_Cloud_Standard_User_profileSessionSetting1720678884534"
+}

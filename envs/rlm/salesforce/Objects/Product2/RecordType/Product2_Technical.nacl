@@ -1,0 +1,30 @@
+salesforce.RecordType Product2_Technical {
+  fullName = "Product2.Technical"
+  active = true
+  description = "Record Type for Technical Products"
+  label = "Technical"
+  picklistValues = [
+    {
+      picklist = salesforce.Product2.field.Family
+      values = [
+        {
+          fullName = salesforce.StandardValueSet.instance.Product2Family.standardValue.values.None.fullName
+          default = false
+        },
+      ]
+    },
+    {
+      picklist = salesforce.Product2.field.QuantityUnitOfMeasure
+      values = [
+        {
+          fullName = "Each"
+          default = false
+        },
+      ]
+    },
+  ]
+  _parent = [
+    salesforce.Product2,
+  ]
+  _alias = "Technical"
+}

@@ -1,0 +1,163 @@
+type salesforce.OmniScriptSavedSession {
+  salesforce.Picklist OmniScriptLanguage {
+    apiName = "OmniScriptSavedSession.OmniScriptLanguage"
+    label = "OmniScript Language"
+    restricted = false
+  }
+  salesforce.Picklist OmniScriptSubType {
+    apiName = "OmniScriptSavedSession.OmniScriptSubType"
+    label = "OmniScript Sub Type"
+    restricted = false
+  }
+  salesforce.Picklist OmniScriptType {
+    apiName = "OmniScriptSavedSession.OmniScriptType"
+    label = "OmniScript Type"
+    restricted = false
+  }
+  salesforce.Picklist Status {
+    apiName = "OmniScriptSavedSession.Status"
+    label = "Status"
+  }
+  serviceid Id {
+    apiName = "OmniScriptSavedSession.Id"
+    label = "OmniScript Saved Session ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniScriptSavedSession.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniScriptSavedSession.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniScriptSavedSession.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniScriptSavedSession.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniScriptSavedSession.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniScriptSavedSession.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniScriptSavedSession.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniScriptSavedSession.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsContentEncoded {
+    apiName = "OmniScriptSavedSession.IsContentEncoded"
+    label = "Content Encoded"
+  }
+  salesforce.DateTime LastSavedDateTime {
+    apiName = "OmniScriptSavedSession.LastSavedDateTime"
+    label = "Last Saved Date Time"
+  }
+  salesforce.Text RelatedRecordIdentifier {
+    apiName = "OmniScriptSavedSession.RelatedRecordIdentifier"
+    label = "Related Record"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text RelatedLabel {
+    apiName = "OmniScriptSavedSession.RelatedLabel"
+    label = "Related Object Label"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text RelatedName {
+    apiName = "OmniScriptSavedSession.RelatedName"
+    label = "Related Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text RelatedType {
+    apiName = "OmniScriptSavedSession.RelatedType"
+    label = "Related Type"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text OmniScriptLocaleCode {
+    apiName = "OmniScriptSavedSession.OmniScriptLocaleCode"
+    label = "OmniScript Locale Code"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OmniScriptId {
+    apiName = "OmniScriptSavedSession.OmniScriptId"
+    label = "Omni Process ID"
+    relationshipName = "OmniScript"
+  }
+  salesforce.Checkbox IsWebCompEnabled {
+    apiName = "OmniScriptSavedSession.IsWebCompEnabled"
+    label = "Web Component Enabled"
+    defaultValue = false
+  }
+  salesforce.Number OmniScriptVersionNumber {
+    apiName = "OmniScriptSavedSession.OmniScriptVersionNumber"
+    label = "OmniScript Version Number"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text SavedSessionKey {
+    apiName = "OmniScriptSavedSession.SavedSessionKey"
+    label = "Saved Session Key"
+    length = 80
+    unique = true
+    caseSensitive = true
+  }
+  salesforce.LongTextArea ResumeUrl {
+    apiName = "OmniScriptSavedSession.ResumeUrl"
+    label = "Resume URL"
+    length = 2000
+  }
+  salesforce.LongTextArea RelativeResumeUrl {
+    apiName = "OmniScriptSavedSession.RelativeResumeUrl"
+    label = "Relative Resume URL"
+    length = 1900
+  }
+  salesforce.Picklist StatusCategory {
+    apiName = "OmniScriptSavedSession.StatusCategory"
+    label = "Status Category"
+    restricted = true
+  }
+  salesforce.Text FileBasedOmniScriptName {
+    apiName = "OmniScriptSavedSession.FileBasedOmniScriptName"
+    label = "File Based OmniScript Name"
+    length = 200
+    unique = false
+    caseSensitive = false
+  }
+}

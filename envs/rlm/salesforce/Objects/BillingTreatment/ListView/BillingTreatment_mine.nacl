@@ -1,0 +1,9 @@
+salesforce.ListView BillingTreatment_mine {
+  fullName = "BillingTreatment.mine"
+  filterScope = "Mine"
+  label = "My Billing Treatments"
+  _parent = [
+    salesforce.BillingTreatment,
+  ]
+  _alias = "My Billing Treatments"
+}

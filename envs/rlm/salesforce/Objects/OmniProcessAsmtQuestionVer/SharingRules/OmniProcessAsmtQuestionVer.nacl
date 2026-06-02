@@ -1,0 +1,7 @@
+salesforce.SharingRules OmniProcessAsmtQuestionVer {
+  fullName = "OmniProcessAsmtQuestionVer"
+  _parent = [
+    salesforce.OmniProcessAsmtQuestionVer,
+  ]
+  _alias = "OmniProcessAsmtQuestionVer"
+}

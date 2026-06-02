@@ -1,0 +1,6 @@
+salesforce.ProductClassification Cloud_Services {
+  Code = "Cloud_Services"
+  Name = "Cloud Services"
+  Status = "Active"
+  _alias = "Cloud Services"
+}

@@ -1,0 +1,15 @@
+salesforce.ListView UsageEntitlementAccount_mine {
+  fullName = "UsageEntitlementAccount.mine"
+  columns = [
+    salesforce.UsageEntitlementAccount.field.Name,
+    "Account",
+    "GrantBindingTarget",
+    salesforce.UsageEntitlementAccount.field.BillDayOfMonth,
+  ]
+  filterScope = "Mine"
+  label = "My Usage Entitlement Accounts"
+  _parent = [
+    salesforce.UsageEntitlementAccount,
+  ]
+  _alias = "My Usage Entitlement Accounts"
+}

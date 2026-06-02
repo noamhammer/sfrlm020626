@@ -1,0 +1,7 @@
+salesforce.SharingRules TransactionUsageEntitlement {
+  fullName = "TransactionUsageEntitlement"
+  _parent = [
+    salesforce.TransactionUsageEntitlement,
+  ]
+  _alias = "TransactionUsageEntitlement"
+}

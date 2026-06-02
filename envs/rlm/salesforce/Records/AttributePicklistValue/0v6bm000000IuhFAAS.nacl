@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IuhFAAS" {
+  Code = "WEIGHT35"
+  DisplayValue = "Weight 3.5"
+  IsDefault = false
+  Name = "3.5"
+  PicklistId = salesforce.AttributePicklist.instance.CW00902
+  Sequence = 2
+  Status = "Active"
+  Value = "3.5"
+  _alias = "Compound Weight 3.5"
+}

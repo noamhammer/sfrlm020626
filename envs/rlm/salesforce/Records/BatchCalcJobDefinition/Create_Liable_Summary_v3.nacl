@@ -1,0 +1,687 @@
+salesforce.BatchCalcJobDefinition Create_Liable_Summary_v3 {
+  aggregates = [
+    {
+      fields = [
+        {
+          aggregateFunction = "Min"
+          alias = "MinNetUnitRate"
+          sourceFieldName = "NetUnitRate"
+        },
+      ]
+      groupBy = [
+        "UsageRatableSummaryId",
+      ]
+      label = "Minimum Commitment Rate per Ratable Summary"
+      name = "Minimum_Commitment_Rate_per_Ratable_Summary"
+      sourceName = "Usage_Ratable_Summary_Commitment_Asset_Rate"
+    },
+    {
+      fields = [
+        {
+          aggregateFunction = "Count"
+          alias = "RatedRatableSummary"
+          sourceFieldName = "RatableSummaryId"
+        },
+      ]
+      groupBy = [
+        "LiableSummaryId",
+      ]
+      label = "Count Total Rated Ratable Summaries"
+      name = "Count_Total_Rated_Ratable_Summaries"
+      sourceName = "FilterRatedRatableSummaries"
+    },
+    {
+      fields = [
+        {
+          aggregateFunction = "Count"
+          alias = "RatedAndInProgressRatableSummaries"
+          sourceFieldName = "RatableSummaryId"
+        },
+        {
+          aggregateFunction = "Sum"
+          alias = "TotalBillingAmount"
+          sourceFieldName = "TotalBillingAmount"
+        },
+        {
+          aggregateFunction = "Sum"
+          alias = "TotalOverage"
+          sourceFieldName = "OverageUnits"
+        },
+        {
+          aggregateFunction = "Sum"
+          alias = "TotalUsage"
+          sourceFieldName = "ConsumptionUnits"
+        },
+      ]
+      groupBy = [
+        "LiableSummaryId",
+      ]
+      label = "Prepare Liable Summary Info"
+      name = "Prepare_Liable_Summary_Info"
+      sourceName = "Calculate_Billing_Amount"
+    },
+  ]
+  dataSpaceApiName = "default"
+  datasources = [
+    {
+      fields = [
+        {
+          alias = "EndDate"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "EndDateTime"
+        },
+        {
+          alias = "Id"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+        {
+          alias = "StartDate"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "StartDateTime"
+        },
+        {
+          alias = "Status"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Status"
+        },
+      ]
+      label = "Liable Summary"
+      name = "Liable_Summary"
+      sourceName = "UsageBillingPeriodItem"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "Id"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+        {
+          alias = "NetUnitRate"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "NetUnitRate"
+        },
+        {
+          alias = "UsageEntitlementBucketId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageEntitlementBucketId"
+        },
+        {
+          alias = "UsageResourceId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageResourceId"
+        },
+        {
+          alias = "Status"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Status"
+        },
+        {
+          alias = "TotalAmount"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "TotalAmount"
+        },
+      ]
+      label = "Ratable Summary"
+      name = "Ratable_Summary"
+      sourceName = "UsageRatableSummary"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "NetUnitRate"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "NetUnitRate"
+        },
+        {
+          alias = "UsageRatableSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageRatableSummaryId"
+        },
+      ]
+      label = "Usage Ratable Summary Commitment Asset Rate"
+      name = "Usage_Ratable_Summary_Commitment_Asset_Rate"
+      sourceName = "UsageRatableSumCmtAssetRt"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "OverageUnits"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "OverageUnits"
+        },
+        {
+          alias = "ConsumptionUnits"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "ConsumptionUnits"
+        },
+        {
+          alias = "Status"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Status"
+        },
+        {
+          alias = "UomId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UomId"
+        },
+        {
+          alias = "UsageEntitlementBucketId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageEntitlementBucketId"
+        },
+        {
+          alias = "Id"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+        {
+          alias = "RatableSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "RatableSummaryId"
+        },
+        {
+          alias = "LiableSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "LiableSummaryId"
+        },
+      ]
+      label = "Usage Summary"
+      name = "Usage_Summary"
+      sourceName = "UsageSummary"
+      type = "StandardObject"
+    },
+  ]
+  definitionRunMode = "Batch"
+  doesGenAllFailedRecords = false
+  executionPlatformObjectType = "None"
+  executionPlatformType = "CRMA"
+  filters = [
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "RatableSummaryStatus"
+          value = "RatingComplete"
+        },
+        {
+          operator = "Equals"
+          sequence = 2
+          sourceFieldName = "RatableSummaryStatus"
+          value = "InProgress"
+        },
+      ]
+      filterCondition = "1 OR 2"
+      isDynamicFilter = false
+      label = "FilterRatedAndInProgressRatableSummaries"
+      name = "FilterRatedAndInProgressRatableSummaries"
+      sourceName = "LS_US_RS_All_Min_Cmt_Rate_Join"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "RatableSummaryStatus"
+          value = "RatingComplete"
+        },
+      ]
+      filterCondition = "1"
+      isDynamicFilter = false
+      label = "FilterRatedRatableSummaries"
+      name = "FilterRatedRatableSummaries"
+      sourceName = "LS_US_RS_All_Min_Cmt_Rate_Join"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "Status"
+          value = "New"
+        },
+        {
+          operator = "Equals"
+          sequence = 2
+          sourceFieldName = "Status"
+          value = "LiableSummaryComplete"
+        },
+        {
+          operator = "Equals"
+          sequence = 3
+          sourceFieldName = "Status"
+          value = "InProgress"
+        },
+      ]
+      filterCondition = "1 OR 2 OR 3"
+      isDynamicFilter = false
+      label = "Filter Only Eligible Liable Summary"
+      name = "Filter_Only_Eligible_Liable_Summary"
+      sourceName = "Liable_Summary"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "UpdatedStatus"
+          value = "ReadyForInvoicing"
+        },
+      ]
+      filterCondition = "1"
+      isDynamicFilter = false
+      label = "Filter Only Ready For Invoicing"
+      name = "Filter_Only_Ready_For_Invoicing"
+      sourceName = "Update_Liable_Summary_Status"
+    },
+  ]
+  isTemplate = false
+  joins = [
+    {
+      fields = [
+        {
+          alias = "LiableSummaryId"
+          sourceFieldName = "LiableSummaryId"
+          sourceName = "Prepare_Liable_Summary_Info"
+        },
+        {
+          alias = "RatedAndInProgressRatableSummaries"
+          sourceFieldName = "RatedAndInProgressRatableSummaries"
+          sourceName = "Prepare_Liable_Summary_Info"
+        },
+        {
+          alias = "RatedRatableSummary"
+          sourceFieldName = "RatedRatableSummary"
+          sourceName = "Count_Total_Rated_Ratable_Summaries"
+        },
+        {
+          alias = "TotalAmount"
+          sourceFieldName = "TotalBillingAmount"
+          sourceName = "Prepare_Liable_Summary_Info"
+        },
+        {
+          alias = "TotalOverage"
+          sourceFieldName = "TotalOverage"
+          sourceName = "Prepare_Liable_Summary_Info"
+        },
+        {
+          alias = "TotalUsage"
+          sourceFieldName = "TotalUsage"
+          sourceName = "Prepare_Liable_Summary_Info"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "LiableSummaryId"
+          secondarySourceFieldName = "LiableSummaryId"
+        },
+      ]
+      label = "Join Liable Summaries"
+      name = "Join_Liable_Summaries"
+      primarySourceName = "Prepare_Liable_Summary_Info"
+      secondarySourceName = "Count_Total_Rated_Ratable_Summaries"
+      type = "LeftOuter"
+    },
+    {
+      fields = [
+        {
+          alias = "ConsumptionUnits"
+          sourceFieldName = "ConsumptionUnits"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "EndDateTime"
+          sourceFieldName = "EndDate"
+          sourceName = "Filter_Only_Eligible_Liable_Summary"
+        },
+        {
+          alias = "Id"
+          sourceFieldName = "Id"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "LiableSummaryId"
+          sourceFieldName = "LiableSummaryId"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "OverageUnits"
+          sourceFieldName = "OverageUnits"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "RatableSummaryId"
+          sourceFieldName = "RatableSummaryId"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "StartDateTime"
+          sourceFieldName = "StartDate"
+          sourceName = "Filter_Only_Eligible_Liable_Summary"
+        },
+        {
+          alias = "Status"
+          sourceFieldName = "Status"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "UomId"
+          sourceFieldName = "UomId"
+          sourceName = "Usage_Summary"
+        },
+        {
+          alias = "UsageEntitlementBucketId"
+          sourceFieldName = "UsageEntitlementBucketId"
+          sourceName = "Usage_Summary"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "Id"
+          secondarySourceFieldName = "LiableSummaryId"
+        },
+      ]
+      label = "LS_US_Join"
+      name = "LS_US_Join"
+      primarySourceName = "Filter_Only_Eligible_Liable_Summary"
+      secondarySourceName = "Usage_Summary"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "ConsumptionUnits"
+          sourceFieldName = "ConsumptionUnits"
+          sourceName = "LS_US_Join"
+        },
+        {
+          alias = "Id"
+          sourceFieldName = "Id"
+          sourceName = "LS_US_Join"
+        },
+        {
+          alias = "LiableSummaryId"
+          sourceFieldName = "LiableSummaryId"
+          sourceName = "LS_US_Join"
+        },
+        {
+          alias = "NetUnitRate"
+          sourceFieldName = "NetUnitRate"
+          sourceName = "Ratable_Summary"
+        },
+        {
+          alias = "OverageUnits"
+          sourceFieldName = "OverageUnits"
+          sourceName = "LS_US_Join"
+        },
+        {
+          alias = "RatableSummaryId"
+          sourceFieldName = "RatableSummaryId"
+          sourceName = "LS_US_Join"
+        },
+        {
+          alias = "RatableSummaryStatus"
+          sourceFieldName = "Status"
+          sourceName = "Ratable_Summary"
+        },
+        {
+          alias = "TotalAmount"
+          sourceFieldName = "TotalAmount"
+          sourceName = "Ratable_Summary"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "RatableSummaryId"
+          secondarySourceFieldName = "Id"
+        },
+      ]
+      label = "LS_US_RS_All_Join"
+      name = "LS_US_RS_All_Join"
+      primarySourceName = "LS_US_Join"
+      secondarySourceName = "Ratable_Summary"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "CmtNetUnitRate"
+          sourceFieldName = "MinNetUnitRate"
+          sourceName = "Minimum_Commitment_Rate_per_Ratable_Summary"
+        },
+        {
+          alias = "ConsumptionUnits"
+          sourceFieldName = "ConsumptionUnits"
+          sourceName = "LS_US_RS_All_Join"
+        },
+        {
+          alias = "Id"
+          sourceFieldName = "Id"
+          sourceName = "LS_US_RS_All_Join"
+        },
+        {
+          alias = "LiableSummaryId"
+          sourceFieldName = "LiableSummaryId"
+          sourceName = "LS_US_RS_All_Join"
+        },
+        {
+          alias = "NetUnitRate"
+          sourceFieldName = "NetUnitRate"
+          sourceName = "LS_US_RS_All_Join"
+        },
+        {
+          alias = "OverageUnits"
+          sourceFieldName = "OverageUnits"
+          sourceName = "LS_US_RS_All_Join"
+        },
+        {
+          alias = "RatableSummaryId"
+          sourceFieldName = "RatableSummaryId"
+          sourceName = "LS_US_RS_All_Join"
+        },
+        {
+          alias = "RatableSummaryStatus"
+          sourceFieldName = "RatableSummaryStatus"
+          sourceName = "LS_US_RS_All_Join"
+        },
+        {
+          alias = "TotalAmount"
+          sourceFieldName = "TotalAmount"
+          sourceName = "LS_US_RS_All_Join"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "RatableSummaryId"
+          secondarySourceFieldName = "UsageRatableSummaryId"
+        },
+      ]
+      label = "LS_US_RS_All_Min_Cmt_Rate_Join"
+      name = "LS_US_RS_All_Min_Cmt_Rate_Join"
+      primarySourceName = "LS_US_RS_All_Join"
+      secondarySourceName = "Minimum_Commitment_Rate_per_Ratable_Summary"
+      type = "LeftOuter"
+    },
+    {
+      fields = [
+        {
+          alias = "Id"
+          sourceFieldName = "Id"
+          sourceName = "FilterRatedRatableSummaries"
+        },
+        {
+          alias = "LiableSummaryId"
+          sourceFieldName = "LiableSummaryId"
+          sourceName = "FilterRatedRatableSummaries"
+        },
+        {
+          alias = "UsageSummaryStatus"
+          sourceFieldName = "UsageSummaryStatus"
+          sourceName = "UpdateUsageSummaryStatus"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "LiableSummaryId"
+          secondarySourceFieldName = "LiableSummaryId"
+        },
+      ]
+      label = "US_UpdateLiableSummaryStatus_Join"
+      name = "US_UpdateLiableSummaryStatus_Join"
+      primarySourceName = "FilterRatedRatableSummaries"
+      secondarySourceName = "UpdateUsageSummaryStatus"
+      type = "Inner"
+    },
+  ]
+  label = "Create Liable Summary_v3"
+  processType = "UsageManagement"
+  status = "Active"
+  transforms = [
+    {
+      expressionFields = [
+        {
+          alias = "TotalBillingAmount"
+          dataType = "Numeric"
+          decimalPlaces = 6
+          expression = "{OverageUnits} * (IF(ISNULL({CmtNetUnitRate}) , {NetUnitRate} , {CmtNetUnitRate}))"
+          length = 10
+        },
+      ]
+      label = "Calculate Billing Amount"
+      name = "Calculate_Billing_Amount"
+      sourceName = "FilterRatedAndInProgressRatableSummaries"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "UsageSummaryStatus"
+          dataType = "Text"
+          expression = "\"LiableSummaryComplete\""
+          length = 40
+        },
+      ]
+      label = "UpdateUsageSummaryStatus"
+      name = "UpdateUsageSummaryStatus"
+      sourceName = "Filter_Only_Ready_For_Invoicing"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "UpdatedStatus"
+          dataType = "Text"
+          expression = "IF(ISNULL({RatedRatableSummary}) , \"InProgress\", IF({RatedRatableSummary} == {RatedAndInProgressRatableSummaries} , \"ReadyForInvoicing\", \"InProgress\" ))"
+          length = 40
+        },
+      ]
+      label = "Update Liable Summary Status"
+      name = "Update_Liable_Summary_Status"
+      sourceName = "Join_Liable_Summaries"
+      transformationType = "Expression"
+    },
+  ]
+  writebacks = [
+    {
+      canWrtbckToNonEditableFields = false
+      fields = [
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "LiableSummaryId"
+          targetFieldName = "Id"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "TotalAmount"
+          targetFieldName = "OverageAmount"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "TotalUsage"
+          targetFieldName = "TotalUsedQuantity"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "UpdatedStatus"
+          targetFieldName = "Status"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "TotalOverage"
+          targetFieldName = "OverageQuantity"
+        },
+      ]
+      isChangedRow = false
+      isExistingDataset = false
+      label = "Liable Summary Writeback"
+      name = "Liable_Summary_Writeback"
+      operationType = "Update"
+      shouldCreateTargetObject = false
+      sourceName = "Update_Liable_Summary_Status"
+      storageType = "sObject"
+      targetObjectName = "UsageBillingPeriodItem"
+      writebackSequence = 1
+      writebackUser = "005bm00000QKE6HAAX"
+    },
+    {
+      canWrtbckToNonEditableFields = false
+      fields = [
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "Id"
+          targetFieldName = "Id"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "UsageSummaryStatus"
+          targetFieldName = "Status"
+        },
+      ]
+      isChangedRow = false
+      isExistingDataset = false
+      label = "Usage Summary WriteBack"
+      name = "Usage_Summary_WriteBack"
+      operationType = "Update"
+      shouldCreateTargetObject = false
+      sourceName = "US_UpdateLiableSummaryStatus_Join"
+      storageType = "sObject"
+      targetObjectName = "UsageSummary"
+      writebackSequence = 2
+      writebackUser = "005bm00000QKE6HAAX"
+    },
+  ]
+  fullName = "Create_Liable_Summary_v3"
+  _alias = "Create Liable Summary_v3"
+}

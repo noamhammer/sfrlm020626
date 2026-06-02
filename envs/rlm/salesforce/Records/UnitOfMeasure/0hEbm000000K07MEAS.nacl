@@ -1,0 +1,13 @@
+salesforce.UnitOfMeasure "0hEbm000000K07MEAS" {
+  ConversionFactor = 0.001
+  Description = "Millilitres"
+  Name = "Millilitres"
+  RoundingMethod = "Down"
+  Scale = 5
+  Sequence = 4
+  Status = "Active"
+  Type = "Litre"
+  UnitCode = "Millilitres"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.Litre
+  _alias = "Millilitres"
+}

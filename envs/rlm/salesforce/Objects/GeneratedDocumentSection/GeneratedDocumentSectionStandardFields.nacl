@@ -1,0 +1,119 @@
+type salesforce.GeneratedDocumentSection {
+  salesforce.LongTextArea DisplayHeaderFontStyle {
+    apiName = "GeneratedDocumentSection.DisplayHeaderFontStyle"
+    label = "Display Header Font Style"
+    length = 131072
+  }
+  salesforce.Lookup DocumentTemplateClauseId {
+    apiName = "GeneratedDocumentSection.DocumentTemplateClauseId"
+    label = "Document Clause ID"
+    relationshipName = "DocumentTemplateClause"
+  }
+  salesforce.Lookup DocumentTemplateSectionId {
+    apiName = "GeneratedDocumentSection.DocumentTemplateSectionId"
+    label = "Document Template Section ID"
+    relationshipName = "DocumentTemplateSection"
+  }
+  salesforce.MasterDetail GeneratedDocumentId {
+    apiName = "GeneratedDocumentSection.GeneratedDocumentId"
+    label = "Generated Document ID"
+    _required = true
+    relationshipName = "GeneratedDocument"
+  }
+  salesforce.Checkbox IsBeginSplitSection {
+    apiName = "GeneratedDocumentSection.IsBeginSplitSection"
+    label = "Begin Split Section"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsEndSplitSection {
+    apiName = "GeneratedDocumentSection.IsEndSplitSection"
+    label = "End Split Section"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "GeneratedDocumentSection.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea SectionContent {
+    apiName = "GeneratedDocumentSection.SectionContent"
+    label = "Section Content"
+    length = 131072
+  }
+  salesforce.Number SectionOrder {
+    apiName = "GeneratedDocumentSection.SectionOrder"
+    label = "Section Order"
+    scale = 0
+    precision = 4
+    unique = false
+  }
+  salesforce.LongTextArea SectionTypeSignatureContent {
+    apiName = "GeneratedDocumentSection.SectionTypeSignatureContent"
+    label = "Section Type Signature Content"
+    length = 32768
+  }
+  salesforce.Number SplitSectionSequenceNumber {
+    apiName = "GeneratedDocumentSection.SplitSectionSequenceNumber"
+    label = "Split Section Sequence Number"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.LongTextArea TemplateSectionContent {
+    apiName = "GeneratedDocumentSection.TemplateSectionContent"
+    label = "Template Section Content"
+    length = 131072
+  }
+  salesforce.LongTextArea TokenList {
+    apiName = "GeneratedDocumentSection.TokenList"
+    label = "Token List"
+    length = 131072
+  }
+  salesforce.LongTextArea XmlContent {
+    apiName = "GeneratedDocumentSection.XmlContent"
+    label = "XML Content"
+    length = 131072
+  }
+  serviceid Id {
+    apiName = "GeneratedDocumentSection.Id"
+    label = "Generated Document Section ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "GeneratedDocumentSection.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "GeneratedDocumentSection.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "GeneratedDocumentSection.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "GeneratedDocumentSection.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "GeneratedDocumentSection.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "GeneratedDocumentSection.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,118 @@
+salesforce.Layout AttributeAdjustmentCondition_Attribute_Adjustment_Condition_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeAdjustmentCondition.field.AttributeBasedAdjRuleId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributeAdjustmentCondition.field.ProductId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeAdjustmentCondition.field.AttributeDefinitionId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ConditionDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeAdjustmentCondition.field.StringValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeAdjustmentCondition.field.DateTimeValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeAdjustmentCondition.field.DoubleValue
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeAdjustmentCondition.field.Operator
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeAdjustmentCondition.field.BooleanValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeAdjustmentCondition.field.IntegerValue
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeAdjustmentCondition.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeAdjustmentCondition.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeAdjustmentCondition.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AttributeAdjustmentCondition-Attribute Adjustment Condition Layout"
+  _parent = [
+    salesforce.AttributeAdjustmentCondition,
+  ]
+  _alias = "AttributeAdjustmentCondition-Attribute Adjustment Condition Layout"
+}

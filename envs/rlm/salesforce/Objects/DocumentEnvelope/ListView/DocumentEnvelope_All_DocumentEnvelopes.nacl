@@ -1,0 +1,9 @@
+salesforce.ListView DocumentEnvelope_All_DocumentEnvelopes {
+  fullName = "DocumentEnvelope.All_DocumentEnvelopes"
+  filterScope = "Everything"
+  label = "allDocumentEnvelopes"
+  _parent = [
+    salesforce.DocumentEnvelope,
+  ]
+  _alias = "allDocumentEnvelopes"
+}

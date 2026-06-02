@@ -1,0 +1,13 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEqTEAX" {
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Scanner
+  AttributeNameOverride = "Scanner"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Scanner"
+  ProductClassificationId = salesforce.ProductClassification.instance.PLAN
+  Sequence = 0
+  Status = "Active"
+  _alias = "Scanner"
+}

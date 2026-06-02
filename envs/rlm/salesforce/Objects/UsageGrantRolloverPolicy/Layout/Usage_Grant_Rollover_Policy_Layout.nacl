@@ -1,0 +1,96 @@
+salesforce.Layout UsageGrantRolloverPolicy_Usage_Grant_Rollover_Policy_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageGrantRolloverPolicy.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageGrantRolloverPolicy.field.Code
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageGrantRolloverPolicy.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageGrantRolloverPolicy.field.IsRolloverAllowed
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageGrantRolloverPolicy.field.ShouldAllowRolloverExpiry
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageGrantRolloverPolicy.field.MaximumRolloverCount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRolloverPolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRolloverPolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRolloverPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRolloverPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageGrantRolloverPolicy-Usage Grant Rollover Policy Layout"
+  _parent = [
+    salesforce.UsageGrantRolloverPolicy,
+  ]
+  _alias = "UsageGrantRolloverPolicy-Usage Grant Rollover Policy Layout"
+}

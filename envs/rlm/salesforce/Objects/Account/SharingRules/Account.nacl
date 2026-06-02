@@ -1,0 +1,25 @@
+salesforce.SharingRules Account {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      accountSettings = {
+        caseAccessLevel = "Edit"
+        contactAccessLevel = "Edit"
+        opportunityAccessLevel = "Edit"
+      }
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "Account"
+  _parent = [
+    salesforce.Account,
+  ]
+  _alias = "Account"
+}

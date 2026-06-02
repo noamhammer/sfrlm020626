@@ -1,0 +1,89 @@
+salesforce.Layout LegalEntyAccountingPeriod_Legal_Entity_Accounting_Period_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.LegalEntyAccountingPeriod.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.LegalEntyAccountingPeriod.field.LegalEntityId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.LegalEntyAccountingPeriod.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.LegalEntyAccountingPeriod.field.AccountingPeriodId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "CORE.USERS.FULL_NAME",
+        "TASK.LAST_UPDATE",
+      ]
+      relatedList = "RelatedHistoryList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "TASK.STATUS",
+        "TASK.PRIORITY",
+        "CORE.USERS.FULL_NAME",
+      ]
+      relatedList = "RelatedActivityList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+    {
+      relatedList = "RelatedEntityHistoryList"
+    },
+    {
+      relatedList = "RelatedFileList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "LegalEntyAccountingPeriod-Legal Entity Accounting Period Layout"
+  _parent = [
+    salesforce.LegalEntyAccountingPeriod,
+  ]
+  _alias = "LegalEntyAccountingPeriod-Legal Entity Accounting Period Layout"
+}

@@ -1,0 +1,67 @@
+salesforce.DecisionTable Price_Book_Entry_Decision_Table_v2 {
+  conditionCriteria = "1 AND 2 AND 3"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "UnitPrice"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "IsDerived"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Product2Id"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductSellingModelId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Pricebook2Id"
+      isGroupByField = true
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Id"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Price Book Entry Decision Table V2"
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Price Book Entries V2"
+  sourceObject = "PricebookEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultPricing"
+  fullName = "Price_Book_Entry_Decision_Table_v2"
+  _alias = "Price_Book_Entry_Decision_Table_v2"
+}

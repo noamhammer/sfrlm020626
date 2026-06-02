@@ -1,0 +1,115 @@
+type salesforce.ProductConfigurationRule {
+  salesforce.LongTextArea ConfigurationRuleDefinition {
+    apiName = "ProductConfigurationRule.ConfigurationRuleDefinition"
+    label = "Configuration Rule Definition"
+    length = 131072
+  }
+  salesforce.Text Description {
+    apiName = "ProductConfigurationRule.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "ProductConfigurationRule.Name"
+    label = "Rule Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductConfigurationRule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist ProcessScope {
+    apiName = "ProductConfigurationRule.ProcessScope"
+    label = "Rule Scope"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist RuleSubType {
+    apiName = "ProductConfigurationRule.RuleSubType"
+    label = "Usage Sub Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist RuleType {
+    apiName = "ProductConfigurationRule.RuleType"
+    label = "Usage Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Unknown TemplateType {
+    apiName = "ProductConfigurationRule.TemplateType"
+  }
+  serviceid Id {
+    apiName = "ProductConfigurationRule.Id"
+    label = "Product Configuration Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductConfigurationRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductConfigurationRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductConfigurationRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductConfigurationRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductConfigurationRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductConfigurationRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductConfigurationRule.Status"
+    label = "Status"
+    restricted = true
+  }
+  salesforce.Number Sequence {
+    apiName = "ProductConfigurationRule.Sequence"
+    label = "Sequence"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.DateTime EffectiveFromDate {
+    apiName = "ProductConfigurationRule.EffectiveFromDate"
+    label = "Effective From"
+  }
+  salesforce.DateTime EffectiveToDate {
+    apiName = "ProductConfigurationRule.EffectiveToDate"
+    label = "Effective To"
+  }
+  salesforce.Text ApiName {
+    apiName = "ProductConfigurationRule.ApiName"
+    label = "API Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+}

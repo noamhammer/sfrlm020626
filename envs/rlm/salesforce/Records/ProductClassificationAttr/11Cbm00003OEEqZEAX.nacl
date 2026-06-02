@@ -1,0 +1,14 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEqZEAX" {
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.POS_Type@s
+  AttributeNameOverride = "POS Type"
+  DefaultValue = "Multichannel POS"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "POS Type"
+  ProductClassificationId = salesforce.ProductClassification.instance.RETPOS
+  Sequence = 0
+  Status = "Active"
+  _alias = "POS Type"
+}

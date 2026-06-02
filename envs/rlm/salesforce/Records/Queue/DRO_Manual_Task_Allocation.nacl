@@ -1,0 +1,19 @@
+salesforce.Queue DRO_Manual_Task_Allocation {
+  doesSendEmailToMembers = false
+  name = "DRO Manual Task Allocation"
+  queueMembers = {
+    users = {
+      user = "noam.hammer@salto.io"
+    }
+  }
+  queueSobject = [
+    {
+      sobjectType = "FulfillmentStep"
+    },
+    {
+      sobjectType = "Task"
+    },
+  ]
+  fullName = "DRO_Manual_Task_Allocation"
+  _alias = "DRO_Manual_Task_Allocation"
+}

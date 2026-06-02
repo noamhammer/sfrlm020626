@@ -1,0 +1,74 @@
+type salesforce.ProductClassification {
+  salesforce.Text Code {
+    apiName = "ProductClassification.Code"
+    label = "Code"
+    _required = true
+    length = 80
+    unique = true
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "ProductClassification.Name"
+    label = "Product Classification Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductClassification.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentProductClassificationId {
+    apiName = "ProductClassification.ParentProductClassificationId"
+    label = "Product Classification ID"
+    relationshipName = "ParentProductClassification"
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductClassification.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductClassification.Id"
+    label = "Product Classification ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductClassification.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductClassification.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductClassification.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductClassification.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductClassification.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductClassification.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

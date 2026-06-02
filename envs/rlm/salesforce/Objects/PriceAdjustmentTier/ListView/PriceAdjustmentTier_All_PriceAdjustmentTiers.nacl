@@ -1,0 +1,9 @@
+salesforce.ListView PriceAdjustmentTier_All_PriceAdjustmentTiers {
+  fullName = "PriceAdjustmentTier.All_PriceAdjustmentTiers"
+  filterScope = "Everything"
+  label = "All Price Adjustment Tiers"
+  _parent = [
+    salesforce.PriceAdjustmentTier,
+  ]
+  _alias = "All Price Adjustment Tiers"
+}

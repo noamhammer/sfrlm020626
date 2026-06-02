@@ -1,0 +1,88 @@
+salesforce.Layout UsageOveragePolicy_Usage_Overage_Policy_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageOveragePolicy.field.Name
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageOveragePolicy.field.OverageChargeable
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageOveragePolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageOveragePolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageOveragePolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageOveragePolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageOveragePolicy-Usage Overage Policy Layout"
+  _parent = [
+    salesforce.UsageOveragePolicy,
+  ]
+  _alias = "UsageOveragePolicy-Usage Overage Policy Layout"
+}

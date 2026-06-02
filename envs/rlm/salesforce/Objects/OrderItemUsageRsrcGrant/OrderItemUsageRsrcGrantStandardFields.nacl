@@ -1,0 +1,103 @@
+type salesforce.OrderItemUsageRsrcGrant {
+  salesforce.Number GrantQuantity {
+    apiName = "OrderItemUsageRsrcGrant.GrantQuantity"
+    label = "Grant Quantity"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist GrantType {
+    apiName = "OrderItemUsageRsrcGrant.GrantType"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "OrderItemUsageRsrcGrant.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.MasterDetail OrderItemId {
+    apiName = "OrderItemUsageRsrcGrant.OrderItemId"
+    label = "Order Product ID"
+    _required = true
+    relationshipName = "OrderItem"
+  }
+  salesforce.Lookup ProductUsageGrantId {
+    apiName = "OrderItemUsageRsrcGrant.ProductUsageGrantId"
+    label = "Product Usage Grant ID"
+    relationshipName = "ProductUsageGrant"
+  }
+  salesforce.Lookup TokenResourceId {
+    apiName = "OrderItemUsageRsrcGrant.TokenResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "TokenResource"
+  }
+  salesforce.Lookup UsageGrantRefreshPolicyId {
+    apiName = "OrderItemUsageRsrcGrant.UsageGrantRefreshPolicyId"
+    label = "Usage Grant Refresh Policy ID"
+    relationshipName = "UsageGrantRefreshPolicy"
+  }
+  salesforce.Lookup UsageGrantRolloverPolicyId {
+    apiName = "OrderItemUsageRsrcGrant.UsageGrantRolloverPolicyId"
+    label = "Usage Grant Rollover Policy ID"
+    relationshipName = "UsageGrantRolloverPolicy"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "OrderItemUsageRsrcGrant.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  salesforce.Number ValidityPeriodTerm {
+    apiName = "OrderItemUsageRsrcGrant.ValidityPeriodTerm"
+    label = "Validity Period Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist ValidityPeriodUnit {
+    apiName = "OrderItemUsageRsrcGrant.ValidityPeriodUnit"
+    label = "Validity Period Unit"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "OrderItemUsageRsrcGrant.Id"
+    label = "Order Product Usage Resource Grant ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItemUsageRsrcGrant.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItemUsageRsrcGrant.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItemUsageRsrcGrant.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItemUsageRsrcGrant.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItemUsageRsrcGrant.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItemUsageRsrcGrant.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

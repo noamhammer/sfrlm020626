@@ -1,0 +1,9 @@
+salesforce.ObjectStateTransitionAction "0pNbm000000IHNZEA4" {
+  DisplaySequence = 3
+  IsActive = true
+  Name = "AwaitingSignature_To_Canceled"
+  ObjectStateActionDefinitionId = salesforce.ObjectStateActionDefinition.instance.0OJbm000000KgnuGAC
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ObjectStateTransitionId = salesforce.ObjectStateTransition.instance.0jjbm000000J7ilAAC
+  _alias = "AwaitingSignature_To_Canceled"
+}

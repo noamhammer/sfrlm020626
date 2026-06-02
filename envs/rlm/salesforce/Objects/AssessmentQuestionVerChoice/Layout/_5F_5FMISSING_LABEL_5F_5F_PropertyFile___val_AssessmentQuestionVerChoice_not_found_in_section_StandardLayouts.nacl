@@ -1,0 +1,59 @@
+salesforce.Layout AssessmentQuestionVerChoice__5F_5FMISSING_LABEL_5F_5F_PropertyFile___val_AssessmentQuestionVerChoice_not_found_in_section_StandardLayouts@bppsppssbsssssss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentQuestionVerChoice.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentQuestionVerChoice.field.AssessmentQuestionVersionId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentQuestionVerChoice.field.DisplayOrder
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentQuestionVerChoice.field.Key
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentQuestionVerChoice.field.Icon
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AssessmentQuestionVerChoice-%5F%5FMISSING LABEL%5F%5F PropertyFile - val AssessmentQuestionVerChoice not found in section StandardLayouts"
+  _parent = [
+    salesforce.AssessmentQuestionVerChoice,
+  ]
+  _alias = "AssessmentQuestionVerChoice-%5F%5FMISSING LABEL%5F%5F PropertyFile - val AssessmentQuestionVerChoice not found in section StandardLayouts"
+}

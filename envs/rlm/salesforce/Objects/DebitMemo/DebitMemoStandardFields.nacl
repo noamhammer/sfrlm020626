@@ -1,0 +1,161 @@
+type salesforce.DebitMemo {
+  salesforce.Lookup AccountId {
+    apiName = "DebitMemo.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Unknown CorpCrcyCnvTotAmt {
+    apiName = "DebitMemo.CorpCrcyCnvTotAmt"
+  }
+  salesforce.Number CorpCrcyCnvTotChargeAmt {
+    apiName = "DebitMemo.CorpCrcyCnvTotChargeAmt"
+    label = "Corporate Currency Converted Total Charge Amount"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Date CorporateCurrencyCvsnDate {
+    apiName = "DebitMemo.CorporateCurrencyCvsnDate"
+    label = "Corporate Currency Conversion Date"
+  }
+  salesforce.Number CorporateCurrencyCvsnRate {
+    apiName = "DebitMemo.CorporateCurrencyCvsnRate"
+    label = "Corporate Currency Conversion Rate"
+    scale = 10
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Description {
+    apiName = "DebitMemo.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown FuncCrcyCnvTotAmt {
+    apiName = "DebitMemo.FuncCrcyCnvTotAmt"
+  }
+  salesforce.Unknown FuncCrcyCnvTotChargeAmt {
+    apiName = "DebitMemo.FuncCrcyCnvTotChargeAmt"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnDate {
+    apiName = "DebitMemo.FunctionalCurrencyCvsnDate"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnRate {
+    apiName = "DebitMemo.FunctionalCurrencyCvsnRate"
+  }
+  salesforce.Picklist InvoiceGenerationStatus {
+    apiName = "DebitMemo.InvoiceGenerationStatus"
+    label = "Invoice Generation Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup InvoiceMatchingRefKeyId {
+    apiName = "DebitMemo.InvoiceMatchingRefKeyId"
+    inlineHelpText = "Enter a product ID or asset ID that’s related to the Debit Memo. This value, along with the account, currency, and legal entity of the Debit Memo, is used to identify an invoice with the same details. The Debit Memo Line is then added as an invoice line to the invoice. For example, for a Debit Memo that's created to collect a late payment fee for a subscription, enter the product ID or asset ID of the subscription."
+    label = "Invoice Matching Reference Key ID"
+    relationshipName = "InvoiceMatchingRefKey"
+  }
+  salesforce.Text InvoiceMatchingRefName {
+    apiName = "DebitMemo.InvoiceMatchingRefName"
+    inlineHelpText = "Enter a product name that's related to the Debit Memo. This name, along with the account, currency, and legal entity of the Debit Memo, is used to identify an invoice with the same details. The Debit Memo Line is then added as an invoice line to the invoice. For example, for a Debit Memo that's created to collect a late payment fee for a subscription, enter a product name of the subscription."
+    label = "Invoice Matching Reference Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsManuallyProcessed {
+    apiName = "DebitMemo.IsManuallyProcessed"
+    inlineHelpText = "Select the checkbox if the Debit Memo was processed manually. You can’t deselect the checkbox after it’s selected."
+    label = "Manually Processed"
+    defaultValue = false
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "DebitMemo.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Date NextBillingDate {
+    apiName = "DebitMemo.NextBillingDate"
+    inlineHelpText = "This date determines when Debit Memo Lines are converted to invoice lines."
+    label = "Next Billing Date"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DebitMemo.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Date PostedDate {
+    apiName = "DebitMemo.PostedDate"
+    label = "Posted Date"
+  }
+  salesforce.Picklist ReasonCode {
+    apiName = "DebitMemo.ReasonCode"
+    label = "Reason Code"
+  }
+  salesforce.Lookup ReferenceRecordId {
+    apiName = "DebitMemo.ReferenceRecordId"
+  }
+  salesforce.Picklist Status {
+    apiName = "DebitMemo.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Unknown TotalAmount {
+    apiName = "DebitMemo.TotalAmount"
+  }
+  salesforce.Summary TotalChargeAmount {
+    apiName = "DebitMemo.TotalChargeAmount"
+    label = "Total Charge Amount"
+  }
+  salesforce.Unknown TotalTaxAmount {
+    apiName = "DebitMemo.TotalTaxAmount"
+  }
+  serviceid Id {
+    apiName = "DebitMemo.Id"
+    label = "Debit Memo ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DebitMemo.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber DocumentNumber {
+    apiName = "DebitMemo.DocumentNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DebitMemo.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DebitMemo.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DebitMemo.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DebitMemo.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DebitMemo.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

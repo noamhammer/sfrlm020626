@@ -1,0 +1,9 @@
+salesforce.ProductSellingModel "0jPbm000000Gsm6EAC" {
+  DoesAutoRenewAssetByDefault = false
+  Name = "Term Based - Monthly"
+  PricingTerm = 1
+  PricingTermUnit = "Months"
+  SellingModelType = "TermDefined"
+  Status = "Active"
+  _alias = "Term Based - Monthly"
+}

@@ -1,0 +1,74 @@
+salesforce.Layout EmpUserProvisionProcessErr_Employee_User_Provisioning_Process_Error_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.EmpUserProvisionProcessErr.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.EmpUserProvisionProcessErr.field.ErrorCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.EmpUserProvisionProcessErr.field.ErrorMessage
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.EmpUserProvisionProcessErr.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.EmpUserProvisionProcessErr.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "EmpUserProvisionProcessErr-Employee User Provisioning Process Error Layout"
+  _parent = [
+    salesforce.EmpUserProvisionProcessErr,
+  ]
+  _alias = "EmpUserProvisionProcessErr-Employee User Provisioning Process Error Layout"
+}

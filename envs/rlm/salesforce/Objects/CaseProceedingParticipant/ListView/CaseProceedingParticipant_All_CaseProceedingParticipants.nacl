@@ -1,0 +1,9 @@
+salesforce.ListView CaseProceedingParticipant_All_CaseProceedingParticipants {
+  fullName = "CaseProceedingParticipant.All_CaseProceedingParticipants"
+  filterScope = "Everything"
+  label = "allCaseProceedingParticipants"
+  _parent = [
+    salesforce.CaseProceedingParticipant,
+  ]
+  _alias = "allCaseProceedingParticipants"
+}

@@ -1,0 +1,77 @@
+salesforce.Flow Update_Quote_Status {
+  fullName = "Update_Quote_Status"
+  apiVersion = 62
+  areMetricsLoggedToDataCloud = false
+  environments = "Default"
+  interviewLabel = "Update Quote Status {!$Flow.CurrentDateTime}"
+  label = "Update Quote Status"
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "AUTO_LAYOUT_CANVAS"
+      }
+    },
+    {
+      name = "OriginBuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+  ]
+  processType = "AutoLaunchedFlow"
+  recordUpdates = [
+    {
+      name = "Update_Records_1"
+      label = "Update Records"
+      filterLogic = "and"
+      filters = [
+        {
+          field = salesforce.Quote.field.Id
+          operator = "EqualTo"
+          value = {
+            elementReference = "quoteId"
+          }
+        },
+      ]
+      inputAssignments = [
+        {
+          field = salesforce.Quote.field.Status
+          value = {
+            elementReference = "status"
+          }
+        },
+      ]
+      object = salesforce.Quote
+    },
+  ]
+  start = {
+    connector = {
+      targetReference = "Update_Records_1"
+    }
+  }
+  status = "Active"
+  variables = [
+    {
+      name = "quoteId"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+    },
+    {
+      name = "status"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+    },
+  ]
+  _alias = "Update Quote Status"
+}

@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkX9GAK" {
+  Category = "Usage"
+  Code = "API003"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07FEAS
+  Name = "User Sessions"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNldAAG
+  _alias = "User Sessions"
+}

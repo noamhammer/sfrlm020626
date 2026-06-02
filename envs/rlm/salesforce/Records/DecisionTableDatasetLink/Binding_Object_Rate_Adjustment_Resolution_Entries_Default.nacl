@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Binding_Object_Rate_Adjustment_Resolution_Entries_Default {
+  decisionTableName = "Binding_Object_Rate_Adjustment_Resolution_Entries"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "BindingObjectRateAdjustment"
+  fullName = "Binding_Object_Rate_Adjustment_Resolution_Entries_Default"
+  _alias = "Binding_Object_Rate_Adjustment_Resolution_Entries_Default"
+}

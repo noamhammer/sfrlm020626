@@ -1,0 +1,7 @@
+salesforce.SharingRules UsageResource {
+  fullName = "UsageResource"
+  _parent = [
+    salesforce.UsageResource,
+  ]
+  _alias = "UsageResource"
+}

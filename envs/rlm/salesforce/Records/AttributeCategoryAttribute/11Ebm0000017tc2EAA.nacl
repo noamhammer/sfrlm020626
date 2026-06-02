@@ -1,0 +1,5 @@
+salesforce.AttributeCategoryAttribute "11Ebm0000017tc2EAA" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Storage
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Storage
+  _alias = "Storage Storage"
+}

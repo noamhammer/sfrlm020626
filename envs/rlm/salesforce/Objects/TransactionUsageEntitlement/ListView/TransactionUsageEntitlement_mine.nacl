@@ -1,0 +1,19 @@
+salesforce.ListView TransactionUsageEntitlement_mine {
+  fullName = "TransactionUsageEntitlement.mine"
+  columns = [
+    salesforce.TransactionUsageEntitlement.field.Name,
+    "GrantBindingTarget",
+    "UsageResource",
+    salesforce.TransactionUsageEntitlement.field.TransactionQuantity,
+    salesforce.TransactionUsageEntitlement.field.EntitlementQuantity,
+    "EntitlementUom",
+    "Asset",
+    salesforce.TransactionUsageEntitlement.field.DrawdownOrder,
+  ]
+  filterScope = "Mine"
+  label = "My Transaction Usage Entitlements"
+  _parent = [
+    salesforce.TransactionUsageEntitlement,
+  ]
+  _alias = "My Transaction Usage Entitlements"
+}

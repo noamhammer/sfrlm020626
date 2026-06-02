@@ -1,0 +1,96 @@
+salesforce.Layout UsageGrantRenewalPolicy_Usage_Grant_Renewal_Policy_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageGrantRenewalPolicy.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageGrantRenewalPolicy.field.Code
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageGrantRenewalPolicy.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageGrantRenewalPolicy.field.IsRenewalAllowed
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageGrantRenewalPolicy.field.RenewalFrequency
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageGrantRenewalPolicy.field.RenewalFrequencyUnit
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRenewalPolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRenewalPolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRenewalPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageGrantRenewalPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageGrantRenewalPolicy-Usage Grant Renewal Policy Layout"
+  _parent = [
+    salesforce.UsageGrantRenewalPolicy,
+  ]
+  _alias = "UsageGrantRenewalPolicy-Usage Grant Renewal Policy Layout"
+}

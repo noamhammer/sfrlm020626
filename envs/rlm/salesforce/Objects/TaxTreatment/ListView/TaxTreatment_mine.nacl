@@ -1,0 +1,9 @@
+salesforce.ListView TaxTreatment_mine {
+  fullName = "TaxTreatment.mine"
+  filterScope = "Mine"
+  label = "My Tax Treatments"
+  _parent = [
+    salesforce.TaxTreatment,
+  ]
+  _alias = "My Tax Treatments"
+}

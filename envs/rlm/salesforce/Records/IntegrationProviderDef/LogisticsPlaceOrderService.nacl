@@ -1,0 +1,28 @@
+salesforce.IntegrationProviderDef LogisticsPlaceOrderService {
+  active = true
+  apexClass = salesforce.ApexClass.instance.LogisticsSystemAdapter
+  description = "Apex adapter to place order to logistic system"
+  developerName = "LogisticsPlaceOrderService"
+  integrationProviderAttributes = [
+    {
+      dataType = "String"
+      developerName = "Named_Credential"
+      label = "Named Credential"
+      required = true
+      stringValue = "LogisticsSystemNC"
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "Integer"
+      developerName = "TimeoutMs"
+      integerValue = 10000
+      label = "Timeout (ms)"
+      required = true
+      trueOrFalseValue = false
+    },
+  ]
+  providerLabel = "LogisticsPlaceOrderService"
+  type = "Apex"
+  fullName = "LogisticsPlaceOrderService"
+  _alias = "LogisticsPlaceOrderService"
+}

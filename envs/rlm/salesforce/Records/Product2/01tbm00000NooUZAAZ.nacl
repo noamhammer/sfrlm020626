@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUZAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.TIM0001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Propylene Glycol USP/EP is a high-purity grade of monopropylene glycol, renowned for its versatility and safety. This clear, colorless, and nearly odorless liquid is water-soluble and hygroscopic, making it ideal for a wide range of applications."
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Propylene Glycol"
+  ProductCode = "PGJK89"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07LEAS
+  IsArchived = false
+  _alias = "PGJK89 Propylene Glycol"
+}

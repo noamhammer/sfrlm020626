@@ -1,0 +1,9 @@
+salesforce.ProductSellingModel "0jPbm000000Gsm9EAC" {
+  DoesAutoRenewAssetByDefault = false
+  Name = "Evergreen - Monthly"
+  PricingTerm = 1
+  PricingTermUnit = "Months"
+  SellingModelType = "Evergreen"
+  Status = "Active"
+  _alias = "Evergreen - Monthly"
+}

@@ -1,0 +1,215 @@
+type salesforce.FulfillmentStep {
+  salesforce.DateTime ActualCompletionDate {
+    apiName = "FulfillmentStep.ActualCompletionDate"
+    label = "Actual Completion Time"
+  }
+  salesforce.DateTime ActualStartDate {
+    apiName = "FulfillmentStep.ActualStartDate"
+    label = "Actual Start Time"
+  }
+  salesforce.Lookup AssignedToId {
+    apiName = "FulfillmentStep.AssignedToId"
+    label = "Assigned To ID"
+    relationshipName = "AssignedTo"
+  }
+  salesforce.Lookup ExecuteOnRuleId {
+    apiName = "FulfillmentStep.ExecuteOnRuleId"
+    label = "Execute On Rule ID"
+    relationshipName = "ExecuteOnRule"
+  }
+  salesforce.Text ExecutionMessage {
+    apiName = "FulfillmentStep.ExecutionMessage"
+    label = "Execution Message"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup FalloutQueueId {
+    apiName = "FulfillmentStep.FalloutQueueId"
+    label = "Group ID"
+    relationshipName = "FalloutQueue"
+  }
+  salesforce.Text FlowDefinitionName {
+    apiName = "FulfillmentStep.FlowDefinitionName"
+    label = "Flow Definition Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup FlowInterviewId {
+    apiName = "FulfillmentStep.FlowInterviewId"
+    label = "Flow Interview ID"
+    relationshipName = "FlowInterview"
+  }
+  salesforce.Lookup FulfillmentPlanId {
+    apiName = "FulfillmentStep.FulfillmentPlanId"
+    label = "Fulfillment Plan ID"
+    _required = true
+    relationshipName = "FulfillmentPlan"
+  }
+  salesforce.Lookup FulfillmentStepDefinitionId {
+    apiName = "FulfillmentStep.FulfillmentStepDefinitionId"
+    label = "Fulfillment Step Definition ID"
+    relationshipName = "FulfillmentStepDefinition"
+  }
+  salesforce.Lookup IntegrationDefinitionNameId {
+    apiName = "FulfillmentStep.IntegrationDefinitionNameId"
+    label = "Integration Provider Definition ID"
+    relationshipName = "IntegrationDefinitionName"
+  }
+  salesforce.Checkbox IsSkipBranch {
+    apiName = "FulfillmentStep.IsSkipBranch"
+    label = "Skip Branch"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsVisibleByExternalUsers {
+    apiName = "FulfillmentStep.IsVisibleByExternalUsers"
+    label = "Visible By External Users"
+    defaultValue = false
+  }
+  salesforce.Summary JeopardyStatus {
+    apiName = "FulfillmentStep.JeopardyStatus"
+    label = "Jeopardy Status"
+  }
+  salesforce.Number JeopardyThreshold {
+    apiName = "FulfillmentStep.JeopardyThreshold"
+    label = "Jeopardy Threshold"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist JeopardyThresholdUnit {
+    apiName = "FulfillmentStep.JeopardyThresholdUnit"
+    label = "Jeopardy Threshold Unit"
+    restricted = true
+  }
+  salesforce.Text Name {
+    apiName = "FulfillmentStep.Name"
+    label = "Fulfillment Step Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime NextEarliestRunTime {
+    apiName = "FulfillmentStep.NextEarliestRunTime"
+    label = "Next Earliest Run Time"
+  }
+  salesforce.Text OmniscriptName {
+    apiName = "FulfillmentStep.OmniscriptName"
+    label = "Omniscript Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime PlannedCompletionDate {
+    apiName = "FulfillmentStep.PlannedCompletionDate"
+    label = "Expected Completion Time"
+  }
+  salesforce.DateTime PlannedStartDate {
+    apiName = "FulfillmentStep.PlannedStartDate"
+    label = "Expected Start Time"
+  }
+  salesforce.Unknown RequestedCompletionDate {
+    apiName = "FulfillmentStep.RequestedCompletionDate"
+  }
+  salesforce.Unknown RequestedStartDate {
+    apiName = "FulfillmentStep.RequestedStartDate"
+  }
+  salesforce.Lookup ResumeOnRuleId {
+    apiName = "FulfillmentStep.ResumeOnRuleId"
+    label = "Resume On Rule ID"
+    relationshipName = "ResumeOnRule"
+  }
+  salesforce.Number RetryAttempts {
+    apiName = "FulfillmentStep.RetryAttempts"
+    label = "Retry Attempts"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup RunAsUserId {
+    apiName = "FulfillmentStep.RunAsUserId"
+    label = "User ID"
+    relationshipName = "RunAsUser"
+  }
+  salesforce.Picklist State {
+    apiName = "FulfillmentStep.State"
+    label = "State"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist StepType {
+    apiName = "FulfillmentStep.StepType"
+    label = "Step Type"
+    restricted = true
+  }
+  salesforce.Picklist TaskAllocationType {
+    apiName = "FulfillmentStep.TaskAllocationType"
+    label = "Step Assignment Method"
+    restricted = true
+  }
+  salesforce.Lookup TaskId {
+    apiName = "FulfillmentStep.TaskId"
+    label = "Activity ID"
+    relationshipName = "Task"
+  }
+  serviceid Id {
+    apiName = "FulfillmentStep.Id"
+    label = "Fulfillment Step ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "FulfillmentStep.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentStep.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentStep.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentStep.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentStep.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentStep.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentStep.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "FulfillmentStep.UsageType"
+    label = "Usage Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text StepDefIdentifier {
+    apiName = "FulfillmentStep.StepDefIdentifier"
+    label = "Step Definition Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+}

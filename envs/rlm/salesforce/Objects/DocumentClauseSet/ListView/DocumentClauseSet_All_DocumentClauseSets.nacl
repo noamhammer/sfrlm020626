@@ -1,0 +1,9 @@
+salesforce.ListView DocumentClauseSet_All_DocumentClauseSets {
+  fullName = "DocumentClauseSet.All_DocumentClauseSets"
+  filterScope = "Everything"
+  label = "allDocumentClauseSets"
+  _parent = [
+    salesforce.DocumentClauseSet,
+  ]
+  _alias = "allDocumentClauseSets"
+}

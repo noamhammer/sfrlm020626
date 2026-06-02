@@ -1,0 +1,11 @@
+salesforce.ExplainabilityActionDefinition Waterfall {
+  actionLogSchemaType = "Other"
+  applicationSubtype = salesforce.ApplicationSubtypeDefinition.instance.Waterfall
+  applicationType = "IndustriesPricing"
+  description = "Pricing Waterfall Explainability Action Definition"
+  internal = false
+  masterLabel = "Pricing Waterfall Explainability Action Definition"
+  processType = salesforce.BusinessProcessTypeDefinition.instance.Waterfall
+  fullName = "Waterfall"
+  _alias = "Waterfall"
+}

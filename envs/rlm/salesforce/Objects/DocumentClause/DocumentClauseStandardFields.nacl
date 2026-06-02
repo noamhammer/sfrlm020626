@@ -1,0 +1,101 @@
+type salesforce.DocumentClause {
+  salesforce.LongTextArea Content {
+    apiName = "DocumentClause.Content"
+    label = "Content"
+    length = 131072
+  }
+  salesforce.Lookup ContentDocumentId {
+    apiName = "DocumentClause.ContentDocumentId"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "DocumentClause.Description"
+    label = "Description"
+    length = 131072
+  }
+  salesforce.Lookup DocumentClauseSetId {
+    apiName = "DocumentClause.DocumentClauseSetId"
+    label = "Document Clause Set ID"
+    relationshipName = "DocumentClauseSet"
+  }
+  salesforce.Picklist Format {
+    apiName = "DocumentClause.Format"
+    label = "Format"
+    restricted = true
+  }
+  salesforce.Checkbox IsAlternateClause {
+    apiName = "DocumentClause.IsAlternateClause"
+    label = "Is Alternate Clause"
+  }
+  salesforce.Picklist Language {
+    apiName = "DocumentClause.Language"
+    label = "Language"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text Name {
+    apiName = "DocumentClause.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DocumentClause.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Status {
+    apiName = "DocumentClause.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number Version {
+    apiName = "DocumentClause.Version"
+    label = "Version"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "DocumentClause.Id"
+    label = "Document Clause ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentClause.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentClause.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentClause.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentClause.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentClause.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentClause.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

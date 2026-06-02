@@ -1,0 +1,13 @@
+salesforce.CustomApplication standard__AppLauncher {
+  defaultLandingTab = "standard-home"
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  tabs = [
+    "standard-AppLauncher",
+    "standard-Quote",
+  ]
+  fullName = "standard__AppLauncher"
+  _alias = "standard__AppLauncher"
+}

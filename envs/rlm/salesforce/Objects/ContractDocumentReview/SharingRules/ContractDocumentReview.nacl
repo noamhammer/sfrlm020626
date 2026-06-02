@@ -1,0 +1,7 @@
+salesforce.SharingRules ContractDocumentReview {
+  fullName = "ContractDocumentReview"
+  _parent = [
+    salesforce.ContractDocumentReview,
+  ]
+  _alias = "ContractDocumentReview"
+}

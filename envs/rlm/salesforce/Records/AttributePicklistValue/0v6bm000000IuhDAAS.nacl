@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IuhDAAS" {
+  Code = "BUS001"
+  DisplayValue = "Business"
+  IsDefault = true
+  Name = "Business"
+  PicklistId = salesforce.AttributePicklist.instance.STPICK002
+  Sequence = 2
+  Status = "Active"
+  Value = "Business"
+  _alias = "Subscription Type Business"
+}

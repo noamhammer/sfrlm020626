@@ -1,0 +1,13 @@
+salesforce.ListView Task_DRO_Fulfilment_Queue_Task {
+  fullName = "Task.DRO_Fulfilment_Queue_Task"
+  filterScope = "Queue"
+  label = "DRO Fulfilment Queue"
+  queue = salesforce.Queue.instance.DRO_Fulfilment_Queue
+  sharedTo = {
+    allInternalUsers = ""
+  }
+  _parent = [
+    salesforce.Task,
+  ]
+  _alias = "DRO Fulfilment Queue"
+}

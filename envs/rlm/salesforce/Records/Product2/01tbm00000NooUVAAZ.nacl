@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUVAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.P001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Family = "Hardware"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Printer Paper"
+  ProductCode = "PP001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "PP001 Hardware Printer Paper"
+}

@@ -1,0 +1,254 @@
+salesforce.LightningPage Quote_Record_Page {
+  flexiPageRegions = [
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "collapsed"
+                value = "false"
+              },
+              {
+                name = "enableActionsConfiguration"
+                value = "false"
+              },
+              {
+                name = "enableActionsInNative"
+                value = "false"
+              },
+              {
+                name = "hideChatterActions"
+                value = "false"
+              },
+              {
+                name = "numVisibleActions"
+                value = "3"
+              },
+            ]
+            componentName = "force:highlightsPanel"
+            identifier = "force_highlightsPanel"
+          }
+        },
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "hideUpdateButton"
+                value = "false"
+              },
+              {
+                name = "variant"
+                value = "linear"
+              },
+            ]
+            componentName = "runtime_sales_pathassistant:pathAssistant"
+            identifier = "runtime_sales_pathassistant_pathAssistant"
+          }
+        },
+        {
+          componentInstance = {
+            componentName = "runtime_revenue_foundation:progressIndicator"
+            identifier = "runtime_revenue_foundation_progressIndicator"
+          }
+        },
+      ]
+      mode = "Replace"
+      name = "header"
+      type = "Region"
+    },
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "defaultState"
+                value = "false"
+              },
+              {
+                name = "displayTotalPriceBreakdown"
+                value = "true"
+              },
+            ]
+            componentName = "runtime_revenue_foundation:transactionSummary"
+            identifier = "runtime_revenue_foundation_transactionSummary"
+          }
+        },
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "enableSidepanel"
+                value = "true"
+              },
+            ]
+            componentName = "runtime_revenue_foundation:transactionLineTable"
+            identifier = "runtime_revenue_foundation_transactionLineTable"
+          }
+        },
+      ]
+      mode = "Replace"
+      name = "transactionLinesTabContent"
+      type = "Facet"
+    },
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "relatedListComponentOverride"
+                value = "NONE"
+              },
+              {
+                name = "rowsToDisplay"
+                value = "10"
+              },
+              {
+                name = "showActionBar"
+                value = "true"
+              },
+            ]
+            componentName = "force:relatedListContainer"
+            identifier = "force_relatedListContainer"
+          }
+        },
+      ]
+      mode = "Replace"
+      name = "relatedListTabContent"
+      type = "Facet"
+    },
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "active"
+                value = "true"
+              },
+              {
+                name = "body"
+                value = "transactionLinesTabContent"
+              },
+              {
+                name = "title"
+                value = "Standard.Tab.transactionLines"
+              },
+            ]
+            componentName = "flexipage:tab"
+            identifier = "transactionLinesTab"
+          }
+        },
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "body"
+                value = "detailTabContent"
+              },
+              {
+                name = "title"
+                value = "Standard.Tab.detail"
+              },
+            ]
+            componentName = "flexipage:tab"
+            identifier = "detailTab"
+          }
+        },
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "body"
+                value = "relatedListTabContent"
+              },
+              {
+                name = "title"
+                value = "Standard.Tab.relatedLists"
+              },
+            ]
+            componentName = "flexipage:tab"
+            identifier = "relatedListsTab"
+          }
+        },
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "body"
+                value = "Facet-9f693dc9-9348-4f19-8d06-ef1bc3bdd459"
+              },
+              {
+                name = "title"
+                value = "Standard.Tab.approvals"
+              },
+            ]
+            componentName = "flexipage:tab"
+            identifier = "flexipage_tab"
+          }
+        },
+      ]
+      mode = "Replace"
+      name = "maintabs"
+      type = "Facet"
+    },
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentInstanceProperties = [
+              {
+                name = "tabs"
+                value = "maintabs"
+              },
+            ]
+            componentName = "flexipage:tabset"
+            identifier = "flexipage_tabset"
+          }
+        },
+      ]
+      mode = "Replace"
+      name = "main"
+      type = "Region"
+    },
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentName = "force:detailPanel"
+            identifier = "force_detailPanel"
+          }
+        },
+      ]
+      mode = "Replace"
+      name = "detailTabContent"
+      type = "Facet"
+    },
+    {
+      itemInstances = [
+        {
+          componentInstance = {
+            componentName = "runtime_approvals:approvalTrace"
+            identifier = "runtime_approvals_approvalTrace"
+          }
+        },
+      ]
+      name = "Facet-9f693dc9-9348-4f19-8d06-ef1bc3bdd459"
+      type = "Facet"
+    },
+  ]
+  masterLabel = "Quote Record Page"
+  parentFlexiPage = "runtime_sales_quotes__Quote_rec_L_cpq"
+  sobjectType = "Quote"
+  template = {
+    name = "flexipage:recordHomeSingleColTemplateDesktop"
+  }
+  type = "RecordPage"
+  fullName = "Quote_Record_Page"
+  _parent = [
+    salesforce.Quote,
+  ]
+  _alias = "Quote_Record_Page"
+}

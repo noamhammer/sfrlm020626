@@ -1,0 +1,63 @@
+salesforce.DecisionTable Asset_Rate_Adjustment_Resolution_Entries {
+  conditionCriteria = "1"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "AdjustmentValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "LowerBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "UpperBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "AssetRateCardEntryId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Id"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "AdjustmentType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Fetch the rate adjustment ID related to the asset ID specified in this decision table along with other input values."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Asset Rate Adjustment Resolution Entries"
+  sourceObject = "AssetRateAdjustment"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "RatingDiscovery"
+  fullName = "Asset_Rate_Adjustment_Resolution_Entries"
+  _alias = "Asset_Rate_Adjustment_Resolution_Entries"
+}

@@ -1,0 +1,7 @@
+salesforce.ApexClass ProductDiscoveryAdditionalContextData {
+  apiVersion = 62
+  status = "Active"
+  fullName = "ProductDiscoveryAdditionalContextData"
+  content = file("salesforce/Records/ApexClass/ProductDiscoveryAdditionalContextData.cls")
+  _alias = "ProductDiscoveryAdditionalContextData"
+}

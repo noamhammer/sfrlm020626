@@ -1,0 +1,84 @@
+salesforce.Layout InvoiceAddressGroup_Invoice_Address_Group_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "InvoiceAddressGroupInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.InvoiceAddressGroup.field.InvoiceAddressGroupNumber
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.InvoiceAddressGroup.field.Address
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.InvoiceAddressGroup.field.InvoiceId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.InvoiceAddressGroup.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.InvoiceAddressGroup.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.InvoiceAddressGroup.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.InvoiceAddressGroup.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "InvoiceAddressGroup-Invoice Address Group Layout"
+  _parent = [
+    salesforce.InvoiceAddressGroup,
+  ]
+  _alias = "InvoiceAddressGroup-Invoice Address Group Layout"
+}

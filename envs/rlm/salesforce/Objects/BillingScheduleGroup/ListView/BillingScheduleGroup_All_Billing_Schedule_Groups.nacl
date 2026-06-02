@@ -1,0 +1,21 @@
+salesforce.ListView BillingScheduleGroup_All_Billing_Schedule_Groups {
+  fullName = "BillingScheduleGroup.All_Billing_Schedule_Groups"
+  columns = [
+    "Name",
+    "BillingAccount",
+    salesforce.BillingScheduleGroup.field.BillingTermUnit,
+    salesforce.BillingScheduleGroup.field.BillingTerm,
+    salesforce.BillingScheduleGroup.field.BillDayOfMonth,
+    salesforce.BillingScheduleGroup.field.BillingMethod,
+    "BillToContact",
+    salesforce.BillingScheduleGroup.field.EffectiveNextBillingDate,
+    "PaymentTerm",
+    "Product2",
+  ]
+  filterScope = "Everything"
+  label = "All Billing Schedule Groups"
+  _parent = [
+    salesforce.BillingScheduleGroup,
+  ]
+  _alias = "All Billing Schedule Groups"
+}

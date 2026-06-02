@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000Kgo0GAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Activate Contract"
+  IsSystem = true
+  Name = "activateContract"
+  _alias = "activateContract"
+}

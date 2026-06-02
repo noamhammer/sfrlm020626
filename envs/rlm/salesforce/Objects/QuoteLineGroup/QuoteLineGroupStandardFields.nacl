@@ -1,0 +1,163 @@
+type salesforce.QuoteLineGroup {
+  salesforce.Text Description {
+    apiName = "QuoteLineGroup.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Percent Discount {
+    apiName = "QuoteLineGroup.Discount"
+    label = "Discount"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency DiscountAmount {
+    apiName = "QuoteLineGroup.DiscountAmount"
+    label = "Discount Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Date EndDate {
+    apiName = "QuoteLineGroup.EndDate"
+    label = "End Date"
+  }
+  salesforce.Checkbox IsRamped {
+    apiName = "QuoteLineGroup.IsRamped"
+    label = "Is Ramped"
+    defaultValue = false
+  }
+  salesforce.Percent Margin {
+    apiName = "QuoteLineGroup.Margin"
+    label = "Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency MarginAmount {
+    apiName = "QuoteLineGroup.MarginAmount"
+    label = "Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Text Name {
+    apiName = "QuoteLineGroup.Name"
+    label = "Quote Line Group Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ParentQuoteLineGroupId {
+    apiName = "QuoteLineGroup.ParentQuoteLineGroupId"
+    label = "Quote Line Group ID"
+    relationshipName = "ParentQuoteLineGroup"
+  }
+  salesforce.MasterDetail QuoteId {
+    apiName = "QuoteLineGroup.QuoteId"
+    label = "Quote ID"
+    _required = true
+    relationshipName = "Quote"
+  }
+  salesforce.Picklist SegmentType {
+    apiName = "QuoteLineGroup.SegmentType"
+    label = "Segment Type"
+    restricted = true
+  }
+  salesforce.Number SortOrder {
+    apiName = "QuoteLineGroup.SortOrder"
+    label = "Sort Order"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Date StartDate {
+    apiName = "QuoteLineGroup.StartDate"
+    label = "Start Date"
+  }
+  salesforce.Currency SummarySubtotal {
+    apiName = "QuoteLineGroup.SummarySubtotal"
+    label = "Summary Subtotal"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency SummaryTotalAmount {
+    apiName = "QuoteLineGroup.SummaryTotalAmount"
+    label = "Summary Total Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent TotalAdjustment {
+    apiName = "QuoteLineGroup.TotalAdjustment"
+    label = "Total Adjustment"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalAdjustmentAmount {
+    apiName = "QuoteLineGroup.TotalAdjustmentAmount"
+    label = "Total Adjustment Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalCost {
+    apiName = "QuoteLineGroup.TotalCost"
+    label = "Total Cost"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent TotalMargin {
+    apiName = "QuoteLineGroup.TotalMargin"
+    label = "Total Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalMarginAmount {
+    apiName = "QuoteLineGroup.TotalMarginAmount"
+    label = "Total Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist Type {
+    apiName = "QuoteLineGroup.Type"
+    label = "Quote Line Group Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "QuoteLineGroup.Id"
+    label = "Quote Line Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLineGroup.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLineGroup.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLineGroup.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLineGroup.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLineGroup.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLineGroup.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

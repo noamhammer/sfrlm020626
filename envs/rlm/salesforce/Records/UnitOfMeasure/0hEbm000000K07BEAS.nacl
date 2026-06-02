@@ -1,0 +1,10 @@
+salesforce.UnitOfMeasure "0hEbm000000K07BEAS" {
+  ConversionFactor = 0.001
+  Name = "GB"
+  Sequence = 2
+  Status = "Active"
+  Type = "Memory"
+  UnitCode = "GB"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.DAT005
+  _alias = "GB"
+}

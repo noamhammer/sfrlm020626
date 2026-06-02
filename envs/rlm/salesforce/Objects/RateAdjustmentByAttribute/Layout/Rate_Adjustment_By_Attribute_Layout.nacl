@@ -1,0 +1,89 @@
+salesforce.Layout RateAdjustmentByAttribute_Rate_Adjustment_By_Attribute_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByAttribute.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByAttribute.field.AdjustmentType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByAttribute.field.RateCardEntryId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByAttribute.field.RateCardEntryStatus
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByAttribute.field.AdjustmentValue
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByAttribute.field.AttributeBasedAdjRuleId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByAttribute.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByAttribute.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByAttribute.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "RateAdjustmentByAttribute-Rate Adjustment By Attribute Layout"
+  _parent = [
+    salesforce.RateAdjustmentByAttribute,
+  ]
+  _alias = "RateAdjustmentByAttribute-Rate Adjustment By Attribute Layout"
+}

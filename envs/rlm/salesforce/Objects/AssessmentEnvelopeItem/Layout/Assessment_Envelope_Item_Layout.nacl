@@ -1,0 +1,56 @@
+salesforce.Layout AssessmentEnvelopeItem_Assessment_Envelope_Item_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentEnvelopeItem.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentEnvelopeItem.field.AssessmentEnvelopeId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentEnvelopeItem.field.AssessmentId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentEnvelopeItem.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentEnvelopeItem.field.OmniProcessId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AssessmentEnvelopeItem-Assessment Envelope Item Layout"
+  _parent = [
+    salesforce.AssessmentEnvelopeItem,
+  ]
+  _alias = "AssessmentEnvelopeItem-Assessment Envelope Item Layout"
+}

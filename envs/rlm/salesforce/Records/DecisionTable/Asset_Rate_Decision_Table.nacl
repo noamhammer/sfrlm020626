@@ -1,0 +1,111 @@
+salesforce.DecisionTable Asset_Rate_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "StartDate"
+      fieldPath = "StartDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "NegotiatedRate"
+      fieldPath = "NegotiatedRate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateUnitOfMeasureName"
+      fieldPath = "RateCardEntryId.RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "Rate"
+      fieldPath = "RateCardEntryId.Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "UsageResourceId"
+      fieldPath = "UsageResourceId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "RateUnitOfMeasureId"
+      fieldPath = "RateUnitOfMeasureId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "AssetId"
+      fieldPath = "AssetId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "EndDate"
+      fieldPath = "EndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 5
+      usage = "INPUT"
+    },
+  ]
+  decisionTableSourceCriterias = [
+    {
+      operator = "Equals"
+      sequenceNumber = 1
+      sourceFieldName = "RateCardEntryId.RateCardType"
+      value = "Base"
+      valueType = "Literal"
+    },
+  ]
+  description = "Fetch the base rate, negotiated rate and the related rate unit of measure based on input values specified in the decision table."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Asset Rate"
+  sourceConditionLogic = "1"
+  sourceObject = "AssetRateCardEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Asset_Rate_Decision_Table"
+  _alias = "Asset_Rate_Decision_Table"
+}

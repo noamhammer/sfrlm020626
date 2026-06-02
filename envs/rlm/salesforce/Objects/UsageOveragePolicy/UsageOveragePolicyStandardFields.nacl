@@ -1,0 +1,55 @@
+type salesforce.UsageOveragePolicy {
+  salesforce.Text Name {
+    apiName = "UsageOveragePolicy.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist OverageChargeable {
+    apiName = "UsageOveragePolicy.OverageChargeable"
+    label = "Overage Chargeable"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "UsageOveragePolicy.Id"
+    label = "Usage Overage Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageOveragePolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageOveragePolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageOveragePolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageOveragePolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageOveragePolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageOveragePolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

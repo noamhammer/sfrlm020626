@@ -1,0 +1,18 @@
+salesforce.ListView UsageEntitlementEntry_mine {
+  fullName = "UsageEntitlementEntry.mine"
+  columns = [
+    salesforce.UsageEntitlementEntry.field.Name,
+    salesforce.UsageEntitlementEntry.field.TransactionType,
+    salesforce.UsageEntitlementEntry.field.TransactionDate,
+    "EntitlementBucket",
+    salesforce.UsageEntitlementEntry.field.TransactionQuantity,
+    salesforce.UsageEntitlementEntry.field.ClosingBalance,
+    "Uom",
+  ]
+  filterScope = "Mine"
+  label = "My Usage Entitlement Entries"
+  _parent = [
+    salesforce.UsageEntitlementEntry,
+  ]
+  _alias = "My Usage Entitlement Entries"
+}

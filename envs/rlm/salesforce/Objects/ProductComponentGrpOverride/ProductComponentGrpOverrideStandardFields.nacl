@@ -1,0 +1,84 @@
+type salesforce.ProductComponentGrpOverride {
+  salesforce.Checkbox IsExcluded {
+    apiName = "ProductComponentGrpOverride.IsExcluded"
+    inlineHelpText = "Excluding a component removes it from the product bundle in the run time."
+    label = "Exclude"
+    defaultValue = false
+  }
+  salesforce.Number MaxBundleComponents {
+    apiName = "ProductComponentGrpOverride.MaxBundleComponents"
+    label = "Maximum Bundle Components"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MinBundleComponents {
+    apiName = "ProductComponentGrpOverride.MinBundleComponents"
+    label = "Minimum Bundle Components"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductComponentGrpOverride.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Lookup OverrideContextId {
+    apiName = "ProductComponentGrpOverride.OverrideContextId"
+    label = "Override Context ID"
+    _required = true
+    relationshipName = "OverrideContext"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductComponentGrpOverride.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProductComponentGroupId {
+    apiName = "ProductComponentGrpOverride.ProductComponentGroupId"
+    label = "Product Component Group ID"
+    _required = true
+    relationshipName = "ProductComponentGroup"
+  }
+  serviceid Id {
+    apiName = "ProductComponentGrpOverride.Id"
+    label = "Product Component Grp Override ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductComponentGrpOverride.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductComponentGrpOverride.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductComponentGrpOverride.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductComponentGrpOverride.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductComponentGrpOverride.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductComponentGrpOverride.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

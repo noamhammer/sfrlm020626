@@ -1,0 +1,132 @@
+type salesforce.BillingAccount {
+  salesforce.Lookup AccountId {
+    apiName = "BillingAccount.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Unknown AddTaxIdentificationDetails {
+    apiName = "BillingAccount.AddTaxIdentificationDetails"
+  }
+  salesforce.Unknown BillDayOfMonth {
+    apiName = "BillingAccount.BillDayOfMonth"
+  }
+  salesforce.Lookup BillToContactId {
+    apiName = "BillingAccount.BillToContactId"
+    label = "Contact ID"
+    relationshipName = "BillToContact"
+  }
+  salesforce.Date BillingResumptionDate {
+    apiName = "BillingAccount.BillingResumptionDate"
+    label = "Billing Resumption Date"
+  }
+  salesforce.Date BillingSuspensionDate {
+    apiName = "BillingAccount.BillingSuspensionDate"
+    label = "Billing Suspension Date"
+  }
+  salesforce.Picklist DeliveryTerms {
+    apiName = "BillingAccount.DeliveryTerms"
+  }
+  salesforce.Checkbox DoesSkipAutomaticPayments {
+    apiName = "BillingAccount.DoesSkipAutomaticPayments"
+    label = "Skip Automatic Payment"
+    defaultValue = false
+  }
+  salesforce.Lookup EmailTemplateId {
+    apiName = "BillingAccount.EmailTemplateId"
+    label = "Email Template ID"
+    relationshipName = "EmailTemplate"
+  }
+  salesforce.Lookup InvoiceDocumentTemplateId {
+    apiName = "BillingAccount.InvoiceDocumentTemplateId"
+  }
+  salesforce.Checkbox IsDefaultBillingProfile {
+    apiName = "BillingAccount.IsDefaultBillingProfile"
+    label = "Default Billing Profile"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "BillingAccount.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PaymentTermId {
+    apiName = "BillingAccount.PaymentTermId"
+  }
+  salesforce.Address PrimaryBillAddr {
+    apiName = "BillingAccount.PrimaryBillAddr"
+    label = "Primary Billing Address"
+  }
+  salesforce.Lookup SavedPaymentMethodId {
+    apiName = "BillingAccount.SavedPaymentMethodId"
+    label = "Saved Payment Method ID"
+    relationshipName = "SavedPaymentMethod"
+  }
+  salesforce.Unknown ShippingAddress {
+    apiName = "BillingAccount.ShippingAddress"
+  }
+  salesforce.Checkbox ShouldAttachInvoiceDocToEmail {
+    apiName = "BillingAccount.ShouldAttachInvoiceDocToEmail"
+    label = "Attach Invoice Document To Email"
+    defaultValue = false
+  }
+  salesforce.Unknown TaxExemptionExpirationDate {
+    apiName = "BillingAccount.TaxExemptionExpirationDate"
+  }
+  salesforce.Unknown TaxExemptionNumber {
+    apiName = "BillingAccount.TaxExemptionNumber"
+  }
+  salesforce.Picklist TaxExemptionStatus {
+    apiName = "BillingAccount.TaxExemptionStatus"
+  }
+  salesforce.Unknown TaxIdentificationNumber {
+    apiName = "BillingAccount.TaxIdentificationNumber"
+  }
+  serviceid Id {
+    apiName = "BillingAccount.Id"
+    label = "Billing Account ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "BillingAccount.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingAccount.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingAccount.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingAccount.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingAccount.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingAccount.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingAccount.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

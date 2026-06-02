@@ -1,0 +1,9 @@
+salesforce.ListView AttrPicklistExcludedValue_All_AttrPicklistExcludedValues {
+  fullName = "AttrPicklistExcludedValue.All_AttrPicklistExcludedValues"
+  filterScope = "Everything"
+  label = "allAttrPicklistExcludedValues"
+  _parent = [
+    salesforce.AttrPicklistExcludedValue,
+  ]
+  _alias = "allAttrPicklistExcludedValues"
+}

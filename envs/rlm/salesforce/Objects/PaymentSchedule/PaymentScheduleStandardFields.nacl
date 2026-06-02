@@ -1,0 +1,135 @@
+type salesforce.PaymentSchedule {
+  salesforce.Picklist PaymentSource {
+    apiName = "PaymentSchedule.PaymentSource"
+    label = "Payment Source"
+  }
+  serviceid Id {
+    apiName = "PaymentSchedule.Id"
+    label = "Payment Schedule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PaymentSchedule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentSchedule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber PaymentScheduleNumber {
+    apiName = "PaymentSchedule.PaymentScheduleNumber"
+    label = "Payment Schedule Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentSchedule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentSchedule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentSchedule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentSchedule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentSchedule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup ReferenceEntityId {
+    apiName = "PaymentSchedule.ReferenceEntityId"
+    label = "Reference Entity ID"
+    relationshipName = "ReferenceEntity"
+  }
+  salesforce.Lookup DefaultPaymentAccountId {
+    apiName = "PaymentSchedule.DefaultPaymentAccountId"
+    label = "Default Payment Account ID"
+    relationshipName = "DefaultPaymentAccount"
+  }
+  salesforce.Lookup DefaultPaymentMethodId {
+    apiName = "PaymentSchedule.DefaultPaymentMethodId"
+    label = "Default Payment Method ID"
+    relationshipName = "DefaultPaymentMethod"
+  }
+  salesforce.Currency TotalRequestedAmount {
+    apiName = "PaymentSchedule.TotalRequestedAmount"
+    label = "Total Requested Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Summary TotalPaymentScheduleItemAmount {
+    apiName = "PaymentSchedule.TotalPaymentScheduleItemAmount"
+    label = "Total Payment Schedule Item Amount"
+    inlineHelpText = "The sum of Requested Amounts allocated from the Payment Schedule to its Payment Schedule Items."
+  }
+  salesforce.Summary AvailableRequestedAmount {
+    apiName = "PaymentSchedule.AvailableRequestedAmount"
+    label = "Available Requested Amount"
+    inlineHelpText = "The remaining requested amount on the Payment Schedule, which can be used for the creation of new Payment Schedule Items."
+  }
+  salesforce.Summary TotalProcessedAmount {
+    apiName = "PaymentSchedule.TotalProcessedAmount"
+    label = "Total Processed Amount"
+  }
+  salesforce.Summary RemainingAmountToBeProcessed {
+    apiName = "PaymentSchedule.RemainingAmountToBeProcessed"
+    label = "Remaining Amount To Be Processed"
+    inlineHelpText = "The pending amount of the child Payment Schedule Items that haven't been processed yet."
+  }
+  salesforce.Summary TotalCanceledAmount {
+    apiName = "PaymentSchedule.TotalCanceledAmount"
+    label = "Total Canceled Amount"
+  }
+  salesforce.Picklist Status {
+    apiName = "PaymentSchedule.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Summary TotalAppliedAmount {
+    apiName = "PaymentSchedule.TotalAppliedAmount"
+    label = "Total Applied Amount"
+  }
+  salesforce.Picklist UsageType {
+    apiName = "PaymentSchedule.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  salesforce.LongTextArea Comments {
+    apiName = "PaymentSchedule.Comments"
+    label = "Comments"
+    length = 1000
+  }
+  salesforce.Summary TotalPaymentsReceived {
+    apiName = "PaymentSchedule.TotalPaymentsReceived"
+    label = "Total Payments Received"
+  }
+  salesforce.Picklist Type {
+    apiName = "PaymentSchedule.Type"
+    label = "Type"
+    restricted = true
+  }
+  salesforce.Lookup PaymentScheduleTreatmentDtlId {
+    apiName = "PaymentSchedule.PaymentScheduleTreatmentDtlId"
+    label = "Payment Schedule Treatment Detail ID"
+    relationshipName = "PaymentScheduleTreatmentDtl"
+  }
+}

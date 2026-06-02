@@ -1,0 +1,7 @@
+salesforce.SharingRules IntegrationProviderDcsnRqmt {
+  fullName = "IntegrationProviderDcsnRqmt"
+  _parent = [
+    salesforce.IntegrationProviderDcsnRqmt,
+  ]
+  _alias = "IntegrationProviderDcsnRqmt"
+}

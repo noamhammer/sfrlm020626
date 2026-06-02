@@ -1,0 +1,9 @@
+salesforce.ListView ProductSellingModel_All_ProductSellingModels {
+  fullName = "ProductSellingModel.All_ProductSellingModels"
+  filterScope = "Everything"
+  label = "allProductSellingModels"
+  _parent = [
+    salesforce.ProductSellingModel,
+  ]
+  _alias = "allProductSellingModels"
+}

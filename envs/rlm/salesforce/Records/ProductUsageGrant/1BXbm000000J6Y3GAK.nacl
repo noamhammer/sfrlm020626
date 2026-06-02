@@ -1,0 +1,21 @@
+salesforce.ProductUsageGrant "1BXbm000000J6Y3GAK" {
+  DrawdownOrder = "ExpiringFirst"
+  EffectiveStartDate = "2025-01-01T08:00:00.000+0000"
+  Label = "Cloud_Grant"
+  OverageChargeable = "Yes"
+  ProductUsageResourceId = salesforce.ProductUsageResource.instance.missing_1Trbm000000IRZeCAO
+  Quantity = 1000
+  RenewalPolicyId = salesforce.UsageGrantRenewalPolicy.instance.missing_1BYbm00000037hhGAA
+  RolloverPolicyId = salesforce.UsageGrantRolloverPolicy.instance.missing_1BVbm000000SSB3GAO
+  Status = "Active"
+  Type = "Grant"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.STORAGE
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07NEAS
+  UsageDefinitionProductId = salesforce.Product2.instance.01tbm00000NooVAAAZ
+  ValidityPeriodTerm = 1
+  ValidityPeriodUnit = "Month"
+  UsageModelType = "Anchor"
+  UsageRsrcId = salesforce.UsageResource.instance.1BRbm000000CkWxGAK
+  ProductId = salesforce.Product2.instance.01tbm00000NooVAAAZ
+  _alias = "Cloud_Grant"
+}

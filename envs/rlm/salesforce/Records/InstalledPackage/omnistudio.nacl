@@ -1,0 +1,5 @@
+salesforce.InstalledPackage omnistudio {
+  versionNumber = "256.9.3"
+  fullName = "omnistudio"
+  _alias = "omnistudio"
+}

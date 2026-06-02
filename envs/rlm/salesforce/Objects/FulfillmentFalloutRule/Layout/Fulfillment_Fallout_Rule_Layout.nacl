@@ -1,0 +1,77 @@
+salesforce.Layout FulfillmentFalloutRule_Fulfillment_Fallout_Rule_Layout@bsss {
+  excludeButtons = [
+    "OpenSlackRecordChannel",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FulfillmentFalloutRuleLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentFalloutRule.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentFalloutRule.field.IntegrationDefinitionId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentFalloutRule.field.RetryPolicy
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentFalloutRule.field.RetryIntervals
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentFalloutRule.field.StepType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentFalloutRule.field.ErrorCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentFalloutRule.field.RetriesAllowed
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentFalloutRule.field.FalloutQueueId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs000002fetV"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "FulfillmentFalloutRule-Fulfillment Fallout Rule Layout"
+  _parent = [
+    salesforce.FulfillmentFalloutRule,
+  ]
+  _alias = "FulfillmentFalloutRule-Fulfillment Fallout Rule Layout"
+}

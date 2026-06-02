@@ -1,0 +1,103 @@
+type salesforce.QuoteLineRelationship {
+  salesforce.Picklist AssociatedQuantScaleMethod {
+    apiName = "QuoteLineRelationship.AssociatedQuantScaleMethod"
+    label = "Associated Quantity Scale Method"
+    restricted = true
+  }
+  salesforce.Lookup AssociatedQuoteLineId {
+    apiName = "QuoteLineRelationship.AssociatedQuoteLineId"
+    label = "Quote Line Item ID"
+    _required = true
+    relationshipName = "AssociatedQuoteLine"
+  }
+  salesforce.Picklist AssociatedQuoteLinePricing {
+    apiName = "QuoteLineRelationship.AssociatedQuoteLinePricing"
+    label = "Associated Quote Line Item Pricing"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist AssociatedQuoteLineRole {
+    apiName = "QuoteLineRelationship.AssociatedQuoteLineRole"
+    label = "Associated Quote Line Item Role"
+    _required = true
+    restricted = true
+  }
+  salesforce.Unknown IsPriceInclusive {
+    apiName = "QuoteLineRelationship.IsPriceInclusive"
+  }
+  salesforce.MasterDetail MainQuoteLineId {
+    apiName = "QuoteLineRelationship.MainQuoteLineId"
+    label = "Quote Line Item ID"
+    _required = true
+    relationshipName = "MainQuoteLine"
+  }
+  salesforce.Picklist MainQuoteLineRole {
+    apiName = "QuoteLineRelationship.MainQuoteLineRole"
+    label = "Main Quote Line Item Role"
+    _required = true
+    restricted = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "QuoteLineRelationship.Name"
+    label = "Quote Line Relationship Name"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProductRelatedComponentId {
+    apiName = "QuoteLineRelationship.ProductRelatedComponentId"
+    label = "Product Related Component ID"
+    relationshipName = "ProductRelatedComponent"
+  }
+  salesforce.Lookup ProductRelationshipTypeId {
+    apiName = "QuoteLineRelationship.ProductRelationshipTypeId"
+    label = "Product Relationship Type ID"
+    _required = true
+    relationshipName = "ProductRelationshipType"
+  }
+  salesforce.Lookup RootQuoteLineId {
+    apiName = "QuoteLineRelationship.RootQuoteLineId"
+  }
+  serviceid Id {
+    apiName = "QuoteLineRelationship.Id"
+    label = "Quote Line Relationship ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLineRelationship.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLineRelationship.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLineRelationship.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLineRelationship.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLineRelationship.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLineRelationship.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup QuoteId {
+    apiName = "QuoteLineRelationship.QuoteId"
+    label = "Quote ID"
+    relationshipName = "Quote"
+  }
+}

@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWfAAK" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Display
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Screen_Size@s
+  AttributeNameOverride = "Screen Size"
+  DefaultValue = "24 Inch"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = true
+  Name = "Screen Size"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooURAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqLEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "MO001 Hardware Monitor Screen Size"
+}

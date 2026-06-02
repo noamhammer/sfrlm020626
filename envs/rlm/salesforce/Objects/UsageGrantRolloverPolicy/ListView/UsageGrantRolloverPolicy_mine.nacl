@@ -1,0 +1,14 @@
+salesforce.ListView UsageGrantRolloverPolicy_mine {
+  fullName = "UsageGrantRolloverPolicy.mine"
+  columns = [
+    salesforce.UsageGrantRolloverPolicy.field.Name,
+    salesforce.UsageGrantRolloverPolicy.field.Code,
+    salesforce.UsageGrantRolloverPolicy.field.Status,
+  ]
+  filterScope = "Mine"
+  label = "My Usage Grant Rollover Policies"
+  _parent = [
+    salesforce.UsageGrantRolloverPolicy,
+  ]
+  _alias = "My Usage Grant Rollover Policies"
+}

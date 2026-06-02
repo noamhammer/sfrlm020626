@@ -1,0 +1,182 @@
+type salesforce.UsageRatableSummary {
+  salesforce.Lookup AccountId {
+    apiName = "UsageRatableSummary.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Lookup AssetId {
+    apiName = "UsageRatableSummary.AssetId"
+    label = "Asset ID"
+    relationshipName = "Asset"
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "UsageRatableSummary.EndDateTime"
+    label = "End Date Time"
+    _required = true
+  }
+  salesforce.Picklist ErrorCode {
+    apiName = "UsageRatableSummary.ErrorCode"
+    label = "Error Code"
+    restricted = true
+  }
+  salesforce.Text ErrorDescription {
+    apiName = "UsageRatableSummary.ErrorDescription"
+    label = "Error Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup GrantBindingTargetId {
+    apiName = "UsageRatableSummary.GrantBindingTargetId"
+    label = "Binding Object ID"
+    relationshipName = "GrantBindingTarget"
+  }
+  salesforce.AutoNumber Name {
+    apiName = "UsageRatableSummary.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Number NetUnitRate {
+    apiName = "UsageRatableSummary.NetUnitRate"
+    label = "Net Unit Rate"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup NetUnitRateUomId {
+    apiName = "UsageRatableSummary.NetUnitRateUomId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "NetUnitRateUom"
+  }
+  salesforce.Number OverageQuantity {
+    apiName = "UsageRatableSummary.OverageQuantity"
+    label = "Overage Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup OverageQuantityUomId {
+    apiName = "UsageRatableSummary.OverageQuantityUomId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "OverageQuantityUom"
+  }
+  salesforce.DateTime RatingDecisionDateTime {
+    apiName = "UsageRatableSummary.RatingDecisionDateTime"
+    label = "Rating Decision Date Time"
+    _required = true
+  }
+  salesforce.Text RatingExecutionIdentifier {
+    apiName = "UsageRatableSummary.RatingExecutionIdentifier"
+    label = "Rating Execution Identifier"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup RatingRequestId {
+    apiName = "UsageRatableSummary.RatingRequestId"
+    label = "Rating Request ID"
+    relationshipName = "RatingRequest"
+  }
+  salesforce.Lookup SourceUsageResourceId {
+    apiName = "UsageRatableSummary.SourceUsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "SourceUsageResource"
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "UsageRatableSummary.StartDateTime"
+    label = "Start Date Time"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "UsageRatableSummary.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number TierQuantity {
+    apiName = "UsageRatableSummary.TierQuantity"
+    label = "Tier Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup TierQuantityUomId {
+    apiName = "UsageRatableSummary.TierQuantityUomId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "TierQuantityUom"
+  }
+  salesforce.Number TotalAmount {
+    apiName = "UsageRatableSummary.TotalAmount"
+    label = "Total Amount"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup UsageEntitlementAccountId {
+    apiName = "UsageRatableSummary.UsageEntitlementAccountId"
+    label = "Usage Entitlement Account ID"
+    relationshipName = "UsageEntitlementAccount"
+  }
+  salesforce.Lookup UsageEntitlementBucketId {
+    apiName = "UsageRatableSummary.UsageEntitlementBucketId"
+    label = "Usage Entitlement Bucket ID"
+    _required = true
+    relationshipName = "UsageEntitlementBucket"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "UsageRatableSummary.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "UsageRatableSummary.Id"
+    label = "Usage Ratable Summary ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UsageRatableSummary.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageRatableSummary.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageRatableSummary.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageRatableSummary.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageRatableSummary.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageRatableSummary.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageRatableSummary.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,206 @@
+salesforce.ExpressionSetDefinition Product_Qualification {
+  contextDefinitions = "BrowseProductsCtxDefinition"
+  executionScale = "Low"
+  interfaceSourceType = "QualificationProcedure"
+  label = "Product Qualification"
+  processType = "ProductQualification"
+  template = false
+  versions = [
+    {
+      fullName = "Product_Qualification_V1"
+      decimalScale = 2
+      expressionSetDefinition = salesforce.ExpressionSetDefinition.instance.Product_Qualification
+      interfaceSourceType = "QualificationProcedure"
+      label = "Product Qualification V1"
+      processType = "ProductQualification"
+      rank = 1
+      shouldShowExplExternally = false
+      startDate = "2024-08-07T05:42:53.000Z"
+      status = "Active"
+      steps = [
+        {
+          actionType = "EvaluateDisqualification"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "ProductId"
+                output = false
+                type = "Parameter"
+                value = "ProductId"
+              },
+              {
+                input = true
+                name = "Industry"
+                output = false
+                type = "Parameter"
+                value = "Industry"
+              },
+              {
+                input = true
+                name = "ParentProductId"
+                output = false
+                type = "Parameter"
+                value = "ParentProductId"
+              },
+              {
+                input = true
+                name = "RootProductId"
+                output = false
+                type = "Parameter"
+                value = "RootProductId"
+              },
+              {
+                input = true
+                name = "EffectiveFromDate"
+                output = false
+                type = "Parameter"
+                value = "CurrentDate"
+              },
+              {
+                input = true
+                name = "EffectiveToDate"
+                output = false
+                type = "Parameter"
+                value = "CurrentDate"
+              },
+              {
+                input = true
+                name = "DTName"
+                output = false
+                type = "Literal"
+                value = "Product_Disqualification"
+              },
+              {
+                input = false
+                name = "IsDisqualified"
+                output = true
+                type = "Parameter"
+                value = "IsQualified"
+              },
+              {
+                input = false
+                name = "Reason"
+                output = true
+                type = "Parameter"
+                value = "Reason"
+              },
+              {
+                input = true
+                name = "DTId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000FscxEAC"
+              },
+            ]
+          }
+          description = "Evaluate Disqualification"
+          label = "Evaluate Disqualification"
+          name = "EvaluateDisqualification"
+          resultIncluded = true
+          sequenceNumber = 1
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+        {
+          actionType = "EvaluateQualification"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "ProductId"
+                output = false
+                type = "Parameter"
+                value = "ProductId"
+              },
+              {
+                input = true
+                name = "RootProductId"
+                output = false
+                type = "Parameter"
+                value = "RootProductId"
+              },
+              {
+                input = true
+                name = "MaxNumberOfEmployees"
+                output = false
+                type = "Parameter"
+                value = "NumberOfEmployees"
+              },
+              {
+                input = true
+                name = "MinNumberOfEmployees"
+                output = false
+                type = "Parameter"
+                value = "NumberOfEmployees"
+              },
+              {
+                input = true
+                name = "ParentProductId"
+                output = false
+                type = "Parameter"
+                value = "ParentProductId"
+              },
+              {
+                input = true
+                name = "EffectiveFromDate"
+                output = false
+                type = "Parameter"
+                value = "CurrentDate"
+              },
+              {
+                input = true
+                name = "EffectiveToDate"
+                output = false
+                type = "Parameter"
+                value = "CurrentDate"
+              },
+              {
+                input = true
+                name = "DTName"
+                output = false
+                type = "Literal"
+                value = "Product_Qualification"
+              },
+              {
+                input = false
+                name = "IsQualified"
+                output = true
+                type = "Parameter"
+                value = "IsQualified"
+              },
+              {
+                input = false
+                name = "Reason"
+                output = true
+                type = "Parameter"
+                value = "Reason"
+              },
+              {
+                input = true
+                name = "DTId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000FscyEAC"
+              },
+            ]
+          }
+          description = "Evaluate Qualification"
+          label = "Evaluate Qualification"
+          name = "EvaluateQualification"
+          resultIncluded = true
+          sequenceNumber = 2
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+      ]
+      versionNumber = 1
+    },
+  ]
+  fullName = "Product_Qualification"
+  _alias = "Product Qualification"
+}

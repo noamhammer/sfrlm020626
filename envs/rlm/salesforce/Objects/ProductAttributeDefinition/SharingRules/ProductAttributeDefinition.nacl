@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductAttributeDefinition {
+  fullName = "ProductAttributeDefinition"
+  _parent = [
+    salesforce.ProductAttributeDefinition,
+  ]
+  _alias = "ProductAttributeDefinition"
+}

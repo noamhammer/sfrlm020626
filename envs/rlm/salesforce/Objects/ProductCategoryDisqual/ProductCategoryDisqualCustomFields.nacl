@@ -1,0 +1,8 @@
+type salesforce.ProductCategoryDisqual {
+  salesforce.Picklist QuoteProposedACV__c {
+    apiName = "ProductCategoryDisqual.QuoteProposedACV__c"
+    label = "Quote Proposed ACV"
+    valueSetName = salesforce.GlobalValueSet.instance.Proposed_ACV
+    restricted = true
+  }
+}

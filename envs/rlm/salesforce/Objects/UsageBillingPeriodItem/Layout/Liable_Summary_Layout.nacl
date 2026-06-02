@@ -1,0 +1,140 @@
+salesforce.Layout UsageBillingPeriodItem_Liable_Summary_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageBillingPeriodItem.field.UsageBillingPeriodItemNum
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageBillingPeriodItem.field.AssetId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.UsageEntitlementBucketId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.OverageAmount
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageBillingPeriodItem.field.GrantBindingTargetId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageBillingPeriodItem.field.ErrorCode
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.StartDateTime
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.AccountId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.TotalUsedQuantity
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.UoMId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.OverageQuantity
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageBillingPeriodItem.field.ExternalGrantBindingTarget
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageBillingPeriodItem.field.ErrorDescription
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageBillingPeriodItem.field.EndDateTime
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageBillingPeriodItem.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageBillingPeriodItem.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageBillingPeriodItem.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageBillingPeriodItem.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageBillingPeriodItem-Liable Summary Layout"
+  _parent = [
+    salesforce.UsageBillingPeriodItem,
+  ]
+  _alias = "UsageBillingPeriodItem-Liable Summary Layout"
+}

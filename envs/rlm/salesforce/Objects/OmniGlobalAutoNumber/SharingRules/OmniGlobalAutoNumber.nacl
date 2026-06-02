@@ -1,0 +1,7 @@
+salesforce.SharingRules OmniGlobalAutoNumber {
+  fullName = "OmniGlobalAutoNumber"
+  _parent = [
+    salesforce.OmniGlobalAutoNumber,
+  ]
+  _alias = "OmniGlobalAutoNumber"
+}

@@ -1,0 +1,6 @@
+salesforce.ProductComponentGroup "0y7bm000000EZR2AAO" {
+  Name = "Printer Accessories"
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUGAAZ
+  Sequence = 2
+  _alias = "Printer Accessories"
+}

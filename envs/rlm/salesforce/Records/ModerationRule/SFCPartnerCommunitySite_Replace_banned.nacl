@@ -1,0 +1,37 @@
+salesforce.ModerationRule SFCPartnerCommunitySite_Replace_banned@vu {
+  action = "Replace"
+  active = false
+  description = "Posts and comments using banned keywords are replaced with asterisks"
+  entitiesAndFields = [
+    {
+      entityName = "FeedComment"
+      fieldName = "RawCommentBody"
+      keywordList = "SFCPartnerCommunitySite.Banned"
+    },
+    {
+      entityName = "FeedItem"
+      fieldName = "LinkUrl"
+      keywordList = "SFCPartnerCommunitySite.Banned"
+    },
+    {
+      entityName = "FeedItem"
+      fieldName = "RawBody"
+      keywordList = "SFCPartnerCommunitySite.Banned"
+    },
+    {
+      entityName = "FeedItem"
+      fieldName = "Title"
+      keywordList = "SFCPartnerCommunitySite.Banned"
+    },
+    {
+      entityName = "FeedPollChoice"
+      fieldName = "ChoiceBody"
+      keywordList = "SFCPartnerCommunitySite.Banned"
+    },
+  ]
+  masterLabel = "Replace banned keywords with asterisks"
+  type = "Content"
+  userMessage = "You can't use %BLOCKED_KEYWORD% or other inappropriate words in this community. Review your content and try again."
+  fullName = "SFCPartnerCommunitySite.Replace_banned"
+  _alias = "SFCPartnerCommunitySite.Replace_banned"
+}

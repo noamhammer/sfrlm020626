@@ -1,0 +1,120 @@
+salesforce.Layout UsageSummary_Usage_Summary_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.UsageEntitlementBucketId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.StartDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageSummary.field.RatableSummaryId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.DebitedUnits
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.UomId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.ConsumptionUnits
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.EndDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageSummary.field.LiableSummaryId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageSummary.field.AssetId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.AccountId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageSummary.field.OverageUnits
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageSummary.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageSummary.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageSummary.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageSummary.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageSummary-Usage Summary Layout"
+  _parent = [
+    salesforce.UsageSummary,
+  ]
+  _alias = "UsageSummary-Usage Summary Layout"
+}

@@ -1,0 +1,105 @@
+type salesforce.InvBatchDraftToPostedRun {
+  salesforce.LongTextArea Comments {
+    apiName = "InvBatchDraftToPostedRun.Comments"
+    label = "Comments"
+    length = 1000
+  }
+  salesforce.DateTime CompletionDateTime {
+    apiName = "InvBatchDraftToPostedRun.CompletionDateTime"
+    label = "Completion Date and Time"
+  }
+  salesforce.Picklist CreditApplicationStatus {
+    apiName = "InvBatchDraftToPostedRun.CreditApplicationStatus"
+    label = "Credits Application Status"
+    restricted = true
+  }
+  salesforce.MasterDetail InvoiceBatchRunId {
+    apiName = "InvBatchDraftToPostedRun.InvoiceBatchRunId"
+    label = "Invoice Batch Run ID"
+    _required = true
+    relationshipName = "InvoiceBatchRun"
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "InvBatchDraftToPostedRun.StartDateTime"
+    label = "Start Date and Time"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "InvBatchDraftToPostedRun.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number TotalDraftInvoicesSelected {
+    apiName = "InvBatchDraftToPostedRun.TotalDraftInvoicesSelected"
+    label = "Total Draft Invoices Selected"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Currency TotalInvoiceAmount {
+    apiName = "InvBatchDraftToPostedRun.TotalInvoiceAmount"
+    inlineHelpText = "The total invoice amount can’t be summarised for the invoice batch draft to posted run if multiple currencies are processed."
+    label = "Total Invoice Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Number TotalInvoicesFailed {
+    apiName = "InvBatchDraftToPostedRun.TotalInvoicesFailed"
+    label = "Total Invoices Failed"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number TotalPostedInvoices {
+    apiName = "InvBatchDraftToPostedRun.TotalPostedInvoices"
+    label = "Total Posted Invoices"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "InvBatchDraftToPostedRun.Id"
+    label = "Invoice Batch Draft to Posted Run ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvBatchDraftToPostedRun.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber InvBatchDraftToPostedRunNumber {
+    apiName = "InvBatchDraftToPostedRun.InvBatchDraftToPostedRunNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvBatchDraftToPostedRun.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvBatchDraftToPostedRun.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvBatchDraftToPostedRun.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvBatchDraftToPostedRun.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvBatchDraftToPostedRun.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

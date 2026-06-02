@@ -1,0 +1,9 @@
+salesforce.ListView RevenueTransactionErrorLog_mine {
+  fullName = "RevenueTransactionErrorLog.mine"
+  filterScope = "Mine"
+  label = "My Revenue Transaction Error Logs"
+  _parent = [
+    salesforce.RevenueTransactionErrorLog,
+  ]
+  _alias = "My Revenue Transaction Error Logs"
+}

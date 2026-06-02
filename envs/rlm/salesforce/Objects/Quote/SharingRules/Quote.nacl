@@ -1,0 +1,7 @@
+salesforce.SharingRules Quote {
+  fullName = "Quote"
+  _parent = [
+    salesforce.Quote,
+  ]
+  _alias = "Quote"
+}

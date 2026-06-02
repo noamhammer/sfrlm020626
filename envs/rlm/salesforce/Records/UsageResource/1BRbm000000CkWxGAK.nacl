@@ -1,0 +1,11 @@
+salesforce.UsageResource "1BRbm000000CkWxGAK" {
+  Category = "Usage"
+  Code = "Cloud_Storage"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07NEAS
+  Name = "Cloud Storage Usage"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.STORAGE
+  UsageDefinitionProductId = salesforce.Product2.instance.01tbm00000NooVAAAZ
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNldAAG
+  _alias = "Cloud Storage Usage"
+}

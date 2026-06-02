@@ -1,0 +1,71 @@
+salesforce.Layout PaymentRetryRule_Payment_Retry_Rule_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "PaymentRetryRuleSetId"
+            },
+            {
+              behavior = "Required"
+              field = "PaymentGatewayErrorCategory"
+            },
+            {
+              behavior = "Edit"
+              field = "RetryIntervalType"
+            },
+            {
+              behavior = "Edit"
+              field = "IntervalUnit"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = "PaymentGatewayId"
+            },
+            {
+              behavior = "Edit"
+              field = "PaymentGatewayErrorCode"
+            },
+            {
+              behavior = "Edit"
+              field = "IntervalValue"
+            },
+            {
+              behavior = "Edit"
+              field = "MaximumRetryCount"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PaymentRetryRule-Payment Retry Rule Layout"
+  _parent = [
+    salesforce.PaymentRetryRule,
+  ]
+  _alias = "PaymentRetryRule-Payment Retry Rule Layout"
+}

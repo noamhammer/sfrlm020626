@@ -1,0 +1,9 @@
+salesforce.ListView Obligation_All_Obligations {
+  fullName = "Obligation.All_Obligations"
+  filterScope = "Everything"
+  label = "allObligations"
+  _parent = [
+    salesforce.Obligation,
+  ]
+  _alias = "allObligations"
+}

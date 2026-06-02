@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentStepDefinitionGroup {
+  fullName = "FulfillmentStepDefinitionGroup"
+  _parent = [
+    salesforce.FulfillmentStepDefinitionGroup,
+  ]
+  _alias = "FulfillmentStepDefinitionGroup"
+}

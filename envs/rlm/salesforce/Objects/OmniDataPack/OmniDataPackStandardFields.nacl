@@ -1,0 +1,122 @@
+type salesforce.OmniDataPack {
+  serviceid Id {
+    apiName = "OmniDataPack.Id"
+    label = "Omni DataPack ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniDataPack.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniDataPack.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniDataPack.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniDataPack.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniDataPack.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniDataPack.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniDataPack.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniDataPack.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Number Version {
+    apiName = "OmniDataPack.Version"
+    label = "Version"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Component {
+    apiName = "OmniDataPack.Component"
+    label = "Component"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime MultiPackUpdatedDateTime {
+    apiName = "OmniDataPack.MultiPackUpdatedDateTime"
+    label = "Multi Pack Updated Date Time"
+  }
+  salesforce.Lookup MultiPackUpdatedById {
+    apiName = "OmniDataPack.MultiPackUpdatedById"
+    label = "User ID"
+    relationshipName = "MultiPackUpdatedBy"
+  }
+  salesforce.Checkbox IsAddedToMultiPack {
+    apiName = "OmniDataPack.IsAddedToMultiPack"
+    label = "Added to Multi Pack"
+    defaultValue = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "OmniDataPack.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Text AsyncApexJobIdentifier {
+    apiName = "OmniDataPack.AsyncApexJobIdentifier"
+    label = "Async Apex Job ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ActivationStatus {
+    apiName = "OmniDataPack.ActivationStatus"
+    label = "Activation Status"
+    restricted = true
+  }
+  salesforce.Picklist AsyncJobStatus {
+    apiName = "OmniDataPack.AsyncJobStatus"
+    label = "Async Job Status"
+    restricted = true
+  }
+  salesforce.Text Source {
+    apiName = "OmniDataPack.Source"
+    label = "Source"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ProcessStatus {
+    apiName = "OmniDataPack.ProcessStatus"
+    label = "Process Status"
+    restricted = true
+  }
+  salesforce.Picklist ActionType {
+    apiName = "OmniDataPack.ActionType"
+    label = "Action Type"
+    restricted = true
+  }
+}

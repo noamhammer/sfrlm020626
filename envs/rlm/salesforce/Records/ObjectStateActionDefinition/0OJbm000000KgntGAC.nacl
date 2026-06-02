@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000KgntGAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Submit for Approval"
+  IsSystem = true
+  Name = "submitForApproval"
+  _alias = "submitForApproval"
+}

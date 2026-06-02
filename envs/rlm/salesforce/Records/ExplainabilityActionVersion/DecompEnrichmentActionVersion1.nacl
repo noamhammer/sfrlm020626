@@ -1,0 +1,10 @@
+salesforce.ExplainabilityActionVersion DecompEnrichmentActionVersion1 {
+  actionSpecification = "{}"
+  active = true
+  definitionVersion = 1
+  description = "Action def version record for DRO"
+  explainabilityActionDef = salesforce.ExplainabilityActionDefinition.instance.DroDecompEnrichmentAction
+  masterLabel = "DecompEnrichmentActionVersion1"
+  fullName = "DecompEnrichmentActionVersion1"
+  _alias = "DecompEnrichmentActionVersion1"
+}

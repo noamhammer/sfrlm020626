@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUeAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Rust-prevention agent for tools and equipment."
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Vaseline Gel"
+  ProductCode = "VIL8899089"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07JEAS
+  IsArchived = false
+  _alias = "VIL8899089 Vaseline Gel"
+}

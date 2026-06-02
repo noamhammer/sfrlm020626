@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000KgnwGAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Re-draft Contract"
+  IsSystem = true
+  Name = "re-draftContract"
+  _alias = "re-draftContract"
+}

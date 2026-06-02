@@ -1,0 +1,12 @@
+salesforce.ContextUseCaseMapping OrderToCntrPersistenceMapping {
+  contextDefinitionName = "ContractsContextDefinition__stdctx"
+  mappingName = "OrderToCntrPersistenceMapping"
+  mappingType = "Persistence"
+  masterLabel = "OrderToCntrPersistenceMapping"
+  referenceObjectName = "Order"
+  targetObjectCustomFieldName = "SourceOrderId"
+  targetObjectName = "Contract"
+  useCaseType = "ContractCreationOrUpdation"
+  fullName = "OrderToCntrPersistenceMapping"
+  _alias = "OrderToCntrPersistenceMapping"
+}

@@ -1,0 +1,27 @@
+salesforce.IncidentMgmtSettings {
+  enableAiKnowledgeCreation = false
+  enableAutoClosureOfChildIncident = false
+  enableAutoCreationOfProblem = false
+  enableChangePriorityMatrix = false
+  enableChangePriorityOverride = false
+  enableChangeRequestValidations = false
+  enableChatToIncidentAi = false
+  enableCnfgItemCopyForRecords = false
+  enableDedupE2IncidentAttachment = false
+  enableEmailToIncident = false
+  enableEmailToIncidentAi = false
+  enableITSMChangeMgmt = false
+  enableITSMIncidentMgmt = false
+  enableITSMMajorIncParent = false
+  enableITSMProblemMgmt = false
+  enableIncPriorityMatrix = false
+  enableIncPriorityOverride = false
+  enableIncidentValidations = false
+  enableProbPriorityMatrix = false
+  enableProbPriorityOverride = false
+  enableProblemValidations = false
+  enableRiskAssessment = false
+  enableSaveE2IncidentAttachment = false
+  fullName = "IncidentMgmt"
+  _alias = "IncidentMgmt"
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules PricingApiExecution {
+  fullName = "PricingApiExecution"
+  _parent = [
+    salesforce.PricingApiExecution,
+  ]
+  _alias = "PricingApiExecution"
+}

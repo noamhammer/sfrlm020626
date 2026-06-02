@@ -1,0 +1,93 @@
+salesforce.Layout PriceRevisionPolicy_Price_Revision_Policy_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PriceRevisionPolicyDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.Name
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.EffectiveFrom
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.Formula
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.PolicyType
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.EffectiveTo
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.Region
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.CreatedById
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceRevisionPolicy.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceRevisionPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PriceRevisionPolicy-Price Revision Policy Layout"
+  _parent = [
+    salesforce.PriceRevisionPolicy,
+  ]
+  _alias = "PriceRevisionPolicy-Price Revision Policy Layout"
+}

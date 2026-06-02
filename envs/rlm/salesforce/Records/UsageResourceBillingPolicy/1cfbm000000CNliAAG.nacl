@@ -1,0 +1,8 @@
+salesforce.UsageResourceBillingPolicy "1cfbm000000CNliAAG" {
+  Code = "MOBPOL01"
+  Name = "Mobile Plan Billing Policy"
+  Status = "Active"
+  UsageAccumulationMethod = "Sum"
+  UsageAccumulationPeriod = "Monthly"
+  _alias = "Mobile Plan Billing Policy"
+}

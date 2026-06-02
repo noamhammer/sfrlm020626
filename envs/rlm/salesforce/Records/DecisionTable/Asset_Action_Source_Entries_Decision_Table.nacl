@@ -1,0 +1,98 @@
+salesforce.DecisionTable Asset_Action_Source_Entries_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "AssetActionSource"
+      fieldName = "NetUnitPrice"
+      fieldPath = "NetUnitPrice"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "Asset"
+      fieldName = "AccountId"
+      fieldPath = "AssetActionId.AssetId.AccountId"
+      isGroupByField = true
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "Asset"
+      fieldName = "Product2Id"
+      fieldPath = "AssetActionId.AssetId.Product2Id"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "Asset"
+      fieldName = "LifecycleStartDate"
+      fieldPath = "AssetActionId.AssetId.LifecycleStartDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "GreaterOrEqual"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetActionSource"
+      fieldName = "TotalPrice"
+      fieldPath = "TotalPrice"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "Asset"
+      fieldName = "LifecycleEndDate"
+      fieldPath = "AssetActionId.AssetId.LifecycleEndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessOrEqual"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetActionSource"
+      fieldName = "ListPrice"
+      fieldPath = "ListPrice"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "Asset"
+      fieldName = "AssetId"
+      fieldPath = "AssetActionId.AssetId.Id"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Asset Action Source Entries Decision Table"
+  doesConsiderNullValue = true
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Asset Action Source Entries"
+  sourceObject = "AssetActionSource"
+  status = "Active"
+  type = "LowVolume"
+  usageType = "PricingDiscovery"
+  fullName = "Asset_Action_Source_Entries_Decision_Table"
+  _alias = "Asset_Action_Source_Entries_Decision_Table"
+}

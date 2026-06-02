@@ -1,0 +1,14 @@
+salesforce.ListView ProductUsageGrant_mine {
+  fullName = "ProductUsageGrant.mine"
+  columns = [
+    "Name",
+    "Code",
+    salesforce.ProductUsageGrant.field.Status,
+  ]
+  filterScope = "Mine"
+  label = "My Product Usage Grants"
+  _parent = [
+    salesforce.ProductUsageGrant,
+  ]
+  _alias = "My Product Usage Grants"
+}

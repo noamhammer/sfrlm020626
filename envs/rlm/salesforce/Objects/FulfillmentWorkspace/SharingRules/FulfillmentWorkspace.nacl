@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentWorkspace {
+  fullName = "FulfillmentWorkspace"
+  _parent = [
+    salesforce.FulfillmentWorkspace,
+  ]
+  _alias = "FulfillmentWorkspace"
+}

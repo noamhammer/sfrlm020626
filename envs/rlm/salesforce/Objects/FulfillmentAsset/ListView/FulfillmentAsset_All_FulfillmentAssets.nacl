@@ -1,0 +1,9 @@
+salesforce.ListView FulfillmentAsset_All_FulfillmentAssets {
+  fullName = "FulfillmentAsset.All_FulfillmentAssets"
+  filterScope = "Everything"
+  label = "AllFulfillmentAssets"
+  _parent = [
+    salesforce.FulfillmentAsset,
+  ]
+  _alias = "AllFulfillmentAssets"
+}

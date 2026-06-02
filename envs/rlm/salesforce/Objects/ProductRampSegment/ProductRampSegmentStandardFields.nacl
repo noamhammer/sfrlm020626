@@ -1,0 +1,82 @@
+type salesforce.ProductRampSegment {
+  salesforce.Picklist DurationType {
+    apiName = "ProductRampSegment.DurationType"
+    label = "Duration Type"
+    restricted = true
+  }
+  salesforce.Lookup ProductId {
+    apiName = "ProductRampSegment.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "ProductRampSegment.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    _required = true
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Picklist SegmentType {
+    apiName = "ProductRampSegment.SegmentType"
+    label = "Segment Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number TrialDuration {
+    apiName = "ProductRampSegment.TrialDuration"
+    label = "Trial Duration"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "ProductRampSegment.Id"
+    label = "Product Ramp Segment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductRampSegment.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductRampSegment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductRampSegment.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductRampSegment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductRampSegment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductRampSegment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductRampSegment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductRampSegment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules RatingFrequencyPolicy {
+  fullName = "RatingFrequencyPolicy"
+  _parent = [
+    salesforce.RatingFrequencyPolicy,
+  ]
+  _alias = "RatingFrequencyPolicy"
+}

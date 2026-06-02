@@ -1,0 +1,7 @@
+salesforce.SharingRules UsageEntitlementAccount {
+  fullName = "UsageEntitlementAccount"
+  _parent = [
+    salesforce.UsageEntitlementAccount,
+  ]
+  _alias = "UsageEntitlementAccount"
+}

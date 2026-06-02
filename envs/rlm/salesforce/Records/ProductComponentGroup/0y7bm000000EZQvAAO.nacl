@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup "0y7bm000000EZQvAAO" {
+  Code = "CS00101"
+  Name = "Certifications"
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUmAAJ
+  Sequence = 2
+  _alias = "Certifications"
+}

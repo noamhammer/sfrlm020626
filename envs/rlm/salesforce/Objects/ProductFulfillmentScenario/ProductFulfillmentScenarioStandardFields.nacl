@@ -1,0 +1,105 @@
+type salesforce.ProductFulfillmentScenario {
+  salesforce.Picklist Action {
+    apiName = "ProductFulfillmentScenario.Action"
+    label = "Action"
+    restricted = false
+    visibleLines = 0
+  }
+  salesforce.LongTextArea ConditionData {
+    apiName = "ProductFulfillmentScenario.ConditionData"
+    label = "Condition"
+    length = 131072
+  }
+  salesforce.Lookup FulfillmentStepDefnGroupId {
+    apiName = "ProductFulfillmentScenario.FulfillmentStepDefnGroupId"
+    label = "Fulfillment Step Definition Group ID"
+    relationshipName = "FulfillmentStepDefnGroup"
+  }
+  salesforce.Text Name {
+    apiName = "ProductFulfillmentScenario.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ProductClassificationId {
+    apiName = "ProductFulfillmentScenario.ProductClassificationId"
+    inlineHelpText = "Select either a product or a product classification for the fulfillment scenario"
+    label = "Product Classification ID"
+    relationshipName = "ProductClassification"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "ProductFulfillmentScenario.ProductId"
+    inlineHelpText = "Select either a product or a product classification for the fulfillment scenario"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  salesforce.Lookup ScenarioRuleId {
+    apiName = "ProductFulfillmentScenario.ScenarioRuleId"
+    label = "ScenarioRule ID"
+    relationshipName = "ScenarioRule"
+  }
+  salesforce.Text SourceClassIdentifier {
+    apiName = "ProductFulfillmentScenario.SourceClassIdentifier"
+    label = "Source Class Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SourceIdentifier {
+    apiName = "ProductFulfillmentScenario.SourceIdentifier"
+    label = "Source Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown UsageType {
+    apiName = "ProductFulfillmentScenario.UsageType"
+  }
+  serviceid Id {
+    apiName = "ProductFulfillmentScenario.Id"
+    label = "Fulfillment Scenario ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductFulfillmentScenario.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductFulfillmentScenario.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductFulfillmentScenario.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductFulfillmentScenario.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductFulfillmentScenario.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductFulfillmentScenario.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductFulfillmentScenario.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

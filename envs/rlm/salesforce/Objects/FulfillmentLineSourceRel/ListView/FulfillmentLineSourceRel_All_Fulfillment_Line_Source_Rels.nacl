@@ -1,0 +1,15 @@
+salesforce.ListView FulfillmentLineSourceRel_All_Fulfillment_Line_Source_Rels {
+  fullName = "FulfillmentLineSourceRel.All_Fulfillment_Line_Source_Rels"
+  columns = [
+    salesforce.FulfillmentLineSourceRel.field.Name,
+    "FulfilmentOrderLine",
+    "SourceLineItem",
+    salesforce.FulfillmentLineSourceRel.field.SourceType,
+  ]
+  filterScope = "Everything"
+  label = "All Fulfillment Line Source Rels"
+  _parent = [
+    salesforce.FulfillmentLineSourceRel,
+  ]
+  _alias = "All Fulfillment Line Source Rels"
+}

@@ -1,0 +1,9 @@
+salesforce.ObjectStateTransitionAction "0pNbm000000IHNXEA4" {
+  DisplaySequence = 1
+  IsActive = true
+  Name = "AwaitingSignature_To_SignatureDeclined"
+  ObjectStateActionDefinitionId = salesforce.ObjectStateActionDefinition.instance.0OJbm000000KgnyGAC
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ObjectStateTransitionId = salesforce.ObjectStateTransition.instance.0jjbm000000J7ijAAC
+  _alias = "AwaitingSignature_To_SignatureDeclined"
+}

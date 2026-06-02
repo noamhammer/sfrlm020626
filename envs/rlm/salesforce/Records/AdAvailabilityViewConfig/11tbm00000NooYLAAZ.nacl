@@ -1,0 +1,8 @@
+salesforce.AdAvailabilityViewConfig "11tbm00000NooYLAAZ" {
+  ConfigurationKey = "PricingProrationSetting"
+  ConfigurationValue = "1:0"
+  IsActive = false
+  Name = "PricingProrationSetting"
+  UsageType = "Pricing"
+  _alias = "PricingProrationSetting"
+}

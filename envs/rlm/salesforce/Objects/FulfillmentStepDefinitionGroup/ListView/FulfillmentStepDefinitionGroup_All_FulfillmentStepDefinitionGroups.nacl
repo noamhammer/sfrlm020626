@@ -1,0 +1,9 @@
+salesforce.ListView FulfillmentStepDefinitionGroup_All_FulfillmentStepDefinitionGroups {
+  fullName = "FulfillmentStepDefinitionGroup.All_FulfillmentStepDefinitionGroups"
+  filterScope = "Everything"
+  label = "AllFulfillmentStepDefinitionGroups"
+  _parent = [
+    salesforce.FulfillmentStepDefinitionGroup,
+  ]
+  _alias = "AllFulfillmentStepDefinitionGroups"
+}

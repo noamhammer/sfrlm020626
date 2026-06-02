@@ -1,0 +1,6 @@
+salesforce.RateCard "1CIbm000000CeJRGA0" {
+  EffectiveFrom = "2025-01-01T08:00:00.000+0000"
+  Name = "API Access Premium Rate Card"
+  Type = "Base"
+  _alias = "API Access Premium Rate Card"
+}

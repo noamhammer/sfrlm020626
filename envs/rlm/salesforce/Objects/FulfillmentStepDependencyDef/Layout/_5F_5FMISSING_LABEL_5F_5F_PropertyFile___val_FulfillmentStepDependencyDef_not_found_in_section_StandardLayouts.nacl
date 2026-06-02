@@ -1,0 +1,52 @@
+salesforce.Layout FulfillmentStepDependencyDef__5F_5FMISSING_LABEL_5F_5F_PropertyFile___val_FulfillmentStepDependencyDef_not_found_in_section_StandardLayouts@bppsppssbsssssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FulfillmentStepDependencyDefLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDependencyDef.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDependencyDef.field.DependsOnStepDefinitionId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDependencyDef.field.FulfillmentStepDefinitionId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDependencyDef.field.DependencyScope
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentStepDependencyDef-%5F%5FMISSING LABEL%5F%5F PropertyFile - val FulfillmentStepDependencyDef not found in section StandardLayouts"
+  _parent = [
+    salesforce.FulfillmentStepDependencyDef,
+  ]
+  _alias = "FulfillmentStepDependencyDef-%5F%5FMISSING LABEL%5F%5F PropertyFile - val FulfillmentStepDependencyDef not found in section StandardLayouts"
+}

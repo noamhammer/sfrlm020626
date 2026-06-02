@@ -1,0 +1,104 @@
+type salesforce.ObjectStateDefinition {
+  salesforce.Text AdditionalField {
+    apiName = "ObjectStateDefinition.AdditionalField"
+    label = "Additional Field"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text AdditionalFieldValue {
+    apiName = "ObjectStateDefinition.AdditionalFieldValue"
+    label = "Additional Field Value"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text AppUsageType {
+    apiName = "ObjectStateDefinition.AppUsageType"
+    label = "Application Usage Type"
+    length = 100
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "ObjectStateDefinition.Description"
+    label = "Description"
+    length = 32768
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "ObjectStateDefinition.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "ObjectStateDefinition.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ObjectStateDefinition.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist ReferenceField {
+    apiName = "ObjectStateDefinition.ReferenceField"
+    label = "Reference Field"
+    restricted = false
+  }
+  salesforce.Picklist ReferenceObject {
+    apiName = "ObjectStateDefinition.ReferenceObject"
+    label = "Custom Object Definition ID"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number VersionNumber {
+    apiName = "ObjectStateDefinition.VersionNumber"
+    label = "Version Number"
+    scale = 0
+    precision = 8
+    unique = false
+  }
+  serviceid Id {
+    apiName = "ObjectStateDefinition.Id"
+    label = "Object State Definition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ObjectStateDefinition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ObjectStateDefinition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ObjectStateDefinition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ObjectStateDefinition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ObjectStateDefinition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ObjectStateDefinition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

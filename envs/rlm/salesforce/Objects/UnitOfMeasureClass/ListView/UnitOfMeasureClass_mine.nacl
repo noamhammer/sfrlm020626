@@ -1,0 +1,14 @@
+salesforce.ListView UnitOfMeasureClass_mine {
+  fullName = "UnitOfMeasureClass.mine"
+  columns = [
+    salesforce.UnitOfMeasureClass.field.Name,
+    salesforce.UnitOfMeasureClass.field.Code,
+    salesforce.UnitOfMeasureClass.field.Status,
+  ]
+  filterScope = "Mine"
+  label = "My Unit of Measure Classes"
+  _parent = [
+    salesforce.UnitOfMeasureClass,
+  ]
+  _alias = "My Unit of Measure Classes"
+}

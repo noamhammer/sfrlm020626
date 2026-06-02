@@ -1,0 +1,63 @@
+type salesforce.DebitMemoLineTax {
+  salesforce.Lookup BillingAddressId {
+    apiName = "DebitMemoLineTax.BillingAddressId"
+  }
+  salesforce.Unknown CorpCurrCnvTaxAmount {
+    apiName = "DebitMemoLineTax.CorpCurrCnvTaxAmount"
+  }
+  salesforce.Unknown CorporateCurrencyCvsnDate {
+    apiName = "DebitMemoLineTax.CorporateCurrencyCvsnDate"
+  }
+  salesforce.Unknown CorporateCurrencyCvsnRate {
+    apiName = "DebitMemoLineTax.CorporateCurrencyCvsnRate"
+  }
+  salesforce.MasterDetail DebitMemoLineId {
+    apiName = "DebitMemoLineTax.DebitMemoLineId"
+  }
+  salesforce.Unknown Description {
+    apiName = "DebitMemoLineTax.Description"
+  }
+  salesforce.Unknown EndDate {
+    apiName = "DebitMemoLineTax.EndDate"
+    inlineHelpText = "Select an end date that's on or after the start date. If you don't select an end date, today's date is considered."
+  }
+  salesforce.Unknown FuncCrcyCnvTaxAmount {
+    apiName = "DebitMemoLineTax.FuncCrcyCnvTaxAmount"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnDate {
+    apiName = "DebitMemoLineTax.FunctionalCurrencyCvsnDate"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnRate {
+    apiName = "DebitMemoLineTax.FunctionalCurrencyCvsnRate"
+  }
+  salesforce.Unknown JurisdictionTaxCode {
+    apiName = "DebitMemoLineTax.JurisdictionTaxCode"
+  }
+  salesforce.Unknown JurisdictionTaxName {
+    apiName = "DebitMemoLineTax.JurisdictionTaxName"
+  }
+  salesforce.Lookup LegalEntityAccountingPeriodId {
+    apiName = "DebitMemoLineTax.LegalEntityAccountingPeriodId"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "DebitMemoLineTax.LegalEntityId"
+  }
+  salesforce.Lookup ShipFromAddressId {
+    apiName = "DebitMemoLineTax.ShipFromAddressId"
+  }
+  salesforce.Lookup ShippingAddressId {
+    apiName = "DebitMemoLineTax.ShippingAddressId"
+  }
+  salesforce.Unknown StartDate {
+    apiName = "DebitMemoLineTax.StartDate"
+  }
+  salesforce.Unknown TaxAmount {
+    apiName = "DebitMemoLineTax.TaxAmount"
+  }
+  salesforce.Unknown TaxRate {
+    apiName = "DebitMemoLineTax.TaxRate"
+  }
+  salesforce.Unknown TaxTransactionNumber {
+    apiName = "DebitMemoLineTax.TaxTransactionNumber"
+  }
+}

@@ -1,0 +1,10 @@
+salesforce.Role CCUSer {
+  caseAccessLevel = "Edit"
+  contactAccessLevel = "Edit"
+  mayForecastManagerShare = false
+  name = "CCUSer"
+  opportunityAccessLevel = "Edit"
+  parentRole = salesforce.Role.instance.Administrator
+  fullName = "CCUSer"
+  _alias = "CCUSer"
+}

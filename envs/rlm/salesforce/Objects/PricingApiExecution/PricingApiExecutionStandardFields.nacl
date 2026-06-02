@@ -1,0 +1,86 @@
+type salesforce.PricingApiExecution {
+  salesforce.Text ApiEndpoint {
+    apiName = "PricingApiExecution.ApiEndpoint"
+    label = "API Endpoint"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ApiType {
+    apiName = "PricingApiExecution.ApiType"
+    label = "API Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text ExecutionKey {
+    apiName = "PricingApiExecution.ExecutionKey"
+    label = "Execution Key"
+    _required = true
+    length = 100
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ReferenceKey {
+    apiName = "PricingApiExecution.ReferenceKey"
+    label = "Reference Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "PricingApiExecution.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "PricingApiExecution.Id"
+    label = "API Execution Call ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PricingApiExecution.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PricingApiExecution.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "PricingApiExecution.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PricingApiExecution.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PricingApiExecution.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PricingApiExecution.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PricingApiExecution.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PricingApiExecution.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

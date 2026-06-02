@@ -1,0 +1,9 @@
+salesforce.ListView AttributeBasedAdjRule_All_AttributeBasedAdjRules {
+  fullName = "AttributeBasedAdjRule.All_AttributeBasedAdjRules"
+  filterScope = "Everything"
+  label = "All Attribute Based Adjustment Rules"
+  _parent = [
+    salesforce.AttributeBasedAdjRule,
+  ]
+  _alias = "All Attribute Based Adjustment Rules"
+}

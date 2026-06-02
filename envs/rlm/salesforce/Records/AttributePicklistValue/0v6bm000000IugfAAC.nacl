@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugfAAC" {
+  Code = "MSI Gaming GeForce RTX 3060"
+  DisplayValue = "MSI Gaming GeForce RTX 3060"
+  IsDefault = false
+  Name = "MSI Gaming GeForce RTX 3060"
+  PicklistId = salesforce.AttributePicklist.instance.GRA001
+  Sequence = 2
+  Status = "Draft"
+  Value = "MSI Gaming GeForce RTX 3060"
+  _alias = "Graphics Picklist MSI Gaming GeForce RTX 3060"
+}

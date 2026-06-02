@@ -1,0 +1,128 @@
+type salesforce.AttributeBasedAdjustment {
+  salesforce.Picklist AdjustmentType {
+    apiName = "AttributeBasedAdjustment.AdjustmentType"
+    label = "Adjustment Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number AdjustmentValue {
+    apiName = "AttributeBasedAdjustment.AdjustmentValue"
+    label = "Adjustment Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup AttributeBasedAdjRuleId {
+    apiName = "AttributeBasedAdjustment.AttributeBasedAdjRuleId"
+    label = "Attribute Based Adjustment Rule ID"
+    _required = true
+    relationshipName = "AttributeBasedAdjRule"
+  }
+  salesforce.Number AttributeCount {
+    apiName = "AttributeBasedAdjustment.AttributeCount"
+    label = "Attributes"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "AttributeBasedAdjustment.EffectiveFrom"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "AttributeBasedAdjustment.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.MasterDetail PriceAdjustmentScheduleId {
+    apiName = "AttributeBasedAdjustment.PriceAdjustmentScheduleId"
+    label = "Price Adjustment Schedule ID"
+    _required = true
+    relationshipName = "PriceAdjustmentSchedule"
+  }
+  salesforce.Number PricingTerm {
+    apiName = "AttributeBasedAdjustment.PricingTerm"
+    label = "Pricing Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist PricingTermUnit {
+    apiName = "AttributeBasedAdjustment.PricingTermUnit"
+    label = "Pricing Term Unit"
+    restricted = true
+  }
+  salesforce.Lookup ProductId {
+    apiName = "AttributeBasedAdjustment.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "AttributeBasedAdjustment.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Picklist SellingModelType {
+    apiName = "AttributeBasedAdjustment.SellingModelType"
+    label = "Selling Model Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "AttributeBasedAdjustment.Id"
+    label = "Attribute Based Adjustment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AttributeBasedAdjustment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AttributeBasedAdjustment.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AttributeBasedAdjustment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AttributeBasedAdjustment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AttributeBasedAdjustment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AttributeBasedAdjustment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AttributeBasedAdjustment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text AttributeAdjConditionsHash {
+    apiName = "AttributeBasedAdjustment.AttributeAdjConditionsHash"
+    label = "Attribute Adj Conditions Hash"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ScheduleType {
+    apiName = "AttributeBasedAdjustment.ScheduleType"
+    label = "Schedule Type"
+    restricted = true
+  }
+}

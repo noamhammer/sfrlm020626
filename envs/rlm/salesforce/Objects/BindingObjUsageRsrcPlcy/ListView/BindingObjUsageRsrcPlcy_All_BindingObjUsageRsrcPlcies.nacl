@@ -1,0 +1,9 @@
+salesforce.ListView BindingObjUsageRsrcPlcy_All_BindingObjUsageRsrcPlcies {
+  fullName = "BindingObjUsageRsrcPlcy.All_BindingObjUsageRsrcPlcies"
+  filterScope = "Everything"
+  label = "All Binding Obj Usage Rsrc Policies"
+  _parent = [
+    salesforce.BindingObjUsageRsrcPlcy,
+  ]
+  _alias = "All Binding Obj Usage Rsrc Policies"
+}

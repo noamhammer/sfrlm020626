@@ -1,0 +1,30 @@
+salesforce.CustomApplication standard__OperationsConsole {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Operations Console"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+  ]
+  uiType = "Lightning"
+  utilityBar = "OperationsConsole_UtilityBar"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__OperationsConsole"
+  _generated_dependencies = [
+    {
+      reference = salesforce.LightningPage.instance.OperationsConsole_UtilityBar
+    },
+  ]
+  _alias = "Operations Console (standard)"
+}

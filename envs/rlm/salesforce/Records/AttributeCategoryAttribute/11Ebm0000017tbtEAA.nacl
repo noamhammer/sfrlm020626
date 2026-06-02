@@ -1,0 +1,5 @@
+salesforce.AttributeCategoryAttribute "11Ebm0000017tbtEAA" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Paper
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Paper_Size@s
+  _alias = "Paper Paper Size"
+}

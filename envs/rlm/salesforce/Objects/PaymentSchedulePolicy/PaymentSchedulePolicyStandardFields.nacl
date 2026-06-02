@@ -1,0 +1,82 @@
+type salesforce.PaymentSchedulePolicy {
+  serviceid Id {
+    apiName = "PaymentSchedulePolicy.Id"
+    label = "Payment Schedule Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PaymentSchedulePolicy.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PaymentSchedulePolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "PaymentSchedulePolicy.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PaymentSchedulePolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PaymentSchedulePolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PaymentSchedulePolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PaymentSchedulePolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PaymentSchedulePolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist Status {
+    apiName = "PaymentSchedulePolicy.Status"
+    label = "Payment Schedule Policy Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist TreatmentSelection {
+    apiName = "PaymentSchedulePolicy.TreatmentSelection"
+    label = "Payment Schedule Treatment Selection"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup DefaultTreatmentId {
+    apiName = "PaymentSchedulePolicy.DefaultTreatmentId"
+    label = "Payment Schedule Treatment ID"
+    relationshipName = "DefaultTreatment"
+  }
+  salesforce.Checkbox IsOrgDefault {
+    apiName = "PaymentSchedulePolicy.IsOrgDefault"
+    label = "Is Org Default"
+    defaultValue = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "PaymentSchedulePolicy.Description"
+    label = "Description"
+    length = 1000
+  }
+}

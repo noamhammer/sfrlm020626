@@ -1,0 +1,9 @@
+salesforce.ListView UnitOfMeasure_All_UnitOfMeasures {
+  fullName = "UnitOfMeasure.All_UnitOfMeasures"
+  filterScope = "Everything"
+  label = "AllUnitsofMeasure"
+  _parent = [
+    salesforce.UnitOfMeasure,
+  ]
+  _alias = "AllUnitsofMeasure"
+}

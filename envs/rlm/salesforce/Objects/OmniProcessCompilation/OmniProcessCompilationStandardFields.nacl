@@ -1,0 +1,67 @@
+type salesforce.OmniProcessCompilation {
+  serviceid Id {
+    apiName = "OmniProcessCompilation.Id"
+    label = "Omni Process Compilation ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniProcessCompilation.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniProcessCompilation.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniProcessCompilation.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniProcessCompilation.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniProcessCompilation.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniProcessCompilation.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniProcessCompilation.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup OmniProcessId {
+    apiName = "OmniProcessCompilation.OmniProcessId"
+    label = "Omni Process ID"
+    _required = true
+    relationshipName = "OmniProcess"
+  }
+  salesforce.Number Sequence {
+    apiName = "OmniProcessCompilation.Sequence"
+    label = "Sequence"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.LongTextArea Content {
+    apiName = "OmniProcessCompilation.Content"
+    label = "Content"
+    length = 131072
+  }
+}

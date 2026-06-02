@@ -1,0 +1,5 @@
+salesforce.AttributeCategoryAttribute "11Ebm0000017tc0EAA" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Display
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Display
+  _alias = "Display Display"
+}

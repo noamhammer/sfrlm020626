@@ -1,0 +1,10 @@
+salesforce.UnitOfMeasure "0hEbm000000K07EEAS" {
+  ConversionFactor = 1
+  Name = "Minutes"
+  Sequence = 1
+  Status = "Active"
+  Type = "Time"
+  UnitCode = "MIN"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.CALLUNITS01
+  _alias = "Minutes"
+}

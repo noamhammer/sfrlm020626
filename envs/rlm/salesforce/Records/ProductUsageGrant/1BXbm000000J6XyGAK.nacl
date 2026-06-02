@@ -1,0 +1,18 @@
+salesforce.ProductUsageGrant "1BXbm000000J6XyGAK" {
+  DrawdownOrder = "ExpiringFirst"
+  EffectiveStartDate = "2025-01-01T08:00:00.000+0000"
+  Label = "API Grant"
+  OverageChargeable = "Yes"
+  ProductUsageResourceId = salesforce.ProductUsageResource.instance.missing_1Trbm000000IRZfCAO
+  Quantity = 1000
+  Status = "Active"
+  Type = "Grant"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K078EAC
+  UsageDefinitionProductId = salesforce.Product2.instance.01tbm00000NooVBAAZ
+  ValidityPeriodUnit = "None"
+  UsageModelType = "Anchor"
+  UsageRsrcId = salesforce.UsageResource.instance.1BRbm000000CkWvGAK
+  ProductId = salesforce.Product2.instance.01tbm00000NooUYAAZ
+  _alias = "API Grant"
+}

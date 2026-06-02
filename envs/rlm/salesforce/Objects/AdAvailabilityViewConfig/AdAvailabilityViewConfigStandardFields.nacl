@@ -1,0 +1,89 @@
+type salesforce.AdAvailabilityViewConfig {
+  salesforce.Text ConfigurationKey {
+    apiName = "AdAvailabilityViewConfig.ConfigurationKey"
+    label = "Configuration Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ConfigurationType {
+    apiName = "AdAvailabilityViewConfig.ConfigurationType"
+    label = "Configuration Type"
+  }
+  salesforce.LongTextArea ConfigurationValue {
+    apiName = "AdAvailabilityViewConfig.ConfigurationValue"
+    label = "Configuration Value"
+    length = 32000
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "AdAvailabilityViewConfig.IsActive"
+    label = "Is Active"
+    defaultValue = false
+  }
+  salesforce.Picklist MediaType {
+    apiName = "AdAvailabilityViewConfig.MediaType"
+    label = "Media Type"
+  }
+  salesforce.Text Name {
+    apiName = "AdAvailabilityViewConfig.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist PivotOn {
+    apiName = "AdAvailabilityViewConfig.PivotOn"
+    label = "Pivot On"
+  }
+  salesforce.Picklist UsageType {
+    apiName = "AdAvailabilityViewConfig.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "AdAvailabilityViewConfig.Id"
+    label = "Ad Availability View Configuration ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AdAvailabilityViewConfig.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AdAvailabilityViewConfig.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AdAvailabilityViewConfig.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AdAvailabilityViewConfig.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AdAvailabilityViewConfig.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AdAvailabilityViewConfig.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AdAvailabilityViewConfig.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

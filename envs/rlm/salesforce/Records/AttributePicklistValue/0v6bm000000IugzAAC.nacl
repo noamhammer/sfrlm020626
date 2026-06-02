@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugzAAC" {
+  Code = "Stationary"
+  DisplayValue = "Stationary"
+  IsDefault = false
+  Name = "Stationary"
+  PicklistId = salesforce.AttributePicklist.instance.S0001
+  Sequence = 2
+  Status = "Active"
+  Value = "Stationary"
+  _alias = "Scanner Type Stationary"
+}

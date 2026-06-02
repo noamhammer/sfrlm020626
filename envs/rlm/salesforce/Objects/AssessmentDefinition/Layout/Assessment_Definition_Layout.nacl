@@ -1,0 +1,72 @@
+salesforce.Layout AssessmentDefinition_Assessment_Definition_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "AssessmentDefinitionLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.OmniProcessId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.EffectiveFromDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.PerformerType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.LastRevisedDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.PublisherId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.EffectiveToDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.DisplayType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.ApprovalDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AssessmentDefinition.field.Purpose
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AssessmentDefinition-Assessment Definition Layout"
+  _parent = [
+    salesforce.AssessmentDefinition,
+  ]
+  _alias = "AssessmentDefinition-Assessment Definition Layout"
+}

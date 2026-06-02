@@ -1,0 +1,65 @@
+type salesforce.DocTemplateSectionCondition {
+  salesforce.LongTextArea ConditionExpression {
+    apiName = "DocTemplateSectionCondition.ConditionExpression"
+    label = "Condition Expression"
+    length = 131072
+  }
+  salesforce.MasterDetail DocumentTemplateSectionId {
+    apiName = "DocTemplateSectionCondition.DocumentTemplateSectionId"
+    label = "Document Template Section ID"
+    _required = true
+    relationshipName = "DocumentTemplateSection"
+  }
+  salesforce.Lookup FilterObjectId {
+    apiName = "DocTemplateSectionCondition.FilterObjectId"
+    label = "Filter Object ID"
+    relationshipName = "FilterObject"
+  }
+  salesforce.Text Name {
+    apiName = "DocTemplateSectionCondition.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "DocTemplateSectionCondition.Id"
+    label = "Document Template Section Condition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocTemplateSectionCondition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocTemplateSectionCondition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocTemplateSectionCondition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocTemplateSectionCondition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocTemplateSectionCondition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocTemplateSectionCondition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

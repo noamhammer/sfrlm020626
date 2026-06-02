@@ -1,0 +1,7 @@
+salesforce.SharingRules AdAvailabilityViewConfig {
+  fullName = "AdAvailabilityViewConfig"
+  _parent = [
+    salesforce.AdAvailabilityViewConfig,
+  ]
+  _alias = "AdAvailabilityViewConfig"
+}

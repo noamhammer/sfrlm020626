@@ -1,0 +1,13 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEqSEAX" {
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Register
+  AttributeNameOverride = "Register"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Register"
+  ProductClassificationId = salesforce.ProductClassification.instance.PLAN
+  Sequence = 0
+  Status = "Active"
+  _alias = "Register"
+}

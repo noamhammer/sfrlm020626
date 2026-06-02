@@ -1,0 +1,9 @@
+salesforce.ObjectStateTransitionAction "0pNbm000000IHNREA4" {
+  DisplaySequence = 1
+  IsActive = true
+  Name = "Rejected_To_Draft"
+  ObjectStateActionDefinitionId = salesforce.ObjectStateActionDefinition.instance.0OJbm000000KgnwGAC
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ObjectStateTransitionId = salesforce.ObjectStateTransition.instance.0jjbm000000J7ieAAC
+  _alias = "Rejected_To_Draft"
+}

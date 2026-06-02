@@ -1,0 +1,94 @@
+salesforce.DecisionTable Contract_Pricing_Entries_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "StartDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "GreaterOrEqual"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Price"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "DiscountType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductSellingModelId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ContractId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "DiscountValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ItemId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessOrEqual"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "SellingModelType"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 4
+      usage = "INPUT"
+    },
+  ]
+  description = "Contract Pricing Entries Decision Table"
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Contract Pricing Entries"
+  sourceObject = "ContractItemPrice"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultPricing"
+  fullName = "Contract_Pricing_Entries_Decision_Table"
+  _alias = "Contract_Pricing_Entries_Decision_Table"
+}

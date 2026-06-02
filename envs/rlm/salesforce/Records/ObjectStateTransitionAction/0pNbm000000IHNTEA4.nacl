@@ -1,0 +1,9 @@
+salesforce.ObjectStateTransitionAction "0pNbm000000IHNTEA4" {
+  DisplaySequence = 1
+  IsActive = true
+  Name = "Negotiating_To_AwaitingSignature"
+  ObjectStateActionDefinitionId = salesforce.ObjectStateActionDefinition.instance.0OJbm000000KgnxGAC
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ObjectStateTransitionId = salesforce.ObjectStateTransition.instance.0jjbm000000J7igAAC
+  _alias = "Negotiating_To_AwaitingSignature"
+}

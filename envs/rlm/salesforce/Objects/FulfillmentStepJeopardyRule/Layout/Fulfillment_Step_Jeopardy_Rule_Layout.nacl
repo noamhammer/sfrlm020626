@@ -1,0 +1,71 @@
+salesforce.Layout FulfillmentStepJeopardyRule_Fulfillment_Step_Jeopardy_Rule_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FulfillmentStepJeopardyRuleLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStepJeopardyRule.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepJeopardyRule.field.EstimatedDuration
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepJeopardyRule.field.JeopardyThreshold
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepJeopardyRule.field.FlowDefinition
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepJeopardyRule.field.StepType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepJeopardyRule.field.EstimatedDurationUnit
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepJeopardyRule.field.JeopardyThresholdUnit
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepJeopardyRule.field.IntegrationDefinitionId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentStepJeopardyRule-Fulfillment Step Jeopardy Rule Layout"
+  _parent = [
+    salesforce.FulfillmentStepJeopardyRule,
+  ]
+  _alias = "FulfillmentStepJeopardyRule-Fulfillment Step Jeopardy Rule Layout"
+}

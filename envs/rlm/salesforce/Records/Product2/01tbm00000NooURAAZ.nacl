@@ -1,0 +1,18 @@
+salesforce.Product2 "01tbm00000NooURAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.MN001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Table mounted high quality high resolution Monitor with 3 HDMI, 3 USB Ports"
+  DisplayUrl = "https://plus.unsplash.com/premium_photo-1681470644798-dd63dc4a0851?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  Family = "Hardware"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Monitor"
+  ProductCode = "MO001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "MO001 Hardware Monitor"
+}

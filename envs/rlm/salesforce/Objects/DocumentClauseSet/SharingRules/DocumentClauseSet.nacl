@@ -1,0 +1,31 @@
+salesforce.SharingRules DocumentClauseSet {
+  sharingOwnerRules = {
+    InternalSharing = {
+      fullName = "InternalSharing"
+      accessLevel = "Edit"
+      label = "InternalSharing"
+      sharedTo = {
+        allInternalUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Read"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "DocumentClauseSet"
+  _parent = [
+    salesforce.DocumentClauseSet,
+  ]
+  _alias = "DocumentClauseSet"
+}

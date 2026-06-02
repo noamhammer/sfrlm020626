@@ -1,0 +1,20 @@
+salesforce.ListView ProductUsageGrant_All {
+  fullName = "ProductUsageGrant.All"
+  columns = [
+    "Name",
+    "ProductOffer",
+    "UsageResource",
+    salesforce.ProductUsageGrant.field.Quantity,
+    "UnitOfMeasure",
+    salesforce.ProductUsageGrant.field.Status,
+    "RenewalPolicy",
+    "RolloverPolicy",
+    salesforce.ProductUsageGrant.field.DrawdownOrder,
+  ]
+  filterScope = "Everything"
+  label = "All Product Usage Grants"
+  _parent = [
+    salesforce.ProductUsageGrant,
+  ]
+  _alias = "All Product Usage Grants"
+}

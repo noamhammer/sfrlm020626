@@ -1,0 +1,9 @@
+salesforce.ListView CaseProceeding_All_CaseProceedings {
+  fullName = "CaseProceeding.All_CaseProceedings"
+  filterScope = "Everything"
+  label = "allCaseProceedings"
+  _parent = [
+    salesforce.CaseProceeding,
+  ]
+  _alias = "allCaseProceedings"
+}

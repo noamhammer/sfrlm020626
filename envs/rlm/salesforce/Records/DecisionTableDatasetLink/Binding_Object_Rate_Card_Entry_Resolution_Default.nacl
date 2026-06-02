@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Binding_Object_Rate_Card_Entry_Resolution_Default {
+  decisionTableName = "Binding_Object_Rate_Card_Entry_Resolution"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "BindingObjectRateCardEntry"
+  fullName = "Binding_Object_Rate_Card_Entry_Resolution_Default"
+  _alias = "Binding_Object_Rate_Card_Entry_Resolution_Default"
+}

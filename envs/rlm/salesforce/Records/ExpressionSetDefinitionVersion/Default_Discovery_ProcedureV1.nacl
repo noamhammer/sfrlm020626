@@ -1,0 +1,261 @@
+salesforce.ExpressionSetDefinitionVersion Default_Discovery_ProcedureV1 {
+  decimalScale = 2
+  description = "Default Discovery Procedure"
+  expressionSetDefinition = salesforce.ExpressionSetDefinition.instance.Default_Discovery_Procedure
+  interfaceSourceType = "DiscoveryProcedure"
+  label = "Default Discovery Procedure V1"
+  processType = "PricingDiscovery"
+  rank = 1
+  shouldShowExplExternally = false
+  startDate = "2025-02-03T06:29:53.000Z"
+  status = "Active"
+  steps = [
+    {
+      actionType = "AssetDiscovery"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "AccountId"
+            output = false
+            type = "Parameter"
+            value = "Account"
+          },
+          {
+            input = true
+            name = "LifecycleStartDate"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "LifecycleEndDate"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Asset Action Source Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscwEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Asset_Action_Source_Entries_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "NetUnitPrice"
+            output = true
+            type = "Parameter"
+            value = "ContributorUnitPrice"
+          },
+          {
+            input = false
+            name = "TotalPrice"
+            output = true
+            type = "Parameter"
+            value = "ContributorTotalPrice"
+          },
+          {
+            input = false
+            name = "ListPrice"
+            output = true
+            type = "Parameter"
+            value = "ContributorListPrice"
+          },
+        ]
+      }
+      description = "Asset Discovery"
+      label = "Asset Discovery"
+      name = "AssetDiscovery"
+      resultIncluded = true
+      sequenceNumber = 3
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "RuleFetch"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "PricebookEntryId"
+            output = false
+            type = "Parameter"
+            value = "ItemPricebookEntry"
+          },
+          {
+            input = true
+            name = "ProductSellingModelId"
+            output = false
+            type = "Parameter"
+            value = "ProductSellingModel"
+          },
+          {
+            input = true
+            name = "ProductId"
+            output = false
+            type = "Parameter"
+            value = "Product"
+          },
+          {
+            input = true
+            name = "EffectiveFrom"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "EffectiveTo"
+            output = false
+            type = "Parameter"
+            value = "EffectiveFrom"
+          },
+          {
+            input = true
+            name = "LineItemId"
+            output = false
+            type = "Parameter"
+            value = "LineItem"
+          },
+          {
+            input = true
+            name = "IsDerived"
+            output = false
+            type = "Parameter"
+            value = "DerivedPricingAttribute"
+          },
+          {
+            input = true
+            name = "LookUpName"
+            output = false
+            type = "Literal"
+            value = "Derived Pricing Entries"
+          },
+          {
+            input = true
+            name = "LookUpId"
+            output = false
+            type = "Literal"
+            value = "0lDbm000000FscuEAC"
+          },
+          {
+            input = true
+            name = "LookUpApiName"
+            output = false
+            type = "Literal"
+            value = "Derived_Pricing_Entries_Decision_Table"
+          },
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+          {
+            input = false
+            name = "ContributorProduct"
+            output = true
+            type = "Parameter"
+            value = "ContributorProduct"
+          },
+          {
+            input = false
+            name = "ContributorScope"
+            output = true
+            type = "Parameter"
+            value = "ContributorScope"
+          },
+          {
+            input = false
+            name = "ContributorFormulaInput"
+            output = true
+            type = "Parameter"
+            value = "ContributorFormulaInput"
+          },
+          {
+            input = false
+            name = "ContributorSource"
+            output = true
+            type = "Parameter"
+            value = "ContributorSource"
+          },
+          {
+            input = false
+            name = "Contributor"
+            output = true
+            type = "Parameter"
+            value = "Contributor"
+          },
+          {
+            input = false
+            name = "ContributorPriceDetail"
+            output = true
+            type = "Parameter"
+            value = "ContributorPriceDetail"
+          },
+        ]
+      }
+      description = "Fetch Pricing Rules"
+      label = "Fetch Pricing Rules"
+      name = "FetchPricingRules"
+      resultIncluded = false
+      sequenceNumber = 1
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+    {
+      actionType = "MapProduct"
+      customElement = {
+        parameters = [
+          {
+            input = true
+            name = "IsRealTime"
+            output = false
+            type = "Literal"
+            value = "false"
+          },
+        ]
+      }
+      description = "Map Product"
+      label = "Map Product"
+      name = "MapProduct"
+      resultIncluded = false
+      sequenceNumber = 2
+      shouldExposExecPathMsgOnly = true
+      shouldExposeConditionDetails = false
+      shouldShowExplExternally = false
+      stepType = "BusinessKnowledgeModel"
+    },
+  ]
+  versionNumber = 1
+  fullName = "Default_Discovery_ProcedureV1"
+  _alias = "Default Discovery Procedure V1"
+}

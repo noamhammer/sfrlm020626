@@ -1,0 +1,100 @@
+salesforce.Layout UsageRatableSumCmtAssetRt_Usage_Ratable_Sum_Cmt_Asset_Rate_Layout@bssssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.CommitmentAssetId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.ErrorCode
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.RatingDecisionDateTime
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.UsageRatableSummaryId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.NetUnitRate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.ErrorDescription
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSumCmtAssetRt.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageRatableSumCmtAssetRt-Usage Ratable Sum Cmt Asset Rate Layout"
+  _parent = [
+    salesforce.UsageRatableSumCmtAssetRt,
+  ]
+  _alias = "UsageRatableSumCmtAssetRt-Usage Ratable Sum Cmt Asset Rate Layout"
+}

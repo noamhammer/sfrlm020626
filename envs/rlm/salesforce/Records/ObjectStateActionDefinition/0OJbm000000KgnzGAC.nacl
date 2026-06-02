@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000KgnzGAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Revoke Signature"
+  IsSystem = true
+  Name = "revokeESign"
+  _alias = "revokeESign"
+}

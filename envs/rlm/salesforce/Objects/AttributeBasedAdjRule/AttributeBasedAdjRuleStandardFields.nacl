@@ -1,0 +1,67 @@
+type salesforce.AttributeBasedAdjRule {
+  salesforce.Text Name {
+    apiName = "AttributeBasedAdjRule.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AttributeBasedAdjRule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "AttributeBasedAdjRule.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "AttributeBasedAdjRule.Id"
+    label = "Attribute Based Adjustment Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AttributeBasedAdjRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AttributeBasedAdjRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AttributeBasedAdjRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AttributeBasedAdjRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AttributeBasedAdjRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AttributeBasedAdjRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Number AttributeCount {
+    apiName = "AttributeBasedAdjRule.AttributeCount"
+    label = "Attributes"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+}

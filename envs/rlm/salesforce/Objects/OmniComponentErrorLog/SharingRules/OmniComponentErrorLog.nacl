@@ -1,0 +1,7 @@
+salesforce.SharingRules OmniComponentErrorLog {
+  fullName = "OmniComponentErrorLog"
+  _parent = [
+    salesforce.OmniComponentErrorLog,
+  ]
+  _alias = "OmniComponentErrorLog"
+}

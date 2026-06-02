@@ -1,0 +1,66 @@
+salesforce.Layout ProductFulfillmentDecompRule_Product_Fulfillment_Decomposition_Rule_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductFulfillmentDecompRule.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductFulfillmentDecompRule.field.SourceProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductFulfillmentDecompRule.field.SourceProductClassificationId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductFulfillmentDecompRule.field.ExecuteOnRuleId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductFulfillmentDecompRule.field.Priority
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductFulfillmentDecompRule.field.DestinationProductId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs000002fetX"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "ProductFulfillmentDecompRule-Product Fulfillment Decomposition Rule Layout"
+  _parent = [
+    salesforce.ProductFulfillmentDecompRule,
+  ]
+  _alias = "ProductFulfillmentDecompRule-Product Fulfillment Decomposition Rule Layout"
+}

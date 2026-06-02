@@ -1,0 +1,12 @@
+salesforce.ContextUseCaseMapping OppToCntrPersistenceMapping {
+  contextDefinitionName = "ContractsContextDefinition__stdctx"
+  mappingName = "OppToCntrPersistenceMapping"
+  mappingType = "Persistence"
+  masterLabel = "OppToCntrPersistenceMapping"
+  referenceObjectName = "Opportunity"
+  targetObjectCustomFieldName = "SourceOpportunityId"
+  targetObjectName = "Contract"
+  useCaseType = "ContractCreationOrUpdation"
+  fullName = "OppToCntrPersistenceMapping"
+  _alias = "OppToCntrPersistenceMapping"
+}

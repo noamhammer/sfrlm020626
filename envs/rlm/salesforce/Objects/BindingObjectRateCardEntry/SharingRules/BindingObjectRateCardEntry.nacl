@@ -1,0 +1,7 @@
+salesforce.SharingRules BindingObjectRateCardEntry {
+  fullName = "BindingObjectRateCardEntry"
+  _parent = [
+    salesforce.BindingObjectRateCardEntry,
+  ]
+  _alias = "BindingObjectRateCardEntry"
+}

@@ -1,0 +1,110 @@
+type salesforce.PricingAdjBatchJob {
+  salesforce.DateTime EffectiveFrom {
+    apiName = "PricingAdjBatchJob.EffectiveFrom"
+    label = "Effective From"
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "PricingAdjBatchJob.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.DateTime LastTriggeredDate {
+    apiName = "PricingAdjBatchJob.LastTriggeredDate"
+    label = "Last Triggered Date"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PricingAdjBatchJob.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Unknown ProcessedRecordsCount {
+    apiName = "PricingAdjBatchJob.ProcessedRecordsCount"
+    label = "Processed Records Count"
+  }
+  salesforce.Unknown RecordCount {
+    apiName = "PricingAdjBatchJob.RecordCount"
+    label = "Record Count"
+  }
+  salesforce.LongTextArea RecordList {
+    apiName = "PricingAdjBatchJob.RecordList"
+    label = "Record List"
+    length = 131072
+  }
+  salesforce.Picklist Status {
+    apiName = "PricingAdjBatchJob.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist TargetObject {
+    apiName = "PricingAdjBatchJob.TargetObject"
+    label = "Target Object"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist UpdateType {
+    apiName = "PricingAdjBatchJob.UpdateType"
+    label = "Update Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number UpdateValue {
+    apiName = "PricingAdjBatchJob.UpdateValue"
+    label = "Update Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  serviceid Id {
+    apiName = "PricingAdjBatchJob.Id"
+    label = "Pricing Adjustment Batch Job ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PricingAdjBatchJob.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "PricingAdjBatchJob.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PricingAdjBatchJob.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PricingAdjBatchJob.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PricingAdjBatchJob.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PricingAdjBatchJob.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PricingAdjBatchJob.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text ShouldSkipBulkRetry {
+    apiName = "PricingAdjBatchJob.ShouldSkipBulkRetry"
+    label = "Should Skip Bulk Retry"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+}

@@ -1,0 +1,16 @@
+salesforce.ListView TaxCertificate_AllTaxCertificates {
+  fullName = "TaxCertificate.AllTaxCertificates"
+  columns = [
+    "Name",
+    salesforce.TaxCertificate.field.CertificateNumber,
+    salesforce.TaxCertificate.field.Status,
+    salesforce.TaxCertificate.field.CertificateType,
+    salesforce.TaxCertificate.field.UsageType,
+  ]
+  filterScope = "Everything"
+  label = "All tax certificates"
+  _parent = [
+    salesforce.TaxCertificate,
+  ]
+  _alias = "All tax certificates"
+}

@@ -1,0 +1,15 @@
+salesforce.ListView FulfillmentStepSource_All_Fulfillment_Step_Sources {
+  fullName = "FulfillmentStepSource.All_Fulfillment_Step_Sources"
+  columns = [
+    salesforce.FulfillmentStepSource.field.Name,
+    salesforce.FulfillmentStepSource.field.LastModifiedDate,
+    "LastModifiedBy",
+    "Step",
+  ]
+  filterScope = "Everything"
+  label = "All Fulfillment Step Sources"
+  _parent = [
+    salesforce.FulfillmentStepSource,
+  ]
+  _alias = "All Fulfillment Step Sources"
+}

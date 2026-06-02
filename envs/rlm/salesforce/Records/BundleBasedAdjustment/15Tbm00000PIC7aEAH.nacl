@@ -1,0 +1,17 @@
+salesforce.BundleBasedAdjustment "15Tbm00000PIC7aEAH" {
+  AdjustmentType = "Amount"
+  AdjustmentValue = 49.99
+  EffectiveFrom = "2024-07-10T19:00:00.000+0000"
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUEAAZ
+  ParentProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
+  PriceAdjustmentScheduleId = salesforce.PriceAdjustmentSchedule.instance.84Xbm000000K3GIEA0
+  PricingTerm = 1
+  PricingTermUnit = "Annual"
+  ProductId = salesforce.Product2.instance.01tbm00000NooUDAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm8EAC
+  RootBundleId = salesforce.Product2.instance.01tbm00000NooUEAAZ
+  RootProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
+  SellingModelType = "Evergreen"
+  ScheduleType = "Bundle"
+  _alias = "Standard Bundle Based Adjustment 00000002"
+}

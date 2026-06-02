@@ -1,0 +1,110 @@
+type salesforce.SchedulingConstraint {
+  salesforce.Lookup Id {
+    apiName = "SchedulingConstraint.Id"
+    label = "Scheduling Constraint ID"
+    _hidden_value = true
+  }
+  salesforce.Number MaxNonstandardShiftsPerMonth {
+    apiName = "SchedulingConstraint.MaxNonstandardShiftsPerMonth"
+    label = "Maximum Non-Standard Shifts Per Month"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MaxShiftsPerDay {
+    apiName = "SchedulingConstraint.MaxShiftsPerDay"
+    label = "Maximum Shifts Per Day"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MaxShiftsPerMonth {
+    apiName = "SchedulingConstraint.MaxShiftsPerMonth"
+    label = "Maximum Shifts Per Month"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MaxShiftsPerWeek {
+    apiName = "SchedulingConstraint.MaxShiftsPerWeek"
+    label = "Maximum Shifts Per Week"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MaxWorkingHoursPerDay {
+    apiName = "SchedulingConstraint.MaxWorkingHoursPerDay"
+    label = "Maximum Working Hours Per Day"
+    scale = 2
+    precision = 10
+    unique = false
+  }
+  salesforce.Number MaxWorkingHoursPerMonth {
+    apiName = "SchedulingConstraint.MaxWorkingHoursPerMonth"
+    label = "Maximum Working Hours Per Month"
+    scale = 2
+    precision = 10
+    unique = false
+  }
+  salesforce.Number MaxWorkingHoursPerWeek {
+    apiName = "SchedulingConstraint.MaxWorkingHoursPerWeek"
+    label = "Maximum Working Hours Per Week"
+    scale = 2
+    precision = 10
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "SchedulingConstraint.Name"
+    label = "Name"
+    _required = true
+    length = 200
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "SchedulingConstraint.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Number RestTimeMinutes {
+    apiName = "SchedulingConstraint.RestTimeMinutes"
+    label = "Rest Time in Minutes"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SchedulingConstraint.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SchedulingConstraint.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SchedulingConstraint.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SchedulingConstraint.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SchedulingConstraint.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SchedulingConstraint.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,85 @@
+type salesforce.OrderItemRateCardEntry {
+  salesforce.Checkbox IsChosenRate {
+    apiName = "OrderItemRateCardEntry.IsChosenRate"
+    label = "Chosen Rate"
+    defaultValue = false
+  }
+  salesforce.AutoNumber Name {
+    apiName = "OrderItemRateCardEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Number NegotiatedRate {
+    apiName = "OrderItemRateCardEntry.NegotiatedRate"
+    label = "Negotiated Rate"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail OrderItemId {
+    apiName = "OrderItemRateCardEntry.OrderItemId"
+    label = "Order Product ID"
+    _required = true
+    relationshipName = "OrderItem"
+  }
+  salesforce.Lookup RateCardEntryId {
+    apiName = "OrderItemRateCardEntry.RateCardEntryId"
+    label = "Rate Card Entry ID"
+    _required = true
+    relationshipName = "RateCardEntry"
+  }
+  salesforce.Lookup RateCardId {
+    apiName = "OrderItemRateCardEntry.RateCardId"
+    label = "Rate Card ID"
+    relationshipName = "RateCard"
+  }
+  salesforce.Lookup RateUnitOfMeasureId {
+    apiName = "OrderItemRateCardEntry.RateUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "RateUnitOfMeasure"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "OrderItemRateCardEntry.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "OrderItemRateCardEntry.Id"
+    label = "Order Product Rate Card Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItemRateCardEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItemRateCardEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItemRateCardEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItemRateCardEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItemRateCardEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItemRateCardEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

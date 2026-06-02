@@ -1,0 +1,14 @@
+type salesforce.Quote {
+  salesforce.Picklist ProposalDuration__c {
+    apiName = "Quote.ProposalDuration__c"
+    label = "Proposal Duration"
+    valueSetName = salesforce.GlobalValueSet.instance.Proposal_Duration
+    restricted = true
+  }
+  salesforce.Picklist ProposedACV__c {
+    apiName = "Quote.ProposedACV__c"
+    label = "Proposed ACV"
+    valueSetName = salesforce.GlobalValueSet.instance.Proposed_ACV
+    restricted = true
+  }
+}

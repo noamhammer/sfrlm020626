@@ -1,0 +1,195 @@
+type salesforce.ProductAttributeDefinition {
+  salesforce.Lookup AttributeCategoryId {
+    apiName = "ProductAttributeDefinition.AttributeCategoryId"
+    label = "Attribute Category ID"
+    relationshipName = "AttributeCategory"
+  }
+  salesforce.Lookup AttributeDefinitionId {
+    apiName = "ProductAttributeDefinition.AttributeDefinitionId"
+    label = "Attribute Definition ID"
+    _required = true
+    relationshipName = "AttributeDefinition"
+  }
+  salesforce.Text AttributeNameOverride {
+    apiName = "ProductAttributeDefinition.AttributeNameOverride"
+    label = "Attribute Name Override"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text DefaultValue {
+    apiName = "ProductAttributeDefinition.DefaultValue"
+    label = "Default Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "ProductAttributeDefinition.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Picklist DisplayType {
+    apiName = "ProductAttributeDefinition.DisplayType"
+    label = "Display Type"
+    restricted = true
+  }
+  salesforce.LongTextArea HelpText {
+    apiName = "ProductAttributeDefinition.HelpText"
+    label = "Help Text"
+    length = 32000
+  }
+  salesforce.Checkbox IsHidden {
+    apiName = "ProductAttributeDefinition.IsHidden"
+    label = "Is Hidden"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsPriceImpacting {
+    apiName = "ProductAttributeDefinition.IsPriceImpacting"
+    label = "Is Price Impacting"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsReadOnly {
+    apiName = "ProductAttributeDefinition.IsReadOnly"
+    label = "Is Read Only"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsRequired {
+    apiName = "ProductAttributeDefinition.IsRequired"
+    label = "Is Required"
+    defaultValue = false
+  }
+  salesforce.Number MaximumCharacterCount {
+    apiName = "ProductAttributeDefinition.MaximumCharacterCount"
+    label = "Maximum Character Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text MaximumValue {
+    apiName = "ProductAttributeDefinition.MaximumValue"
+    label = "Maximum Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number MinimumCharacterCount {
+    apiName = "ProductAttributeDefinition.MinimumCharacterCount"
+    label = "Minimum Character Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text MinimumValue {
+    apiName = "ProductAttributeDefinition.MinimumValue"
+    label = "Minimum Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "ProductAttributeDefinition.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OverriddenProductAttributeDefinitionId {
+    apiName = "ProductAttributeDefinition.OverriddenProductAttributeDefinitionId"
+    label = "Product Attribute Definition ID"
+    relationshipName = "OverriddenProductAttributeDefinition"
+  }
+  salesforce.Lookup OverrideContextId {
+    apiName = "ProductAttributeDefinition.OverrideContextId"
+    label = "Override Context ID"
+    relationshipName = "OverrideContext"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductAttributeDefinition.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "ProductAttributeDefinition.Product2Id"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product2"
+  }
+  salesforce.Lookup ProductClassificationAttributeId {
+    apiName = "ProductAttributeDefinition.ProductClassificationAttributeId"
+    label = "Product Classification Attribute ID"
+    _required = true
+    relationshipName = "ProductClassificationAttribute"
+  }
+  salesforce.Number Sequence {
+    apiName = "ProductAttributeDefinition.Sequence"
+    label = "Sequence"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductAttributeDefinition.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text StepValue {
+    apiName = "ProductAttributeDefinition.StepValue"
+    label = "Step Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "ProductAttributeDefinition.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  salesforce.LongTextArea ValueDescription {
+    apiName = "ProductAttributeDefinition.ValueDescription"
+    label = "Value Description"
+    length = 32000
+  }
+  serviceid Id {
+    apiName = "ProductAttributeDefinition.Id"
+    label = "Product Attribute Definition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductAttributeDefinition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductAttributeDefinition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductAttributeDefinition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductAttributeDefinition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductAttributeDefinition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductAttributeDefinition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

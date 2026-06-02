@@ -1,0 +1,119 @@
+salesforce.Layout AttributePicklist_Attribute_Picklist_Layout@bss {
+  excludeButtons = [
+    "OpenSlackRecordChannel",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "APInformationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributePicklist.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributePicklist.field.Code
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklist.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklist.field.DataType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklist.field.Description
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklist.field.UnitOfMeasureId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributePicklist.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributePicklist.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributePicklist.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Value",
+        "Sequence",
+        "IsDefault",
+        "Status",
+        "DisplayValue",
+      ]
+      relatedList = "AttributePicklistValues"
+    },
+    {
+      fields = [
+        "Name",
+        "IsActive",
+        "DefaultValue",
+      ]
+      relatedList = "AttributeDefinitions"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs000004bIUl"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "AttributePicklist-Attribute Picklist Layout"
+  _parent = [
+    salesforce.AttributePicklist,
+  ]
+  _alias = "AttributePicklist-Attribute Picklist Layout"
+}

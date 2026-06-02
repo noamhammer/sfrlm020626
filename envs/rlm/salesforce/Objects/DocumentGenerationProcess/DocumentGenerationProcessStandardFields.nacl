@@ -1,0 +1,162 @@
+type salesforce.DocumentGenerationProcess {
+  salesforce.Unknown AdditionalMetadata {
+    apiName = "DocumentGenerationProcess.AdditionalMetadata"
+  }
+  salesforce.LongTextArea DataRaptorInput {
+    apiName = "DocumentGenerationProcess.DataRaptorInput"
+    label = "Data Mapper Input"
+    length = 131072
+  }
+  salesforce.LongTextArea DocGenAdditionalInput {
+    apiName = "DocumentGenerationProcess.DocGenAdditionalInput"
+    label = "DocGen Additional Input"
+    length = 2000
+  }
+  salesforce.Picklist DocGenAdditionalInputType {
+    apiName = "DocumentGenerationProcess.DocGenAdditionalInputType"
+    label = "DocGen Additional Input Type"
+    restricted = true
+  }
+  salesforce.Picklist DocGenApiVersionType {
+    apiName = "DocumentGenerationProcess.DocGenApiVersionType"
+    label = "Doc Generation API Version Type"
+    restricted = true
+  }
+  salesforce.Lookup DocGenerationBatchProcessId {
+    apiName = "DocumentGenerationProcess.DocGenerationBatchProcessId"
+    label = "Document Generation Batch Process ID"
+    relationshipName = "DocGenerationBatchProcess"
+  }
+  salesforce.Picklist DocumentInputType {
+    apiName = "DocumentGenerationProcess.DocumentInputType"
+    label = "Document Input Type"
+    restricted = true
+  }
+  salesforce.Lookup DocumentTemplateId {
+    apiName = "DocumentGenerationProcess.DocumentTemplateId"
+    label = "Document Template ID"
+    relationshipName = "DocumentTemplate"
+  }
+  salesforce.Checkbox HasDocGenFontSource {
+    apiName = "DocumentGenerationProcess.HasDocGenFontSource"
+    label = "Doc Generation Font Source"
+    defaultValue = false
+  }
+  salesforce.Unknown IsSharedExternally {
+    apiName = "DocumentGenerationProcess.IsSharedExternally"
+  }
+  salesforce.Text PdfDocIdentifiersList {
+    apiName = "DocumentGenerationProcess.PdfDocIdentifiersList"
+    label = "PDF Document Identifiers List"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ReferenceObject {
+    apiName = "DocumentGenerationProcess.ReferenceObject"
+    label = "Reference Object"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text RequestText {
+    apiName = "DocumentGenerationProcess.RequestText"
+    label = "Request Text"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ResponseText {
+    apiName = "DocumentGenerationProcess.ResponseText"
+    label = "Response Text"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup SourceObjectId {
+    apiName = "DocumentGenerationProcess.SourceObjectId"
+    label = "Source Object ID"
+    relationshipName = "SourceObject"
+  }
+  salesforce.Picklist Status {
+    apiName = "DocumentGenerationProcess.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.LongTextArea TokenData {
+    apiName = "DocumentGenerationProcess.TokenData"
+    inlineHelpText = "Enter a token data that's upto 131K characters."
+    label = "Token Data"
+    length = 131072
+  }
+  salesforce.Lookup TokenDataContentDocumentId {
+    apiName = "DocumentGenerationProcess.TokenDataContentDocumentId"
+    inlineHelpText = "Select a token data file that you've uploaded to Salesforce."
+    label = "Content Document ID"
+    relationshipName = "TokenDataContentDocument"
+  }
+  salesforce.Picklist Type {
+    apiName = "DocumentGenerationProcess.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "DocumentGenerationProcess.Id"
+    label = "Document Generation Process ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DocumentGenerationProcess.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentGenerationProcess.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "DocumentGenerationProcess.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentGenerationProcess.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentGenerationProcess.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentGenerationProcess.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentGenerationProcess.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentGenerationProcess.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Number EstimatedDocumentSize {
+    apiName = "DocumentGenerationProcess.EstimatedDocumentSize"
+    label = "Estimated Document Size"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+}

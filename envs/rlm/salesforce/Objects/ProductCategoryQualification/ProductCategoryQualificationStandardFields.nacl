@@ -1,0 +1,73 @@
+type salesforce.ProductCategoryQualification {
+  salesforce.Lookup CategoryId {
+    apiName = "ProductCategoryQualification.CategoryId"
+    label = "Category ID"
+    _required = true
+    relationshipName = "Category"
+  }
+  salesforce.Date EffectiveFromDate {
+    apiName = "ProductCategoryQualification.EffectiveFromDate"
+    label = "Effective From Date"
+    _required = true
+  }
+  salesforce.Date EffectiveToDate {
+    apiName = "ProductCategoryQualification.EffectiveToDate"
+    label = "Effective To Date"
+    _required = true
+  }
+  salesforce.Checkbox IsQualified {
+    apiName = "ProductCategoryQualification.IsQualified"
+    label = "Qualified"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductCategoryQualification.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  serviceid Id {
+    apiName = "ProductCategoryQualification.Id"
+    label = "Product Category Qualification ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductCategoryQualification.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductCategoryQualification.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductCategoryQualification.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductCategoryQualification.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductCategoryQualification.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductCategoryQualification.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductCategoryQualification.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

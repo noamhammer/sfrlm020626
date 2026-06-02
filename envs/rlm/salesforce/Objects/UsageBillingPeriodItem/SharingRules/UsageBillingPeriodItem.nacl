@@ -1,0 +1,7 @@
+salesforce.SharingRules UsageBillingPeriodItem {
+  fullName = "UsageBillingPeriodItem"
+  _parent = [
+    salesforce.UsageBillingPeriodItem,
+  ]
+  _alias = "UsageBillingPeriodItem"
+}

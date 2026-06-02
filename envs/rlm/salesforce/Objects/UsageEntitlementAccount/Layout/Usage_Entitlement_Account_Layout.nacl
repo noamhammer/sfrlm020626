@@ -1,0 +1,128 @@
+salesforce.Layout UsageEntitlementAccount_Usage_Entitlement_Account_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementAccount.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementAccount.field.AccountId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementAccount.field.GrantBindingTargetId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementAccount.field.EffectiveStartDateTime
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementAccount.field.BillingPeriodStartDateTime
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementAccount.field.BillingPeriodTerm
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementAccount.field.PricebookEntryId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementAccount.field.EffectiveEndDateTime
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementAccount.field.BillingPeriodEndDateTime
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementAccount.field.BillingPeriodUnit
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementAccount.field.BillDayOfMonth
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementAccount.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementAccount.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementAccount.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementAccount.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "UsageResource",
+        "BucketBalance",
+        "BucketBalanceUom",
+        "TotalAsOfBalance",
+      ]
+      relatedList = "UsageEntitlementBuckets"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageEntitlementAccount-Usage Entitlement Account Layout"
+  _parent = [
+    salesforce.UsageEntitlementAccount,
+  ]
+  _alias = "UsageEntitlementAccount-Usage Entitlement Account Layout"
+}

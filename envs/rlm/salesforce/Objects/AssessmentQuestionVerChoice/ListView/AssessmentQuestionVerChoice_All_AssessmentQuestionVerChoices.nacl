@@ -1,0 +1,9 @@
+salesforce.ListView AssessmentQuestionVerChoice_All_AssessmentQuestionVerChoices {
+  fullName = "AssessmentQuestionVerChoice.All_AssessmentQuestionVerChoices"
+  filterScope = "Everything"
+  label = "All Assessment Question Version Choices"
+  _parent = [
+    salesforce.AssessmentQuestionVerChoice,
+  ]
+  _alias = "All Assessment Question Version Choices"
+}

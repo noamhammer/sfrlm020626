@@ -1,0 +1,144 @@
+salesforce.Layout AssessmentQuestionVersion_Assessment_Question_Version_Layout@bsss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "Name"
+            },
+            {
+              behavior = "Required"
+              field = "QuestionText"
+            },
+            {
+              behavior = "Edit"
+              field = "VersionNumber"
+            },
+            {
+              behavior = "Edit"
+              field = "IsResponseEncrypted"
+            },
+            {
+              behavior = "Edit"
+              field = "MaskedCharacterCount"
+            },
+            {
+              behavior = "Readonly"
+              field = "Status"
+            },
+            {
+              behavior = "Edit"
+              field = "ActivationDateTime"
+            },
+            {
+              behavior = "Required"
+              field = "DataType"
+            },
+            {
+              behavior = "Edit"
+              field = "IsOptionSourceResponseValue"
+            },
+            {
+              behavior = "Edit"
+              field = "AdditionalInformation"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "AssessmentQuestionId"
+            },
+            {
+              behavior = "Edit"
+              field = "Description"
+            },
+            {
+              behavior = "Edit"
+              field = "IsPersonallyIdentifiable"
+            },
+            {
+              behavior = "Edit"
+              field = "IsResponseMasked"
+            },
+            {
+              behavior = "Edit"
+              field = "IsActive"
+            },
+            {
+              behavior = "Edit"
+              field = "ResponseValues"
+            },
+            {
+              behavior = "Edit"
+              field = "DeactivationDateTime"
+            },
+            {
+              behavior = "Edit"
+              field = "HelpText"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "TASK.STATUS",
+        "TASK.PRIORITY",
+        "CORE.USERS.FULL_NAME",
+      ]
+      relatedList = "RelatedActivityList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "CORE.USERS.FULL_NAME",
+        "TASK.LAST_UPDATE",
+      ]
+      relatedList = "RelatedHistoryList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+    {
+      fields = [
+        "Name",
+        "OmniProcess",
+        "OmniProcessElement",
+      ]
+      relatedList = "OmniProcessAsmtQuestionVers"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AssessmentQuestionVersion-Assessment Question Version Layout"
+  _alias = "AssessmentQuestionVersion-Assessment Question Version Layout"
+}

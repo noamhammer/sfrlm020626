@@ -1,0 +1,15 @@
+salesforce.CspTrustedSite Unsplash2 {
+  canAccessCamera = false
+  canAccessMicrophone = false
+  context = "All"
+  endpointUrl = "https://images.unsplash.com"
+  isActive = true
+  isApplicableToConnectSrc = false
+  isApplicableToFontSrc = false
+  isApplicableToFrameSrc = false
+  isApplicableToImgSrc = true
+  isApplicableToMediaSrc = false
+  isApplicableToStyleSrc = false
+  fullName = "Unsplash2"
+  _alias = "Unsplash2"
+}

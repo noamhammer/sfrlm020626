@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Bundle_Based_Adjustment_Decision_Table_Default {
+  decisionTableName = "Bundle_Based_Adjustment_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "BundleBasedAdjustment"
+  fullName = "Bundle_Based_Adjustment_Decision_Table_Default"
+  _alias = "Bundle_Based_Adjustment_Decision_Table_Default"
+}

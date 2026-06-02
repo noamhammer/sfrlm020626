@@ -1,0 +1,9 @@
+salesforce.ListView ProductAttributeDefinition_All_ProductAttributeDefinitions {
+  fullName = "ProductAttributeDefinition.All_ProductAttributeDefinitions"
+  filterScope = "Everything"
+  label = "allProductAttributeDefinitions"
+  _parent = [
+    salesforce.ProductAttributeDefinition,
+  ]
+  _alias = "allProductAttributeDefinitions"
+}

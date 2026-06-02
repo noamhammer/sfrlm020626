@@ -1,0 +1,9 @@
+salesforce.ListView ProdtAttrMappedScope_All_ProdtAttrMappedScopes {
+  fullName = "ProdtAttrMappedScope.All_ProdtAttrMappedScopes"
+  filterScope = "Everything"
+  label = "allProdtAttrMappedScopes"
+  _parent = [
+    salesforce.ProdtAttrMappedScope,
+  ]
+  _alias = "allProdtAttrMappedScopes"
+}

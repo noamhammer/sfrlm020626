@@ -1,0 +1,17 @@
+salesforce.ListView Product2_AllProducts {
+  fullName = "Product2.AllProducts"
+  columns = [
+    "PRODUCT2.NAME",
+    "PRODUCT2.CUSTOMER_PRODUCT_ID",
+    "PRODUCT2.DESCRIPTION",
+    "PRODUCT2.FAMILY",
+    "PRODUCT2.CREATED_DATE",
+    "PRODUCT2.PRODUCT_TYPE",
+  ]
+  filterScope = "Everything"
+  label = "All Products"
+  _parent = [
+    salesforce.Product2,
+  ]
+  _alias = "All Products"
+}

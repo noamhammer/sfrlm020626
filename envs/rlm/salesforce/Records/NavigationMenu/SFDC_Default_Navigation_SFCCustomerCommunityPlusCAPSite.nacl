@@ -1,0 +1,17 @@
+salesforce.NavigationMenu SFDC_Default_Navigation_SFCCustomerCommunityPlusCAPSite {
+  container = "SFCCustomerCommunityPlusCAPSite"
+  containerType = "Network"
+  label = "Default Navigation"
+  navigationMenuItem = [
+    {
+      defaultListViewId = "AllContacts"
+      label = "Contracts"
+      position = 1
+      publiclyAvailable = true
+      target = "Contact"
+      type = "SalesforceObject"
+    },
+  ]
+  fullName = "SFDC_Default_Navigation_SFCCustomerCommunityPlusCAPSite"
+  _alias = "Default Navigation"
+}

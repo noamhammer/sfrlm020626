@@ -1,0 +1,82 @@
+type salesforce.DocumentTemplateToken {
+  salesforce.Text Description {
+    apiName = "DocumentTemplateToken.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail DocumentTemplateId {
+    apiName = "DocumentTemplateToken.DocumentTemplateId"
+    label = "Document Template ID"
+    _required = true
+    relationshipName = "DocumentTemplate"
+  }
+  salesforce.Lookup DocumentTemplateSectionId {
+    apiName = "DocumentTemplateToken.DocumentTemplateSectionId"
+    label = "Document Template Section ID"
+    relationshipName = "DocumentTemplateSection"
+  }
+  salesforce.Text GlobalKey {
+    apiName = "DocumentTemplateToken.GlobalKey"
+    label = "Global Key"
+    _required = true
+    length = 255
+    unique = true
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "DocumentTemplateToken.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text TokenPath {
+    apiName = "DocumentTemplateToken.TokenPath"
+    label = "Token Path"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "DocumentTemplateToken.Id"
+    label = "DocumentTemplateToken ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentTemplateToken.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentTemplateToken.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentTemplateToken.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentTemplateToken.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentTemplateToken.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentTemplateToken.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

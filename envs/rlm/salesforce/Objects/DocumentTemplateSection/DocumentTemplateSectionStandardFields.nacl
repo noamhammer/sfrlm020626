@@ -1,0 +1,177 @@
+type salesforce.DocumentTemplateSection {
+  salesforce.Picklist AccessType {
+    apiName = "DocumentTemplateSection.AccessType"
+    label = "Access Type"
+    restricted = true
+  }
+  salesforce.LongTextArea DisplayConditionExpression {
+    apiName = "DocumentTemplateSection.DisplayConditionExpression"
+    label = "Display Condition Expression"
+    length = 131072
+  }
+  salesforce.Lookup DocumentTemplateClauseId {
+    apiName = "DocumentTemplateSection.DocumentTemplateClauseId"
+    label = "Document Clause ID"
+    relationshipName = "DocumentTemplateClause"
+  }
+  salesforce.MasterDetail DocumentTemplateId {
+    apiName = "DocumentTemplateSection.DocumentTemplateId"
+    label = "Document Template ID"
+    _required = true
+    relationshipName = "DocumentTemplate"
+  }
+  salesforce.Lookup EmbeddedDocumentTemplateId {
+    apiName = "DocumentTemplateSection.EmbeddedDocumentTemplateId"
+    label = "Document Template ID"
+    relationshipName = "EmbeddedDocumentTemplate"
+  }
+  salesforce.Text EmbeddedKey {
+    apiName = "DocumentTemplateSection.EmbeddedKey"
+    label = "Embedded Key"
+    length = 4
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox HasSectionNumberReset {
+    apiName = "DocumentTemplateSection.HasSectionNumberReset"
+    label = "Reset Section Number"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsBatchable {
+    apiName = "DocumentTemplateSection.IsBatchable"
+    label = "Batchable"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsDisplayOnNewPage {
+    apiName = "DocumentTemplateSection.IsDisplayOnNewPage"
+    label = "Display on New Page"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsNewLineAfterSectionEnabled {
+    apiName = "DocumentTemplateSection.IsNewLineAfterSectionEnabled"
+    label = "Add New Line After Section"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSectionNumberDisplayEnabled {
+    apiName = "DocumentTemplateSection.IsSectionNumberDisplayEnabled"
+    label = "Section Number Display"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsTableHeaderRepeatable {
+    apiName = "DocumentTemplateSection.IsTableHeaderRepeatable"
+    label = "Table Header Repeatable"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "DocumentTemplateSection.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ReferenceClassName {
+    apiName = "DocumentTemplateSection.ReferenceClassName"
+    label = "Reference Class Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea SectionContent {
+    apiName = "DocumentTemplateSection.SectionContent"
+    label = "Section Content"
+    length = 131072
+  }
+  salesforce.Number SectionSequenceNumber {
+    apiName = "DocumentTemplateSection.SectionSequenceNumber"
+    label = "Section Sequence Number"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist SectionType {
+    apiName = "DocumentTemplateSection.SectionType"
+    label = "Section Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.LongTextArea SectionTypeItemFontStyle {
+    apiName = "DocumentTemplateSection.SectionTypeItemFontStyle"
+    label = "Section Type Item Font Style"
+    length = 32768
+  }
+  salesforce.LongTextArea SectionTypeItemFontValue {
+    apiName = "DocumentTemplateSection.SectionTypeItemFontValue"
+    label = "Section Type Item Font Style Value"
+    length = 32768
+  }
+  salesforce.LongTextArea SectionTypeSignatureContent {
+    apiName = "DocumentTemplateSection.SectionTypeSignatureContent"
+    label = "Section Type Signature Content"
+    length = 32768
+  }
+  salesforce.Checkbox ShouldDisplayHeaderContentInline {
+    apiName = "DocumentTemplateSection.ShouldDisplayHeaderContentInline"
+    label = "Display Header Content Inline"
+    defaultValue = false
+  }
+  salesforce.Checkbox ShouldDisplayHeaderName {
+    apiName = "DocumentTemplateSection.ShouldDisplayHeaderName"
+    label = "Display Header Name"
+    defaultValue = false
+  }
+  salesforce.Checkbox ShouldGenerateEmbeddedKey {
+    apiName = "DocumentTemplateSection.ShouldGenerateEmbeddedKey"
+    label = "Generate Embedded Key"
+    defaultValue = false
+  }
+  salesforce.LongTextArea TokenList {
+    apiName = "DocumentTemplateSection.TokenList"
+    label = "Token List"
+    length = 131072
+  }
+  salesforce.Summary TotalSectionConditionCount {
+    apiName = "DocumentTemplateSection.TotalSectionConditionCount"
+    label = "Total Section Condition Count"
+    precision = 9
+  }
+  serviceid Id {
+    apiName = "DocumentTemplateSection.Id"
+    label = "Document Template Section ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentTemplateSection.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentTemplateSection.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentTemplateSection.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentTemplateSection.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentTemplateSection.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentTemplateSection.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

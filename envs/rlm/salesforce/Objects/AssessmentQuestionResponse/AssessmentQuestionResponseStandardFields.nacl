@@ -1,0 +1,149 @@
+type salesforce.AssessmentQuestionResponse {
+  salesforce.MasterDetail AssessmentId {
+    apiName = "AssessmentQuestionResponse.AssessmentId"
+    label = "Assessment ID"
+    _required = true
+    relationshipName = "Assessment"
+  }
+  salesforce.Lookup AssessmentQuestionId {
+    apiName = "AssessmentQuestionResponse.AssessmentQuestionId"
+    label = "Assessment Question Version ID"
+    _required = true
+    relationshipName = "AssessmentQuestion"
+  }
+  salesforce.Lookup AssessmentQuestionVerChoiceId {
+    apiName = "AssessmentQuestionResponse.AssessmentQuestionVerChoiceId"
+    inlineHelpText = "The assessment question version choice (deprecated) associated with assessment question response."
+  }
+  salesforce.LongTextArea ChoiceValue {
+    apiName = "AssessmentQuestionResponse.ChoiceValue"
+    label = "Choice Value"
+    length = 1000
+  }
+  salesforce.Currency CurrencyValue {
+    apiName = "AssessmentQuestionResponse.CurrencyValue"
+    label = "Currency Value"
+    scale = 0
+    precision = 18
+  }
+  salesforce.DateTime DateTimeValue {
+    apiName = "AssessmentQuestionResponse.DateTimeValue"
+    label = "Date Time Value"
+  }
+  salesforce.Date DateValue {
+    apiName = "AssessmentQuestionResponse.DateValue"
+    label = "Date Value"
+  }
+  salesforce.Number DecimalResponseValue {
+    apiName = "AssessmentQuestionResponse.DecimalResponseValue"
+    label = "Decimal Response Value"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Number IntegerResponseValue {
+    apiName = "AssessmentQuestionResponse.IntegerResponseValue"
+    label = "Integer Response Value"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Checkbox IsTrueOrFalseValue {
+    apiName = "AssessmentQuestionResponse.IsTrueOrFalseValue"
+    label = "Boolean Value"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "AssessmentQuestionResponse.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AssessmentQuestionResponse.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentAsmtQuestionVersionId {
+    apiName = "AssessmentQuestionResponse.ParentAsmtQuestionVersionId"
+    label = "Assessment Question Version ID"
+    relationshipName = "ParentAsmtQuestionVersion"
+  }
+  salesforce.Text RespondentTimezone {
+    apiName = "AssessmentQuestionResponse.RespondentTimezone"
+    label = "Respondent Timezone"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ResponseText {
+    apiName = "AssessmentQuestionResponse.ResponseText"
+    label = "Response Text"
+    length = 131072
+  }
+  salesforce.Text ResponseType {
+    apiName = "AssessmentQuestionResponse.ResponseType"
+    label = "Response Type"
+    length = 50
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ResponseValue {
+    apiName = "AssessmentQuestionResponse.ResponseValue"
+    label = "Response Value"
+    length = 131072
+  }
+  salesforce.Number ResponseValueScore {
+    apiName = "AssessmentQuestionResponse.ResponseValueScore"
+    label = "Response Value Score"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Time TimeValue {
+    apiName = "AssessmentQuestionResponse.TimeValue"
+    label = "Time Value"
+  }
+  serviceid Id {
+    apiName = "AssessmentQuestionResponse.Id"
+    label = "Assessment Question Response ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssessmentQuestionResponse.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssessmentQuestionResponse.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssessmentQuestionResponse.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssessmentQuestionResponse.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssessmentQuestionResponse.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssessmentQuestionResponse.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

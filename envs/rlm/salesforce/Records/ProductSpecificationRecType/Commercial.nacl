@@ -1,0 +1,8 @@
+salesforce.ProductSpecificationRecType Commercial {
+  isCommercial = true
+  masterLabel = "Commercial"
+  productSpecificationType = salesforce.ProductSpecificationType.instance.Commercial
+  recordType = salesforce.RecordType.instance.Product2_Commercial
+  fullName = "Commercial"
+  _alias = "Commercial"
+}

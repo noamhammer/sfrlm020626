@@ -1,0 +1,100 @@
+salesforce.Layout FulfillmentPlan_Fulfillment_Plan_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentPlan.field.State
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentPlan.field.SourceIdentifier
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentPlan.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentPlan.field.ExecutionUserId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentPlan.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentPlan.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentPlan.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentPlan.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "State",
+        "StepType",
+        "UsageType",
+        "FulfillmentStepDefinition",
+      ]
+      relatedList = "Fulfillment Steps"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentPlan-Fulfillment Plan Layout"
+  _parent = [
+    salesforce.FulfillmentPlan,
+  ]
+  _alias = "FulfillmentPlan-Fulfillment Plan Layout"
+}

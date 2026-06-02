@@ -1,0 +1,15 @@
+salesforce.CspTrustedSite PCMag {
+  canAccessCamera = false
+  canAccessMicrophone = false
+  context = "All"
+  endpointUrl = "https://i.pcmag.com"
+  isActive = true
+  isApplicableToConnectSrc = false
+  isApplicableToFontSrc = false
+  isApplicableToFrameSrc = false
+  isApplicableToImgSrc = true
+  isApplicableToMediaSrc = false
+  isApplicableToStyleSrc = false
+  fullName = "PCMag"
+  _alias = "PCMag"
+}

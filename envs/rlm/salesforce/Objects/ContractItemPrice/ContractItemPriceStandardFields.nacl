@@ -1,0 +1,106 @@
+type salesforce.ContractItemPrice {
+  salesforce.Picklist AdjustmentMethod {
+    apiName = "ContractItemPrice.AdjustmentMethod"
+    label = "Adjustment Method"
+    restricted = true
+  }
+  salesforce.MasterDetail ContractId {
+    apiName = "ContractItemPrice.ContractId"
+    label = "Contract ID"
+    _required = true
+    relationshipName = "Contract"
+  }
+  salesforce.Picklist DiscountType {
+    apiName = "ContractItemPrice.DiscountType"
+    label = "Discount Type"
+    restricted = true
+  }
+  salesforce.Number DiscountValue {
+    apiName = "ContractItemPrice.DiscountValue"
+    label = "Discount Value"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime EndDate {
+    apiName = "ContractItemPrice.EndDate"
+    label = "End Date"
+  }
+  salesforce.Lookup ItemId {
+    apiName = "ContractItemPrice.ItemId"
+    label = "Item ID"
+    _required = true
+    relationshipName = "Item"
+  }
+  salesforce.Currency ListPrice {
+    apiName = "ContractItemPrice.ListPrice"
+    label = "List Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ContractItemPrice.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Currency Price {
+    apiName = "ContractItemPrice.Price"
+    label = "Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "ContractItemPrice.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Picklist SellingModelType {
+    apiName = "ContractItemPrice.SellingModelType"
+    label = "Selling Model Type"
+    restricted = true
+  }
+  salesforce.DateTime StartDate {
+    apiName = "ContractItemPrice.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  serviceid Id {
+    apiName = "ContractItemPrice.Id"
+    label = "Contract Item Price ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractItemPrice.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractItemPrice.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractItemPrice.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractItemPrice.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractItemPrice.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractItemPrice.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,17 @@
+salesforce.ListView UsageRatableSummary_mine {
+  fullName = "UsageRatableSummary.mine"
+  columns = [
+    salesforce.UsageRatableSummary.field.Name,
+    "UsageEntitlementBucket",
+    salesforce.UsageRatableSummary.field.Status,
+    salesforce.UsageRatableSummary.field.OverageQuantity,
+    salesforce.UsageRatableSummary.field.TotalAmount,
+    "Account",
+  ]
+  filterScope = "Mine"
+  label = "My Usage Ratable Summaries"
+  _parent = [
+    salesforce.UsageRatableSummary,
+  ]
+  _alias = "My Usage Ratable Summaries"
+}

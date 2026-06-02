@@ -1,0 +1,8 @@
+type salesforce.ProductCategoryQualification {
+  salesforce.Picklist QuoteProposedDuration__c {
+    apiName = "ProductCategoryQualification.QuoteProposedDuration__c"
+    label = "Quote Proposed Duration"
+    valueSetName = salesforce.GlobalValueSet.instance.Proposal_Duration
+    restricted = true
+  }
+}

@@ -1,0 +1,15 @@
+salesforce.ListView CalculationMatrix_All_Decision_Matrices {
+  fullName = "CalculationMatrix.All_Decision_Matrices"
+  columns = [
+    salesforce.CalculationMatrix.field.Name,
+    salesforce.CalculationMatrix.field.Type,
+    salesforce.CalculationMatrix.field.DecisionMatrixType,
+    salesforce.CalculationMatrix.field.UsageType,
+  ]
+  filterScope = "Everything"
+  label = "All Decision Matrices"
+  _parent = [
+    salesforce.CalculationMatrix,
+  ]
+  _alias = "All Decision Matrices"
+}

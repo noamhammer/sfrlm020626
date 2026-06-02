@@ -1,0 +1,95 @@
+type salesforce.EngagementAttendee {
+  salesforce.DateTime EndDateTime {
+    apiName = "EngagementAttendee.EndDateTime"
+    label = "End Date Time"
+  }
+  salesforce.Lookup EngagementId {
+    apiName = "EngagementAttendee.EngagementId"
+    label = "Engagement ID"
+    _required = true
+    relationshipName = "Engagement"
+  }
+  salesforce.Lookup ExternalAttendeeId {
+    apiName = "EngagementAttendee.ExternalAttendeeId"
+    label = "External Attendee ID"
+    relationshipName = "ExternalAttendee"
+  }
+  salesforce.Lookup InternalAttendeeId {
+    apiName = "EngagementAttendee.InternalAttendeeId"
+    label = "Internal Attendee ID"
+    relationshipName = "InternalAttendee"
+  }
+  salesforce.Checkbox IsAuthenticated {
+    apiName = "EngagementAttendee.IsAuthenticated"
+    label = "Is Authenticated"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsVerified {
+    apiName = "EngagementAttendee.IsVerified"
+    label = "Is Verified"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "EngagementAttendee.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Role {
+    apiName = "EngagementAttendee.Role"
+    label = "Role"
+    restricted = false
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "EngagementAttendee.StartDateTime"
+    label = "Start Date Time"
+  }
+  salesforce.DateTime VerificationTime {
+    apiName = "EngagementAttendee.VerificationTime"
+    label = "Verification Time"
+  }
+  serviceid Id {
+    apiName = "EngagementAttendee.Id"
+    label = "Engagement Attendee ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "EngagementAttendee.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "EngagementAttendee.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "EngagementAttendee.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "EngagementAttendee.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "EngagementAttendee.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "EngagementAttendee.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "EngagementAttendee.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

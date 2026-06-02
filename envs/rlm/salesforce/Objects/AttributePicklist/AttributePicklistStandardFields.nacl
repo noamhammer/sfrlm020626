@@ -1,0 +1,83 @@
+type salesforce.AttributePicklist {
+  salesforce.Text Code {
+    apiName = "AttributePicklist.Code"
+    label = "Code"
+    _required = true
+    length = 255
+    unique = true
+    caseSensitive = false
+  }
+  salesforce.Picklist DataType {
+    apiName = "AttributePicklist.DataType"
+    label = "Data Type"
+    restricted = true
+  }
+  salesforce.LongTextArea Description {
+    apiName = "AttributePicklist.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Text Name {
+    apiName = "AttributePicklist.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AttributePicklist.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Status {
+    apiName = "AttributePicklist.Status"
+    label = "Status"
+    restricted = true
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "AttributePicklist.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  serviceid Id {
+    apiName = "AttributePicklist.Id"
+    label = "Attribute Picklist ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AttributePicklist.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AttributePicklist.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AttributePicklist.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AttributePicklist.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AttributePicklist.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AttributePicklist.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

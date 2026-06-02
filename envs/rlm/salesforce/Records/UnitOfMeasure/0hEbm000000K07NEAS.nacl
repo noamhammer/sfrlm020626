@@ -1,0 +1,10 @@
+salesforce.UnitOfMeasure "0hEbm000000K07NEAS" {
+  ConversionFactor = 1
+  Name = "MB"
+  Sequence = 1
+  Status = "Active"
+  Type = "Memory"
+  UnitCode = "MB"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.STORAGE
+  _alias = "MB"
+}

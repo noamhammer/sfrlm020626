@@ -1,0 +1,9 @@
+salesforce.ListView GeneralLedgerAcctAsgntRule_mine {
+  fullName = "GeneralLedgerAcctAsgntRule.mine"
+  filterScope = "Mine"
+  label = "My General Ledger Account Assignment Rules"
+  _parent = [
+    salesforce.GeneralLedgerAcctAsgntRule,
+  ]
+  _alias = "My General Ledger Account Assignment Rules"
+}

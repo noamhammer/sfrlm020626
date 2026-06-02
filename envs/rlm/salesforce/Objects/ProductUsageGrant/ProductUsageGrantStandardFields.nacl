@@ -1,0 +1,169 @@
+type salesforce.ProductUsageGrant {
+  salesforce.Picklist DrawdownOrder {
+    apiName = "ProductUsageGrant.DrawdownOrder"
+    label = "Drawdown Order"
+    restricted = true
+  }
+  salesforce.DateTime EffectiveEndDate {
+    apiName = "ProductUsageGrant.EffectiveEndDate"
+    label = "Effective End Date"
+  }
+  salesforce.DateTime EffectiveStartDate {
+    apiName = "ProductUsageGrant.EffectiveStartDate"
+    label = "Effective Start Date"
+    _required = true
+  }
+  salesforce.Text Label {
+    apiName = "ProductUsageGrant.Label"
+    label = "Label"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist OverageChargeable {
+    apiName = "ProductUsageGrant.OverageChargeable"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+    label = "Overage Chargeable"
+    restricted = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductUsageGrant.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProductOfferId {
+    apiName = "ProductUsageGrant.ProductOfferId"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "ProductUsageGrant.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Lookup ProductUsageResourceId {
+    apiName = "ProductUsageGrant.ProductUsageResourceId"
+    label = "Product Usage Resource ID"
+    _required = true
+    relationshipName = "ProductUsageResource"
+  }
+  salesforce.Number Quantity {
+    apiName = "ProductUsageGrant.Quantity"
+    label = "Quantity"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup RenewalPolicyId {
+    apiName = "ProductUsageGrant.RenewalPolicyId"
+    label = "Usage Grant Refresh Policy ID"
+    relationshipName = "RenewalPolicy"
+  }
+  salesforce.Lookup RolloverPolicyId {
+    apiName = "ProductUsageGrant.RolloverPolicyId"
+    label = "Usage Grant Rollover Policy ID"
+    relationshipName = "RolloverPolicy"
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductUsageGrant.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "ProductUsageGrant.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup UnitOfMeasureClassId {
+    apiName = "ProductUsageGrant.UnitOfMeasureClassId"
+    label = "Unit of Measure Class ID"
+    _required = true
+    relationshipName = "UnitOfMeasureClass"
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "ProductUsageGrant.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  salesforce.Lookup UsageDefinitionProductId {
+    apiName = "ProductUsageGrant.UsageDefinitionProductId"
+    label = "Product ID"
+    relationshipName = "UsageDefinitionProduct"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "ProductUsageGrant.UsageResourceId"
+  }
+  salesforce.Number ValidityPeriodTerm {
+    apiName = "ProductUsageGrant.ValidityPeriodTerm"
+    label = "Validity Period Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist ValidityPeriodUnit {
+    apiName = "ProductUsageGrant.ValidityPeriodUnit"
+    label = "Validity Period Unit"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductUsageGrant.Id"
+    label = "Product Usage Grant ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductUsageGrant.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductUsageGrantNum {
+    apiName = "ProductUsageGrant.ProductUsageGrantNum"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductUsageGrant.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductUsageGrant.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductUsageGrant.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductUsageGrant.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductUsageGrant.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist UsageModelType {
+    apiName = "ProductUsageGrant.UsageModelType"
+    label = "Usage Model Type"
+    restricted = true
+  }
+  salesforce.Lookup UsageRsrcId {
+    apiName = "ProductUsageGrant.UsageRsrcId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageRsrc"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "ProductUsageGrant.ProductId"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+}

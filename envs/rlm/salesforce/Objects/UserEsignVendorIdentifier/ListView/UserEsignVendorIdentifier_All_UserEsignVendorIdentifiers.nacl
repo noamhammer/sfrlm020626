@@ -1,0 +1,9 @@
+salesforce.ListView UserEsignVendorIdentifier_All_UserEsignVendorIdentifiers {
+  fullName = "UserEsignVendorIdentifier.All_UserEsignVendorIdentifiers"
+  filterScope = "Everything"
+  label = "allUserEsignVendorIdentifiers"
+  _parent = [
+    salesforce.UserEsignVendorIdentifier,
+  ]
+  _alias = "allUserEsignVendorIdentifiers"
+}

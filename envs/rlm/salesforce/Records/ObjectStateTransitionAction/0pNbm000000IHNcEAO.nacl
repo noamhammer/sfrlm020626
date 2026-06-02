@@ -1,0 +1,9 @@
+salesforce.ObjectStateTransitionAction "0pNbm000000IHNcEAO" {
+  DisplaySequence = 1
+  IsActive = true
+  Name = "SignatureDeclined_To_Draft"
+  ObjectStateActionDefinitionId = salesforce.ObjectStateActionDefinition.instance.0OJbm000000KgnwGAC
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ObjectStateTransitionId = salesforce.ObjectStateTransition.instance.0jjbm000000J7inAAC
+  _alias = "SignatureDeclined_To_Draft"
+}

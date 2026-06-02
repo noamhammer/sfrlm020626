@@ -1,0 +1,96 @@
+salesforce.DecisionTable Rate_Card_Entry_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6 AND 7"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductSellingModelId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "UsageResourceId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateCardId"
+      isGroupByField = true
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateUnitOfMeasureId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveFrom"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveTo"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 7
+      usage = "INPUT"
+    },
+  ]
+  description = "Rate Card Entry Decision Table"
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Rate Card Entries"
+  sourceObject = "RateCardEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Rate_Card_Entry_Decision_Table"
+  _alias = "Rate_Card_Entry_Decision_Table"
+}

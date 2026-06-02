@@ -1,0 +1,76 @@
+salesforce.Layout PricebookEntry_Price_Book_Entry_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PricebookEntry.field.Product2Id
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PricebookEntry.field.Pricebook2Id
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricebookEntry.field.IsActive
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricebookEntry.field.IsDerived
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PricebookEntry.field.UnitPrice
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricebookEntry.field.ProductCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricebookEntry.field.ProductSellingModelId
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  multilineLayoutFields = [
+    "Product2Id",
+    "IsDerived",
+    "IsActive",
+    "Pricebook2Id",
+    "UnitPrice",
+    "ProductCode",
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hO9000003ELfn"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "PricebookEntry-Price Book Entry Layout"
+  _parent = [
+    salesforce.PricebookEntry,
+  ]
+  _alias = "PricebookEntry-Price Book Entry Layout"
+}

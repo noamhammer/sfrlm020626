@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000KgnxGAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Send for Signature"
+  IsSystem = true
+  Name = "sendForESign"
+  _alias = "sendForESign"
+}

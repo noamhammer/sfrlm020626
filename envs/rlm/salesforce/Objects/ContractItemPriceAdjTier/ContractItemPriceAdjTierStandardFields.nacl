@@ -1,0 +1,81 @@
+type salesforce.ContractItemPriceAdjTier {
+  salesforce.MasterDetail ContractItemPriceId {
+    apiName = "ContractItemPriceAdjTier.ContractItemPriceId"
+    label = "Contract Item Price ID"
+    _required = true
+    relationshipName = "ContractItemPrice"
+  }
+  salesforce.Number LowerBound {
+    apiName = "ContractItemPriceAdjTier.LowerBound"
+    label = "Lower Bound"
+    _required = true
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ContractItemPriceAdjTier.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Picklist TierType {
+    apiName = "ContractItemPriceAdjTier.TierType"
+    label = "Tier Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number TierValue {
+    apiName = "ContractItemPriceAdjTier.TierValue"
+    label = "Tier Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Number UpperBound {
+    apiName = "ContractItemPriceAdjTier.UpperBound"
+    label = "Upper Bound"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  serviceid Id {
+    apiName = "ContractItemPriceAdjTier.Id"
+    label = "Contract Item Price Adjustment Tier ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractItemPriceAdjTier.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractItemPriceAdjTier.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractItemPriceAdjTier.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractItemPriceAdjTier.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractItemPriceAdjTier.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractItemPriceAdjTier.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

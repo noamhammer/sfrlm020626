@@ -1,0 +1,79 @@
+salesforce.DecisionTable Fulfillment_Step_Jeopardy_Rule_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "JeopardyThreshold"
+      fieldPath = "JeopardyThreshold"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EstimatedDuration"
+      fieldPath = "EstimatedDuration"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "StepType"
+      fieldPath = "StepType"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "JeopardyThresholdUnit"
+      fieldPath = "JeopardyThresholdUnit"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "IntegrationDefinitionId"
+      fieldPath = "IntegrationDefinitionId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "FlowDefinition"
+      fieldPath = "FlowDefinition"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EstimatedDurationUnit"
+      fieldPath = "EstimatedDurationUnit"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  doesConsiderNullValue = true
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Fulfillment Step Jeopardy Rule Entries"
+  sourceObject = "FulfillmentStepJeopardyRule"
+  status = "Active"
+  type = "LowVolume"
+  usageType = "Bre"
+  fullName = "Fulfillment_Step_Jeopardy_Rule_Decision_Table"
+  _alias = "Fulfillment_Step_Jeopardy_Rule_Decision_Table"
+}

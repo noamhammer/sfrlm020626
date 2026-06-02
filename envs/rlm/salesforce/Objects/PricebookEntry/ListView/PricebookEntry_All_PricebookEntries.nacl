@@ -1,0 +1,9 @@
+salesforce.ListView PricebookEntry_All_PricebookEntries {
+  fullName = "PricebookEntry.All_PricebookEntries"
+  filterScope = "Everything"
+  label = "All Price Book Entries"
+  _parent = [
+    salesforce.PricebookEntry,
+  ]
+  _alias = "All Price Book Entries"
+}

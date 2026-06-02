@@ -1,0 +1,18 @@
+salesforce.WaveApplication SharedApp {
+  folder = "SharedApp"
+  masterLabel = "Shared App"
+  shares = [
+    {
+      accessLevel = "View"
+      sharedTo = "AllInternalUsers"
+      sharedToType = "Organization"
+    },
+    {
+      accessLevel = "Manage"
+      sharedTo = "integration@00dbm00000kevjdeai.com"
+      sharedToType = "User"
+    },
+  ]
+  fullName = "SharedApp"
+  _alias = "SharedApp"
+}

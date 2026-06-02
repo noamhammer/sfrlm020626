@@ -1,0 +1,6 @@
+salesforce.ProductSpecificationType Technical {
+  description = "This is the Specification Type for Technical Products"
+  masterLabel = "Technical"
+  fullName = "Technical"
+  _alias = "Technical"
+}

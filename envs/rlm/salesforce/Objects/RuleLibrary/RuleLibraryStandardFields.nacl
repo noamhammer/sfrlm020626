@@ -1,0 +1,87 @@
+type salesforce.RuleLibrary {
+  salesforce.Text ApiName {
+    apiName = "RuleLibrary.ApiName"
+    label = "API Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ContextDefinitionName {
+    apiName = "RuleLibrary.ContextDefinitionName"
+    label = "Context Definition Name of first default version"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "RuleLibrary.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist UsageType {
+    apiName = "RuleLibrary.UsageType"
+    label = "Usage Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "RuleLibrary.Id"
+    label = "Rule Library ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "RuleLibrary.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RuleLibrary.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RuleLibrary.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RuleLibrary.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RuleLibrary.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RuleLibrary.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RuleLibrary.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist Status {
+    apiName = "RuleLibrary.Status"
+    label = "Validation Status"
+    restricted = true
+  }
+  salesforce.Lookup RuleLibraryDefinitionId {
+    apiName = "RuleLibrary.RuleLibraryDefinitionId"
+    label = "Rule Library Definition ID"
+    _required = true
+    relationshipName = "RuleLibraryDefinition"
+  }
+}

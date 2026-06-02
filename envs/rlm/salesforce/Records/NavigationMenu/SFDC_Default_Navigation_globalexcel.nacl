@@ -1,0 +1,23 @@
+salesforce.NavigationMenu SFDC_Default_Navigation_globalexcel {
+  container = "globalexcel"
+  containerType = "Network"
+  label = "Default Navigation"
+  navigationMenuItem = [
+    {
+      label = "Accounts"
+      position = 1
+      publiclyAvailable = false
+      target = "Account"
+      type = "SalesforceObject"
+    },
+    {
+      label = "Orders"
+      position = 2
+      publiclyAvailable = false
+      target = "Order"
+      type = "SalesforceObject"
+    },
+  ]
+  fullName = "SFDC_Default_Navigation_globalexcel"
+  _alias = "Default Navigation"
+}

@@ -1,0 +1,8 @@
+salesforce.UsageResourceBillingPolicy "1cfbm000000CNleAAG" {
+  Code = "PD"
+  Name = "Peek Daily Aggregation"
+  Status = "Active"
+  UsageAccumulationMethod = "Peak"
+  UsageAccumulationPeriod = "Daily"
+  _alias = "Peek Daily Aggregation"
+}

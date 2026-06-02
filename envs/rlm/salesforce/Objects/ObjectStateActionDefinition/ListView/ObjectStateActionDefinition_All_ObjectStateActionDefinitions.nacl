@@ -1,0 +1,9 @@
+salesforce.ListView ObjectStateActionDefinition_All_ObjectStateActionDefinitions {
+  fullName = "ObjectStateActionDefinition.All_ObjectStateActionDefinitions"
+  filterScope = "Everything"
+  label = "All Object State Action Definitions"
+  _parent = [
+    salesforce.ObjectStateActionDefinition,
+  ]
+  _alias = "All Object State Action Definitions"
+}

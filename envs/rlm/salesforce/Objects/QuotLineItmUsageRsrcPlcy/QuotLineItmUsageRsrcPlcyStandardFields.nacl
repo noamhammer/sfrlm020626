@@ -1,0 +1,88 @@
+type salesforce.QuotLineItmUsageRsrcPlcy {
+  salesforce.Picklist DrawdownOrder {
+    apiName = "QuotLineItmUsageRsrcPlcy.DrawdownOrder"
+    label = "Drawdown Order"
+    restricted = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "QuotLineItmUsageRsrcPlcy.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProductUsageResourcePolicyId {
+    apiName = "QuotLineItmUsageRsrcPlcy.ProductUsageResourcePolicyId"
+    label = "Product Usage Resource Policy ID"
+    relationshipName = "ProductUsageResourcePolicy"
+  }
+  salesforce.MasterDetail QuoteLineItemId {
+    apiName = "QuotLineItmUsageRsrcPlcy.QuoteLineItemId"
+    label = "Quote Line Item ID"
+    _required = true
+    relationshipName = "QuoteLineItem"
+  }
+  salesforce.Lookup RatingFrequencyPolicyId {
+    apiName = "QuotLineItmUsageRsrcPlcy.RatingFrequencyPolicyId"
+    label = "Rating Frequency Policy ID"
+    relationshipName = "RatingFrequencyPolicy"
+  }
+  salesforce.Lookup UsageAggregationPolicyId {
+    apiName = "QuotLineItmUsageRsrcPlcy.UsageAggregationPolicyId"
+    label = "Usage Aggregation Policy ID"
+    relationshipName = "UsageAggregationPolicy"
+  }
+  salesforce.Lookup UsageCommitmentPolicyId {
+    apiName = "QuotLineItmUsageRsrcPlcy.UsageCommitmentPolicyId"
+    label = "Usage Commitment Policy ID"
+    relationshipName = "UsageCommitmentPolicy"
+  }
+  salesforce.Lookup UsageOveragePolicyId {
+    apiName = "QuotLineItmUsageRsrcPlcy.UsageOveragePolicyId"
+    label = "Usage Overage Policy ID"
+    relationshipName = "UsageOveragePolicy"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "QuotLineItmUsageRsrcPlcy.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "QuotLineItmUsageRsrcPlcy.Id"
+    label = "Quote Line Item Usage Resource Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuotLineItmUsageRsrcPlcy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuotLineItmUsageRsrcPlcy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuotLineItmUsageRsrcPlcy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuotLineItmUsageRsrcPlcy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuotLineItmUsageRsrcPlcy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuotLineItmUsageRsrcPlcy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,127 @@
+salesforce.Flow Order_To_Billing_Schedule {
+  fullName = "Order_To_Billing_Schedule"
+  actionCalls = {
+    name = "Call_OrderToBillingSchedule"
+    label = "Call Order To Billing Schedule"
+    actionName = "createBillingSchedulesFromBillingTransaction"
+    actionType = "createBillingSchedulesFromBillingTransaction"
+    flowTransactionModel = "CurrentTransaction"
+    inputParameters = [
+      {
+        name = "billingTransactionId"
+        value = {
+          elementReference = salesforce.Order.field.Id
+        }
+      },
+    ]
+    nameSegment = "createBillingSchedulesFromBillingTransaction"
+    offset = 0
+    storeOutputAutomatically = true
+  }
+  apiVersion = 62
+  areMetricsLoggedToDataCloud = false
+  decisions = [
+    {
+      description = "Check if Order has a AppUsageType of RevenueLifecycleManagement before calling Order To Billing Schedule, otherwise do nothing"
+      name = "IsRevenueLifecycleManagement"
+      label = "IsRevenueLifecycleManagement"
+      defaultConnectorLabel = "Record is not RevenueLifecycleManagement"
+      rules = [
+        {
+          name = "RecordIsRevenueLifecycleManagement"
+          conditionLogic = "and"
+          conditions = [
+            {
+              leftValueReference = "Get_ApplicationUsageAssignment.AppUsageType"
+              operator = "EqualTo"
+              rightValue = {
+                stringValue = "RevenueLifecycleManagement"
+              }
+            },
+          ]
+          connector = {
+            targetReference = "Call_OrderToBillingSchedule"
+          }
+          label = "RecordIsRevenueLifecycleManagement"
+        },
+      ]
+    },
+  ]
+  environments = "Default"
+  interviewLabel = "Order To Billing Schedule {!$Flow.CurrentDateTime}"
+  label = "Order To Billing Schedule"
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "AUTO_LAYOUT_CANVAS"
+      }
+    },
+  ]
+  processType = "AutoLaunchedFlow"
+  recordLookups = [
+    {
+      description = "Get ApplicationUsageAssignment from updated Order"
+      name = "Get_ApplicationUsageAssignment"
+      label = "Get ApplicationUsageAssignment"
+      assignNullValuesIfNoRecordsFound = false
+      connector = {
+        targetReference = "IsRevenueLifecycleManagement"
+      }
+      filterLogic = "and"
+      filters = [
+        {
+          field = "RecordId"
+          operator = "EqualTo"
+          value = {
+            elementReference = salesforce.Order.field.Id
+          }
+        },
+        {
+          field = "AppUsageType"
+          operator = "EqualTo"
+          value = {
+            stringValue = "RevenueLifecycleManagement"
+          }
+        },
+      ]
+      getFirstRecordOnly = true
+      object = "AppUsageAssignment"
+      storeOutputAutomatically = true
+    },
+  ]
+  sourceTemplate = "revenue_o2bsflows__o2bsflows"
+  start = {
+    doesRequireRecordChangedToMeetCriteria = true
+    filterLogic = "and"
+    filters = [
+      {
+        field = salesforce.Order.field.Status
+        operator = "EqualTo"
+        value = {
+          stringValue = "Activated"
+        }
+      },
+    ]
+    object = salesforce.Order
+    recordTriggerType = "Update"
+    scheduledPaths = {
+      connector = {
+        targetReference = "Get_ApplicationUsageAssignment"
+      }
+      pathType = "AsyncAfterCommit"
+    }
+    triggerType = "RecordAfterSave"
+  }
+  status = "Active"
+  _parent = [
+    salesforce.Order,
+  ]
+  _alias = "Order To Billing Schedule"
+}

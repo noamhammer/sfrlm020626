@@ -1,0 +1,9 @@
+salesforce.PricingRecipe CMEDefaultRecipe {
+  defaultPricingProcedureId = ""
+  developerName = "CMEDefaultRecipe"
+  isActive = false
+  isInternal = false
+  masterLabel = "CMEDefaultRecipe"
+  fullName = "CMEDefaultRecipe"
+  _alias = "CMEDefaultRecipe"
+}

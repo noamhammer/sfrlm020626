@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWdAAK" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Display
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Display
+  AttributeNameOverride = "Display"
+  DefaultValue = "1080p Built-in Display"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = true
+  Name = "Display"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUUAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqKEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "LP001 Hardware Laptop Display"
+}

@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Index_Rate_Decision_Table_Default {
+  decisionTableName = "Index_Rate_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "IndexRate"
+  fullName = "Index_Rate_Decision_Table_Default"
+  _alias = "Index_Rate_Decision_Table_Default"
+}

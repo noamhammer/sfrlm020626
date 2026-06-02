@@ -1,0 +1,132 @@
+salesforce.Layout UsageRatableSummary_Usage_Ratable_Summary_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSummary.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.StartDateTime
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.OverageQuantity
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.OverageQuantityUomId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.NetUnitRateUomId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.AccountId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.UsageEntitlementBucketId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.EndDateTime
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.TierQuantity
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.TierQuantityUomId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageRatableSummary.field.RatingDecisionDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageRatableSummary.field.AssetId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSummary.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSummary.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSummary.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageRatableSummary.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+      ]
+      relatedList = "UsageSummaries"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageRatableSummary-Usage Ratable Summary Layout"
+  _parent = [
+    salesforce.UsageRatableSummary,
+  ]
+  _alias = "UsageRatableSummary-Usage Ratable Summary Layout"
+}

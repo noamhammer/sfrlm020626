@@ -1,0 +1,13 @@
+salesforce.PricebookEntry "01ubm000006Mi5QAAS" {
+  IsActive = true
+  IsDerived = true
+  Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUKAAZ
+  ProductCode = "GPTW001"
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
+  UnitPrice = 0
+  UseStandardPrice = false
+  Name = "GPT for Workspace"
+  IsArchived = false
+  _alias = "Standard Price Book GPT for Workspace"
+}

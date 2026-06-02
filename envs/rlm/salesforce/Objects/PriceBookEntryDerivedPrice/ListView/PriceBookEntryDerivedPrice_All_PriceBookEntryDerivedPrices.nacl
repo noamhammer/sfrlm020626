@@ -1,0 +1,19 @@
+salesforce.ListView PriceBookEntryDerivedPrice_All_PriceBookEntryDerivedPrices {
+  fullName = "PriceBookEntryDerivedPrice.All_PriceBookEntryDerivedPrices"
+  columns = [
+    salesforce.PriceBookEntryDerivedPrice.field.Name,
+    salesforce.PriceBookEntryDerivedPrice.field.PricingSource,
+    salesforce.PriceBookEntryDerivedPrice.field.DerivedPricingScope,
+    "ContributingProduct",
+    "ProductSellingModel",
+    salesforce.PriceBookEntryDerivedPrice.field.Formula,
+    salesforce.PriceBookEntryDerivedPrice.field.EffectiveFrom,
+    salesforce.PriceBookEntryDerivedPrice.field.EffectiveTo,
+  ]
+  filterScope = "Everything"
+  label = "All Derived Prices"
+  _parent = [
+    salesforce.PriceBookEntryDerivedPrice,
+  ]
+  _alias = "All Derived Prices"
+}

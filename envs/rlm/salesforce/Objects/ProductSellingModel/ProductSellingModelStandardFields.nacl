@@ -1,0 +1,78 @@
+type salesforce.ProductSellingModel {
+  salesforce.Checkbox DoesAutoRenewAssetByDefault {
+    apiName = "ProductSellingModel.DoesAutoRenewAssetByDefault"
+    label = "Automatically Renew Asset by Default"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "ProductSellingModel.Name"
+    label = "Product Selling Model Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number PricingTerm {
+    apiName = "ProductSellingModel.PricingTerm"
+    label = "Pricing Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist PricingTermUnit {
+    apiName = "ProductSellingModel.PricingTermUnit"
+    label = "Pricing Term Unit"
+    restricted = true
+  }
+  salesforce.Picklist SellingModelType {
+    apiName = "ProductSellingModel.SellingModelType"
+    label = "Selling Model Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductSellingModel.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductSellingModel.Id"
+    label = "Product Selling Model ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductSellingModel.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductSellingModel.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductSellingModel.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductSellingModel.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductSellingModel.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductSellingModel.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

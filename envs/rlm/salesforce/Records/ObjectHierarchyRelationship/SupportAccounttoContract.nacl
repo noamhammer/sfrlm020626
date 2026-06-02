@@ -1,0 +1,19 @@
+salesforce.ObjectHierarchyRelationship SupportAccounttoContract {
+  mappingType = "Support"
+  masterLabel = "ObjectHierarchyRelationship"
+  parentObjectMapping = {
+    inputObject = salesforce.Account
+    mappingFields = [
+      {
+        inputField = salesforce.Account.field.Name
+        outputField = salesforce.Contract.field.Name
+      },
+    ]
+    outputObject = salesforce.Contract
+  }
+  parentRecord = salesforce.ObjectHierarchyRelationship.instance.ParentOpptoParentContract
+  sourceReferenceRelaFieldName = "Account"
+  usageType = "CLMFieldMapping"
+  fullName = "SupportAccounttoContract"
+  _alias = "SupportAccounttoContract"
+}

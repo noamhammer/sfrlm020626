@@ -1,0 +1,40 @@
+salesforce.CustomApplication standard__SalesforceCMS {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Salesforce CMS"
+  navType = "Console"
+  tabs = [
+    "standard-CmsAuthorHome",
+    "standard-CmsWorkspaces",
+    "standard-CmsExperiences",
+    "standard-CmsChannel",
+    "standard-CmsContentTaxonomy",
+  ]
+  uiType = "Lightning"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-CmsAuthorHome"
+      },
+      {
+        tab = "standard-CmsChannel"
+      },
+      {
+        tab = "standard-CmsContentTaxonomy"
+      },
+      {
+        tab = "standard-CmsExperiences"
+      },
+      {
+        tab = "standard-CmsWorkspaces"
+      },
+    ]
+  }
+  fullName = "standard__SalesforceCMS"
+  _alias = "Salesforce CMS (standard)"
+}

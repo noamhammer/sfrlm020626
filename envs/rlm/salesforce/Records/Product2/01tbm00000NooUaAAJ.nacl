@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUaAAJ" {
+  BasedOnId = salesforce.ProductClassification.instance.TIM0001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "EasyDye is a fluorescent leak detection dye for air conditioning and refrigeration systems. It can quickly and easily be injected into a system to find refrigerant leaks anywhere in the system. It will work with all commercially available oils, and it is perfect for split systems, heat pumps, microchannel coils, packaged units and mini-splits."
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Easy Dye"
+  ProductCode = "EASY797987"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07LEAS
+  IsArchived = false
+  _alias = "EASY797987 Easy Dye"
+}

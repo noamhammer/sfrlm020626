@@ -1,0 +1,115 @@
+type salesforce.DocumentAuthoredContent {
+  serviceid Id {
+    apiName = "DocumentAuthoredContent.Id"
+    label = "Document Authored Content Id"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentAuthoredContent.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "DocumentAuthoredContent.Name"
+    label = "Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentAuthoredContent.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentAuthoredContent.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentAuthoredContent.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentAuthoredContent.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentAuthoredContent.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text DocAuthoredContentIdentifier {
+    apiName = "DocumentAuthoredContent.DocAuthoredContentIdentifier"
+    label = "Document Authored Content Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Checksum {
+    apiName = "DocumentAuthoredContent.Checksum"
+    label = "Checksum"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ReferenceObjectId {
+    apiName = "DocumentAuthoredContent.ReferenceObjectId"
+    label = "Reference Object ID"
+    _required = true
+    relationshipName = "ReferenceObject"
+  }
+  salesforce.Picklist ReferenceObjectRecordType {
+    apiName = "DocumentAuthoredContent.ReferenceObjectRecordType"
+    label = "Reference Object Record Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist ContentType {
+    apiName = "DocumentAuthoredContent.ContentType"
+    label = "Content Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.LongTextArea Content {
+    apiName = "DocumentAuthoredContent.Content"
+    label = "Content"
+    length = 32000
+  }
+  salesforce.Picklist ContentGenerationSource {
+    apiName = "DocumentAuthoredContent.ContentGenerationSource"
+    label = "Content Generation Source"
+    restricted = true
+  }
+  salesforce.Picklist StandardContentObjectType {
+    apiName = "DocumentAuthoredContent.StandardContentObjectType"
+    label = "Standard Content Object Type"
+    restricted = true
+  }
+  salesforce.Lookup StandardContentObjectId {
+    apiName = "DocumentAuthoredContent.StandardContentObjectId"
+    label = "Document Clause ID"
+    relationshipName = "StandardContentObject"
+  }
+  salesforce.Lookup ParentContentId {
+    apiName = "DocumentAuthoredContent.ParentContentId"
+    label = "Parent Content ID"
+    relationshipName = "ParentContent"
+  }
+  salesforce.Checkbox IsReviewed {
+    apiName = "DocumentAuthoredContent.IsReviewed"
+    label = "Reviewed"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsLibraryAdditionRequested {
+    apiName = "DocumentAuthoredContent.IsLibraryAdditionRequested"
+    label = "Library Addition Requested"
+    defaultValue = false
+  }
+}

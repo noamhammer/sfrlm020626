@@ -1,0 +1,7 @@
+salesforce.SharingRules ContentLink {
+  fullName = "ContentLink"
+  _parent = [
+    salesforce.ContentLink,
+  ]
+  _alias = "ContentLink"
+}

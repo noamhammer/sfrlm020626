@@ -1,0 +1,68 @@
+type salesforce.OrderAction {
+  salesforce.AutoNumber Name {
+    apiName = "OrderAction.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.MasterDetail OrderId {
+    apiName = "OrderAction.OrderId"
+    label = "Order ID"
+    _required = true
+    relationshipName = "Order"
+  }
+  salesforce.Lookup SourceAssetId {
+    apiName = "OrderAction.SourceAssetId"
+    label = "Asset ID"
+    relationshipName = "SourceAsset"
+  }
+  salesforce.Picklist Subtype {
+    apiName = "OrderAction.Subtype"
+    label = "Subtype"
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "OrderAction.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "OrderAction.Id"
+    label = "Order Action ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderAction.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderAction.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderAction.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderAction.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderAction.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderAction.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

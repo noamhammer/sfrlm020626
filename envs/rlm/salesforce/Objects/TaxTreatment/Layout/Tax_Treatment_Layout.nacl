@@ -1,0 +1,75 @@
+salesforce.Layout TaxTreatment_Tax_Treatment_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.TaxTreatment.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxTreatment.field.LegalEntityId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxTreatment.field.ProductCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxTreatment.field.Description
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TaxTreatment.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.TaxTreatment.field.TaxEngineId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxTreatment.field.TaxPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxTreatment.field.TaxCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TaxTreatment.field.IsTaxable
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "TaxTreatment-Tax Treatment Layout"
+  _parent = [
+    salesforce.TaxTreatment,
+  ]
+  _alias = "TaxTreatment-Tax Treatment Layout"
+}

@@ -1,0 +1,60 @@
+salesforce.RecordType Contract_ContractLifecycleManagement {
+  fullName = "Contract.ContractLifecycleManagement"
+  active = true
+  label = "Contract Lifecycle Management"
+  picklistValues = [
+    {
+      picklist = salesforce.Contract.field.Status
+      values = [
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Activated.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Awaiting_Signature@s.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Canceled.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Contract_Expired@s.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Contract_Terminated@s.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Draft.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.In_Approval_Process@s.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Negotiating.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Rejected.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Signature_Declined@s.fullName
+          default = false
+        },
+        {
+          fullName = salesforce.StandardValueSet.instance.ContractStatus.standardValue.values.Signed.fullName
+          default = false
+        },
+      ]
+    },
+  ]
+  _parent = [
+    salesforce.Contract,
+  ]
+  _alias = "Contract Lifecycle Management"
+}

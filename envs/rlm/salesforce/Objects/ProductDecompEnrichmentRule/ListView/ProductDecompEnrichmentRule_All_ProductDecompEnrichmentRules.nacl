@@ -1,0 +1,9 @@
+salesforce.ListView ProductDecompEnrichmentRule_All_ProductDecompEnrichmentRules {
+  fullName = "ProductDecompEnrichmentRule.All_ProductDecompEnrichmentRules"
+  filterScope = "Everything"
+  label = "AllProductDecompEnrichmentRules"
+  _parent = [
+    salesforce.ProductDecompEnrichmentRule,
+  ]
+  _alias = "AllProductDecompEnrichmentRules"
+}

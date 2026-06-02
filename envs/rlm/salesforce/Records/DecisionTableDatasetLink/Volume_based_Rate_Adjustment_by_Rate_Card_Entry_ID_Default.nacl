@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Volume_based_Rate_Adjustment_by_Rate_Card_Entry_ID_Default {
+  decisionTableName = "Volume_based_Rate_Adjustment_by_Rate_Card_Entry_ID"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "RateAdjustmentByTier"
+  fullName = "Volume_based_Rate_Adjustment_by_Rate_Card_Entry_ID_Default"
+  _alias = "Volume_based_Rate_Adjustment_by_Rate_Card_Entry_ID_Default"
+}

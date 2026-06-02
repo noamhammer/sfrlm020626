@@ -1,0 +1,9 @@
+salesforce.ListView DynamicDataCapture_My_DynamicDataCaptures {
+  fullName = "DynamicDataCapture.My_DynamicDataCaptures"
+  filterScope = "Mine"
+  label = "My Form"
+  _parent = [
+    salesforce.DynamicDataCapture,
+  ]
+  _alias = "My Form"
+}

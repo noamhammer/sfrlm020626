@@ -1,0 +1,10 @@
+salesforce.AttributeDefinition Gel_Quantity@s {
+  DataType = "Picklist"
+  DeveloperName = "GELQuantity"
+  IsActive = true
+  IsRequired = false
+  Label = "Gel Quantity"
+  Name = "Gel Quantity"
+  PicklistId = salesforce.AttributePicklist.instance.GEL00903
+  _alias = "Gel Quantity"
+}

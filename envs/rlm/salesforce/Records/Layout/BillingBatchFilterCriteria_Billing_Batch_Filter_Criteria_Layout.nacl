@@ -1,0 +1,109 @@
+salesforce.Layout BillingBatchFilterCriteria_Billing_Batch_Filter_Criteria_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "BillingBatchFilterCriteriaNumber"
+            },
+            {
+              behavior = "Required"
+              field = "ObjectName"
+            },
+            {
+              behavior = "Required"
+              field = "Value"
+            },
+            {
+              behavior = "Edit"
+              field = "CriteriaSequence"
+            },
+            {
+              behavior = "Edit"
+              field = "StandardCriteriaField"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "BatchCriteriaId"
+            },
+            {
+              behavior = "Required"
+              field = "ColumnEnum"
+            },
+            {
+              behavior = "Required"
+              field = "Operation"
+            },
+            {
+              behavior = "Edit"
+              field = "CustomCriteriaFieldId"
+            },
+            {
+              behavior = "Edit"
+              field = "CriteriaFieldType"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "CreatedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "LastModifiedById"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "CreatedDate"
+            },
+            {
+              behavior = "Readonly"
+              field = "LastModifiedDate"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingBatchFilterCriteria-Billing Batch Filter Criteria Layout"
+  _alias = "BillingBatchFilterCriteria-Billing Batch Filter Criteria Layout"
+}

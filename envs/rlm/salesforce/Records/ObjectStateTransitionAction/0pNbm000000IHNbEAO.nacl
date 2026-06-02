@@ -1,0 +1,9 @@
+salesforce.ObjectStateTransitionAction "0pNbm000000IHNbEAO" {
+  DisplaySequence = 1
+  IsActive = true
+  Name = "Activated_To_Terminated"
+  ObjectStateActionDefinitionId = salesforce.ObjectStateActionDefinition.instance.0OJbm000000Kgo1GAC
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ObjectStateTransitionId = salesforce.ObjectStateTransition.instance.0jjbm000000J7iqAAC
+  _alias = "Activated_To_Terminated"
+}

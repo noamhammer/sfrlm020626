@@ -1,0 +1,69 @@
+salesforce.Layout AttributeBasedAdjRule_Attribute_Based_Adjustment_Rule_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeBasedAdjRule.field.Name
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjRule.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjRule.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjRule.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjRule.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AttributeBasedAdjRule-Attribute Based Adjustment Rule Layout"
+  _parent = [
+    salesforce.AttributeBasedAdjRule,
+  ]
+  _alias = "AttributeBasedAdjRule-Attribute Based Adjustment Rule Layout"
+}

@@ -1,0 +1,40 @@
+salesforce.ObjectHierarchyRelationship ChildOppLineItemToSalesContractLine {
+  mappingType = "ChildToChild"
+  masterLabel = "ObjectHierarchyRelationship"
+  outputPntRelationshipFieldName = "Contract"
+  parentObjectMapping = {
+    inputObject = salesforce.OpportunityLineItem
+    mappingFields = [
+      {
+        inputField = salesforce.OpportunityLineItem.field.Description
+        outputField = salesforce.SalesContractLine.field.Description
+      },
+      {
+        inputField = salesforce.OpportunityLineItem.field.Name
+        outputField = salesforce.SalesContractLine.field.Name
+      },
+      {
+        inputField = salesforce.OpportunityLineItem.field.ProductCode
+        outputField = salesforce.SalesContractLine.field.ProductCode
+      },
+      {
+        inputField = salesforce.OpportunityLineItem.field.Quantity
+        outputField = salesforce.SalesContractLine.field.Quantity
+      },
+      {
+        inputField = salesforce.OpportunityLineItem.field.TotalPrice
+        outputField = salesforce.SalesContractLine.field.TotalPrice
+      },
+      {
+        inputField = salesforce.OpportunityLineItem.field.UnitPrice
+        outputField = salesforce.SalesContractLine.field.UnitPrice
+      },
+    ]
+    outputObject = salesforce.SalesContractLine
+  }
+  parentRecord = salesforce.ObjectHierarchyRelationship.instance.ParentOpptoParentContract
+  parentRelationshipFieldName = "Opportunity"
+  usageType = "CLMFieldMapping"
+  fullName = "ChildOppLineItemToSalesContractLine"
+  _alias = "ChildOppLineItemToSalesContractLine"
+}

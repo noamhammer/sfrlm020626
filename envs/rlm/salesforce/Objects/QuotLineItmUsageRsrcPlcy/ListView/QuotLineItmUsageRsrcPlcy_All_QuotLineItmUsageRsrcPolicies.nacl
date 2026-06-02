@@ -1,0 +1,9 @@
+salesforce.ListView QuotLineItmUsageRsrcPlcy_All_QuotLineItmUsageRsrcPolicies {
+  fullName = "QuotLineItmUsageRsrcPlcy.All_QuotLineItmUsageRsrcPolicies"
+  filterScope = "Everything"
+  label = "All Quote Line Item Usage Resource Policies"
+  _parent = [
+    salesforce.QuotLineItmUsageRsrcPlcy,
+  ]
+  _alias = "All Quote Line Item Usage Resource Policies"
+}

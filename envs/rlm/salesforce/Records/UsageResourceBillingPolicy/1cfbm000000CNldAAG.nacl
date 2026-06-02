@@ -1,0 +1,8 @@
+salesforce.UsageResourceBillingPolicy "1cfbm000000CNldAAG" {
+  Code = "DefaultUsageResourceBillingPolicy"
+  Name = "Default Usage Resource Billing Policy"
+  Status = "Active"
+  UsageAccumulationMethod = "Sum"
+  UsageAccumulationPeriod = "Daily"
+  _alias = "Default Usage Resource Billing Policy"
+}

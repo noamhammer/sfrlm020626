@@ -1,0 +1,9 @@
+salesforce.ListView AssessmentQuestionResponse_All_AssessmentQuestionResponses {
+  fullName = "AssessmentQuestionResponse.All_AssessmentQuestionResponses"
+  filterScope = "Everything"
+  label = "All Assessment Question Responses"
+  _parent = [
+    salesforce.AssessmentQuestionResponse,
+  ]
+  _alias = "All Assessment Question Responses"
+}

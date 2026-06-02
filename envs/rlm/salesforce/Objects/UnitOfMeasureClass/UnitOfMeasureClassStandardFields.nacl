@@ -1,0 +1,86 @@
+type salesforce.UnitOfMeasureClass {
+  salesforce.Text Code {
+    apiName = "UnitOfMeasureClass.Code"
+    label = "Code"
+    _required = true
+    length = 80
+    unique = true
+    caseSensitive = true
+  }
+  salesforce.Lookup DefaultUnitOfMeasureId {
+    apiName = "UnitOfMeasureClass.DefaultUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "DefaultUnitOfMeasure"
+  }
+  salesforce.Text Description {
+    apiName = "UnitOfMeasureClass.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "UnitOfMeasureClass.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "UnitOfMeasureClass.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Type {
+    apiName = "UnitOfMeasureClass.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "UnitOfMeasureClass.Id"
+    label = "Unit of Measure Class ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UnitOfMeasureClass.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UnitOfMeasureClass.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UnitOfMeasureClass.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UnitOfMeasureClass.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UnitOfMeasureClass.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UnitOfMeasureClass.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup BaseUnitOfMeasureId {
+    apiName = "UnitOfMeasureClass.BaseUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "BaseUnitOfMeasure"
+  }
+}

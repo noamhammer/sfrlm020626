@@ -1,0 +1,799 @@
+salesforce.BatchCalcJobDefinition Create_Usage_Summary {
+  aggregates = [
+    {
+      fields = [
+        {
+          aggregateFunction = "Max"
+          alias = "CalculatedPeakUsage"
+          sourceFieldName = "Quantity"
+        },
+        {
+          aggregateFunction = "Sum"
+          alias = "CalculatedSumUsage"
+          sourceFieldName = "Quantity"
+        },
+      ]
+      groupBy = [
+        "UsageSummaryId",
+        "UsageAccumulationMethod",
+      ]
+      label = "Aggregate Usage"
+      name = "Aggregate_Usage"
+      sourceName = "Usage_Summary_DateWindow_and_Status_Filter"
+    },
+  ]
+  dataSpaceApiName = "default"
+  datasources = [
+    {
+      fields = [
+        {
+          alias = "CreatedDate"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "CreatedDate"
+        },
+        {
+          alias = "EndDate"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "EndDate"
+        },
+        {
+          alias = "Quantity"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "Quantity"
+        },
+        {
+          alias = "StartDate"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "StartDate"
+        },
+        {
+          alias = "UsageResourceId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageResourceId"
+        },
+        {
+          alias = "UsageType"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageType"
+        },
+        {
+          alias = "ReferenceRecordId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "ReferenceRecordId"
+        },
+      ]
+      label = "Transaction Journal"
+      name = "Transaction_Journal"
+      sourceName = "TransactionJournal"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "UsageEntitlementAccountId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+        {
+          alias = "GrantBindingTargetId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "GrantBindingTargetId"
+        },
+      ]
+      label = "Usage Entitlement Account"
+      name = "Usage_Entitlement_Account"
+      sourceName = "UsageEntitlementAccount"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "UsageEntitlementBucketId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+        {
+          alias = "UsageResourceId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageResourceId"
+        },
+        {
+          alias = "ParentId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "ParentId"
+        },
+      ]
+      label = "Usage Entitlement Bucket"
+      name = "Usage_Entitlement_Bucket"
+      sourceName = "UsageEntitlementBucket"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "RatableSummaryStartDate"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "StartDateTime"
+        },
+        {
+          alias = "RatableSummaryEndDate"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "EndDateTime"
+        },
+        {
+          alias = "UsageRatableSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+      ]
+      label = "Usage Ratable Summary"
+      name = "Usage_Ratable_Summary"
+      sourceName = "UsageRatableSummary"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "UsageResourceBillingPolicyId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageResourceBillingPolicyId"
+        },
+        {
+          alias = "UsageResourceId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+      ]
+      label = "Usage Resource"
+      name = "Usage_Resource"
+      sourceName = "UsageResource"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "UsageAccumulationMethod"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageAccumulationMethod"
+        },
+        {
+          alias = "UsageResourceBillingPolicyId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+      ]
+      label = "Usage Resource Billing Policy"
+      name = "Usage_Resource_Billing_Policy"
+      sourceName = "UsageResourceBillingPolicy"
+      type = "StandardObject"
+    },
+    {
+      fields = [
+        {
+          alias = "RatableSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "RatableSummaryId"
+        },
+        {
+          alias = "ConsumptionUnits"
+          dataType = "Numeric"
+          isPrimaryKey = false
+          name = "ConsumptionUnits"
+        },
+        {
+          alias = "EndDateTime"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "EndDateTime"
+        },
+        {
+          alias = "StartDateTime"
+          dataType = "DateTime"
+          isPrimaryKey = false
+          name = "StartDateTime"
+        },
+        {
+          alias = "UsageEntitlementBucketId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageEntitlementBucketId"
+        },
+        {
+          alias = "UsageResourceId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "UsageResourceId"
+        },
+        {
+          alias = "UsageSummaryId"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Id"
+        },
+        {
+          alias = "Status"
+          dataType = "Text"
+          isPrimaryKey = false
+          name = "Status"
+        },
+      ]
+      label = "Usage Summary"
+      name = "Usage_Summary"
+      sourceName = "UsageSummary"
+      type = "StandardObject"
+    },
+  ]
+  definitionRunMode = "Batch"
+  doesGenAllFailedRecords = false
+  executionPlatformObjectType = "None"
+  executionPlatformType = "CRMA"
+  filters = [
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "UsageType"
+          value = "UsageManagement"
+        },
+        {
+          inputVariable = "startTime"
+          operator = "GreaterThanOrEquals"
+          sequence = 2
+          sourceFieldName = "CreatedDate"
+        },
+      ]
+      filterCondition = "1 AND 2"
+      isDynamicFilter = false
+      label = "TJ Filter"
+      name = "TJ_Filter"
+      sourceName = "Transaction_Journal"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "keepTJRecord"
+          value = "1"
+        },
+      ]
+      filterCondition = "1"
+      isDynamicFilter = false
+      label = "TJ Keep Filter"
+      name = "TJ_Keep_Filter"
+      sourceName = "TJ_Keep_Formula"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "Status"
+          value = "UsageSummaryInProgress"
+        },
+        {
+          operator = "Equals"
+          sequence = 2
+          sourceFieldName = "Status"
+          value = "New"
+        },
+      ]
+      filterCondition = "1 OR 2"
+      isDynamicFilter = false
+      label = "UsageSummaryInProgress_New Filter"
+      name = "UsageSummaryInProgress_New_Filter"
+      sourceName = "Usage_Summary"
+    },
+    {
+      criteria = [
+        {
+          operator = "Equals"
+          sequence = 1
+          sourceFieldName = "Status"
+          value = "UsageSummaryInProgress"
+        },
+        {
+          operator = "Equals"
+          sequence = 2
+          sourceFieldName = "Status"
+          value = "New"
+        },
+        {
+          operator = "Equals"
+          sequence = 3
+          sourceFieldName = "keepRecord"
+          value = "1"
+        },
+      ]
+      filterCondition = "(1 OR 2) AND 3"
+      isDynamicFilter = false
+      label = "Usage Summary DateWindow and Status Filter"
+      name = "Usage_Summary_DateWindow_and_Status_Filter"
+      sourceName = "Usage_Summary_DateWindow_Formula"
+    },
+  ]
+  isTemplate = false
+  joins = [
+    {
+      fields = [
+        {
+          alias = "AggregatedUsage"
+          sourceFieldName = "AggregatedUsage"
+          sourceName = "Aggregate_Formula"
+        },
+        {
+          alias = "ExistingSelfUsage"
+          sourceFieldName = "ConsumptionUnits"
+          sourceName = "UsageSummaryInProgress_UsageRatableSummary_Join"
+        },
+        {
+          alias = "RatableSummaryEndDate"
+          sourceFieldName = "RatableSummaryEndDate"
+          sourceName = "UsageSummaryInProgress_UsageRatableSummary_Join"
+        },
+        {
+          alias = "RatableSummaryStartDate"
+          sourceFieldName = "RatableSummaryStartDate"
+          sourceName = "UsageSummaryInProgress_UsageRatableSummary_Join"
+        },
+        {
+          alias = "Status"
+          sourceFieldName = "Status"
+          sourceName = "UsageSummaryInProgress_UsageRatableSummary_Join"
+        },
+        {
+          alias = "UsageAccumulationMethod"
+          sourceFieldName = "UsageAccumulationMethod"
+          sourceName = "Aggregate_Formula"
+        },
+        {
+          alias = "UsageSummaryId"
+          sourceFieldName = "UsageSummaryId"
+          sourceName = "UsageSummaryInProgress_UsageRatableSummary_Join"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "UsageSummaryId"
+          secondarySourceFieldName = "UsageSummaryId"
+        },
+      ]
+      label = "AggregatedRecords_UsageSummary_Join"
+      name = "AggregatedRecords_UsageSummary_Join"
+      primarySourceName = "UsageSummaryInProgress_UsageRatableSummary_Join"
+      secondarySourceName = "Aggregate_Formula"
+      type = "LeftOuter"
+    },
+    {
+      fields = [
+        {
+          alias = "EndDate"
+          sourceFieldName = "EndDate"
+          sourceName = "TJ_UEA_UEB_UR_URBP_Join"
+        },
+        {
+          alias = "EndDateTime"
+          sourceFieldName = "EndDateTime"
+          sourceName = "UsageSummaryInProgress_New_Filter"
+        },
+        {
+          alias = "Quantity"
+          sourceFieldName = "Quantity"
+          sourceName = "TJ_UEA_UEB_UR_URBP_Join"
+        },
+        {
+          alias = "StartDate"
+          sourceFieldName = "StartDate"
+          sourceName = "TJ_UEA_UEB_UR_URBP_Join"
+        },
+        {
+          alias = "StartDateTime"
+          sourceFieldName = "StartDateTime"
+          sourceName = "UsageSummaryInProgress_New_Filter"
+        },
+        {
+          alias = "Status"
+          sourceFieldName = "Status"
+          sourceName = "UsageSummaryInProgress_New_Filter"
+        },
+        {
+          alias = "UsageAccumulationMethod"
+          sourceFieldName = "UsageAccumulationMethod"
+          sourceName = "TJ_UEA_UEB_UR_URBP_Join"
+        },
+        {
+          alias = "UsageSummaryId"
+          sourceFieldName = "UsageSummaryId"
+          sourceName = "UsageSummaryInProgress_New_Filter"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "UsageEntitlementBucketId"
+          secondarySourceFieldName = "UsageEntitlementBucketId"
+        },
+      ]
+      label = "Records UsageSummary Join"
+      name = "Records_UsageSummary_Join"
+      primarySourceName = "TJ_UEA_UEB_UR_URBP_Join"
+      secondarySourceName = "UsageSummaryInProgress_New_Filter"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "EndDate"
+          sourceFieldName = "EndDate"
+          sourceName = "UEA_TJ_Join"
+        },
+        {
+          alias = "ParentId"
+          sourceFieldName = "ParentId"
+          sourceName = "Usage_Entitlement_Bucket"
+        },
+        {
+          alias = "Quantity"
+          sourceFieldName = "Quantity"
+          sourceName = "UEA_TJ_Join"
+        },
+        {
+          alias = "StartDate"
+          sourceFieldName = "StartDate"
+          sourceName = "UEA_TJ_Join"
+        },
+        {
+          alias = "UsageEntitlementBucketId"
+          sourceFieldName = "UsageEntitlementBucketId"
+          sourceName = "Usage_Entitlement_Bucket"
+        },
+        {
+          alias = "UsageResourceId"
+          sourceFieldName = "UsageResourceId"
+          sourceName = "Usage_Entitlement_Bucket"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "UsageResourceId"
+          secondarySourceFieldName = "UsageResourceId"
+        },
+        {
+          primarySourceFieldName = "UsageEntitlementAccountId"
+          secondarySourceFieldName = "ParentId"
+        },
+      ]
+      label = "TJ UEA UEB Join"
+      name = "TJ_UEA_UEB_Join"
+      primarySourceName = "UEA_TJ_Join"
+      secondarySourceName = "Usage_Entitlement_Bucket"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "EndDate"
+          sourceFieldName = "EndDate"
+          sourceName = "TJ_UEA_UEB_Join"
+        },
+        {
+          alias = "Quantity"
+          sourceFieldName = "Quantity"
+          sourceName = "TJ_UEA_UEB_Join"
+        },
+        {
+          alias = "StartDate"
+          sourceFieldName = "StartDate"
+          sourceName = "TJ_UEA_UEB_Join"
+        },
+        {
+          alias = "UsageAccumulationMethod"
+          sourceFieldName = "UsageAccumulationMethod"
+          sourceName = "UR_URBP_Join"
+        },
+        {
+          alias = "UsageEntitlementBucketId"
+          sourceFieldName = "UsageEntitlementBucketId"
+          sourceName = "TJ_UEA_UEB_Join"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "UsageResourceId"
+          secondarySourceFieldName = "UsageResourceId"
+        },
+      ]
+      label = "TJ UEA UEB UR URBP Join"
+      name = "TJ_UEA_UEB_UR_URBP_Join"
+      primarySourceName = "TJ_UEA_UEB_Join"
+      secondarySourceName = "UR_URBP_Join"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "EndDate"
+          sourceFieldName = "EndDate"
+          sourceName = "TJ_Keep_Filter"
+        },
+        {
+          alias = "GrantBindingTargetId"
+          sourceFieldName = "GrantBindingTargetId"
+          sourceName = "Usage_Entitlement_Account"
+        },
+        {
+          alias = "Quantity"
+          sourceFieldName = "Quantity"
+          sourceName = "TJ_Keep_Filter"
+        },
+        {
+          alias = "ReferenceRecordId"
+          sourceFieldName = "ReferenceRecordId"
+          sourceName = "TJ_Keep_Filter"
+        },
+        {
+          alias = "StartDate"
+          sourceFieldName = "StartDate"
+          sourceName = "TJ_Keep_Filter"
+        },
+        {
+          alias = "UsageEntitlementAccountId"
+          sourceFieldName = "UsageEntitlementAccountId"
+          sourceName = "Usage_Entitlement_Account"
+        },
+        {
+          alias = "UsageResourceId"
+          sourceFieldName = "UsageResourceId"
+          sourceName = "TJ_Keep_Filter"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "ReferenceRecordId"
+          secondarySourceFieldName = "GrantBindingTargetId"
+        },
+      ]
+      label = "UEA TJ Join"
+      name = "UEA_TJ_Join"
+      primarySourceName = "TJ_Keep_Filter"
+      secondarySourceName = "Usage_Entitlement_Account"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "UsageAccumulationMethod"
+          sourceFieldName = "UsageAccumulationMethod"
+          sourceName = "Usage_Resource_Billing_Policy"
+        },
+        {
+          alias = "UsageResourceId"
+          sourceFieldName = "UsageResourceId"
+          sourceName = "Usage_Resource"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "UsageResourceBillingPolicyId"
+          secondarySourceFieldName = "UsageResourceBillingPolicyId"
+        },
+      ]
+      label = "UR URBP Join"
+      name = "UR_URBP_Join"
+      primarySourceName = "Usage_Resource"
+      secondarySourceName = "Usage_Resource_Billing_Policy"
+      type = "Inner"
+    },
+    {
+      fields = [
+        {
+          alias = "ConsumptionUnits"
+          sourceFieldName = "ConsumptionUnits"
+          sourceName = "UsageSummaryInProgress_New_Filter"
+        },
+        {
+          alias = "RatableSummaryEndDate"
+          sourceFieldName = "RatableSummaryEndDate"
+          sourceName = "Usage_Ratable_Summary"
+        },
+        {
+          alias = "RatableSummaryStartDate"
+          sourceFieldName = "RatableSummaryStartDate"
+          sourceName = "Usage_Ratable_Summary"
+        },
+        {
+          alias = "Status"
+          sourceFieldName = "Status"
+          sourceName = "UsageSummaryInProgress_New_Filter"
+        },
+        {
+          alias = "UsageSummaryId"
+          sourceFieldName = "UsageSummaryId"
+          sourceName = "UsageSummaryInProgress_New_Filter"
+        },
+      ]
+      joinKeys = [
+        {
+          primarySourceFieldName = "RatableSummaryId"
+          secondarySourceFieldName = "UsageRatableSummaryId"
+        },
+      ]
+      label = "UsageSummaryInProgress UsageRatableSummary Join"
+      name = "UsageSummaryInProgress_UsageRatableSummary_Join"
+      primarySourceName = "UsageSummaryInProgress_New_Filter"
+      secondarySourceName = "Usage_Ratable_Summary"
+      type = "Inner"
+    },
+  ]
+  label = "Create Usage Summary"
+  parameters = [
+    {
+      dataType = "DateTime"
+      defaultValue = "2020-01-01T08:00:00.000Z"
+      description = "When using the default value, the start time will automatically be set to the end time of the most recent successful run."
+      isMultiValue = false
+      label = "startTime"
+      name = "startTime"
+    },
+    {
+      dataType = "DateTime"
+      defaultValue = "2020-01-01T08:00:00.000Z"
+      description = "When using the default value, the end time will automatically be set to the current date and time at the moment of execution."
+      isMultiValue = false
+      label = "endTime"
+      name = "endTime"
+    },
+    {
+      dataType = "Numeric"
+      defaultValue = "3"
+      description = "Buffer number of days, after ratable summary end date time, post which usage summary status will be updated usage summary complete."
+      isMultiValue = false
+      label = "waitingPeriod"
+      name = "waitingPeriod"
+    },
+  ]
+  processType = "UsageManagement"
+  status = "Active"
+  transforms = [
+    {
+      expressionFields = [
+        {
+          alias = "addedDate"
+          dataType = "Date"
+          expression = "ADDDAYS({RatableSummaryEndDate},{$waitingPeriod})"
+        },
+      ]
+      label = "AddDays Formula"
+      name = "AddDays_Formula"
+      sourceName = "AggregatedRecords_UsageSummary_Join"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "AggregatedUsage"
+          dataType = "Numeric"
+          decimalPlaces = 2
+          expression = "IF( {UsageAccumulationMethod} == \"Sum\", {CalculatedSumUsage},{CalculatedPeakUsage} )"
+          length = 16
+        },
+      ]
+      label = "Aggregate Formula"
+      name = "Aggregate_Formula"
+      sourceName = "Aggregate_Usage"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "writeBackStatus"
+          dataType = "Text"
+          expression = "IF( DATETIMEVALUE({addedDate}) < TODAY(),\"UsageSummaryComplete\",\"UsageSummaryInProgress\" )"
+          length = 100
+        },
+        {
+          alias = "writeBackUsage"
+          dataType = "Numeric"
+          decimalPlaces = 2
+          expression = '''
+IF( ISNULL({AggregatedUsage}) ,{ExistingSelfUsage},
+IF({UsageAccumulationMethod}=="Peak", MAX({ExistingSelfUsage}, {AggregatedUsage}), {ExistingSelfUsage} + {AggregatedUsage}))
+'''
+          length = 16
+        },
+      ]
+      label = "Status and Usage Calculation"
+      name = "Status_and_Usage_Calculation"
+      sourceName = "AddDays_Formula"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "keepTJRecord"
+          dataType = "Numeric"
+          decimalPlaces = 0
+          expression = "IF(DATETIMEVALUE({CreatedDate}) >= DATETIMEVALUE({$startTime}), IF(DATETIMEVALUE({CreatedDate}) < DATETIMEVALUE({$endTime}), 1, 0)  , 0)"
+          length = 1
+        },
+      ]
+      label = "TJ Keep Formula"
+      name = "TJ_Keep_Formula"
+      sourceName = "TJ_Filter"
+      transformationType = "Expression"
+    },
+    {
+      expressionFields = [
+        {
+          alias = "keepRecord"
+          dataType = "Numeric"
+          decimalPlaces = 0
+          expression = "IF( DATETIMEVALUE({StartDateTime}) <= DATETIMEVALUE({EndDate}) , IF( DATETIMEVALUE({EndDate}) < DATETIMEVALUE({EndDateTime}), 1,0 ),0  )"
+          length = 1
+        },
+      ]
+      label = "Usage Summary DateWindow Formula"
+      name = "Usage_Summary_DateWindow_Formula"
+      sourceName = "Records_UsageSummary_Join"
+      transformationType = "Expression"
+    },
+  ]
+  writebacks = [
+    {
+      canWrtbckToNonEditableFields = false
+      fields = [
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "writeBackUsage"
+          targetFieldName = "ConsumptionUnits"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "writeBackStatus"
+          targetFieldName = "Status"
+        },
+        {
+          isAutogenerated = false
+          runtimeParameter = false
+          sourceFieldName = "UsageSummaryId"
+          targetFieldName = "Id"
+        },
+      ]
+      isChangedRow = false
+      isExistingDataset = false
+      label = "Usage Summary Writeback"
+      name = "Usage_Summary_Writeback"
+      operationType = "Update"
+      shouldCreateTargetObject = false
+      sourceName = "Status_and_Usage_Calculation"
+      storageType = "sObject"
+      targetObjectName = "UsageSummary"
+      writebackSequence = 1
+      writebackUser = "005bm00000QKE6HAAX"
+    },
+  ]
+  fullName = "Create_Usage_Summary"
+  _alias = "Create Usage Summary"
+}

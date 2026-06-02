@@ -1,0 +1,20 @@
+salesforce.SharingRules UserEsignVendorIdentifier {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "UserEsignVendorIdentifier"
+  _parent = [
+    salesforce.UserEsignVendorIdentifier,
+  ]
+  _alias = "UserEsignVendorIdentifier"
+}

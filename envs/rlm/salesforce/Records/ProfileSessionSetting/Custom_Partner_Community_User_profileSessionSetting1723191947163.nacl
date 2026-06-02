@@ -1,0 +1,10 @@
+salesforce.ProfileSessionSetting Custom_Partner_Community_User_profileSessionSetting1723191947163 {
+  externalCommunityUserIdentityVerif = false
+  forceLogout = false
+  profile = "custom partner community user"
+  sessionPersistence = false
+  sessionTimeout = 0
+  sessionTimeoutWarning = false
+  fullName = "Custom_Partner_Community_User_profileSessionSetting1723191947163"
+  _alias = "Custom_Partner_Community_User_profileSessionSetting1723191947163"
+}

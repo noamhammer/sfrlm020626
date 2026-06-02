@@ -1,0 +1,108 @@
+type salesforce.UsageResource {
+  salesforce.Picklist Category {
+    apiName = "UsageResource.Category"
+    label = "Category"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text Code {
+    apiName = "UsageResource.Code"
+    label = "Code"
+    _required = true
+    length = 80
+    unique = true
+    caseSensitive = true
+  }
+  salesforce.Lookup DefaultUnitOfMeasureId {
+    apiName = "UsageResource.DefaultUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "DefaultUnitOfMeasure"
+  }
+  salesforce.Text Description {
+    apiName = "UsageResource.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "UsageResource.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UsageResource.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Status {
+    apiName = "UsageResource.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup TokenResourceId {
+    apiName = "UsageResource.TokenResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "TokenResource"
+  }
+  salesforce.Lookup UnitOfMeasureClassId {
+    apiName = "UsageResource.UnitOfMeasureClassId"
+    label = "Unit of Measure Class ID"
+    relationshipName = "UnitOfMeasureClass"
+  }
+  salesforce.Lookup UsageDefinitionProductId {
+    apiName = "UsageResource.UsageDefinitionProductId"
+    label = "Product ID"
+    relationshipName = "UsageDefinitionProduct"
+  }
+  salesforce.Lookup UsageResourceBillingPolicyId {
+    apiName = "UsageResource.UsageResourceBillingPolicyId"
+    inlineHelpText = "This field is deprecated and will be retired in a future version."
+    label = "Usage Aggregation Policy ID"
+    relationshipName = "UsageResourceBillingPolicy"
+  }
+  serviceid Id {
+    apiName = "UsageResource.Id"
+    label = "Usage Resource ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageResource.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageResource.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageResource.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageResource.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageResource.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageResource.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

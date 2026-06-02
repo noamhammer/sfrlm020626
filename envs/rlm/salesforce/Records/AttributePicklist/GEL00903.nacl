@@ -1,0 +1,8 @@
+salesforce.AttributePicklist GEL00903 {
+  Code = "GEL00903"
+  DataType = "Number"
+  Name = "Gel Quantity"
+  Status = "Active"
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07JEAS
+  _alias = "Gel Quantity"
+}

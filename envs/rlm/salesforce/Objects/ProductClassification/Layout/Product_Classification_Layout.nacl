@@ -1,0 +1,112 @@
+salesforce.Layout ProductClassification_Product_Classification_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PCInformationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductClassification.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassification.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductClassification.field.Code
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductClassification.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductClassification.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductClassification.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "PRODUCT2.NAME",
+        "PRODUCT2.CUSTOMER_PRODUCT_ID",
+        "PRODUCT2.PRODUCT_TYPE",
+        "PRODUCT2.DESCRIPTION",
+        "PRODUCT2.ACTIVE",
+      ]
+      relatedList = "Product2s"
+    },
+    {
+      fields = [
+        "ParentProduct",
+        "Quantity",
+        "ProductComponentGroup",
+        "ProductRelationshipType",
+      ]
+      relatedList = "RelatedParentProducts"
+    },
+    {
+      fields = [
+        "Name",
+        "AttributeDefinition",
+        "AttributeDataType",
+        "DefaultValue",
+        "AttributeCategory",
+        "Status",
+      ]
+      relatedList = "ProductClassificationAttrs"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductClassification-Product Classification Layout"
+  _parent = [
+    salesforce.ProductClassification,
+  ]
+  _alias = "ProductClassification-Product Classification Layout"
+}

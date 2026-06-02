@@ -1,0 +1,13 @@
+salesforce.ContextUseCaseMapping Order_Persistence_1722537134209 {
+  contextDefinitionName = "ContractsContextDefinition__stdctx"
+  mappingName = "OrderToCntrPersistenceMapping"
+  mappingType = "Persistence"
+  masterLabel = "Order_Persistence_1722537134209"
+  referenceObjectName = "Order"
+  targetObjectCustomFieldName = "SourceOrderId"
+  targetObjectName = "Contract"
+  targetObjectRecordType = "ContractLifecycleManagement"
+  useCaseType = "ContractCreationOrUpdation"
+  fullName = "Order_Persistence_1722537134209"
+  _alias = "Order_Persistence_1722537134209"
+}

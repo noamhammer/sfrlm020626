@@ -1,0 +1,80 @@
+type salesforce.ProductCategoryDisqual {
+  salesforce.Lookup CategoryId {
+    apiName = "ProductCategoryDisqual.CategoryId"
+    label = "Category ID"
+    _required = true
+    relationshipName = "Category"
+  }
+  salesforce.Date EffectiveFromDate {
+    apiName = "ProductCategoryDisqual.EffectiveFromDate"
+    label = "Effective From Date"
+    _required = true
+  }
+  salesforce.Date EffectiveToDate {
+    apiName = "ProductCategoryDisqual.EffectiveToDate"
+    label = "Effective To Date"
+    _required = true
+  }
+  salesforce.Checkbox IsDisqualified {
+    apiName = "ProductCategoryDisqual.IsDisqualified"
+    label = "Disqualified"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductCategoryDisqual.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Text Reason {
+    apiName = "ProductCategoryDisqual.Reason"
+    label = "Reason"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "ProductCategoryDisqual.Id"
+    label = "Product Category Disqualification ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductCategoryDisqual.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductCategoryDisqual.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductCategoryDisqual.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductCategoryDisqual.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductCategoryDisqual.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductCategoryDisqual.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductCategoryDisqual.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

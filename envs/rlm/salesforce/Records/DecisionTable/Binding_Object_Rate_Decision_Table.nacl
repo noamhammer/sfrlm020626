@@ -1,0 +1,111 @@
+salesforce.DecisionTable Binding_Object_Rate_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "NegotiatedRate"
+      fieldPath = "NegotiatedRate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "BindingObjectId"
+      fieldPath = "BindingObjectId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateUnitOfMeasureName"
+      fieldPath = "RateCardEntryId.RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "Rate"
+      fieldPath = "RateCardEntryId.Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "UsageResourceId"
+      fieldPath = "UsageResourceId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "RateUnitOfMeasureId"
+      fieldPath = "RateUnitOfMeasureId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "EffectiveFrom"
+      fieldPath = "EffectiveFrom"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "EffectiveTo"
+      fieldPath = "EffectiveTo"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 5
+      usage = "INPUT"
+    },
+  ]
+  decisionTableSourceCriterias = [
+    {
+      operator = "Equals"
+      sequenceNumber = 1
+      sourceFieldName = "RateCardType"
+      value = "Base"
+      valueType = "Literal"
+    },
+  ]
+  description = "Fetch the base rate, rate, and the related rate unit of measure related to the binding object ID specified in the decision table along with other input values."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Binding Object Rate"
+  sourceConditionLogic = "1"
+  sourceObject = "BindingObjectRateCardEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Binding_Object_Rate_Decision_Table"
+  _alias = "Binding_Object_Rate_Decision_Table"
+}

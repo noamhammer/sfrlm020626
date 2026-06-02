@@ -1,0 +1,94 @@
+salesforce.Layout RatingRequest_Rating_Request_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.RatingRequest.field.DoesExcludeWaterfall
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RatingRequest.field.ContextDefinition
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RatingRequest.field.RatingProcedureName
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RatingRequest.field.ContextMapping
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RatingRequest.field.Status
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingRequest.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingRequest.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingRequest.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingRequest.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  miniLayout = {
+    fields = [
+      "DoesExcludeWaterfall",
+    ]
+  }
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "RatingRequest-Rating Request Layout"
+  _parent = [
+    salesforce.RatingRequest,
+  ]
+  _alias = "RatingRequest-Rating Request Layout"
+}

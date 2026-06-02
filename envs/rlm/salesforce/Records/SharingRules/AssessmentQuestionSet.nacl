@@ -1,0 +1,4 @@
+salesforce.SharingRules AssessmentQuestionSet {
+  fullName = "AssessmentQuestionSet"
+  _alias = "AssessmentQuestionSet"
+}

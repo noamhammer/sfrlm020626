@@ -1,0 +1,9 @@
+salesforce.ListView AssessmentQuestionVersion_All_AssessmentQuestionVersions {
+  fullName = "AssessmentQuestionVersion.All_AssessmentQuestionVersions"
+  filterScope = "Everything"
+  label = "All Assessment Question Versions"
+  _parent = [
+    salesforce.AssessmentQuestionVersion,
+  ]
+  _alias = "All Assessment Question Versions"
+}

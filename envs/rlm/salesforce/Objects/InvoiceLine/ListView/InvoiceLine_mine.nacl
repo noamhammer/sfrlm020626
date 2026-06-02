@@ -1,0 +1,9 @@
+salesforce.ListView InvoiceLine_mine {
+  fullName = "InvoiceLine.mine"
+  filterScope = "Mine"
+  label = "My Invoice Lines"
+  _parent = [
+    salesforce.InvoiceLine,
+  ]
+  _alias = "My Invoice Lines"
+}

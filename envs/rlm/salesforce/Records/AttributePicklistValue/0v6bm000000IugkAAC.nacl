@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugkAAC" {
+  Code = "A4"
+  DisplayValue = "A4"
+  IsDefault = false
+  Name = "A4"
+  PicklistId = salesforce.AttributePicklist.instance.PSIZE001
+  Sequence = 2
+  Status = "Draft"
+  Value = "A4"
+  _alias = "Paper Size Picklist A4"
+}

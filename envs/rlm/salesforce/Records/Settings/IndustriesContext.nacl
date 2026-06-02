@@ -1,0 +1,5 @@
+salesforce.IndustriesContextSettings {
+  enableContextDefinitions = true
+  fullName = "IndustriesContext"
+  _alias = "IndustriesContext"
+}

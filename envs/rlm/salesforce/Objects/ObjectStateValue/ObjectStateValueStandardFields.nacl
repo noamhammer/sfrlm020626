@@ -1,0 +1,79 @@
+type salesforce.ObjectStateValue {
+  salesforce.Lookup CustomPermissionId {
+    apiName = "ObjectStateValue.CustomPermissionId"
+    label = "Custom Permission ID"
+    relationshipName = "CustomPermission"
+  }
+  salesforce.Text Description {
+    apiName = "ObjectStateValue.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "ObjectStateValue.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail ObjectStateDefinitionId {
+    apiName = "ObjectStateValue.ObjectStateDefinitionId"
+    label = "Object State Definition ID"
+    _required = true
+    relationshipName = "ObjectStateDefinition"
+  }
+  salesforce.Text RefRecordLayoutFieldValue {
+    apiName = "ObjectStateValue.RefRecordLayoutFieldValue"
+    label = "Reference Record Layout Field Value"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ReferenceRecordAccessType {
+    apiName = "ObjectStateValue.ReferenceRecordAccessType"
+    label = "Reference Record Access Type"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "ObjectStateValue.Id"
+    label = "Object State Value ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ObjectStateValue.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ObjectStateValue.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ObjectStateValue.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ObjectStateValue.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ObjectStateValue.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ObjectStateValue.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

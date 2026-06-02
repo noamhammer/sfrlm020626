@@ -1,0 +1,30 @@
+salesforce.NavigationMenu RLM_Menu {
+  container = "RLM Portal"
+  containerType = "Network"
+  label = "RLM Menu"
+  navigationMenuItem = [
+    {
+      label = "Account"
+      position = 1
+      publiclyAvailable = false
+      target = "Account"
+      type = "SalesforceObject"
+    },
+    {
+      label = "Quotes"
+      position = 2
+      publiclyAvailable = false
+      target = "Quote"
+      type = "SalesforceObject"
+    },
+    {
+      label = "Orders"
+      position = 3
+      publiclyAvailable = false
+      target = "Order"
+      type = "SalesforceObject"
+    },
+  ]
+  fullName = "RLM_Menu"
+  _alias = "RLM Menu"
+}

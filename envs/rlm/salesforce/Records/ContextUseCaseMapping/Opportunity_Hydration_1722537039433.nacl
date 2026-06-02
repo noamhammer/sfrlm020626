@@ -1,0 +1,12 @@
+salesforce.ContextUseCaseMapping Opportunity_Hydration_1722537039433 {
+  contextDefinitionName = "ContractsContextDefinition__stdctx"
+  mappingName = "OppToCntrHydrationMapping"
+  mappingType = "Hydration"
+  masterLabel = "Opportunity_Hydration_1722537039433"
+  referenceObjectName = "Opportunity"
+  targetObjectName = "Contract"
+  targetObjectRecordType = "ContractLifecycleManagement"
+  useCaseType = "ContractCreationOrUpdation"
+  fullName = "Opportunity_Hydration_1722537039433"
+  _alias = "Opportunity_Hydration_1722537039433"
+}

@@ -1,0 +1,9 @@
+salesforce.UnitOfMeasureClass COUNT003 {
+  Code = "COUNT003"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07IEAS
+  Name = "Count"
+  Status = "Active"
+  Type = "Usage"
+  BaseUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07IEAS
+  _alias = "Count"
+}

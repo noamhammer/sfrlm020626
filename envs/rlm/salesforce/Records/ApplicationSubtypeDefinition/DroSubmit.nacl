@@ -1,0 +1,7 @@
+salesforce.ApplicationSubtypeDefinition DroSubmit {
+  applicationUsageType = "ExplainabilityService"
+  description = "ApplicationSubtypeDefinition Record for DRO"
+  masterLabel = "DroSubmit"
+  fullName = "DroSubmit"
+  _alias = "DroSubmit"
+}

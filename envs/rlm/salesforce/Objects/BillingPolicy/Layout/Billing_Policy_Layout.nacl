@@ -1,0 +1,101 @@
+salesforce.Layout BillingPolicy_Billing_Policy_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = true
+      detailHeading = true
+      editHeading = true
+      label = "Billing Policy"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingPolicy.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingPolicy.field.BillingTreatmentSelection
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingPolicy.field.Description
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingPolicy.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingPolicy.field.DefaultBillingTreatmentId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Status",
+      ]
+      relatedList = "BillingTreatments"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingPolicy-Billing Policy Layout"
+  _parent = [
+    salesforce.BillingPolicy,
+  ]
+  _alias = "BillingPolicy-Billing Policy Layout"
+}

@@ -1,0 +1,118 @@
+salesforce.Layout PriceBookEntryDerivedPrice_Derived_Price_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.ProductId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.PricebookId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.ProductSellingModelId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.PricebookEntryId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ContributingSource"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.ContributingProductId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.Formula
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.EffectiveFrom
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.PricingSource
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookEntryDerivedPrice.field.DerivedPricingScope
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceBookEntryDerivedPrice.field.EffectiveTo
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceBookEntryDerivedPrice.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceBookEntryDerivedPrice.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PriceBookEntryDerivedPrice-Derived Price Layout"
+  _parent = [
+    salesforce.PriceBookEntryDerivedPrice,
+  ]
+  _alias = "PriceBookEntryDerivedPrice-Derived Price Layout"
+}

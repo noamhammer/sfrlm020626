@@ -1,0 +1,12 @@
+salesforce.OrderSettings {
+  enableEnhancedCommerceOrders = true
+  enableNegativeQuantity = true
+  enableOptionalPricebook = true
+  enableOrderEvents = true
+  enableOrderWithMultiplePriceBooks = true
+  enableOrders = true
+  enableReductionOrders = true
+  enableZeroQuantity = true
+  fullName = "Order"
+  _alias = "Order"
+}

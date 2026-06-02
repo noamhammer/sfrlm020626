@@ -1,0 +1,78 @@
+type salesforce.CostBookEntry {
+  salesforce.Currency Cost {
+    apiName = "CostBookEntry.Cost"
+    label = "Cost"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.MasterDetail CostBookId {
+    apiName = "CostBookEntry.CostBookId"
+    label = "CostBook ID"
+    _required = true
+    relationshipName = "CostBook"
+  }
+  salesforce.TextArea Description {
+    apiName = "CostBookEntry.Description"
+    label = "Description"
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "CostBookEntry.EffectiveFrom"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "CostBookEntry.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "CostBookEntry.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  serviceid Id {
+    apiName = "CostBookEntry.Id"
+    label = "CostBookEntry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "CostBookEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "CostBookEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "CostBookEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "CostBookEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "CostBookEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "CostBookEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "CostBookEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

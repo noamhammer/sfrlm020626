@@ -1,0 +1,114 @@
+salesforce.Layout UnitOfMeasure_Unit_of_Measure_Layout@bsss {
+  excludeButtons = [
+    "OpenSlackRecordChannel",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UnitOfMeasure.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.OwnerId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UnitOfMeasure.field.UnitCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.UnitOfMeasureClassId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.Sequence
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.ConversionFactor
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.Scale
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.RoundingMethod
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UnitOfMeasure.field.Type
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasure.field.Status
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasure.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasure.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasure.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasure.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs000004bIUp"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "UnitOfMeasure-Unit of Measure Layout"
+  _parent = [
+    salesforce.UnitOfMeasure,
+  ]
+  _alias = "UnitOfMeasure-Unit of Measure Layout"
+}

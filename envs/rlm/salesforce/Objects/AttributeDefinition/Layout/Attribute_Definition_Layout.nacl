@@ -1,0 +1,157 @@
+salesforce.Layout AttributeDefinition_Attribute_Definition_Layout@bss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeDefinition.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.DeveloperName
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributeDefinition.field.DataType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.UnitOfMeasureId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.IsRequired
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.Scale
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeDefinition.field.Label
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.SourceSystemIdentifier
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.PicklistId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.DefaultValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.IsActive
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.DefaultHelpText
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.ValueDescription
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeDefinition.field.Code
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeDefinition.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeDefinition.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "AttributeCategory",
+        "AttributeCategoryCode",
+        "AttributeCategoryDescription",
+      ]
+      relatedList = "AttributeCategoryAttributes"
+    },
+    {
+      fields = [
+        "Name",
+        "Product2",
+        "Status",
+        "OverrideContext",
+      ]
+      relatedList = "ProductAttributeDefinitions"
+    },
+    {
+      fields = [
+        "Name",
+        "ProductClassification",
+        "Status",
+      ]
+      relatedList = "ProductClassificationAttribute"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hO9000003ELhn"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "AttributeDefinition-Attribute Definition Layout"
+  _parent = [
+    salesforce.AttributeDefinition,
+  ]
+  _alias = "AttributeDefinition-Attribute Definition Layout"
+}

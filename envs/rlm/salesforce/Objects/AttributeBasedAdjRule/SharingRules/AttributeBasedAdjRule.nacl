@@ -1,0 +1,7 @@
+salesforce.SharingRules AttributeBasedAdjRule {
+  fullName = "AttributeBasedAdjRule"
+  _parent = [
+    salesforce.AttributeBasedAdjRule,
+  ]
+  _alias = "AttributeBasedAdjRule"
+}

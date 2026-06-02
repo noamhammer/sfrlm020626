@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000Iuh1AAC" {
+  Code = "Cash Only"
+  DisplayValue = "Cash Only"
+  IsDefault = false
+  Name = "Cash Only"
+  PicklistId = salesforce.AttributePicklist.instance.R0001
+  Sequence = 2
+  Status = "Active"
+  Value = "Cash Only"
+  _alias = "Register Type Cash Only"
+}

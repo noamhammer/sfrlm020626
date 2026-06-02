@@ -1,0 +1,9 @@
+salesforce.UnitOfMeasureClass DAT005 {
+  Code = "DAT005"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07DEAS
+  Name = "Data"
+  Status = "Active"
+  Type = "Usage"
+  BaseUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07DEAS
+  _alias = "Data"
+}

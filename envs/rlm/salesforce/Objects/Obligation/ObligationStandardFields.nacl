@@ -1,0 +1,119 @@
+type salesforce.Obligation {
+  salesforce.Lookup AssigneeUserId {
+    apiName = "Obligation.AssigneeUserId"
+    label = "User ID"
+    _required = true
+    relationshipName = "AssigneeUser"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "Obligation.Description"
+    label = "Description"
+    length = 5000
+  }
+  salesforce.Date EndDate {
+    apiName = "Obligation.EndDate"
+    label = "End Date"
+  }
+  salesforce.Text Name {
+    apiName = "Obligation.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OtherPartyAccountId {
+    apiName = "Obligation.OtherPartyAccountId"
+    label = "Account ID"
+    relationshipName = "OtherPartyAccount"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Obligation.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Party {
+    apiName = "Obligation.Party"
+    label = "Party"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup ReferenceObjectId {
+    apiName = "Obligation.ReferenceObjectId"
+    label = "Reference Object ID"
+    _required = true
+    relationshipName = "ReferenceObject"
+  }
+  salesforce.Date StartDate {
+    apiName = "Obligation.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  salesforce.Picklist State {
+    apiName = "Obligation.State"
+    label = "State"
+    restricted = true
+  }
+  salesforce.Picklist Status {
+    apiName = "Obligation.Status"
+    label = "Status"
+    _required = true
+    restricted = false
+  }
+  salesforce.Text StatusChangeReason {
+    apiName = "Obligation.StatusChangeReason"
+    label = "Status Change Reason"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Type {
+    apiName = "Obligation.Type"
+    label = "Type"
+  }
+  serviceid Id {
+    apiName = "Obligation.Id"
+    label = "Obligation ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Obligation.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Obligation.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Obligation.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Obligation.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Obligation.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Obligation.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup ReferenceContractId {
+    apiName = "Obligation.ReferenceContractId"
+    label = "Contract ID"
+    relationshipName = "ReferenceContract"
+  }
+}

@@ -1,0 +1,83 @@
+type salesforce.AssetRateAdjustment {
+  salesforce.Picklist AdjustmentType {
+    apiName = "AssetRateAdjustment.AdjustmentType"
+    label = "Adjustment Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number AdjustmentValue {
+    apiName = "AssetRateAdjustment.AdjustmentValue"
+    label = "Adjustment Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail AssetRateCardEntryId {
+    apiName = "AssetRateAdjustment.AssetRateCardEntryId"
+    label = "Asset Rate Card Entry ID"
+    _required = true
+    relationshipName = "AssetRateCardEntry"
+  }
+  salesforce.Number LowerBound {
+    apiName = "AssetRateAdjustment.LowerBound"
+    label = "Lower Bound"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "AssetRateAdjustment.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number UpperBound {
+    apiName = "AssetRateAdjustment.UpperBound"
+    label = "Upper Bound"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  serviceid Id {
+    apiName = "AssetRateAdjustment.Id"
+    label = "Asset Rate Adjustment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssetRateAdjustment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssetRateAdjustment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssetRateAdjustment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssetRateAdjustment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssetRateAdjustment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssetRateAdjustment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

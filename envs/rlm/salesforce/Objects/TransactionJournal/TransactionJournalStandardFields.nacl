@@ -1,0 +1,172 @@
+type salesforce.TransactionJournal {
+  salesforce.Lookup AccountId {
+    apiName = "TransactionJournal.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.DateTime ActivityDate {
+    apiName = "TransactionJournal.ActivityDate"
+    label = "Activity Date"
+    _required = true
+  }
+  salesforce.Currency Credit {
+    apiName = "TransactionJournal.Credit"
+    label = "Credit"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup CreditGeneralLedgerAccountId {
+    apiName = "TransactionJournal.CreditGeneralLedgerAccountId"
+    label = "General Ledger Account ID"
+    relationshipName = "CreditGeneralLedgerAccount"
+  }
+  salesforce.Currency Debit {
+    apiName = "TransactionJournal.Debit"
+    label = "Debit"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup DebitGeneralLedgerAccountId {
+    apiName = "TransactionJournal.DebitGeneralLedgerAccountId"
+    label = "General Ledger Account ID"
+    relationshipName = "DebitGeneralLedgerAccount"
+  }
+  salesforce.DateTime EndDate {
+    apiName = "TransactionJournal.EndDate"
+    label = "End Date"
+  }
+  salesforce.Unknown ExternalTransactionNumber {
+    apiName = "TransactionJournal.ExternalTransactionNumber"
+  }
+  salesforce.Picklist ForeignExchangeGainOrLossType {
+    apiName = "TransactionJournal.ForeignExchangeGainOrLossType"
+    label = "Foreign Exchange Gain Or Loss Type"
+    restricted = true
+  }
+  salesforce.Lookup GeneralLedgerAcctAsgntRuleId {
+    apiName = "TransactionJournal.GeneralLedgerAcctAsgntRuleId"
+    label = "General Ledger Account Assignment Rule ID"
+    relationshipName = "GeneralLedgerAcctAsgntRule"
+  }
+  salesforce.Lookup GenlLdgrJournalEntryRuleId {
+    apiName = "TransactionJournal.GenlLdgrJournalEntryRuleId"
+    label = "General Ledger Account Assignment Rule ID"
+    relationshipName = "GenlLdgrJournalEntryRule"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "TransactionJournal.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Lookup LegalEntyAccountingPeriodId {
+    apiName = "TransactionJournal.LegalEntyAccountingPeriodId"
+    label = "Legal Entity Accounting Period ID"
+    relationshipName = "LegalEntyAccountingPeriod"
+  }
+  salesforce.Number Quantity {
+    apiName = "TransactionJournal.Quantity"
+    label = "Quantity"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup QuantityUnitOfMeasureId {
+    apiName = "TransactionJournal.QuantityUnitOfMeasureId"
+    label = "Quantity Unit ID"
+    relationshipName = "QuantityUnitOfMeasure"
+  }
+  salesforce.Lookup ReferenceRecordId {
+    apiName = "TransactionJournal.ReferenceRecordId"
+    label = "Reference Record ID"
+    relationshipName = "ReferenceRecord"
+  }
+  salesforce.Lookup ReferenceTransactionRecordId {
+    apiName = "TransactionJournal.ReferenceTransactionRecordId"
+    label = "Reference Transaction Record ID"
+    relationshipName = "ReferenceTransactionRecord"
+  }
+  salesforce.DateTime StartDate {
+    apiName = "TransactionJournal.StartDate"
+    label = "Start Date"
+  }
+  salesforce.Picklist Status {
+    apiName = "TransactionJournal.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Unknown TransactionAmount {
+    apiName = "TransactionJournal.TransactionAmount"
+  }
+  salesforce.Picklist TransactionType {
+    apiName = "TransactionJournal.TransactionType"
+    label = "Transaction Type"
+    restricted = true
+  }
+  salesforce.Text UniqueIdentifier {
+    apiName = "TransactionJournal.UniqueIdentifier"
+    label = "Unique Identifier"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "TransactionJournal.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  salesforce.Lookup UsageSummaryId {
+    apiName = "TransactionJournal.UsageSummaryId"
+    label = "Usage Summary ID"
+    relationshipName = "UsageSummary"
+  }
+  salesforce.Picklist UsageType {
+    apiName = "TransactionJournal.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "TransactionJournal.Id"
+    label = "Transaction Journal ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "TransactionJournal.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "TransactionJournal.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "TransactionJournal.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "TransactionJournal.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "TransactionJournal.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "TransactionJournal.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "TransactionJournal.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

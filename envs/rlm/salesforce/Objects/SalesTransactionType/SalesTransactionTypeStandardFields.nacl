@@ -1,0 +1,61 @@
+type salesforce.SalesTransactionType {
+  salesforce.Unknown Description {
+    apiName = "SalesTransactionType.Description"
+  }
+  salesforce.Text Name {
+    apiName = "SalesTransactionType.Name"
+    label = "Sales Transaction Type Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PricingProcedureId {
+    apiName = "SalesTransactionType.PricingProcedureId"
+  }
+  serviceid Id {
+    apiName = "SalesTransactionType.Id"
+    label = "Sales Transaction Type ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "SalesTransactionType.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SalesTransactionType.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SalesTransactionType.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SalesTransactionType.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SalesTransactionType.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SalesTransactionType.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SalesTransactionType.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,132 @@
+type salesforce.ProductDecompEnrichmentRule {
+  salesforce.Lookup CalculationDefinitionId {
+    apiName = "ProductDecompEnrichmentRule.CalculationDefinitionId"
+    label = "Calculation Definition ID"
+    relationshipName = "CalculationDefinition"
+  }
+  salesforce.Picklist CalculationMethod {
+    apiName = "ProductDecompEnrichmentRule.CalculationMethod"
+    label = "Calculation Method"
+    _required = true
+    restricted = true
+  }
+  salesforce.MasterDetail DecompositionRuleId {
+    apiName = "ProductDecompEnrichmentRule.DecompositionRuleId"
+    label = "Decomposition Rule ID"
+    _required = true
+    relationshipName = "DecompositionRule"
+  }
+  salesforce.Text DestinationApiName {
+    apiName = "ProductDecompEnrichmentRule.DestinationApiName"
+    label = "Destination API Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup DestinationAttributeDefinitionId {
+    apiName = "ProductDecompEnrichmentRule.DestinationAttributeDefinitionId"
+    label = "Attribute Definition ID"
+    relationshipName = "DestinationAttributeDefinition"
+  }
+  salesforce.Text DestinationAttributeIdentifier {
+    apiName = "ProductDecompEnrichmentRule.DestinationAttributeIdentifier"
+    label = "Destination Attribute Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text DestinationContextTag {
+    apiName = "ProductDecompEnrichmentRule.DestinationContextTag"
+    label = "Destination Context Tag ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist DestinationType {
+    apiName = "ProductDecompEnrichmentRule.DestinationType"
+    label = "Destination Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup ListMappingGroupId {
+    apiName = "ProductDecompEnrichmentRule.ListMappingGroupId"
+    label = "List Mapping Group ID"
+    relationshipName = "ListMappingGroup"
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductDecompEnrichmentRule.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Text SourceApiName {
+    apiName = "ProductDecompEnrichmentRule.SourceApiName"
+    label = "Source API Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup SourceAttributeDefinitionId {
+    apiName = "ProductDecompEnrichmentRule.SourceAttributeDefinitionId"
+    label = "Attribute Definition ID"
+    relationshipName = "SourceAttributeDefinition"
+  }
+  salesforce.Text SourceAttributeIdentifier {
+    apiName = "ProductDecompEnrichmentRule.SourceAttributeIdentifier"
+    label = "Source Attribute Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SourceContextTag {
+    apiName = "ProductDecompEnrichmentRule.SourceContextTag"
+    label = "Source Context Tag ID"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist SourceType {
+    apiName = "ProductDecompEnrichmentRule.SourceType"
+    label = "Source Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductDecompEnrichmentRule.Id"
+    label = "Product Decomp Enrichment Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductDecompEnrichmentRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductDecompEnrichmentRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductDecompEnrichmentRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductDecompEnrichmentRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductDecompEnrichmentRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductDecompEnrichmentRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

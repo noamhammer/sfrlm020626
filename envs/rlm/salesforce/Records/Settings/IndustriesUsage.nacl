@@ -1,0 +1,6 @@
+salesforce.IndustriesUsageSettings {
+  enableUsage = true
+  enableUsageReleaseTask258 = true
+  fullName = "IndustriesUsage"
+  _alias = "IndustriesUsage"
+}

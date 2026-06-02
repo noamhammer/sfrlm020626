@@ -1,0 +1,14 @@
+salesforce.ListView DebitMemoLine_mine {
+  fullName = "DebitMemoLine.mine"
+  columns = [
+    salesforce.DebitMemoLine.field.Name,
+    "DebitMemo",
+    salesforce.DebitMemoLine.field.ChargeAmount,
+  ]
+  filterScope = "Mine"
+  label = "My Debit Memo Lines"
+  _parent = [
+    salesforce.DebitMemoLine,
+  ]
+  _alias = "My Debit Memo Lines"
+}

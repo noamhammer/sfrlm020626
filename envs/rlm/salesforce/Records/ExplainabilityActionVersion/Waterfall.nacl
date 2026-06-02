@@ -1,0 +1,10 @@
+salesforce.ExplainabilityActionVersion Waterfall {
+  actionSpecification = "{}"
+  active = true
+  definitionVersion = 1
+  description = "Pricing Waterfall Explainability Action Version"
+  explainabilityActionDef = salesforce.ExplainabilityActionDefinition.instance.Waterfall
+  masterLabel = "Pricing Waterfall Explainability Action Version"
+  fullName = "Waterfall"
+  _alias = "Waterfall"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView LegalEntyAccountingPeriod_mine {
+  fullName = "LegalEntyAccountingPeriod.mine"
+  filterScope = "Mine"
+  label = "My Legal Entity Accounting Periods"
+  _parent = [
+    salesforce.LegalEntyAccountingPeriod,
+  ]
+  _alias = "My Legal Entity Accounting Periods"
+}

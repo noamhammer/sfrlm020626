@@ -1,0 +1,6 @@
+salesforce.ProductClassification TCM0091A42 {
+  Code = "TCM0091A42"
+  Name = "Thermal Compounds Base"
+  Status = "Active"
+  _alias = "Thermal Compounds Base"
+}

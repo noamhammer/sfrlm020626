@@ -1,0 +1,16 @@
+salesforce.ListView ExpressionSet_Org_PCM_Qual_Proc {
+  fullName = "ExpressionSet.Org_PCM_Qual_Proc"
+  filterScope = "Everything"
+  filters = [
+    {
+      field = "UsageType"
+      operation = "equals"
+      value = "11,12"
+    },
+  ]
+  label = "All Qualification Procedures"
+  _parent = [
+    salesforce.ExpressionSet,
+  ]
+  _alias = "All Qualification Procedures"
+}

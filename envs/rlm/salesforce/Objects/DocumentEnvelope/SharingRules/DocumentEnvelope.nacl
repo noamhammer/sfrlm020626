@@ -1,0 +1,20 @@
+salesforce.SharingRules DocumentEnvelope {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "DocumentEnvelope"
+  _parent = [
+    salesforce.DocumentEnvelope,
+  ]
+  _alias = "DocumentEnvelope"
+}

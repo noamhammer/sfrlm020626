@@ -1,0 +1,9 @@
+salesforce.ListView AssessmentSignature_All_AssessmentSignatures {
+  fullName = "AssessmentSignature.All_AssessmentSignatures"
+  filterScope = "Everything"
+  label = "All Assessment Signatures"
+  _parent = [
+    salesforce.AssessmentSignature,
+  ]
+  _alias = "All Assessment Signatures"
+}

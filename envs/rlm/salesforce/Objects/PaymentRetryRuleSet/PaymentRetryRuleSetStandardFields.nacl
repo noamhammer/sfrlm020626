@@ -1,0 +1,31 @@
+type salesforce.PaymentRetryRuleSet {
+  salesforce.Unknown CanUseAltrnPaymentMethod {
+    apiName = "PaymentRetryRuleSet.CanUseAltrnPaymentMethod"
+    inlineHelpText = "Select the checkbox to use an alternate payment method on the failed payment schedule item, which is used on the last retry of the failed payment schedule item. For example, if the maximum retry count is 5, then the alternate payment method is used on the fifth retry."
+  }
+  salesforce.Unknown DefaultIntervalUnit {
+    apiName = "PaymentRetryRuleSet.DefaultIntervalUnit"
+  }
+  salesforce.Unknown DefaultIntervalValue {
+    apiName = "PaymentRetryRuleSet.DefaultIntervalValue"
+  }
+  salesforce.Unknown DefaultMaximumRetryCount {
+    apiName = "PaymentRetryRuleSet.DefaultMaximumRetryCount"
+  }
+  salesforce.Unknown DefaultRetryIntervalType {
+    apiName = "PaymentRetryRuleSet.DefaultRetryIntervalType"
+  }
+  salesforce.Unknown Description {
+    apiName = "PaymentRetryRuleSet.Description"
+  }
+  salesforce.Unknown IsDefaultRuleSet {
+    apiName = "PaymentRetryRuleSet.IsDefaultRuleSet"
+    inlineHelpText = "Sets the payment retry rule set as default for the org"
+  }
+  salesforce.Unknown Name {
+    apiName = "PaymentRetryRuleSet.Name"
+  }
+  salesforce.Unknown Status {
+    apiName = "PaymentRetryRuleSet.Status"
+  }
+}

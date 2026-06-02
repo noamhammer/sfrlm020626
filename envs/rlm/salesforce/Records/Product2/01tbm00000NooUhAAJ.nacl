@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUhAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Pack Product"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Data Storage Pack"
+  ProductCode = "CLOUD001Pack"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UsageModelType = "Pack"
+  IsArchived = false
+  _alias = "CLOUD001Pack Data Storage Pack"
+}

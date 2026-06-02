@@ -1,0 +1,105 @@
+salesforce.Layout GeneralLedgerAcctAsgntRule_General_Ledger_Account_Assignment_Rule_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.DebitGeneralLedgerAccountId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.TransactionType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.Priority
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.LegalEntityId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.CreditGeneralLedgerAccountId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.Status
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.GeneralLedgerAcctAsgntRule.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedEntityHistoryList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "GeneralLedgerAcctAsgntRule-General Ledger Account Assignment Rule Layout"
+  _parent = [
+    salesforce.GeneralLedgerAcctAsgntRule,
+  ]
+  _alias = "GeneralLedgerAcctAsgntRule-General Ledger Account Assignment Rule Layout"
+}

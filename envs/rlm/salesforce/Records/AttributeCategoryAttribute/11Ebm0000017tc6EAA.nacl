@@ -1,0 +1,5 @@
+salesforce.AttributeCategoryAttribute "11Ebm0000017tc6EAA" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Thermal_Composition@s
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Gel_Quantity@s
+  _alias = "Thermal Composition Gel Quantity"
+}

@@ -1,0 +1,15 @@
+salesforce.Product2 "01tbm00000NooUvAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "NotAllowed"
+  Family = "Support"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = true
+  Name = "AI Specialist Training"
+  ProductCode = "APT001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "APT001 Support AI Specialist Training"
+}

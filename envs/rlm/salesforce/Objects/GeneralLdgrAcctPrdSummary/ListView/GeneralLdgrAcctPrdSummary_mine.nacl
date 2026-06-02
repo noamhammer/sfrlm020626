@@ -1,0 +1,9 @@
+salesforce.ListView GeneralLdgrAcctPrdSummary_mine {
+  fullName = "GeneralLdgrAcctPrdSummary.mine"
+  filterScope = "Mine"
+  label = "My General Ledger Accounting Period Summaries"
+  _parent = [
+    salesforce.GeneralLdgrAcctPrdSummary,
+  ]
+  _alias = "My General Ledger Accounting Period Summaries"
+}

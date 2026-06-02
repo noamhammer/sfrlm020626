@@ -1,0 +1,111 @@
+salesforce.NavigationMenu SFDC_Default_Navigation_Partner_Portal_RLM {
+  container = "Partner Portal RLM"
+  containerType = "Network"
+  label = "Default Navigation"
+  navigationMenuItem = [
+    {
+      label = "Account and Contacts"
+      position = 1
+      publiclyAvailable = false
+      subMenu = {
+        navigationMenuItem = [
+          {
+            defaultListViewId = "AllAccounts"
+            label = "Accounts"
+            position = 0
+            publiclyAvailable = false
+            target = "Account"
+            type = "SalesforceObject"
+          },
+          {
+            defaultListViewId = "AllContacts"
+            label = "Contacts"
+            position = 1
+            publiclyAvailable = false
+            target = "Contact"
+            type = "SalesforceObject"
+          },
+        ]
+      }
+      type = "MenuLabel"
+    },
+    {
+      label = "Sales"
+      position = 2
+      publiclyAvailable = false
+      subMenu = {
+        navigationMenuItem = [
+          {
+            defaultListViewId = "All"
+            label = "Quotes"
+            position = 0
+            publiclyAvailable = false
+            target = "Quote"
+            type = "SalesforceObject"
+          },
+          {
+            defaultListViewId = "AllOrders"
+            label = "Orders"
+            position = 1
+            publiclyAvailable = false
+            target = "Order"
+            type = "SalesforceObject"
+          },
+          {
+            defaultListViewId = "AllContracts"
+            label = "Contracts"
+            position = 2
+            publiclyAvailable = false
+            target = "Contract"
+            type = "SalesforceObject"
+          },
+          {
+            defaultListViewId = "AllAssets"
+            label = "Assets"
+            position = 3
+            publiclyAvailable = false
+            target = "Asset"
+            type = "SalesforceObject"
+          },
+        ]
+      }
+      type = "MenuLabel"
+    },
+    {
+      label = "Catalog and Products"
+      position = 3
+      publiclyAvailable = false
+      subMenu = {
+        navigationMenuItem = [
+          {
+            defaultListViewId = "AllProducts"
+            label = "Products"
+            position = 0
+            publiclyAvailable = false
+            target = "Product2"
+            type = "SalesforceObject"
+          },
+          {
+            defaultListViewId = "All_Product_Catalogs_List_View"
+            label = "Catalog"
+            position = 1
+            publiclyAvailable = false
+            target = "ProductCatalog"
+            type = "SalesforceObject"
+          },
+          {
+            defaultListViewId = "All_Product_Categories_List_View"
+            label = "Categories"
+            position = 2
+            publiclyAvailable = false
+            target = "ProductCategory"
+            type = "SalesforceObject"
+          },
+        ]
+      }
+      type = "MenuLabel"
+    },
+  ]
+  fullName = "SFDC_Default_Navigation_Partner_Portal_RLM"
+  _alias = "Default Navigation"
+}

@@ -1,0 +1,7 @@
+salesforce.BusinessProcessTypeDefinition PcmpSteps {
+  applicationUsageType = "ExplainabilityService"
+  description = "BusinessProcessTypeDef Record for DRO"
+  masterLabel = "PcmpSteps"
+  fullName = "PcmpSteps"
+  _alias = "PcmpSteps"
+}

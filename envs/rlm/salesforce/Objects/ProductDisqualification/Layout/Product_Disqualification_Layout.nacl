@@ -1,0 +1,96 @@
+salesforce.Layout ProductDisqualification_Product_Disqualification_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ProductDisqualificationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductDisqualification.field.ProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDisqualification.field.ParentProductId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductDisqualification.field.EffectiveFromDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDisqualification.field.Reason
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDisqualification.field.Industry__c
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDisqualification.field.RootProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDisqualification.field.IsDisqualified
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductDisqualification.field.EffectiveToDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductDisqualification.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductDisqualification.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductDisqualification.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductDisqualification-Product Disqualification Layout"
+  _parent = [
+    salesforce.ProductDisqualification,
+  ]
+  _alias = "ProductDisqualification-Product Disqualification Layout"
+}

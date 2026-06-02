@@ -1,0 +1,79 @@
+type salesforce.GeneralLedgerJrnlEntryRule {
+  salesforce.Lookup CreditGeneralLedgerAccountId {
+    apiName = "GeneralLedgerJrnlEntryRule.CreditGeneralLedgerAccountId"
+    label = "General Ledger Account ID"
+    _required = true
+    relationshipName = "CreditGeneralLedgerAccount"
+  }
+  salesforce.Lookup DebitGeneralLedgerAccountId {
+    apiName = "GeneralLedgerJrnlEntryRule.DebitGeneralLedgerAccountId"
+    label = "General Ledger Account ID"
+    _required = true
+    relationshipName = "DebitGeneralLedgerAccount"
+  }
+  salesforce.MasterDetail GeneralLedgerAcctAsgntRuleId {
+    apiName = "GeneralLedgerJrnlEntryRule.GeneralLedgerAcctAsgntRuleId"
+    label = "General Ledger Account Assignment Rule ID"
+    _required = true
+    relationshipName = "GeneralLedgerAcctAsgntRule"
+  }
+  salesforce.Percent Percentage {
+    apiName = "GeneralLedgerJrnlEntryRule.Percentage"
+    label = "Percentage"
+    _required = true
+    scale = 2
+    precision = 5
+  }
+  salesforce.Text TransactionAmountField {
+    apiName = "GeneralLedgerJrnlEntryRule.TransactionAmountField"
+    label = "Transaction Amount Field"
+    _required = true
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "GeneralLedgerJrnlEntryRule.Id"
+    label = "General Ledger Account Assignment Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "GeneralLedgerJrnlEntryRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber JournalEntryRuleName {
+    apiName = "GeneralLedgerJrnlEntryRule.JournalEntryRuleName"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "GeneralLedgerJrnlEntryRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "GeneralLedgerJrnlEntryRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "GeneralLedgerJrnlEntryRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "GeneralLedgerJrnlEntryRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "GeneralLedgerJrnlEntryRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

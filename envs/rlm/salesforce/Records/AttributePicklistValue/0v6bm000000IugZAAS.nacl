@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugZAAS" {
+  Code = "Security Training"
+  DisplayValue = "Security Training"
+  IsDefault = false
+  Name = "Security Training"
+  PicklistId = salesforce.AttributePicklist.instance.TRA001
+  Sequence = 2
+  Status = "Draft"
+  Value = "Security Training"
+  _alias = "Training Type Picklist Security Training"
+}

@@ -1,0 +1,5 @@
+salesforce.AttributeCategoryAttribute "11Ebm0000017tbwEAA" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Training
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Training
+  _alias = "Training Training"
+}

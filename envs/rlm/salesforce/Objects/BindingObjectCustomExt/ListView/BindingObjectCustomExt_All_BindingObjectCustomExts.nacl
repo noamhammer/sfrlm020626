@@ -1,0 +1,9 @@
+salesforce.ListView BindingObjectCustomExt_All_BindingObjectCustomExts {
+  fullName = "BindingObjectCustomExt.All_BindingObjectCustomExts"
+  filterScope = "Everything"
+  label = "All Binding Object Custom Extensions"
+  _parent = [
+    salesforce.BindingObjectCustomExt,
+  ]
+  _alias = "All Binding Object Custom Extensions"
+}

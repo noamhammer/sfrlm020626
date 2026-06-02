@@ -1,0 +1,7 @@
+salesforce.SharingRules Ruleset {
+  fullName = "Ruleset"
+  _parent = [
+    salesforce.Ruleset,
+  ]
+  _alias = "Ruleset"
+}

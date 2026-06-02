@@ -1,0 +1,81 @@
+salesforce.Layout RatingRequestBatchJob_Rating_Request_Batch_Job_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RatingRequestBatchJob.field.RatingRequestId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RatingRequestBatchJob.field.ErrorCode
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RatingRequestBatchJob.field.BatchJobId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RatingRequestBatchJob.field.ErrorMessage
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingRequestBatchJob.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingRequestBatchJob.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingRequestBatchJob.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "RatingRequestBatchJob-Rating Request Batch Job Layout"
+  _parent = [
+    salesforce.RatingRequestBatchJob,
+  ]
+  _alias = "RatingRequestBatchJob-Rating Request Batch Job Layout"
+}

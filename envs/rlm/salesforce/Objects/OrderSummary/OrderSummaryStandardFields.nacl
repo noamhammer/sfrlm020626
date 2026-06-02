@@ -1,0 +1,344 @@
+type salesforce.OrderSummary {
+  salesforce.Lookup AccountId {
+    apiName = "OrderSummary.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Number ActiveProcessExceptionCount {
+    apiName = "OrderSummary.ActiveProcessExceptionCount"
+    label = "Active Process Exception Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup BillToContactId {
+    apiName = "OrderSummary.BillToContactId"
+    label = "Contact ID"
+    relationshipName = "BillToContact"
+  }
+  salesforce.Email BillingEmailAddress {
+    apiName = "OrderSummary.BillingEmailAddress"
+    label = "Billing Email Address"
+    unique = false
+  }
+  salesforce.Phone BillingPhoneNumber {
+    apiName = "OrderSummary.BillingPhoneNumber"
+    label = "Billing Phone Number"
+  }
+  salesforce.Picklist BusinessModel {
+    apiName = "OrderSummary.BusinessModel"
+    label = "Business Model"
+    restricted = true
+  }
+  salesforce.Lookup ChangeOrderId {
+    apiName = "OrderSummary.ChangeOrderId"
+    label = "Change Order ID"
+    relationshipName = "ChangeOrder"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "OrderSummary.Description"
+    label = "Description"
+    length = 1175
+  }
+  salesforce.Date EffectiveDate {
+    apiName = "OrderSummary.EffectiveDate"
+    label = "Effective Date"
+  }
+  salesforce.Unknown ExternalCustomerIdReference {
+    apiName = "OrderSummary.ExternalCustomerIdReference"
+  }
+  salesforce.Text ExternalReferenceIdentifier {
+    apiName = "OrderSummary.ExternalReferenceIdentifier"
+    label = "External Reference Identifier"
+    length = 80
+    unique = true
+    caseSensitive = true
+  }
+  salesforce.Summary GrandTotalAmount {
+    apiName = "OrderSummary.GrandTotalAmount"
+    label = "Total"
+  }
+  salesforce.Checkbox IsSuspended {
+    apiName = "OrderSummary.IsSuspended"
+    label = "Suspended"
+    defaultValue = false
+  }
+  salesforce.Picklist OperationInProgress {
+    apiName = "OrderSummary.OperationInProgress"
+    label = "Operation in Progress"
+    restricted = true
+  }
+  salesforce.Picklist OrderLifeCycleType {
+    apiName = "OrderSummary.OrderLifeCycleType"
+    label = "Order Life Cycle Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist OrderManagementBillingType {
+    apiName = "OrderSummary.OrderManagementBillingType"
+    label = "Order Management Billing Type"
+    restricted = true
+  }
+  salesforce.Text OrderNumber {
+    apiName = "OrderSummary.OrderNumber"
+    label = "Order Summary Number"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number OrderProductLineCount {
+    apiName = "OrderSummary.OrderProductLineCount"
+    label = "Order Product Line Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.DateTime OrderedDate {
+    apiName = "OrderSummary.OrderedDate"
+    label = "Ordered Date"
+  }
+  salesforce.MasterDetail OriginalOrderId {
+    apiName = "OrderSummary.OriginalOrderId"
+    label = "Original Order ID"
+    _required = true
+    relationshipName = "OriginalOrder"
+  }
+  salesforce.Text OriginalOrderName {
+    apiName = "OrderSummary.OriginalOrderName"
+    label = "Original Order Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OrderSummary.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.DateTime PoDate {
+    apiName = "OrderSummary.PoDate"
+    label = "PO Date"
+  }
+  salesforce.Text PoNumber {
+    apiName = "OrderSummary.PoNumber"
+    label = "PO Number"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup Pricebook2Id {
+    apiName = "OrderSummary.Pricebook2Id"
+    label = "Price Book ID"
+    relationshipName = "Pricebook2"
+  }
+  salesforce.Number RoutingAttempts {
+    apiName = "OrderSummary.RoutingAttempts"
+    label = "Routing Attempts"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup SalesChannelId {
+    apiName = "OrderSummary.SalesChannelId"
+    label = "Sales Channel ID"
+    relationshipName = "SalesChannel"
+  }
+  salesforce.Lookup SalesStoreId {
+    apiName = "OrderSummary.SalesStoreId"
+    label = "Sales Store ID"
+    relationshipName = "SalesStore"
+  }
+  salesforce.Lookup SourceOrderSummaryId {
+    apiName = "OrderSummary.SourceOrderSummaryId"
+    label = "Order Summary ID"
+    relationshipName = "SourceOrderSummary"
+  }
+  salesforce.Picklist SourceProcess {
+    apiName = "OrderSummary.SourceProcess"
+    label = "Source Process"
+    restricted = true
+  }
+  salesforce.Picklist Status {
+    apiName = "OrderSummary.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Picklist TaxLocaleType {
+    apiName = "OrderSummary.TaxLocaleType"
+    label = "Tax Locale Type"
+    restricted = true
+  }
+  salesforce.Summary TotalAdjDeliveryAmtWithTax {
+    apiName = "OrderSummary.TotalAdjDeliveryAmtWithTax"
+    label = "Shipping with Tax"
+  }
+  salesforce.Summary TotalAdjDistAmount {
+    apiName = "OrderSummary.TotalAdjDistAmount"
+    label = "Order Adjustments"
+  }
+  salesforce.Summary TotalAdjDistAmountWithTax {
+    apiName = "OrderSummary.TotalAdjDistAmountWithTax"
+    label = "Order Adjustments with Tax"
+  }
+  salesforce.Summary TotalAdjDistTaxAmount {
+    apiName = "OrderSummary.TotalAdjDistTaxAmount"
+    label = "Order Adjustments Tax"
+  }
+  salesforce.Summary TotalAdjFeeAmtWithTax {
+    apiName = "OrderSummary.TotalAdjFeeAmtWithTax"
+    label = "Fees with Tax"
+  }
+  salesforce.Summary TotalAdjProductAmtWithTax {
+    apiName = "OrderSummary.TotalAdjProductAmtWithTax"
+    label = "Subtotal with Tax"
+  }
+  salesforce.Summary TotalAdjustedDeliveryAmount {
+    apiName = "OrderSummary.TotalAdjustedDeliveryAmount"
+    label = "Shipping"
+  }
+  salesforce.Summary TotalAdjustedDeliveryTaxAmount {
+    apiName = "OrderSummary.TotalAdjustedDeliveryTaxAmount"
+    label = "Shipping Tax"
+  }
+  salesforce.Summary TotalAdjustedFeeAmount {
+    apiName = "OrderSummary.TotalAdjustedFeeAmount"
+    label = "Fees"
+  }
+  salesforce.Summary TotalAdjustedFeeTaxAmount {
+    apiName = "OrderSummary.TotalAdjustedFeeTaxAmount"
+    label = "Fees Tax"
+  }
+  salesforce.Summary TotalAdjustedProductAmount {
+    apiName = "OrderSummary.TotalAdjustedProductAmount"
+    label = "Subtotal"
+  }
+  salesforce.Summary TotalAdjustedProductTaxAmount {
+    apiName = "OrderSummary.TotalAdjustedProductTaxAmount"
+    label = "Subtotal Tax"
+  }
+  salesforce.Summary TotalAmount {
+    apiName = "OrderSummary.TotalAmount"
+    label = "Pretax Subtotal"
+  }
+  salesforce.Summary TotalDeliveryAdjDistAmount {
+    apiName = "OrderSummary.TotalDeliveryAdjDistAmount"
+    label = "Order Shipping Adjustments"
+  }
+  salesforce.Summary TotalDeliveryAdjDistAmtWithTax {
+    apiName = "OrderSummary.TotalDeliveryAdjDistAmtWithTax"
+    label = "Order Shipping Adjustments with Tax"
+  }
+  salesforce.Summary TotalDeliveryAdjDistTaxAmount {
+    apiName = "OrderSummary.TotalDeliveryAdjDistTaxAmount"
+    label = "Order Shipping Adjustments Tax"
+  }
+  salesforce.Summary TotalDeliveryAmount {
+    apiName = "OrderSummary.TotalDeliveryAmount"
+    label = "Shipping Subtotal"
+  }
+  salesforce.Summary TotalDeliveryAmountWithTax {
+    apiName = "OrderSummary.TotalDeliveryAmountWithTax"
+    label = "Shipping Subtotal With Tax"
+  }
+  salesforce.Summary TotalDeliveryTaxAmount {
+    apiName = "OrderSummary.TotalDeliveryTaxAmount"
+    label = "Shipping Subtotal Tax"
+  }
+  salesforce.Summary TotalFeeAdjDistAmount {
+    apiName = "OrderSummary.TotalFeeAdjDistAmount"
+    label = "Order Fee Adjustments"
+  }
+  salesforce.Summary TotalFeeAdjDistAmtWithTax {
+    apiName = "OrderSummary.TotalFeeAdjDistAmtWithTax"
+    label = "Order Fee Adjustments with Tax"
+  }
+  salesforce.Summary TotalFeeAdjDistTaxAmount {
+    apiName = "OrderSummary.TotalFeeAdjDistTaxAmount"
+    label = "Order Fee Adjustments Tax"
+  }
+  salesforce.Summary TotalFeeAmount {
+    apiName = "OrderSummary.TotalFeeAmount"
+    label = "Fee Subtotal"
+  }
+  salesforce.Summary TotalFeeAmountWithTax {
+    apiName = "OrderSummary.TotalFeeAmountWithTax"
+    label = "Fee Subtotal With Tax"
+  }
+  salesforce.Summary TotalFeeTaxAmount {
+    apiName = "OrderSummary.TotalFeeTaxAmount"
+    label = "Fee Subtotal Tax"
+  }
+  salesforce.Summary TotalProductAdjDistAmount {
+    apiName = "OrderSummary.TotalProductAdjDistAmount"
+    label = "Order Product Adjustments"
+  }
+  salesforce.Summary TotalProductAdjDistAmtWithTax {
+    apiName = "OrderSummary.TotalProductAdjDistAmtWithTax"
+    label = "Order Product Adjustments with Tax"
+  }
+  salesforce.Summary TotalProductAdjDistTaxAmount {
+    apiName = "OrderSummary.TotalProductAdjDistTaxAmount"
+    label = "Order Product Adjustments Tax"
+  }
+  salesforce.Summary TotalProductAmount {
+    apiName = "OrderSummary.TotalProductAmount"
+    label = "Product Subtotal"
+  }
+  salesforce.Summary TotalProductAmountWithTax {
+    apiName = "OrderSummary.TotalProductAmountWithTax"
+    label = "Product Subtotal With Tax"
+  }
+  salesforce.Summary TotalProductTaxAmount {
+    apiName = "OrderSummary.TotalProductTaxAmount"
+    label = "Product Subtotal Tax"
+  }
+  salesforce.Summary TotalTaxAmount {
+    apiName = "OrderSummary.TotalTaxAmount"
+    label = "Tax"
+  }
+  serviceid Id {
+    apiName = "OrderSummary.Id"
+    label = "Order Summary ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderSummary.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderSummary.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderSummary.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderSummary.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderSummary.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderSummary.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Address BillingAddress {
+    apiName = "OrderSummary.BillingAddress"
+    label = "Billing Address"
+  }
+}

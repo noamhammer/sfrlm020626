@@ -1,0 +1,9 @@
+salesforce.ListView ProductUsageResource_All_ProductUsageResources {
+  fullName = "ProductUsageResource.All_ProductUsageResources"
+  filterScope = "Everything"
+  label = "All Product Usage Resources"
+  _parent = [
+    salesforce.ProductUsageResource,
+  ]
+  _alias = "All Product Usage Resources"
+}

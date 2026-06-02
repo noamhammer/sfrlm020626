@@ -1,0 +1,9 @@
+salesforce.PriceAdjustmentSchedule "84Xbm000000K3GHEA0" {
+  AdjustmentMethod = "Range"
+  EffectiveFrom = "2024-07-08T06:11:00.000+0000"
+  IsActive = true
+  Name = "Standard Attribute Based Adjustment"
+  Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  ScheduleType = "Attribute"
+  _alias = "Standard Attribute Based Adjustment"
+}

@@ -1,0 +1,59 @@
+salesforce.Layout FulfillmentAsset_Fulfillment_Asset_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentAsset.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentAsset.field.AccountId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentAsset.field.Quantity
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentAsset.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentAsset.field.ProductId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentAsset-Fulfillment Asset Layout"
+  _parent = [
+    salesforce.FulfillmentAsset,
+  ]
+  _alias = "FulfillmentAsset-Fulfillment Asset Layout"
+}

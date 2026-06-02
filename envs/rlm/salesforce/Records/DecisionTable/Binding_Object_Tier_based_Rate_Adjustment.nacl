@@ -1,0 +1,108 @@
+salesforce.DecisionTable Binding_Object_Tier_based_Rate_Adjustment {
+  conditionCriteria = "1 AND 2 AND 3 AND 4"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "BindingObjectId"
+      fieldPath = "BindingObjectRateCardEntryId.BindingObjectId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "RateCardEntryId"
+      fieldPath = "BindingObjectRateCardEntryId.RateCardEntryId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "LowerBound"
+      fieldPath = "LowerBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "AdjustmentValue"
+      fieldPath = "AdjustmentValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateUnitOfMeasureName"
+      fieldPath = "BindingObjectRateCardEntryId.RateCardEntryId.RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "UpperBound"
+      fieldPath = "UpperBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "EffectiveFrom"
+      fieldPath = "BindingObjectRateCardEntryId.EffectiveFrom"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateCardEntry"
+      fieldName = "EffectiveTo"
+      fieldPath = "BindingObjectRateCardEntryId.EffectiveTo"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "AdjustmentType"
+      fieldPath = "AdjustmentType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Fetch the tier-based rate adjustment with bound range related to the binding object ID specified in the decision table along with other input values."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Binding Object Tier-based Rate Adjustment"
+  sourceObject = "BindingObjectRateAdjustment"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Binding_Object_Tier_based_Rate_Adjustment"
+  _alias = "Binding_Object_Tier_based_Rate_Adjustment"
+}

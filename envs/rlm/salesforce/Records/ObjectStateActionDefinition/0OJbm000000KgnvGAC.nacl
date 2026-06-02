@@ -1,0 +1,7 @@
+salesforce.ObjectStateActionDefinition "0OJbm000000KgnvGAC" {
+  ActionType = "Apex"
+  DisplayLabel = "Cancel Approval"
+  IsSystem = true
+  Name = "cancelApproval"
+  _alias = "cancelApproval"
+}

@@ -1,0 +1,5 @@
+salesforce.AttributeCategoryAttribute "11Ebm0000017tc7EAA" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Paste_Ratio@s
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Paste_Ratio@s
+  _alias = "Paste Ratio Paste Ratio"
+}

@@ -1,0 +1,83 @@
+salesforce.PricingRecipe NGPDefaultRecipe {
+  defaultPricingProcedureDeveloperName = "Rev_Mgmt_Default_Pricing_Procedure2"
+  developerName = "NGPDefaultRecipe"
+  isActive = true
+  isInternal = false
+  masterLabel = "NGPDefaultRecipe"
+  pricingRecipeTableMapping = [
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Price_Book_Entry_Decision_Table"
+      pricingComponentType = "LISTPRICE"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Price_Book_Entry_Decision_Table_v2"
+      pricingComponentType = "LISTPRICE"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Price_Adjustment_Tier_Decision_Table"
+      pricingComponentType = "VOLUMEBASEDDISCOUNT"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Tiered_Adjustment_Tier_Decision_Table"
+      pricingComponentType = "VOLUMETIERBASEDDISCOUNT"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Attribute_Based_Adjustment_Decision_Table"
+      pricingComponentType = "ATTRIBUTEBASEDDISCOUNT"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Bundle_Based_Adjustment_Decision_Table"
+      pricingComponentType = "BUNDLEBASEDDISCOUNT"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Contract_Pricing_Entries_Decision_Table"
+      pricingComponentType = "LISTPRICE"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Contract_Pricing_Volume_Tiers"
+      pricingComponentType = "VOLUMEBASEDDISCOUNT"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Contract_Pricing_Adjustment_Tiers"
+      pricingComponentType = "VOLUMETIERBASEDDISCOUNT"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Derived_Pricing_Entries_Decision_Table"
+      pricingComponentType = "RULEFETCH"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Asset_Action_Source_Entries_Decision_Table_V2"
+      pricingComponentType = "ASSETDISCOVERY"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+    {
+      isInternal = true
+      lookupTableDeveloperName = "Index_Rate_Decision_Table"
+      pricingComponentType = "PRICEREVISION"
+      pricingRecipe = salesforce.PricingRecipe.instance.NGPDefaultRecipe
+    },
+  ]
+  fullName = "NGPDefaultRecipe"
+  _alias = "NGPDefaultRecipe"
+}

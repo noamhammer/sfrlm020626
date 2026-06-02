@@ -1,0 +1,9 @@
+salesforce.ListView DocumentClause_All_DocumentClauses {
+  fullName = "DocumentClause.All_DocumentClauses"
+  filterScope = "Everything"
+  label = "allDocumentClauses"
+  _parent = [
+    salesforce.DocumentClause,
+  ]
+  _alias = "allDocumentClauses"
+}

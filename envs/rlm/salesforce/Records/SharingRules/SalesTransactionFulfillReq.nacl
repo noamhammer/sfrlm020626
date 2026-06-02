@@ -1,0 +1,4 @@
+salesforce.SharingRules SalesTransactionFulfillReq {
+  fullName = "SalesTransactionFulfillReq"
+  _alias = "SalesTransactionFulfillReq"
+}

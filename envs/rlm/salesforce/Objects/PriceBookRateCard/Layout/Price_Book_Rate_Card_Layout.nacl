@@ -1,0 +1,88 @@
+salesforce.Layout PriceBookRateCard_Price_Book_Rate_Card_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceBookRateCard.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookRateCard.field.PriceBookId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PriceBookRateCard.field.RateCardId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceBookRateCard.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceBookRateCard.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceBookRateCard.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PriceBookRateCard-Price Book Rate Card Layout"
+  _parent = [
+    salesforce.PriceBookRateCard,
+  ]
+  _alias = "PriceBookRateCard-Price Book Rate Card Layout"
+}

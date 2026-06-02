@@ -1,0 +1,51 @@
+salesforce.Layout EngagementChannelType_Engagement_Channel_Type_Layout@bsss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.EngagementChannelType.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.EngagementChannelType.field.ContactPointType
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.EngagementChannelType.field.OwnerId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "EngagementChannelType-Engagement Channel Type Layout"
+  _parent = [
+    salesforce.EngagementChannelType,
+  ]
+  _alias = "EngagementChannelType-Engagement Channel Type Layout"
+}

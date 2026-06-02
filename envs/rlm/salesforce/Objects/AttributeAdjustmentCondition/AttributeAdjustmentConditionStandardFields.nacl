@@ -1,0 +1,109 @@
+type salesforce.AttributeAdjustmentCondition {
+  salesforce.MasterDetail AttributeBasedAdjRuleId {
+    apiName = "AttributeAdjustmentCondition.AttributeBasedAdjRuleId"
+    label = "Attribute Based Adjustment Rule ID"
+    _required = true
+    relationshipName = "AttributeBasedAdjRule"
+  }
+  salesforce.Lookup AttributeDefinitionId {
+    apiName = "AttributeAdjustmentCondition.AttributeDefinitionId"
+    label = "Attribute Definition ID"
+    _required = true
+    relationshipName = "AttributeDefinition"
+  }
+  salesforce.Picklist BooleanValue {
+    apiName = "AttributeAdjustmentCondition.BooleanValue"
+    label = "Boolean Value"
+    restricted = true
+  }
+  salesforce.DateTime DateTimeValue {
+    apiName = "AttributeAdjustmentCondition.DateTimeValue"
+    label = "Date Time Value"
+  }
+  salesforce.Date DateValue {
+    apiName = "AttributeAdjustmentCondition.DateValue"
+    label = "Date Value"
+  }
+  salesforce.Number DoubleValue {
+    apiName = "AttributeAdjustmentCondition.DoubleValue"
+    label = "Double Value"
+    scale = 5
+    precision = 18
+    unique = false
+  }
+  salesforce.Number IntegerValue {
+    apiName = "AttributeAdjustmentCondition.IntegerValue"
+    label = "Integer Value"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist Operator {
+    apiName = "AttributeAdjustmentCondition.Operator"
+    label = "Operator"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup ProductId {
+    apiName = "AttributeAdjustmentCondition.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  salesforce.Text StringValue {
+    apiName = "AttributeAdjustmentCondition.StringValue"
+    label = "String Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist UsageType {
+    apiName = "AttributeAdjustmentCondition.UsageType"
+    label = "Usage Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "AttributeAdjustmentCondition.Id"
+    label = "Attribute Adjustment Condition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AttributeAdjustmentCondition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AttributeAdjustmentCondition.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AttributeAdjustmentCondition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AttributeAdjustmentCondition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AttributeAdjustmentCondition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AttributeAdjustmentCondition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AttributeAdjustmentCondition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

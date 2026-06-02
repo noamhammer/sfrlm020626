@@ -1,0 +1,63 @@
+type salesforce.AccountBillingAccount {
+  salesforce.MasterDetail AccountId {
+    apiName = "AccountBillingAccount.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Lookup BillingAccountId {
+    apiName = "AccountBillingAccount.BillingAccountId"
+    label = "Billing Account ID"
+    _required = true
+    relationshipName = "BillingAccount"
+  }
+  salesforce.Checkbox IsDefaultBillingAccount {
+    apiName = "AccountBillingAccount.IsDefaultBillingAccount"
+    label = "Default Billing Account"
+    defaultValue = false
+  }
+  serviceid Id {
+    apiName = "AccountBillingAccount.Id"
+    label = "Account Billing Account ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AccountBillingAccount.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AccountBillingAccount.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AccountBillingAccount.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AccountBillingAccount.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AccountBillingAccount.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AccountBillingAccount.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AccountBillingAccount.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

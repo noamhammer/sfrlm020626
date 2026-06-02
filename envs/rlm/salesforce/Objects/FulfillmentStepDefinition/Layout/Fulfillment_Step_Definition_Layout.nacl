@@ -1,0 +1,100 @@
+salesforce.Layout FulfillmentStepDefinition_Fulfillment_Step_Definition_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDefinition.field.StepDefinitionGroupId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDefinition.field.StepType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepDefinition.field.FlowDefinitionName
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepDefinition.field.IntegrationDefinitionNameId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDefinition.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepDefinition.field.Scope
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepDefinition.field.OmniscriptName
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepDefinition.field.RunAsUserId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "TaskAssignmentLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepDefinition.field.AssignedToId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepDefinition.field.TaskAllocationType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "InflightSettingsLabel"
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentStepDefinition-Fulfillment Step Definition Layout"
+  _parent = [
+    salesforce.FulfillmentStepDefinition,
+  ]
+  _alias = "FulfillmentStepDefinition-Fulfillment Step Definition Layout"
+}

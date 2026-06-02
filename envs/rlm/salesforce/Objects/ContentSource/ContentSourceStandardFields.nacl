@@ -1,0 +1,101 @@
+type salesforce.ContentSource {
+  salesforce.LongTextArea ExtractDataMapperInput {
+    apiName = "ContentSource.ExtractDataMapperInput"
+    label = "Extract Data Mapper Input"
+    length = 131072
+  }
+  salesforce.Text ExtractDataMapperName {
+    apiName = "ContentSource.ExtractDataMapperName"
+    label = "Extract Data Mapper Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "ContentSource.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ContentSource.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Text RelatedFieldApiName {
+    apiName = "ContentSource.RelatedFieldApiName"
+    label = "Related Field API Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text RelatedObjectApiName {
+    apiName = "ContentSource.RelatedObjectApiName"
+    label = "Related Object API Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text RelatedRecordIdentifier {
+    apiName = "ContentSource.RelatedRecordIdentifier"
+    label = "Related Record Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text TransformDataMapperName {
+    apiName = "ContentSource.TransformDataMapperName"
+    label = "Transform Data Mapper Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Type {
+    apiName = "ContentSource.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ContentSource.Id"
+    label = "Content Source ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContentSource.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContentSource.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContentSource.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContentSource.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContentSource.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContentSource.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

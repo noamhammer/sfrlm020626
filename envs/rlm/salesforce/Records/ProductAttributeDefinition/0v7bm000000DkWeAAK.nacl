@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWeAAK" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Display
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Display
+  AttributeNameOverride = "Display"
+  DefaultValue = "1080p Built-in Display"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = true
+  Name = "Display"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooURAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqJEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "MO001 Hardware Monitor Display"
+}

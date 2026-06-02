@@ -1,0 +1,6 @@
+salesforce.ProductRampSegment "1FTbm000000eqPhGAI" {
+  ProductId = salesforce.Product2.instance.01tbm00000NooUXAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm7EAC
+  SegmentType = "Yearly"
+  _alias = "Yearly QBO0021 Quickbooks Online Term Based - Yearly"
+}

@@ -1,0 +1,20 @@
+salesforce.DocumentTemplate DefaultInvoicePreviewTemplate_1 {
+  documentGenerationMechanism = "ServerSide"
+  fileExtension = "docx"
+  hasBatchableSection = false
+  isActive = true
+  isSectionProcessed = false
+  name = "DefaultInvoicePreviewTemplate"
+  shouldDisplayUnmappedToken = false
+  shouldExtractEmbeddedTmplToken = false
+  status = "Active"
+  tokenMappingMethodType = "OmniDataTransform"
+  tokenMappingType = "JSON"
+  type = "MicrosoftWord"
+  uniqueName = "DefaultInvoicePreviewTemplate_1"
+  usageType = "Invoice"
+  versionNumber = "1"
+  fullName = "DefaultInvoicePreviewTemplate_1"
+  content = file("salesforce/Records/DocumentTemplate/DefaultInvoicePreviewTemplate_1.dt")
+  _alias = "DefaultInvoicePreviewTemplate_1"
+}

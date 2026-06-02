@@ -1,0 +1,104 @@
+salesforce.Layout UsageResourcePolicy_Usage_Resource_Policy_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourcePolicy.field.UsageResourcePolicyNum
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageResourcePolicy.field.UsageResourceId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResourcePolicy.field.RatingFrequencyPolicyId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageResourcePolicy.field.UsageCommitmentPolicyId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResourcePolicy.field.UsageAggregationPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResourcePolicy.field.UsageOveragePolicyId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourcePolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourcePolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourcePolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResourcePolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageResourcePolicy-Usage Resource Policy Layout"
+  _parent = [
+    salesforce.UsageResourcePolicy,
+  ]
+  _alias = "UsageResourcePolicy-Usage Resource Policy Layout"
+}

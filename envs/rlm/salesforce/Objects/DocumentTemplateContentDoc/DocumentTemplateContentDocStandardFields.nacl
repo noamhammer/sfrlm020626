@@ -1,0 +1,71 @@
+type salesforce.DocumentTemplateContentDoc {
+  salesforce.Lookup ContentDocumentId {
+    apiName = "DocumentTemplateContentDoc.ContentDocumentId"
+    label = "Content Document ID"
+    _required = true
+    relationshipName = "ContentDocument"
+  }
+  salesforce.MasterDetail DocumentTemplateId {
+    apiName = "DocumentTemplateContentDoc.DocumentTemplateId"
+    label = "Document Template ID"
+    _required = true
+    relationshipName = "DocumentTemplate"
+  }
+  salesforce.Picklist FileStageType {
+    apiName = "DocumentTemplateContentDoc.FileStageType"
+    label = "File Stage Type"
+    restricted = true
+  }
+  salesforce.Lookup LatestContentVersionId {
+    apiName = "DocumentTemplateContentDoc.LatestContentVersionId"
+    label = "Content Version ID"
+    relationshipName = "LatestContentVersion"
+  }
+  salesforce.Text Name {
+    apiName = "DocumentTemplateContentDoc.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "DocumentTemplateContentDoc.Id"
+    label = "Document Template Content Document ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentTemplateContentDoc.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentTemplateContentDoc.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentTemplateContentDoc.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentTemplateContentDoc.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentTemplateContentDoc.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentTemplateContentDoc.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

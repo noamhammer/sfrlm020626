@@ -1,0 +1,76 @@
+salesforce.DecisionTable Asset_Rate_Decision_Table_V2 {
+  conditionCriteria = "1"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "NegotiatedRate"
+      fieldPath = "NegotiatedRate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateUnitOfMeasureName"
+      fieldPath = "RateCardEntryId.RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "Rate"
+      fieldPath = "RateCardEntryId.Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "RateUnitOfMeasureId"
+      fieldPath = "RateUnitOfMeasureId"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "Id"
+      fieldPath = "Id"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+  ]
+  decisionTableSourceCriterias = [
+    {
+      operator = "Equals"
+      sequenceNumber = 1
+      sourceFieldName = "RateCardEntryId.RateCardType"
+      value = "Base"
+      valueType = "Literal"
+    },
+  ]
+  description = "Fetch the base rate, negotiated rate and the related rate unit of measure based on input values specified in this decision table."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Asset Rate 2"
+  sourceConditionLogic = "1"
+  sourceObject = "AssetRateCardEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Asset_Rate_Decision_Table_V2"
+  _alias = "Asset_Rate_Decision_Table_V2"
+}

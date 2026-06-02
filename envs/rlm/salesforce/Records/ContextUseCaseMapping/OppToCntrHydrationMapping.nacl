@@ -1,0 +1,11 @@
+salesforce.ContextUseCaseMapping OppToCntrHydrationMapping {
+  contextDefinitionName = "ContractsContextDefinition__stdctx"
+  mappingName = "OppToCntrHydrationMapping"
+  mappingType = "Hydration"
+  masterLabel = "OppToCntrHydrationMapping"
+  referenceObjectName = "Opportunity"
+  targetObjectName = "Contract"
+  useCaseType = "ContractCreationOrUpdation"
+  fullName = "OppToCntrHydrationMapping"
+  _alias = "OppToCntrHydrationMapping"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView AssessmentEnvelopeItem_All_AssessmentEnvelopeItems {
+  fullName = "AssessmentEnvelopeItem.All_AssessmentEnvelopeItems"
+  filterScope = "Everything"
+  label = "All Assessment Envelope Items"
+  _parent = [
+    salesforce.AssessmentEnvelopeItem,
+  ]
+  _alias = "All Assessment Envelope Items"
+}

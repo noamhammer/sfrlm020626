@@ -1,0 +1,104 @@
+type salesforce.QuoteLinePriceAdjustment {
+  salesforce.Picklist AdjustmentAmountScope {
+    apiName = "QuoteLinePriceAdjustment.AdjustmentAmountScope"
+    label = "Adjustment Amount Scope"
+    restricted = true
+  }
+  salesforce.Picklist AdjustmentSource {
+    apiName = "QuoteLinePriceAdjustment.AdjustmentSource"
+    label = "Adjustment Source"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist AdjustmentType {
+    apiName = "QuoteLinePriceAdjustment.AdjustmentType"
+    label = "Adjustment Type"
+    restricted = true
+  }
+  salesforce.Number AdjustmentValue {
+    apiName = "QuoteLinePriceAdjustment.AdjustmentValue"
+    label = "Adjustment Value"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Unknown AppliedPromotionDate {
+    apiName = "QuoteLinePriceAdjustment.AppliedPromotionDate"
+  }
+  salesforce.Unknown CouponCode {
+    apiName = "QuoteLinePriceAdjustment.CouponCode"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "QuoteLinePriceAdjustment.Description"
+    label = "Description"
+    length = 256
+  }
+  salesforce.Lookup PriceAdjustmentCauseId {
+    apiName = "QuoteLinePriceAdjustment.PriceAdjustmentCauseId"
+    label = "Price Adjustment Cause ID"
+    relationshipName = "PriceAdjustmentCause"
+  }
+  salesforce.Number Priority {
+    apiName = "QuoteLinePriceAdjustment.Priority"
+    label = "Priority"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.MasterDetail QuoteLineItemId {
+    apiName = "QuoteLinePriceAdjustment.QuoteLineItemId"
+    label = "Quote Line Item ID"
+    _required = true
+    relationshipName = "QuoteLineItem"
+  }
+  salesforce.Currency TotalAmount {
+    apiName = "QuoteLinePriceAdjustment.TotalAmount"
+    label = "Total Amount"
+    scale = 2
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "QuoteLinePriceAdjustment.Id"
+    label = "Quote Line Price Adjustment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLinePriceAdjustment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "QuoteLinePriceAdjustment.Name"
+    label = "Quote Line Price Adjustment Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLinePriceAdjustment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLinePriceAdjustment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLinePriceAdjustment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLinePriceAdjustment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLinePriceAdjustment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

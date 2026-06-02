@@ -1,0 +1,139 @@
+salesforce.Flow Custom_Assetize_Order_Flow {
+  fullName = "Custom_Assetize_Order_Flow"
+  actionCalls = {
+    description = "Calls the Order-to-Asset API when an order is activated."
+    name = "Call_OrderToAsset"
+    label = "Call OrderToAsset"
+    actionName = "createOrUpdateAssetFromOrder"
+    actionType = "createOrUpdateAssetFromOrder"
+    flowTransactionModel = "CurrentTransaction"
+    inputParameters = [
+      {
+        name = "orderId"
+        value = {
+          elementReference = salesforce.Order.field.Id
+        }
+      },
+    ]
+    nameSegment = "createOrUpdateAssetFromOrder"
+    storeOutputAutomatically = true
+  }
+  apiVersion = 61
+  areMetricsLoggedToDataCloud = false
+  decisions = [
+    {
+      description = "Check if the order has an AppUsageType of RevenueLifecycleManagement before calling Order-to-Asset. Otherwise do nothing."
+      name = "IsRevenueLifecycleManagement"
+      label = "Is RevenueLifecycleManagement"
+      defaultConnectorLabel = "Record is not RevenueLifecycleManagement"
+      rules = [
+        {
+          name = "RecordIsRevenueLifecycleManagement"
+          conditionLogic = "and"
+          conditions = [
+            {
+              leftValueReference = "AppUsageAssignmentRecord.Id"
+              operator = "IsNull"
+              rightValue = {
+                booleanValue = true
+              }
+            },
+          ]
+          connector = {
+            targetReference = "Call_OrderToAsset"
+          }
+          label = "Record is RevenueLifecycleManagement"
+        },
+      ]
+    },
+  ]
+  environments = "Default"
+  interviewLabel = "Custom Assetize Order Flow {!$Flow.CurrentDateTime}"
+  label = "Custom Assetize Order Flow"
+  overriddenFlow = "revenue_o2aflows__o2aFlow"
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "AUTO_LAYOUT_CANVAS"
+      }
+    },
+  ]
+  processType = "AutoLaunchedFlow"
+  recordLookups = [
+    {
+      description = "Get ApplicationUsageAssignment from the updated order."
+      name = "Get_ApplicationUsageAssignment"
+      label = "Get ApplicationUsageAssignment"
+      assignNullValuesIfNoRecordsFound = true
+      connector = {
+        targetReference = "IsRevenueLifecycleManagement"
+      }
+      filterLogic = "and"
+      filters = [
+        {
+          field = "RecordId"
+          operator = "EqualTo"
+          value = {
+            elementReference = salesforce.Order.field.Id
+          }
+        },
+        {
+          field = "AppUsageType"
+          operator = "EqualTo"
+          value = {
+            stringValue = "SubscriptionManagement"
+          }
+        },
+      ]
+      object = "AppUsageAssignment"
+      outputReference = "AppUsageAssignmentRecord"
+      queriedFields = [
+        "Id",
+      ]
+    },
+  ]
+  start = {
+    doesRequireRecordChangedToMeetCriteria = true
+    filterLogic = "and"
+    filters = [
+      {
+        field = salesforce.Order.field.Status
+        operator = "EqualTo"
+        value = {
+          stringValue = "Activated"
+        }
+      },
+    ]
+    object = salesforce.Order
+    recordTriggerType = "Update"
+    scheduledPaths = {
+      connector = {
+        targetReference = "Get_ApplicationUsageAssignment"
+      }
+      pathType = "AsyncAfterCommit"
+    }
+    triggerType = "RecordAfterSave"
+  }
+  status = "Active"
+  variables = [
+    {
+      name = "AppUsageAssignmentRecord"
+      dataType = "SObject"
+      isCollection = false
+      isInput = false
+      isOutput = false
+      objectType = "AppUsageAssignment"
+    },
+  ]
+  _parent = [
+    salesforce.Order,
+  ]
+  _alias = "Custom Assetize Order Flow"
+}

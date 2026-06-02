@@ -1,0 +1,11 @@
+salesforce.DynamicFulfillmentOrchestratorSettings {
+  enableDFOFallout = true
+  enableDFOJeopardy = true
+  enableDFOPref = true
+  enableDROBulkDequeUsingMQ = false
+  enableDROFutureDatedTasks = false
+  enableDROInflightRequest = false
+  enableDROTaskSource = false
+  fullName = "DynamicFulfillmentOrchestrator"
+  _alias = "DynamicFulfillmentOrchestrator"
+}

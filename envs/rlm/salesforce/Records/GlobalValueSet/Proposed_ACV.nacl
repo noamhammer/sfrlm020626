@@ -1,0 +1,36 @@
+salesforce.GlobalValueSet Proposed_ACV {
+  customValue = {
+    values = {
+      Low = {
+        fullName = "Low"
+        default = true
+        label = "Low (< $100K)"
+      }
+      Medium = {
+        fullName = "Medium"
+        default = false
+        label = "Medium ($100K to $500K)"
+      }
+      High = {
+        fullName = "High"
+        default = false
+        label = "High ($500K to $1M)"
+      }
+      Grand = {
+        fullName = "Grand"
+        default = false
+        label = "Grand (> $1M)"
+      }
+    }
+    order = [
+      salesforce.GlobalValueSet.instance.Proposed_ACV.customValue.values.Low,
+      salesforce.GlobalValueSet.instance.Proposed_ACV.customValue.values.Medium,
+      salesforce.GlobalValueSet.instance.Proposed_ACV.customValue.values.High,
+      salesforce.GlobalValueSet.instance.Proposed_ACV.customValue.values.Grand,
+    ]
+  }
+  masterLabel = "Proposed ACV"
+  sorted = false
+  fullName = "Proposed_ACV"
+  _alias = "Proposed_ACV"
+}

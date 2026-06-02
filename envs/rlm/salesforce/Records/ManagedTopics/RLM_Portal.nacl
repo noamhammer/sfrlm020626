@@ -1,0 +1,4 @@
+salesforce.ManagedTopics RLM_Portal@s {
+  fullName = "RLM Portal"
+  _alias = "RLM Portal"
+}

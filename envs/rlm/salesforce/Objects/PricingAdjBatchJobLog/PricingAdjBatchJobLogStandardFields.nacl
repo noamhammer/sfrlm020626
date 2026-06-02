@@ -1,0 +1,87 @@
+type salesforce.PricingAdjBatchJobLog {
+  salesforce.Number AdjustedValue {
+    apiName = "PricingAdjBatchJobLog.AdjustedValue"
+    label = "Adjusted Value"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "PricingAdjBatchJobLog.EffectiveFrom"
+    label = "Effective From"
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "PricingAdjBatchJobLog.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Text ErrorCode {
+    apiName = "PricingAdjBatchJobLog.ErrorCode"
+    label = "Error Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ErrorMessage {
+    apiName = "PricingAdjBatchJobLog.ErrorMessage"
+    label = "Error Message"
+    length = 1000
+  }
+  salesforce.MasterDetail PricingAdjBatchJobId {
+    apiName = "PricingAdjBatchJobLog.PricingAdjBatchJobId"
+    label = "Pricing Adjustment Batch Job ID"
+    _required = true
+    relationshipName = "PricingAdjBatchJob"
+  }
+  salesforce.Text TargetRecord {
+    apiName = "PricingAdjBatchJobLog.TargetRecord"
+    label = "Target Record"
+    _required = true
+    length = 25
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "PricingAdjBatchJobLog.Id"
+    label = "Pricing Adjustment Batch Job Log ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PricingAdjBatchJobLog.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "PricingAdjBatchJobLog.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PricingAdjBatchJobLog.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PricingAdjBatchJobLog.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PricingAdjBatchJobLog.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PricingAdjBatchJobLog.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PricingAdjBatchJobLog.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

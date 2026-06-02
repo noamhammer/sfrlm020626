@@ -1,0 +1,14 @@
+salesforce.IframeWhiteListUrlSettings IframeWhiteListUrlSettings {
+  iframeWhiteListUrls = [
+    {
+      context = "VisualforcePages"
+      url = "https://rlm250pdeorg2-dev-ed.develop.lightning.force.com"
+    },
+    {
+      context = "VisualforcePages"
+      url = "https://rlm250pdeorg2-dev-ed.develop.my.salesforce.com"
+    },
+  ]
+  fullName = "IframeWhiteListUrlSettings"
+  _alias = "IframeWhiteListUrlSettings"
+}

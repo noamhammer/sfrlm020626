@@ -1,0 +1,9 @@
+salesforce.ListView BillingPolicy_mine {
+  fullName = "BillingPolicy.mine"
+  filterScope = "Mine"
+  label = "My Billing Policies"
+  _parent = [
+    salesforce.BillingPolicy,
+  ]
+  _alias = "My Billing Policies"
+}

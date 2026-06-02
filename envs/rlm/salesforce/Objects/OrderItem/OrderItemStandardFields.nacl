@@ -1,0 +1,561 @@
+type salesforce.OrderItem {
+  salesforce.Unknown AdjustedLineAmount {
+    apiName = "OrderItem.AdjustedLineAmount"
+  }
+  salesforce.Unknown AdjustedLineAmtWithTax {
+    apiName = "OrderItem.AdjustedLineAmtWithTax"
+  }
+  salesforce.Number AggregatedQuantity {
+    apiName = "OrderItem.AggregatedQuantity"
+    label = "Aggregated Quantity"
+    scale = 2
+    precision = 16
+    unique = false
+  }
+  salesforce.Number AvailableQuantity {
+    apiName = "OrderItem.AvailableQuantity"
+    label = "Available Quantity"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Text BatchIdentifier {
+    apiName = "OrderItem.BatchIdentifier"
+    label = "Batch Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist BillingFrequency2 {
+    apiName = "OrderItem.BillingFrequency2"
+    label = "Billing Frequency"
+    restricted = true
+  }
+  salesforce.Text BillingReference2 {
+    apiName = "OrderItem.BillingReference2"
+    label = "Billing Reference"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup BillingTreatmentId {
+    apiName = "OrderItem.BillingTreatmentId"
+    label = "Billing Treatment ID"
+    relationshipName = "BillingTreatment"
+  }
+  salesforce.Lookup BindingInstanceTargetId {
+    apiName = "OrderItem.BindingInstanceTargetId"
+    label = "BindingInstanceTarget ID"
+    relationshipName = "BindingInstanceTarget"
+  }
+  salesforce.Text CustomProductName {
+    apiName = "OrderItem.CustomProductName"
+    label = "Custom Product Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Description {
+    apiName = "OrderItem.Description"
+    label = "Line Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Percent Discount {
+    apiName = "OrderItem.Discount"
+    label = "Discount (Percentage)"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency DiscountAmount {
+    apiName = "OrderItem.DiscountAmount"
+    label = "Discount (Amount)"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Checkbox DoesAutomaticallyRenew {
+    apiName = "OrderItem.DoesAutomaticallyRenew"
+    label = "Automatically Renew"
+    defaultValue = false
+  }
+  salesforce.Unknown EarliestEstimatedDeliveryDate {
+    apiName = "OrderItem.EarliestEstimatedDeliveryDate"
+  }
+  salesforce.Unknown EarliestEstimatedDeliveryTime {
+    apiName = "OrderItem.EarliestEstimatedDeliveryTime"
+  }
+  salesforce.Date EffectiveGrantDate {
+    apiName = "OrderItem.EffectiveGrantDate"
+    label = "Effective Grant Date"
+  }
+  salesforce.Date EndDate {
+    apiName = "OrderItem.EndDate"
+    label = "End Date"
+  }
+  salesforce.Unknown EndDateTime {
+    apiName = "OrderItem.EndDateTime"
+  }
+  salesforce.Number EndQuantity {
+    apiName = "OrderItem.EndQuantity"
+    label = "End Quantity"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Unknown EndTime {
+    apiName = "OrderItem.EndTime"
+  }
+  salesforce.Unknown EstimatedDeliveryReference {
+    apiName = "OrderItem.EstimatedDeliveryReference"
+  }
+  salesforce.Unknown EstimatedDeliveryTimeZone {
+    apiName = "OrderItem.EstimatedDeliveryTimeZone"
+  }
+  salesforce.Unknown GrossUnitPrice {
+    apiName = "OrderItem.GrossUnitPrice"
+  }
+  salesforce.Checkbox IsOrderItemLocked {
+    apiName = "OrderItem.IsOrderItemLocked"
+    label = "Is Order Product Locked"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsPrimarySegment {
+    apiName = "OrderItem.IsPrimarySegment"
+    label = "Is Primary Segment"
+    defaultValue = false
+  }
+  salesforce.Unknown LatestEstimatedDeliveryDate {
+    apiName = "OrderItem.LatestEstimatedDeliveryDate"
+  }
+  salesforce.Unknown LatestEstimatedDeliveryTime {
+    apiName = "OrderItem.LatestEstimatedDeliveryTime"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "OrderItem.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Number LineNumber {
+    apiName = "OrderItem.LineNumber"
+    label = "Line Number"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Currency ListPrice {
+    apiName = "OrderItem.ListPrice"
+    label = "List Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent Margin {
+    apiName = "OrderItem.Margin"
+    label = "Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency MarginAmount {
+    apiName = "OrderItem.MarginAmount"
+    label = "Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency NetTotalPrice {
+    apiName = "OrderItem.NetTotalPrice"
+    label = "Net Total Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency NetUnitPrice {
+    apiName = "OrderItem.NetUnitPrice"
+    label = "Net Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup OrderActionId {
+    apiName = "OrderItem.OrderActionId"
+    label = "Order Action ID"
+    relationshipName = "OrderAction"
+  }
+  salesforce.Lookup OrderDeliveryGroupId {
+    apiName = "OrderItem.OrderDeliveryGroupId"
+  }
+  salesforce.Lookup OrderId {
+    apiName = "OrderItem.OrderId"
+    label = "Order ID"
+    _required = true
+    relationshipName = "Order"
+  }
+  salesforce.Lookup OrderItemGroupId {
+    apiName = "OrderItem.OrderItemGroupId"
+    label = "Order Product Group ID"
+    relationshipName = "OrderItemGroup"
+  }
+  salesforce.Lookup OrderItemRecipientId {
+    apiName = "OrderItem.OrderItemRecipientId"
+    label = "Order Product Recipient ID"
+    relationshipName = "OrderItemRecipient"
+  }
+  salesforce.Lookup OriginalOrderItemId {
+    apiName = "OrderItem.OriginalOrderItemId"
+    label = "Original Order Item ID"
+    relationshipName = "OriginalOrderItem"
+  }
+  salesforce.Lookup ParentOrderItemId {
+    apiName = "OrderItem.ParentOrderItemId"
+    label = "Order Product ID"
+  }
+  salesforce.Percent PartnerDiscountPercent {
+    apiName = "OrderItem.PartnerDiscountPercent"
+    label = "Partner Discount Percent"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency PartnerUnitPrice {
+    apiName = "OrderItem.PartnerUnitPrice"
+    label = "Partner Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist PeriodBoundary {
+    apiName = "OrderItem.PeriodBoundary"
+    label = "Period Boundary"
+    restricted = true
+  }
+  salesforce.Number PeriodBoundaryDay {
+    apiName = "OrderItem.PeriodBoundaryDay"
+    label = "Period Boundary Day"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist PeriodBoundaryStartMonth {
+    apiName = "OrderItem.PeriodBoundaryStartMonth"
+    label = "Period Boundary Start Month"
+    restricted = true
+  }
+  salesforce.Lookup PriceRevisionPolicyId {
+    apiName = "OrderItem.PriceRevisionPolicyId"
+    label = "Price Revision Policy ID"
+    relationshipName = "PriceRevisionPolicy"
+  }
+  salesforce.Text PriceWaterfallIdentifier {
+    apiName = "OrderItem.PriceWaterfallIdentifier"
+    label = "Price Waterfall Identifier"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PricingContractId {
+    apiName = "OrderItem.PricingContractId"
+  }
+  salesforce.Number PricingTermCount {
+    apiName = "OrderItem.PricingTermCount"
+    label = "Pricing Term Count"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "OrderItem.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Unknown ProductCode {
+    apiName = "OrderItem.ProductCode"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "OrderItem.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Lookup ProrationPolicyId {
+    apiName = "OrderItem.ProrationPolicyId"
+    label = "Proration Policy ID"
+    relationshipName = "ProrationPolicy"
+  }
+  salesforce.Number Quantity {
+    apiName = "OrderItem.Quantity"
+    label = "Quantity"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup QuantityUnitOfMeasureId {
+    apiName = "OrderItem.QuantityUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "QuantityUnitOfMeasure"
+  }
+  salesforce.Lookup QuoteLineItemId {
+    apiName = "OrderItem.QuoteLineItemId"
+    label = "Quote Line Item ID"
+    relationshipName = "QuoteLineItem"
+  }
+  salesforce.Text RampIdentifier {
+    apiName = "OrderItem.RampIdentifier"
+    label = "Ramp Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown RelatedChangeIdentifier {
+    apiName = "OrderItem.RelatedChangeIdentifier"
+  }
+  salesforce.Lookup RelatedOrderItemId {
+    apiName = "OrderItem.RelatedOrderItemId"
+    label = "Order Product ID"
+    relationshipName = "RelatedOrderItem"
+  }
+  salesforce.Lookup ReplacementGroupId {
+    apiName = "OrderItem.ReplacementGroupId"
+  }
+  salesforce.Lookup ReservedAtLocationId {
+    apiName = "OrderItem.ReservedAtLocationId"
+  }
+  salesforce.Currency RoundedLineAmount {
+    apiName = "OrderItem.RoundedLineAmount"
+    label = "Product Subtotal (Rounded)"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Unknown RoundedLineAmtWithTax {
+    apiName = "OrderItem.RoundedLineAmtWithTax"
+  }
+  salesforce.Text SegmentIdentifier {
+    apiName = "OrderItem.SegmentIdentifier"
+    label = "Segment Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SegmentName {
+    apiName = "OrderItem.SegmentName"
+    label = "Segment Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist SegmentType {
+    apiName = "OrderItem.SegmentType"
+    label = "Segment Type"
+    restricted = true
+  }
+  salesforce.Date ServiceDate {
+    apiName = "OrderItem.ServiceDate"
+    label = "Start Date"
+  }
+  salesforce.Unknown ServiceDateTime {
+    apiName = "OrderItem.ServiceDateTime"
+  }
+  salesforce.Unknown ServiceEndTimeZone {
+    apiName = "OrderItem.ServiceEndTimeZone"
+  }
+  salesforce.Unknown ServiceTime {
+    apiName = "OrderItem.ServiceTime"
+  }
+  salesforce.Number StartQuantity {
+    apiName = "OrderItem.StartQuantity"
+    label = "Start Quantity"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Picklist Status {
+    apiName = "OrderItem.Status"
+    label = "Status"
+  }
+  salesforce.Number SubscriptionTerm {
+    apiName = "OrderItem.SubscriptionTerm"
+    label = "Subscription Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist SupplementalChangeType {
+    apiName = "OrderItem.SupplementalChangeType"
+    label = "Supplemental Change Type"
+    restricted = true
+  }
+  salesforce.Lookup TaxTreatmentId {
+    apiName = "OrderItem.TaxTreatmentId"
+    label = "Tax Treatment ID"
+    relationshipName = "TaxTreatment"
+  }
+  salesforce.Unknown TotalAdjustedLineTaxAmount {
+    apiName = "OrderItem.TotalAdjustedLineTaxAmount"
+  }
+  salesforce.Percent TotalAdjustment {
+    apiName = "OrderItem.TotalAdjustment"
+    label = "Total Adjustment"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalAdjustmentAmount {
+    apiName = "OrderItem.TotalAdjustmentAmount"
+    label = "Total Adjustments"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Unknown TotalAdjustmentAmtWithTax {
+    apiName = "OrderItem.TotalAdjustmentAmtWithTax"
+  }
+  salesforce.Unknown TotalAdjustmentDistAmount {
+    apiName = "OrderItem.TotalAdjustmentDistAmount"
+  }
+  salesforce.Unknown TotalAdjustmentDistAmtWithTax {
+    apiName = "OrderItem.TotalAdjustmentDistAmtWithTax"
+  }
+  salesforce.Unknown TotalAdjustmentDistTaxAmount {
+    apiName = "OrderItem.TotalAdjustmentDistTaxAmount"
+  }
+  salesforce.Unknown TotalAdjustmentTaxAmount {
+    apiName = "OrderItem.TotalAdjustmentTaxAmount"
+  }
+  salesforce.Currency TotalAmtWithTax {
+    apiName = "OrderItem.TotalAmtWithTax"
+    label = "Total Amount with Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalCost {
+    apiName = "OrderItem.TotalCost"
+    label = "Total Cost"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Unknown TotalLineAdjustmentAmount {
+    apiName = "OrderItem.TotalLineAdjustmentAmount"
+  }
+  salesforce.Unknown TotalLineAdjustmentAmtWithTax {
+    apiName = "OrderItem.TotalLineAdjustmentAmtWithTax"
+  }
+  salesforce.Unknown TotalLineAdjustmentTaxAmount {
+    apiName = "OrderItem.TotalLineAdjustmentTaxAmount"
+  }
+  salesforce.Currency TotalLineAmount {
+    apiName = "OrderItem.TotalLineAmount"
+    label = "Product Subtotal"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Unknown TotalLineTaxAmount {
+    apiName = "OrderItem.TotalLineTaxAmount"
+  }
+  salesforce.Percent TotalMargin {
+    apiName = "OrderItem.TotalMargin"
+    label = "Total Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalMarginAmount {
+    apiName = "OrderItem.TotalMarginAmount"
+    label = "Total Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalPrice {
+    apiName = "OrderItem.TotalPrice"
+    label = "Total Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalTaxAmount {
+    apiName = "OrderItem.TotalTaxAmount"
+    label = "Total Tax"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist TypeCode {
+    apiName = "OrderItem.TypeCode"
+    label = "Type Code"
+    restricted = true
+  }
+  salesforce.Currency UnitCost {
+    apiName = "OrderItem.UnitCost"
+    label = "Unit Cost"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "OrderItem.UnitPrice"
+    label = "Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent UnitPriceUplift {
+    apiName = "OrderItem.UnitPriceUplift"
+    label = "Unit Price Uplift"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Picklist ValidationResult {
+    apiName = "OrderItem.ValidationResult"
+    label = "Validation Result"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "OrderItem.Id"
+    label = "Order Product ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Lookup PricebookEntryId {
+    apiName = "OrderItem.PricebookEntryId"
+    label = "Price Book Entry ID"
+    relationshipName = "PricebookEntry"
+  }
+  salesforce.Picklist Type {
+    apiName = "OrderItem.Type"
+    label = "Type"
+    restricted = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.AutoNumber OrderItemNumber {
+    apiName = "OrderItem.OrderItemNumber"
+    label = "Order Product Number"
+    _hidden_value = true
+  }
+  salesforce.Text RevenueCloudPackagingFlag {
+    apiName = "OrderItem.RevenueCloudPackagingFlag"
+    label = "Revenue Cloud Packaging Flag"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+}

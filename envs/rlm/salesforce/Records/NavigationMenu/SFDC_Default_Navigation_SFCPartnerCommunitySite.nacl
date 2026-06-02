@@ -1,0 +1,41 @@
+salesforce.NavigationMenu SFDC_Default_Navigation_SFCPartnerCommunitySite {
+  container = "SFCPartnerCommunitySite"
+  containerType = "Network"
+  label = "Default Navigation"
+  navigationMenuItem = [
+    {
+      defaultListViewId = "AllContracts"
+      label = "Contracts"
+      position = 1
+      publiclyAvailable = true
+      target = "Contract"
+      type = "SalesforceObject"
+    },
+    {
+      defaultListViewId = "AllOpportunities"
+      label = "Opportunities"
+      position = 2
+      publiclyAvailable = true
+      target = "Opportunity"
+      type = "SalesforceObject"
+    },
+    {
+      defaultListViewId = "All"
+      label = "Quotes"
+      position = 3
+      publiclyAvailable = true
+      target = "Quote"
+      type = "SalesforceObject"
+    },
+    {
+      defaultListViewId = "AllOrders"
+      label = "Order"
+      position = 4
+      publiclyAvailable = true
+      target = "Order"
+      type = "SalesforceObject"
+    },
+  ]
+  fullName = "SFDC_Default_Navigation_SFCPartnerCommunitySite"
+  _alias = "Default Navigation"
+}

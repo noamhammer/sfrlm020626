@@ -1,0 +1,71 @@
+type salesforce.FulfillmentStepSource {
+  serviceid Id {
+    apiName = "FulfillmentStepSource.Id"
+    label = "Fulfillment Step Source ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentStepSource.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "FulfillmentStepSource.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentStepSource.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentStepSource.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentStepSource.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentStepSource.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentStepSource.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup StepId {
+    apiName = "FulfillmentStepSource.StepId"
+    label = "Fulfillment Step ID"
+    _required = true
+    relationshipName = "Step"
+  }
+  salesforce.Lookup SourceLineItemId {
+    apiName = "FulfillmentStepSource.SourceLineItemId"
+    label = "SourceLineItem ID"
+    relationshipName = "SourceLineItem"
+  }
+  salesforce.Text SourceIdentifier {
+    apiName = "FulfillmentStepSource.SourceIdentifier"
+    label = "Source Identifier"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text VersionGroupIdentifier {
+    apiName = "FulfillmentStepSource.VersionGroupIdentifier"
+    label = "Version Group Identifier"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+}

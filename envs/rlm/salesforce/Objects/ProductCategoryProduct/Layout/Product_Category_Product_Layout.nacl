@@ -1,0 +1,47 @@
+salesforce.Layout ProductCategoryProduct_Product_Category_Product_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductCategoryProduct.field.ProductCategoryId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductCategoryProduct.field.ProductId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductCategoryProduct-Product Category Product Layout"
+  _parent = [
+    salesforce.ProductCategoryProduct,
+  ]
+  _alias = "ProductCategoryProduct-Product Category Product Layout"
+}

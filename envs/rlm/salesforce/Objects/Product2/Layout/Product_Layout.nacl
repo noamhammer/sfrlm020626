@@ -1,0 +1,424 @@
+salesforce.Layout Product2_Product_Layout@bs {
+  excludeButtons = [
+    "OpenSlackRecordChannel",
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Product Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.Product2.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.ProductCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.ConfigureDuringSale
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.AvailabilityDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.StockKeepingUnit
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.IsSoldOnlyWithOtherProds
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.Type
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.DecompositionScope
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.FulfillmentQtyCalcMethod
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.UnitOfMeasureId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.QuantityUnitOfMeasure
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.RecordTypeId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.IsActive
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.Family
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.BasedOnId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.DiscontinuedDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.EndOfLifeDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.Product2.field.CanRamp
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.IsAssetizable
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.UsageModelType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.TaxPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.BillingPolicyId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.Product2.field.SpecificationType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = true
+      detailHeading = false
+      editHeading = false
+      label = "Fields"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.Product2.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.Product2.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Description Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Product2.field.DisplayUrl
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  quickActionList = {
+    quickActionListItems = [
+      {
+        quickActionName = "FeedItem.ContentPost"
+      },
+      {
+        quickActionName = "FeedItem.LinkPost"
+      },
+      {
+        quickActionName = "FeedItem.PollPost"
+      },
+      {
+        quickActionName = "FeedItem.QuestionPost"
+      },
+      {
+        quickActionName = "FeedItem.RypplePost"
+      },
+      {
+        quickActionName = "FeedItem.TextPost"
+      },
+      {
+        quickActionName = salesforce.QuickAction.instance.NewOpportunity
+      },
+    ]
+  }
+  relatedLists = [
+    {
+      fields = [
+        "ProductCategory",
+      ]
+      relatedList = "RelatedProductCategories"
+    },
+    {
+      fields = [
+        "ProductSellingModelOption",
+        "ProductSellingModel",
+        "SellingModelType",
+        "IsDefault",
+        "SellingModelTerm",
+        "SellingModelTermUnit",
+        "ProrationPolicy",
+        "Status",
+      ]
+      relatedList = "RelatedProductSellingModelOption"
+    },
+    {
+      fields = [
+        "Name",
+        "AttributeDefinition",
+        "AttributeDataType",
+        "AttributeCategory",
+        "AttributePicklist",
+        "Status",
+      ]
+      relatedList = "ProductClassificationAttributes"
+    },
+    {
+      fields = [
+        "Name",
+        "AttributeDefinition",
+        "AttributeDefinitionDataType",
+        "AttributeCategory",
+        "AttributePicklist",
+        "Status",
+      ]
+      relatedList = "ProductAttributeDefinitions"
+    },
+    {
+      fields = [
+        "Name",
+        "FulfillmentStepDefnGroup",
+        "ScenarioRule",
+        "Action",
+      ]
+      relatedList = "ProductFulfillmentScenarios"
+    },
+    {
+      fields = [
+        "Name",
+        "SegmentType",
+        "ProductSellingModel",
+        "TrialDuration",
+        "DurationType",
+      ]
+      relatedList = "ProductRampSegment"
+    },
+    {
+      fields = [
+        "Name",
+        "EffectiveToDate",
+        "EffectiveFromDate",
+      ]
+      relatedList = "ProductQualification"
+    },
+    {
+      fields = [
+        "Name",
+        "EffectiveToDate",
+        "EffectiveFromDate",
+      ]
+      relatedList = "ProductDisqualification"
+    },
+    {
+      fields = [
+        "Name",
+        "DestinationProduct",
+        "Priority",
+        "ExecuteOnRule",
+      ]
+      relatedList = "DecomposedToProducts"
+    },
+    {
+      fields = [
+        "Name",
+        "SourceProduct",
+        "Priority",
+        "ExecuteOnRule",
+      ]
+      relatedList = "DecomposedFromProducts"
+    },
+    {
+      fields = [
+        "ChildProductName",
+        "ChildProductClassificationName",
+        "Quantity",
+        "ParentSellingModel",
+        "ChildSellingModel",
+        "ProductComponentGroup",
+        "MinQuantity",
+        "MaxQuantity",
+      ]
+      relatedList = "RelatedChildProduct"
+    },
+    {
+      fields = [
+        "Name",
+        "OverrideContext",
+        "ProductRelatedComponent",
+        "IsExcluded",
+        "IsComponentRequired",
+        "IsQuantityEditable",
+        "QuantityScaleMethod",
+      ]
+      relatedList = "ProductRelComponentOverride"
+    },
+    {
+      fields = [
+        "Name",
+        "DefaultValue",
+        "Status",
+      ]
+      relatedList = "OverriddenProductAttributeDefinitions"
+    },
+    {
+      fields = [
+        "Name",
+        "MinBundleComponents",
+        "MaxBundleComponents",
+        "Description",
+        "Sequence",
+      ]
+      relatedList = "ProductComponentGroups"
+    },
+    {
+      fields = [
+        "Name",
+        "ProductComponentGroup",
+        "IsExcluded",
+        "MinBundleComponents",
+        "MaxBundleComponents",
+      ]
+      relatedList = "ProductComponentGroupOverride"
+    },
+    {
+      relatedList = "RelatedStandardPriceList"
+    },
+    {
+      relatedList = "RelatedPricebookEntryList"
+    },
+    {
+      fields = [
+        "Name",
+        "ProductSellingModel",
+        "TierType",
+        "TierValue",
+      ]
+      relatedList = "RelatedPriceAdjustmentTier"
+    },
+    {
+      fields = [
+        "Name",
+        "AdjustmentType",
+        "AdjustmentValue",
+        "SellingModelType",
+      ]
+      relatedList = "RelatedAttributeBasedAdjustment"
+    },
+    {
+      fields = [
+        "Name",
+        "AdjustmentType",
+        "AdjustmentValue",
+      ]
+      relatedList = "RelatedBundleBasedAdjustment"
+    },
+    {
+      fields = [
+        "PricingSource",
+        "DerivedPricingScope",
+        "Formula",
+        "EffectiveFrom",
+        "EffectiveTo",
+      ]
+      relatedList = "RelatedPriceBookEntryDerivedPrice"
+    },
+    {
+      fields = [
+        "ParentProductName",
+        "ParentSellingModel",
+        "Quantity",
+        "ChildSellingModel",
+        "ProductComponentGroup",
+        "MinQuantity",
+        "MaxQuantity",
+      ]
+      relatedList = "RelatedParentProduct"
+    },
+    {
+      fields = [
+        "PricingSource",
+        "DerivedPricingScope",
+        "Formula",
+        "EffectiveFrom",
+        "EffectiveTo",
+      ]
+      relatedList = "RelatedDerivedPriceContributors"
+    },
+  ]
+  showEmailCheckbox = false
+  showHighlightsPanel = false
+  showInteractionLogPanel = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs000004bIPP"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "Product2-Product Layout"
+  _parent = [
+    salesforce.Product2,
+  ]
+  _alias = "Product2-Product Layout"
+}

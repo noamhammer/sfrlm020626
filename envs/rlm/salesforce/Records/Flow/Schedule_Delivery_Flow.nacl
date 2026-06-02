@@ -1,0 +1,64 @@
+salesforce.Flow Schedule_Delivery_Flow {
+  fullName = "Schedule_Delivery_Flow"
+  apiVersion = 61
+  areMetricsLoggedToDataCloud = false
+  assignments = [
+    {
+      name = "Set_Record_Id"
+      label = "Set Record IdSet"
+      locationX = 680
+      locationY = 182
+      assignmentItems = [
+        {
+          assignToReference = "stepId"
+          operator = "Assign"
+          value = {
+            elementReference = "$Flow.CurrentRecord"
+          }
+        },
+      ]
+    },
+  ]
+  environments = "Default"
+  interviewLabel = "Schedule Delivery Flow {!$Flow.CurrentDateTime}"
+  label = "Schedule Delivery Flow"
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "FREE_FORM_CANVAS"
+      }
+    },
+    {
+      name = "OriginBuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+  ]
+  processType = "AutoLaunchedFlow"
+  start = {
+    locationX = 554
+    locationY = 48
+    connector = {
+      targetReference = "Set_Record_Id"
+    }
+  }
+  status = "Active"
+  variables = [
+    {
+      name = "stepId"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+    },
+  ]
+  _alias = "Schedule Delivery Flow"
+}

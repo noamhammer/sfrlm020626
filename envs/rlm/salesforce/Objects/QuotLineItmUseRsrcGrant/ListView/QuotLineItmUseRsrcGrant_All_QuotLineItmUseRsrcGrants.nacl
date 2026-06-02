@@ -1,0 +1,9 @@
+salesforce.ListView QuotLineItmUseRsrcGrant_All_QuotLineItmUseRsrcGrants {
+  fullName = "QuotLineItmUseRsrcGrant.All_QuotLineItmUseRsrcGrants"
+  filterScope = "Everything"
+  label = "All Quote Line Item Usage Resource Grants"
+  _parent = [
+    salesforce.QuotLineItmUseRsrcGrant,
+  ]
+  _alias = "All Quote Line Item Usage Resource Grants"
+}

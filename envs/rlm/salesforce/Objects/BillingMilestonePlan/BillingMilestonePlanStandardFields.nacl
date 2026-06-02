@@ -1,0 +1,95 @@
+type salesforce.BillingMilestonePlan {
+  salesforce.Lookup AccountId {
+    apiName = "BillingMilestonePlan.AccountId"
+  }
+  salesforce.Lookup BillingTreatmentId {
+    apiName = "BillingMilestonePlan.BillingTreatmentId"
+    label = "Billing Treatment ID"
+    _required = true
+    relationshipName = "BillingTreatment"
+  }
+  salesforce.Text Description {
+    apiName = "BillingMilestonePlan.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ExternalReference {
+    apiName = "BillingMilestonePlan.ExternalReference"
+    label = "External Reference Item"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "BillingMilestonePlan.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Currency ReferenceItemAmount {
+    apiName = "BillingMilestonePlan.ReferenceItemAmount"
+    label = "Reference Item Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup ReferenceItemId {
+    apiName = "BillingMilestonePlan.ReferenceItemId"
+    label = "ReferenceItem ID"
+    relationshipName = "ReferenceItem"
+  }
+  salesforce.Picklist Status {
+    apiName = "BillingMilestonePlan.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "BillingMilestonePlan.Id"
+    label = "Billing Milestone Plan ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "BillingMilestonePlan.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingMilestonePlan.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingMilestonePlan.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingMilestonePlan.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingMilestonePlan.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingMilestonePlan.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingMilestonePlan.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

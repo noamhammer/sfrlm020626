@@ -1,0 +1,96 @@
+salesforce.Layout UsageCmtAssetRelatedObj_Usage_Commitment_Asset_Related_Object_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageCmtAssetRelatedObj.field.UsageCmtAssetRelatedObjNumber
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageCmtAssetRelatedObj.field.AssetId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageCmtAssetRelatedObj.field.RelatedObjectId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageCmtAssetRelatedObj.field.EffectiveStartDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageCmtAssetRelatedObj.field.EffectiveEndDateTime
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageCmtAssetRelatedObj.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageCmtAssetRelatedObj.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageCmtAssetRelatedObj.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageCmtAssetRelatedObj.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageCmtAssetRelatedObj-Usage Commitment Asset Related Object Layout"
+  _parent = [
+    salesforce.UsageCmtAssetRelatedObj,
+  ]
+  _alias = "UsageCmtAssetRelatedObj-Usage Commitment Asset Related Object Layout"
+}

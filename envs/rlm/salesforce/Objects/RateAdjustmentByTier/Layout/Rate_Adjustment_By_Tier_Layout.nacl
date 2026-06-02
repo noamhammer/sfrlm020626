@@ -1,0 +1,93 @@
+salesforce.Layout RateAdjustmentByTier_Rate_Adjustment_By_Tier_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByTier.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByTier.field.LowerBound
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByTier.field.AdjustmentType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByTier.field.RateCardEntryId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByTier.field.RateCardEntryStatus
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RateAdjustmentByTier.field.UpperBound
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateAdjustmentByTier.field.AdjustmentValue
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByTier.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByTier.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateAdjustmentByTier.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "RateAdjustmentByTier-Rate Adjustment By Tier Layout"
+  _parent = [
+    salesforce.RateAdjustmentByTier,
+  ]
+  _alias = "RateAdjustmentByTier-Rate Adjustment By Tier Layout"
+}

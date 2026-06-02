@@ -1,0 +1,55 @@
+salesforce.Layout FulfillmentStepSource_Fulfillment_Step_Source_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FulfillmentStepSourceLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStepSource.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepSource.field.SourceLineItemId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.FulfillmentStepSource.field.SourceIdentifier
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepSource.field.StepId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentStepSource-Fulfillment Step Source Layout"
+  _parent = [
+    salesforce.FulfillmentStepSource,
+  ]
+  _alias = "FulfillmentStepSource-Fulfillment Step Source Layout"
+}

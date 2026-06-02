@@ -1,0 +1,7 @@
+salesforce.SharingRules AssessmentQuestionAssignment {
+  fullName = "AssessmentQuestionAssignment"
+  _parent = [
+    salesforce.AssessmentQuestionAssignment,
+  ]
+  _alias = "AssessmentQuestionAssignment"
+}

@@ -1,0 +1,88 @@
+type salesforce.FulfillmentPlan {
+  salesforce.Lookup ExecutionUserId {
+    apiName = "FulfillmentPlan.ExecutionUserId"
+    label = "User ID"
+    relationshipName = "ExecutionUser"
+  }
+  salesforce.AutoNumber Name {
+    apiName = "FulfillmentPlan.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Text SourceIdentifier {
+    apiName = "FulfillmentPlan.SourceIdentifier"
+    label = "Source Identifier"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist State {
+    apiName = "FulfillmentPlan.State"
+    label = "State"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "FulfillmentPlan.Id"
+    label = "Fulfillment Plan ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "FulfillmentPlan.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentPlan.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentPlan.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentPlan.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentPlan.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentPlan.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentPlan.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "FulfillmentPlan.UsageType"
+    label = "Usage Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text SourceType {
+    apiName = "FulfillmentPlan.SourceType"
+    label = "Source Type"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Priority {
+    apiName = "FulfillmentPlan.Priority"
+    label = "Priority"
+    restricted = true
+  }
+}

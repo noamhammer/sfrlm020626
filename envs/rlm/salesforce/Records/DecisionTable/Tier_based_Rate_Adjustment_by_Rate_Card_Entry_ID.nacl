@@ -1,0 +1,63 @@
+salesforce.DecisionTable Tier_based_Rate_Adjustment_by_Rate_Card_Entry_ID {
+  conditionCriteria = "1"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "RateCardEntryId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "LowerBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "AdjustmentValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "UpperBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "AdjustmentType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Fetch the tier-based rate adjustment for the specified rate card entry ID."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Tier-based Rate Adjustment by Rate Card Entry ID"
+  sourceObject = "RateAdjustmentByTier"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Tier_based_Rate_Adjustment_by_Rate_Card_Entry_ID"
+  _alias = "Tier_based_Rate_Adjustment_by_Rate_Card_Entry_ID"
+}

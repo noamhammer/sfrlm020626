@@ -1,0 +1,177 @@
+salesforce.Layout TransactionUsageEntitlement_Transaction_Usage_Entitlement_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.EffectiveStartDateTime
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.GrantBindingTargetId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.AccountId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TransactionUsageEntitlement.field.AssetId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.UsageResourceId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TransactionUsageEntitlement.field.ChargeForOverage
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.UsageGrantRefreshPolicyId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.TransactionQuantity
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.NetQuantity
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TransactionUsageEntitlement.field.DrawdownOrder
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.EntitlementUomId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.ValidityPeriodTerm
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.TransactionUsageEntitlement.field.EffectiveEndDateTime
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.TransactionUsageEntitlement.field.ProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TransactionUsageEntitlement.field.OrderItemId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.PricebookEntryId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.UsageGrantRolloverPolicyId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.EntitlementQuantity
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.TransactionUsageEntitlement.field.ExternalOrderItem
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.ActionType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.TransactionUsageEntitlement.field.ValidityPeriodUnit
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.TransactionUsageEntitlement.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.TransactionUsageEntitlement.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.TransactionUsageEntitlement.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.TransactionUsageEntitlement.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "UsageResource",
+        "BucketBalance",
+        "BucketBalanceUom",
+        "TotalAsOfBalance",
+      ]
+      relatedList = "UsageEntitlementBuckets"
+    },
+    {
+      fields = [
+        "Name",
+        "TransactionType",
+        "TransactionQuantity",
+        "ClosingBalance",
+      ]
+      relatedList = "UsageEntitlementEntries"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "TransactionUsageEntitlement-Transaction Usage Entitlement Layout"
+  _parent = [
+    salesforce.TransactionUsageEntitlement,
+  ]
+  _alias = "TransactionUsageEntitlement-Transaction Usage Entitlement Layout"
+}

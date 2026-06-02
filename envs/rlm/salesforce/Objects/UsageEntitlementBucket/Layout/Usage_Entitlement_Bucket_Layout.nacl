@@ -1,0 +1,145 @@
+salesforce.Layout UsageEntitlementBucket_Usage_Entitlement_Bucket_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementBucket.field.UsageResourceId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementBucket.field.ParentId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementBucket.field.BucketBalance
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementBucket.field.BucketBalanceUomId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementBucket.field.TransactionUsageEntitlementId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementBucket.field.ConsumedEntitlement
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageEntitlementBucket.field.EffectiveStartDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageEntitlementBucket.field.EffectiveEndDateTime
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementBucket.field.TotalAsOfBalance
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementBucket.field.CompletedRollovers
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementBucket.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementBucket.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementBucket.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageEntitlementBucket.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+    {
+      fields = [
+        "Name",
+        "UsageResource",
+        "BucketBalance",
+        "BucketBalanceUom",
+        "TotalAsOfBalance",
+      ]
+      relatedList = "Parent"
+    },
+    {
+      fields = [
+        "Name",
+        "TransactionReason",
+        "TransactionType",
+        "TransactionDate",
+        "EffectiveStartDateTime",
+        "EffectiveEndDateTime",
+        "TransactionalBucket",
+        "OpeningBalance",
+        "TransactionQuantity",
+        "ClosingBalance",
+      ]
+      relatedList = "UsageEntitlementEntry"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageEntitlementBucket-Usage Entitlement Bucket Layout"
+  _parent = [
+    salesforce.UsageEntitlementBucket,
+  ]
+  _alias = "UsageEntitlementBucket-Usage Entitlement Bucket Layout"
+}

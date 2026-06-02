@@ -1,0 +1,7 @@
+salesforce.SharingRules PaymentSchedule {
+  fullName = "PaymentSchedule"
+  _parent = [
+    salesforce.PaymentSchedule,
+  ]
+  _alias = "PaymentSchedule"
+}

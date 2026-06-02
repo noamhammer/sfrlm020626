@@ -1,0 +1,7 @@
+salesforce.SharingRules PaymentBatchRun {
+  fullName = "PaymentBatchRun"
+  _parent = [
+    salesforce.PaymentBatchRun,
+  ]
+  _alias = "PaymentBatchRun"
+}

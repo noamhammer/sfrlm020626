@@ -1,0 +1,20 @@
+salesforce.DocumentTemplate DefaultAccStmtTemplate_1 {
+  documentGenerationMechanism = "ServerSide"
+  fileExtension = "docx"
+  hasBatchableSection = false
+  isActive = true
+  isSectionProcessed = false
+  name = "DefaultAccStmtTemplate"
+  shouldDisplayUnmappedToken = false
+  shouldExtractEmbeddedTmplToken = false
+  status = "Active"
+  tokenMappingMethodType = "OmniDataTransform"
+  tokenMappingType = "JSON"
+  type = "MicrosoftWord"
+  uniqueName = "DefaultAccStmtTemplate_1"
+  usageType = "Account_Statement"
+  versionNumber = "1"
+  fullName = "DefaultAccStmtTemplate_1"
+  content = file("salesforce/Records/DocumentTemplate/DefaultAccStmtTemplate_1.dt")
+  _alias = "DefaultAccStmtTemplate_1"
+}

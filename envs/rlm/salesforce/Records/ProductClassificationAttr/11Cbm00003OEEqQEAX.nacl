@@ -1,0 +1,14 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEqQEAX" {
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Advance_Ecommerce@s
+  AttributeNameOverride = "Advance Ecommerce"
+  DefaultValue = "false"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Advance Ecommerce"
+  ProductClassificationId = salesforce.ProductClassification.instance.ECOM
+  Sequence = 0
+  Status = "Active"
+  _alias = "Advance Ecommerce"
+}

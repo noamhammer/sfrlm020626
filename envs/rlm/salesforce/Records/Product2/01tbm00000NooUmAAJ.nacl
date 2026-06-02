@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUmAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Family = "Support"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Advanced Training"
+  ProductCode = "AT001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  Type = "Bundle"
+  IsArchived = false
+  _alias = "AT001 Support Advanced Training"
+}

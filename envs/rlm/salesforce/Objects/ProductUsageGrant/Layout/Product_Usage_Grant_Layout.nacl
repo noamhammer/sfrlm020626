@@ -1,0 +1,177 @@
+salesforce.Layout ProductUsageGrant_Product_Usage_Grant_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageGrant.field.ProductUsageGrantNum
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.Label
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageGrant.field.ProductOfferId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.OverageChargeable
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageGrant.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageGrant.field.UsageResourceId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.Quantity
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageGrant.field.UnitOfMeasureClassId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.UnitOfMeasureId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.UsageDefinitionProductId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "GrantPolicies"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.ValidityPeriodTerm
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageGrant.field.ValidityPeriodUnit
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.DrawdownOrder
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.RenewalPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.RolloverPolicyId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ProductUsageGrantEffectivity"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageGrant.field.EffectiveStartDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageGrant.field.EffectiveEndDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageGrant.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageGrant.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageGrant.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageGrant.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs000004bIPR"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "ProductUsageGrant-Product Usage Grant Layout"
+  _parent = [
+    salesforce.ProductUsageGrant,
+  ]
+  _alias = "ProductUsageGrant-Product Usage Grant Layout"
+}

@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink FulfillmentFalloutRules_Default {
+  decisionTableName = "FulfillmentFalloutRules"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "FulfillmentFalloutRule"
+  fullName = "FulfillmentFalloutRules_Default"
+  _alias = "FulfillmentFalloutRules_Default"
+}

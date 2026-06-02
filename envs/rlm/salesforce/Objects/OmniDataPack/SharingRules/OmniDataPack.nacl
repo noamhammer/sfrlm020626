@@ -1,0 +1,20 @@
+salesforce.SharingRules OmniDataPack {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "OmniDataPack"
+  _parent = [
+    salesforce.OmniDataPack,
+  ]
+  _alias = "OmniDataPack"
+}

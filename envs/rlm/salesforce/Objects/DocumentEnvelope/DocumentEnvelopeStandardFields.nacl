@@ -1,0 +1,125 @@
+type salesforce.DocumentEnvelope {
+  salesforce.Lookup ContractDocumentVersionId {
+    apiName = "DocumentEnvelope.ContractDocumentVersionId"
+    label = "Contract Document Version ID"
+    relationshipName = "ContractDocumentVersion"
+  }
+  salesforce.DateTime DeliveredDateTime {
+    apiName = "DocumentEnvelope.DeliveredDateTime"
+    label = "Delivered Date Time"
+  }
+  salesforce.Text EnvelopeIdentifier {
+    apiName = "DocumentEnvelope.EnvelopeIdentifier"
+    label = "Envelope Identifier"
+    length = 80
+    unique = true
+    caseSensitive = false
+  }
+  salesforce.LongTextArea EnvelopeMessageContent {
+    apiName = "DocumentEnvelope.EnvelopeMessageContent"
+    label = "Envelope Message"
+    length = 32768
+  }
+  salesforce.Text EnvelopeSubject {
+    apiName = "DocumentEnvelope.EnvelopeSubject"
+    label = "Envelope Subject"
+    length = 1000
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text EnvelopeUri {
+    apiName = "DocumentEnvelope.EnvelopeUri"
+    label = "Envelope URI"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime FinalStatusDateTime {
+    apiName = "DocumentEnvelope.FinalStatusDateTime"
+    label = "Final Status Date Time"
+  }
+  salesforce.Text FinalStatusReason {
+    apiName = "DocumentEnvelope.FinalStatusReason"
+    label = "Final Status Reason"
+    length = 1000
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime LastSyncDateTime {
+    apiName = "DocumentEnvelope.LastSyncDateTime"
+    label = "Last Sync Date Time"
+  }
+  salesforce.Text Name {
+    apiName = "DocumentEnvelope.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ReferenceObjectId {
+    apiName = "DocumentEnvelope.ReferenceObjectId"
+    label = "ReferenceObject ID"
+    relationshipName = "ReferenceObject"
+  }
+  salesforce.Picklist Status {
+    apiName = "DocumentEnvelope.Status"
+    label = "Status"
+    _required = true
+    restricted = false
+  }
+  salesforce.DateTime StatusChangeDateTime {
+    apiName = "DocumentEnvelope.StatusChangeDateTime"
+    label = "Status Change Date Time"
+  }
+  salesforce.Picklist Vendor {
+    apiName = "DocumentEnvelope.Vendor"
+    label = "Vendor"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "DocumentEnvelope.Id"
+    label = "Document Envelope ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DocumentEnvelope.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentEnvelope.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentEnvelope.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentEnvelope.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentEnvelope.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentEnvelope.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentEnvelope.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

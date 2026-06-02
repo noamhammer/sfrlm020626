@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductConfigurationFlow {
+  fullName = "ProductConfigurationFlow"
+  _parent = [
+    salesforce.ProductConfigurationFlow,
+  ]
+  _alias = "ProductConfigurationFlow"
+}

@@ -1,0 +1,109 @@
+type salesforce.AccountingPeriod {
+  salesforce.Date EndDate {
+    apiName = "AccountingPeriod.EndDate"
+    label = "End Date"
+    _required = true
+  }
+  salesforce.Text FinancialYear {
+    apiName = "AccountingPeriod.FinancialYear"
+    label = "Financial Year"
+    _required = true
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "AccountingPeriod.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date StartDate {
+    apiName = "AccountingPeriod.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "AccountingPeriod.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Currency TotalAssetsAmount {
+    apiName = "AccountingPeriod.TotalAssetsAmount"
+    label = "Total Assets Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalEquitiesAmount {
+    apiName = "AccountingPeriod.TotalEquitiesAmount"
+    label = "Total Equities Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalExpensesAmount {
+    apiName = "AccountingPeriod.TotalExpensesAmount"
+    label = "Total Expenses Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalLiabilitiesAmount {
+    apiName = "AccountingPeriod.TotalLiabilitiesAmount"
+    label = "Total Liabilities Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalRevenueAmount {
+    apiName = "AccountingPeriod.TotalRevenueAmount"
+    label = "Total Revenue Amount"
+    scale = 2
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "AccountingPeriod.Id"
+    label = "Accounting Period ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AccountingPeriod.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AccountingPeriod.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AccountingPeriod.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AccountingPeriod.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AccountingPeriod.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AccountingPeriod.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AccountingPeriod.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

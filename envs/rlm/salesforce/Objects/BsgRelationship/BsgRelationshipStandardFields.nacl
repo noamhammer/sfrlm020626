@@ -1,0 +1,81 @@
+type salesforce.BsgRelationship {
+  salesforce.Lookup AssociatedBsgId {
+    apiName = "BsgRelationship.AssociatedBsgId"
+    label = "Billing Schedule Group ID"
+    _required = true
+    relationshipName = "AssociatedBsg"
+  }
+  salesforce.Picklist AssociatedBsgPricing {
+    apiName = "BsgRelationship.AssociatedBsgPricing"
+    label = "Associated Billing Sched Grp Pricing"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist AssociatedBsgRole {
+    apiName = "BsgRelationship.AssociatedBsgRole"
+    label = "Associated Billing Schedule Group Role"
+    _required = true
+    restricted = true
+  }
+  salesforce.MasterDetail MainBsgId {
+    apiName = "BsgRelationship.MainBsgId"
+    label = "Billing Schedule Group ID"
+    _required = true
+    relationshipName = "MainBsg"
+  }
+  salesforce.Picklist MainBsgRole {
+    apiName = "BsgRelationship.MainBsgRole"
+    label = "Main Billing Schedule Group Role"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup ProductRelationshipTypeId {
+    apiName = "BsgRelationship.ProductRelationshipTypeId"
+    label = "Product Relationship Type ID"
+    relationshipName = "ProductRelationshipType"
+  }
+  serviceid Id {
+    apiName = "BsgRelationship.Id"
+    label = "Billing Schedule Group Relationship ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BsgRelationship.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "BsgRelationship.Name"
+    label = "Billing Schedule Group Relationship Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BsgRelationship.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BsgRelationship.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BsgRelationship.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BsgRelationship.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BsgRelationship.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

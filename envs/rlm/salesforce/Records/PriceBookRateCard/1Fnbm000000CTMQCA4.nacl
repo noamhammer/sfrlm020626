@@ -1,0 +1,6 @@
+salesforce.PriceBookRateCard "1Fnbm000000CTMQCA4" {
+  PriceBookId = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  RateCardId = salesforce.RateCard.instance.1CIbm000000CeJRGA0
+  RateCardType = "Base"
+  _alias = "Standard Price Book API Access Premium Rate Card PRC-00000001"
+}

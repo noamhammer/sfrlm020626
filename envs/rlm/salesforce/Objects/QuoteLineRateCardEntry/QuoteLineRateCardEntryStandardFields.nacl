@@ -1,0 +1,85 @@
+type salesforce.QuoteLineRateCardEntry {
+  salesforce.Checkbox IsChosenRate {
+    apiName = "QuoteLineRateCardEntry.IsChosenRate"
+    label = "Chosen Rate"
+    defaultValue = false
+  }
+  salesforce.AutoNumber Name {
+    apiName = "QuoteLineRateCardEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Number NegotiatedRate {
+    apiName = "QuoteLineRateCardEntry.NegotiatedRate"
+    label = "Negotiated Rate"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail QuoteLineItemId {
+    apiName = "QuoteLineRateCardEntry.QuoteLineItemId"
+    label = "Quote Line Item ID"
+    _required = true
+    relationshipName = "QuoteLineItem"
+  }
+  salesforce.Lookup RateCardEntryId {
+    apiName = "QuoteLineRateCardEntry.RateCardEntryId"
+    label = "Rate Card Entry ID"
+    _required = true
+    relationshipName = "RateCardEntry"
+  }
+  salesforce.Lookup RateCardId {
+    apiName = "QuoteLineRateCardEntry.RateCardId"
+    label = "Rate Card ID"
+    relationshipName = "RateCard"
+  }
+  salesforce.Lookup RateUnitOfMeasureId {
+    apiName = "QuoteLineRateCardEntry.RateUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "RateUnitOfMeasure"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "QuoteLineRateCardEntry.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "QuoteLineRateCardEntry.Id"
+    label = "Quote Line Rate Card Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLineRateCardEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLineRateCardEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLineRateCardEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLineRateCardEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLineRateCardEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLineRateCardEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

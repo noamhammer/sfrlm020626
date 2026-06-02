@@ -1,0 +1,88 @@
+type salesforce.OrderItemUsageRsrcPlcy {
+  salesforce.Picklist DrawdownOrder {
+    apiName = "OrderItemUsageRsrcPlcy.DrawdownOrder"
+    label = "Drawdown Order"
+    restricted = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "OrderItemUsageRsrcPlcy.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.MasterDetail OrderItemId {
+    apiName = "OrderItemUsageRsrcPlcy.OrderItemId"
+    label = "Order Product ID"
+    _required = true
+    relationshipName = "OrderItem"
+  }
+  salesforce.Lookup ProductUsageResourcePolicyId {
+    apiName = "OrderItemUsageRsrcPlcy.ProductUsageResourcePolicyId"
+    label = "Product Usage Resource Policy ID"
+    relationshipName = "ProductUsageResourcePolicy"
+  }
+  salesforce.Lookup RatingFrequencyPolicyId {
+    apiName = "OrderItemUsageRsrcPlcy.RatingFrequencyPolicyId"
+    label = "Rating Frequency Policy ID"
+    relationshipName = "RatingFrequencyPolicy"
+  }
+  salesforce.Lookup UsageAggregationPolicyId {
+    apiName = "OrderItemUsageRsrcPlcy.UsageAggregationPolicyId"
+    label = "Usage Aggregation Policy ID"
+    relationshipName = "UsageAggregationPolicy"
+  }
+  salesforce.Lookup UsageCommitmentPolicyId {
+    apiName = "OrderItemUsageRsrcPlcy.UsageCommitmentPolicyId"
+    label = "Usage Commitment Policy ID"
+    relationshipName = "UsageCommitmentPolicy"
+  }
+  salesforce.Lookup UsageOveragePolicyId {
+    apiName = "OrderItemUsageRsrcPlcy.UsageOveragePolicyId"
+    label = "Usage Overage Policy ID"
+    relationshipName = "UsageOveragePolicy"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "OrderItemUsageRsrcPlcy.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "OrderItemUsageRsrcPlcy.Id"
+    label = "Order Product Usage Resource Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItemUsageRsrcPlcy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItemUsageRsrcPlcy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItemUsageRsrcPlcy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItemUsageRsrcPlcy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItemUsageRsrcPlcy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItemUsageRsrcPlcy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

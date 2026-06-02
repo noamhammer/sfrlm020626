@@ -1,0 +1,7 @@
+salesforce.SharingRules IntegrationProviderExecution {
+  fullName = "IntegrationProviderExecution"
+  _parent = [
+    salesforce.IntegrationProviderExecution,
+  ]
+  _alias = "IntegrationProviderExecution"
+}

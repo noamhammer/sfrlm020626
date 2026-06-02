@@ -1,0 +1,25 @@
+salesforce.ObjectHierarchyRelationship ParentQuotetoParentContract {
+  mappingType = "ParentToParent"
+  masterLabel = "ObjectHierarchyRelationship"
+  parentObjectMapping = {
+    inputObject = salesforce.Quote
+    mappingFields = [
+      {
+        inputField = "Account"
+        outputField = "Account"
+      },
+      {
+        inputField = salesforce.Quote.field.ExpirationDate
+        outputField = salesforce.Contract.field.StartDate
+      },
+      {
+        inputField = salesforce.Quote.field.Name
+        outputField = salesforce.Contract.field.Name
+      },
+    ]
+    outputObject = salesforce.Contract
+  }
+  usageType = "CLMFieldMapping"
+  fullName = "ParentQuotetoParentContract"
+  _alias = "ParentQuotetoParentContract"
+}

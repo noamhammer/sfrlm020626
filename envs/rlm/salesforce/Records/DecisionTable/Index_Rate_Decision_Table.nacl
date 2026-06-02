@@ -1,0 +1,63 @@
+salesforce.DecisionTable Index_Rate_Decision_Table {
+  conditionCriteria = "1 AND 2 AND 3"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "ValidEndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessOrEqual"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ValidStartDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Region"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+  ]
+  decisionTableSourceCriterias = [
+    {
+      operator = "Equals"
+      sequenceNumber = 1
+      sourceFieldName = "UsageType"
+      value = "Pricing"
+      valueType = "Literal"
+    },
+  ]
+  description = "A table that stores changes in the cost of products or services based on factors like the Consumer Price Index (CPI), with effective dates and magnitude of change."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Index Rate"
+  sourceConditionLogic = "1"
+  sourceObject = "IndexRate"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultPricing"
+  fullName = "Index_Rate_Decision_Table"
+  _alias = "Index_Rate_Decision_Table"
+}

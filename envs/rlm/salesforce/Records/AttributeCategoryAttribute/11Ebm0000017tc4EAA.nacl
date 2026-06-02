@@ -1,0 +1,5 @@
+salesforce.AttributeCategoryAttribute "11Ebm0000017tc4EAA" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Register_Type@s
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Register_Type@s
+  _alias = "Register Type Register Type"
+}

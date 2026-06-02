@@ -1,0 +1,9 @@
+salesforce.ListView OmniProcessAsmtQuestionVer_All_OmniProcessAsmtQuestionVers {
+  fullName = "OmniProcessAsmtQuestionVer.All_OmniProcessAsmtQuestionVers"
+  filterScope = "Everything"
+  label = "All Omni Process Asmt Question Versions"
+  _parent = [
+    salesforce.OmniProcessAsmtQuestionVer,
+  ]
+  _alias = "All Omni Process Asmt Question Versions"
+}

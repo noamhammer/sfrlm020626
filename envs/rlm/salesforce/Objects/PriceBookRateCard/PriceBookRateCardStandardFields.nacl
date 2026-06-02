@@ -1,0 +1,63 @@
+type salesforce.PriceBookRateCard {
+  salesforce.MasterDetail PriceBookId {
+    apiName = "PriceBookRateCard.PriceBookId"
+    label = "Price Book ID"
+    _required = true
+    relationshipName = "PriceBook"
+  }
+  salesforce.MasterDetail RateCardId {
+    apiName = "PriceBookRateCard.RateCardId"
+    label = "Rate Card ID"
+    _required = true
+    relationshipName = "RateCard"
+  }
+  salesforce.Picklist RateCardType {
+    apiName = "PriceBookRateCard.RateCardType"
+    label = "Rate Card Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "PriceBookRateCard.Id"
+    label = "Price Book Rate Card ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PriceBookRateCard.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "PriceBookRateCard.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PriceBookRateCard.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PriceBookRateCard.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PriceBookRateCard.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PriceBookRateCard.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PriceBookRateCard.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,13 @@
+salesforce.ListView Task_DRO_Manual_Task_Allocation_Task {
+  fullName = "Task.DRO_Manual_Task_Allocation_Task"
+  filterScope = "Queue"
+  label = "DRO Manual Task Allocation"
+  queue = salesforce.Queue.instance.DRO_Manual_Task_Allocation
+  sharedTo = {
+    allInternalUsers = ""
+  }
+  _parent = [
+    salesforce.Task,
+  ]
+  _alias = "DRO Manual Task Allocation"
+}

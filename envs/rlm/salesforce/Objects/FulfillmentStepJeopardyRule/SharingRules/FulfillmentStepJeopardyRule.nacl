@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentStepJeopardyRule {
+  fullName = "FulfillmentStepJeopardyRule"
+  _parent = [
+    salesforce.FulfillmentStepJeopardyRule,
+  ]
+  _alias = "FulfillmentStepJeopardyRule"
+}

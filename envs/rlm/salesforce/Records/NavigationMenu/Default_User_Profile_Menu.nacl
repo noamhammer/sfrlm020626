@@ -1,0 +1,37 @@
+salesforce.NavigationMenu Default_User_Profile_Menu {
+  container = "globalexcel"
+  containerType = "Network"
+  label = "Default User Profile Menu"
+  navigationMenuItem = [
+    {
+      label = "Experience Workspaces"
+      position = 1
+      publiclyAvailable = false
+      target = "ExperienceWorkspaces"
+      type = "SystemLink"
+    },
+    {
+      label = "Experience Builder"
+      position = 2
+      publiclyAvailable = false
+      target = "ExperienceBuilder"
+      type = "SystemLink"
+    },
+    {
+      label = "Salesforce Setup"
+      position = 3
+      publiclyAvailable = false
+      target = "Setup"
+      type = "SystemLink"
+    },
+    {
+      label = "Log Out"
+      position = 4
+      publiclyAvailable = false
+      target = "Logout"
+      type = "Event"
+    },
+  ]
+  fullName = "Default_User_Profile_Menu"
+  _alias = "Default User Profile Menu"
+}

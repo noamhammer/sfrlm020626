@@ -1,0 +1,271 @@
+type salesforce.OmniDataTransformItem {
+  serviceid Id {
+    apiName = "OmniDataTransformItem.Id"
+    label = "Omni Data Transformation Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniDataTransformItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniDataTransformItem.Name"
+    label = "Omni Data Transformation API Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniDataTransformItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniDataTransformItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniDataTransformItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniDataTransformItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniDataTransformItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup OmniDataTransformationId {
+    apiName = "OmniDataTransformItem.OmniDataTransformationId"
+    label = "Omni Data Transformations ID"
+    _required = true
+    relationshipName = "OmniDataTransformation"
+  }
+  salesforce.LongTextArea DefaultValue {
+    apiName = "OmniDataTransformItem.DefaultValue"
+    label = "Default Value"
+    length = 32768
+  }
+  salesforce.Picklist FilterDataType {
+    apiName = "OmniDataTransformItem.FilterDataType"
+    label = "Filter Data Type"
+    restricted = true
+  }
+  salesforce.Number FilterGroup {
+    apiName = "OmniDataTransformItem.FilterGroup"
+    label = "Filter Group"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist FilterOperator {
+    apiName = "OmniDataTransformItem.FilterOperator"
+    label = "Filter Operator"
+    restricted = true
+  }
+  salesforce.Text FilterValue {
+    apiName = "OmniDataTransformItem.FilterValue"
+    label = "Filter Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea FormulaConverted {
+    apiName = "OmniDataTransformItem.FormulaConverted"
+    label = "Formula Converted"
+    length = 32768
+  }
+  salesforce.LongTextArea FormulaExpression {
+    apiName = "OmniDataTransformItem.FormulaExpression"
+    label = "Formula Expression"
+    length = 32768
+  }
+  salesforce.Text FormulaResultPath {
+    apiName = "OmniDataTransformItem.FormulaResultPath"
+    label = "Formula Result Path"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number FormulaSequence {
+    apiName = "OmniDataTransformItem.FormulaSequence"
+    label = "Formula Sequence"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text GlobalKey {
+    apiName = "OmniDataTransformItem.GlobalKey"
+    label = "Global Key"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text InputObjectName {
+    apiName = "OmniDataTransformItem.InputObjectName"
+    label = "Input Object Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number InputObjectQuerySequence {
+    apiName = "OmniDataTransformItem.InputObjectQuerySequence"
+    label = "Input Object Query Sequence"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Checkbox IsDisabled {
+    apiName = "OmniDataTransformItem.IsDisabled"
+    label = "Disabled"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsRequiredForUpsert {
+    apiName = "OmniDataTransformItem.IsRequiredForUpsert"
+    label = "Required For Upsert"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsUpsertKey {
+    apiName = "OmniDataTransformItem.IsUpsertKey"
+    label = "Upsert Key"
+    defaultValue = false
+  }
+  salesforce.Text LinkedFieldName {
+    apiName = "OmniDataTransformItem.LinkedFieldName"
+    label = "Linked Field Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number LinkedObjectSequence {
+    apiName = "OmniDataTransformItem.LinkedObjectSequence"
+    label = "Linked Object Sequence"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text LookupByFieldName {
+    apiName = "OmniDataTransformItem.LookupByFieldName"
+    label = "Lookup By Field Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text LookupObjectName {
+    apiName = "OmniDataTransformItem.LookupObjectName"
+    label = "Lookup Object Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text LookupReturnedFieldName {
+    apiName = "OmniDataTransformItem.LookupReturnedFieldName"
+    label = "Lookup Returned Field Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationAttribute {
+    apiName = "OmniDataTransformItem.MigrationAttribute"
+    label = "Migration Attribute"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationCategory {
+    apiName = "OmniDataTransformItem.MigrationCategory"
+    label = "Migration Category"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationGroup {
+    apiName = "OmniDataTransformItem.MigrationGroup"
+    label = "Migration Group"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationKey {
+    apiName = "OmniDataTransformItem.MigrationKey"
+    label = "Migration Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationPattern {
+    apiName = "OmniDataTransformItem.MigrationPattern"
+    label = "Migration Pattern"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationProcess {
+    apiName = "OmniDataTransformItem.MigrationProcess"
+    label = "Migration Process"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationType {
+    apiName = "OmniDataTransformItem.MigrationType"
+    label = "Migration Type"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text MigrationValue {
+    apiName = "OmniDataTransformItem.MigrationValue"
+    label = "Migration Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number OutputCreationSequence {
+    apiName = "OmniDataTransformItem.OutputCreationSequence"
+    label = "Output Creation Sequence"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text OutputFieldFormat {
+    apiName = "OmniDataTransformItem.OutputFieldFormat"
+    label = "Output Field Format"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text OutputObjectName {
+    apiName = "OmniDataTransformItem.OutputObjectName"
+    label = "Output Object Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea TransformValueMappings {
+    apiName = "OmniDataTransformItem.TransformValueMappings"
+    label = "Transform Value Mappings"
+    length = 32768
+  }
+  salesforce.LongTextArea OutputFieldName {
+    apiName = "OmniDataTransformItem.OutputFieldName"
+    label = "Output Field Name"
+    length = 1000
+  }
+  salesforce.LongTextArea InputFieldName {
+    apiName = "OmniDataTransformItem.InputFieldName"
+    label = "Input Field Name"
+    length = 1000
+  }
+}

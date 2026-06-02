@@ -1,0 +1,101 @@
+type salesforce.IntegrationProviderExecution {
+  salesforce.Text ErrorCode {
+    apiName = "IntegrationProviderExecution.ErrorCode"
+    label = "Error Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime ExecutionDateTime {
+    apiName = "IntegrationProviderExecution.ExecutionDateTime"
+    label = "Execution Date Time"
+    _required = true
+  }
+  salesforce.Lookup ExecutionStepInstanceId {
+    apiName = "IntegrationProviderExecution.ExecutionStepInstanceId"
+    label = "Fulfillment Step ID"
+    relationshipName = "ExecutionStepInstance"
+  }
+  salesforce.Lookup IntegrationProviderDefId {
+    apiName = "IntegrationProviderExecution.IntegrationProviderDefId"
+    label = "Integration Provider Definition ID"
+    _required = true
+    relationshipName = "IntegrationProviderDef"
+  }
+  salesforce.Text Name {
+    apiName = "IntegrationProviderExecution.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ReferenceObjectIdentifier {
+    apiName = "IntegrationProviderExecution.ReferenceObjectIdentifier"
+    label = "Reference Object Identifier ID"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup RequestPayloadId {
+    apiName = "IntegrationProviderExecution.RequestPayloadId"
+    label = "Content Document ID"
+    relationshipName = "RequestPayload"
+  }
+  salesforce.Lookup ResponsePayloadId {
+    apiName = "IntegrationProviderExecution.ResponsePayloadId"
+    label = "Content Document ID"
+    relationshipName = "ResponsePayload"
+  }
+  salesforce.Picklist Status {
+    apiName = "IntegrationProviderExecution.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "IntegrationProviderExecution.Id"
+    label = "Integration Provider Execution ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "IntegrationProviderExecution.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "IntegrationProviderExecution.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "IntegrationProviderExecution.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "IntegrationProviderExecution.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "IntegrationProviderExecution.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "IntegrationProviderExecution.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "IntegrationProviderExecution.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

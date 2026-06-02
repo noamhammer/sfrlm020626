@@ -1,0 +1,247 @@
+salesforce.ExpressionSetDefinition pricingProcedure {
+  contextDefinitions = "BrowseProductsCtxDefinition"
+  executionScale = "Low"
+  interfaceSourceType = "PricingProcedure"
+  label = "pricingProcedure"
+  processType = "DefaultPricing"
+  template = false
+  versions = [
+    {
+      fullName = "pricingProcedure_V1"
+      decimalScale = 2
+      expressionSetDefinition = salesforce.ExpressionSetDefinition.instance.pricingProcedure
+      interfaceSourceType = "PricingProcedure"
+      label = "pricingProcedure V1"
+      processType = "DefaultPricing"
+      rank = 1
+      shouldShowExplExternally = false
+      startDate = "2024-07-15T18:15:28.000Z"
+      status = "Active"
+      steps = [
+        {
+          actionType = "ListPrice"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "Product2Id"
+                output = false
+                type = "Parameter"
+                value = "ProductId"
+              },
+              {
+                input = true
+                name = "Pricebook2Id"
+                output = false
+                type = "Parameter"
+                value = "PricebookId"
+              },
+              {
+                input = true
+                name = "ProductSellingModelId"
+                output = false
+                type = "Parameter"
+                value = "ProductSellingModelId"
+              },
+              {
+                input = true
+                name = "Quantity"
+                output = false
+                type = "Parameter"
+                value = "ProductQuantity"
+              },
+              {
+                input = true
+                name = "ListPriceField"
+                output = false
+                type = "Parameter"
+                value = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_v2_LP"
+              },
+              {
+                input = true
+                name = "LookUpName"
+                output = false
+                type = "Literal"
+                value = "Price Book Entries V2"
+              },
+              {
+                input = true
+                name = "LookUpId"
+                output = false
+                type = "Literal"
+                value = "0lDbm000000FscoEAC"
+              },
+              {
+                input = true
+                name = "LookUpApiName"
+                output = false
+                type = "Literal"
+                value = "Price_Book_Entry_Decision_Table_v2"
+              },
+              {
+                input = true
+                name = "IsContractEnabled"
+                output = false
+                type = "Literal"
+                value = "false"
+              },
+              {
+                input = true
+                name = "HideWaterfall"
+                output = false
+                type = "Literal"
+                value = "false"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = true
+                name = "selectedFunction"
+                output = false
+                type = "Literal"
+                value = "Get"
+              },
+              {
+                input = true
+                name = "IsRealTime"
+                output = false
+                type = "Literal"
+                value = "false"
+              },
+              {
+                input = false
+                name = "Id"
+                output = true
+                type = "Parameter"
+                value = "PriceBookEntryId"
+              },
+              {
+                input = false
+                name = "IsDerived"
+                output = true
+                type = "Parameter"
+                value = "IsDerived"
+              },
+              {
+                input = false
+                name = "ListPrice"
+                output = true
+                type = "Parameter"
+                value = "UnitPrice"
+              },
+              {
+                input = false
+                name = "Subtotal"
+                output = true
+                type = "Parameter"
+                value = "SubTotal"
+              },
+            ]
+          }
+          description = "List Price"
+          label = "List Price"
+          name = "ListPrice"
+          resultIncluded = false
+          sequenceNumber = 2
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+        {
+          actionType = "PricingSettings"
+          customElement = {
+            parameters = [
+              {
+                input = true
+                name = "LineItemId"
+                output = false
+                type = "Parameter"
+                value = "PricingId"
+              },
+              {
+                input = true
+                name = "IsDerived"
+                output = false
+                type = "Parameter"
+                value = "IsDerived"
+              },
+              {
+                input = true
+                name = "sectionCount"
+                output = false
+                type = "Literal"
+                value = "0"
+              },
+              {
+                input = true
+                name = "selectedFunction"
+                output = false
+                type = "Literal"
+                value = "Get"
+              },
+              {
+                input = true
+                name = "IsRealTime"
+                output = false
+                type = "Literal"
+                value = "false"
+              },
+              {
+                input = false
+                name = "PriceWaterfall"
+                output = true
+                type = "Parameter"
+                value = "price_water_fall"
+              },
+              {
+                input = false
+                name = "NetUnitPrice"
+                output = true
+                type = "Parameter"
+                value = "NetUnitPrice"
+              },
+              {
+                input = false
+                name = "Subtotal"
+                output = true
+                type = "Parameter"
+                value = "SubTotal"
+              },
+            ]
+          }
+          description = "Pricing Setting"
+          label = "Pricing Setting"
+          name = "PricingSetting"
+          resultIncluded = true
+          sequenceNumber = 1
+          shouldExposExecPathMsgOnly = true
+          shouldExposeConditionDetails = false
+          shouldShowExplExternally = false
+          stepType = "BusinessKnowledgeModel"
+        },
+      ]
+      variables = [
+        {
+          collection = false
+          dataType = "Text"
+          decimalPlaces = 2
+          description = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_v2_LP"
+          input = false
+          name = "Constant_UnitPrice_Price_Book_Entry_Decision_Table_v2_LP"
+          output = false
+          type = "Constant"
+          value = "UnitPrice"
+        },
+      ]
+      versionNumber = 1
+    },
+  ]
+  fullName = "pricingProcedure"
+  _alias = "pricingProcedure"
+}

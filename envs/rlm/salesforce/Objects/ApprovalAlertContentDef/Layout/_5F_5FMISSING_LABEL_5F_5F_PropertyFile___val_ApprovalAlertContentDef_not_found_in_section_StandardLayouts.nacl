@@ -1,0 +1,89 @@
+salesforce.Layout ApprovalAlertContentDef__5F_5FMISSING_LABEL_5F_5F_PropertyFile___val_ApprovalAlertContentDef_not_found_in_section_StandardLayouts@bppsppssbsssssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ApprovalAlertContentDef.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ApprovalAlertContentDef.field.ApprovalStepApiName
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ApprovalAlertContentDef.field.EmailTemplateId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ApprovalAlertContentDef.field.ApprovalFlowApiName
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ApprovalAlertContentDef.field.NotificationReason
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "CreatedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "LastModifiedById"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "CreatedDate"
+            },
+            {
+              behavior = "Readonly"
+              field = "LastModifiedDate"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ApprovalAlertContentDef-%5F%5FMISSING LABEL%5F%5F PropertyFile - val ApprovalAlertContentDef not found in section StandardLayouts"
+  _parent = [
+    salesforce.ApprovalAlertContentDef,
+  ]
+  _alias = "ApprovalAlertContentDef-%5F%5FMISSING LABEL%5F%5F PropertyFile - val ApprovalAlertContentDef not found in section StandardLayouts"
+}

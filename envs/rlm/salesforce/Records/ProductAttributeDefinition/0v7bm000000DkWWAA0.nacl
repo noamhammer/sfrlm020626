@@ -1,0 +1,15 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWWAA0" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Paper
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Paper_Size@s
+  AttributeNameOverride = "Paper Size"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Paper Size"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUVAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqCEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "PP001 Hardware Printer Paper Paper Size"
+}

@@ -1,0 +1,70 @@
+type salesforce.RatingRequestBatchJob {
+  salesforce.Lookup BatchJobId {
+    apiName = "RatingRequestBatchJob.BatchJobId"
+    label = "Run ID"
+    _required = true
+    relationshipName = "BatchJob"
+  }
+  salesforce.Picklist ErrorCode {
+    apiName = "RatingRequestBatchJob.ErrorCode"
+    label = "Error Code"
+    restricted = true
+  }
+  salesforce.Text ErrorMessage {
+    apiName = "RatingRequestBatchJob.ErrorMessage"
+    label = "Error Message"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail RatingRequestId {
+    apiName = "RatingRequestBatchJob.RatingRequestId"
+    label = "Rating Request ID"
+    _required = true
+    relationshipName = "RatingRequest"
+  }
+  serviceid Id {
+    apiName = "RatingRequestBatchJob.Id"
+    label = "Rating Request Batch Job ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RatingRequestBatchJob.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "RatingRequestBatchJob.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RatingRequestBatchJob.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RatingRequestBatchJob.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RatingRequestBatchJob.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RatingRequestBatchJob.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RatingRequestBatchJob.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

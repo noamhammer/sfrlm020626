@@ -1,0 +1,94 @@
+salesforce.Layout RatingFrequencyPolicy_Rating_Frequency_Policy_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.RatingFrequencyPolicy.field.RatingDelayDurationUnit
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RatingFrequencyPolicy.field.UsageResourceId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RatingFrequencyPolicy.field.RatingPeriod
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.RatingFrequencyPolicy.field.ProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RatingFrequencyPolicy.field.RatingDelayDuration
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingFrequencyPolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingFrequencyPolicy.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingFrequencyPolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RatingFrequencyPolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  miniLayout = {
+    fields = [
+      "RatingDelayDurationUnit",
+    ]
+  }
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "RatingFrequencyPolicy-Rating Frequency Policy Layout"
+  _parent = [
+    salesforce.RatingFrequencyPolicy,
+  ]
+  _alias = "RatingFrequencyPolicy-Rating Frequency Policy Layout"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView ProductQualification_All_ProductQualifications {
+  fullName = "ProductQualification.All_ProductQualifications"
+  filterScope = "Everything"
+  label = "allProductQualifications"
+  _parent = [
+    salesforce.ProductQualification,
+  ]
+  _alias = "allProductQualifications"
+}

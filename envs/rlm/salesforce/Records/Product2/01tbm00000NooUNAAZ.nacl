@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUNAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.KB001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  DisplayUrl = "https://images.unsplash.com/photo-1533986690673-c50390c01cfa?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  Family = "Hardware"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Keyboard"
+  ProductCode = "KB001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "KB001 Hardware Keyboard"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView BindingObjectRateCardEntry_All_BindingObjectRateCardEntries {
+  fullName = "BindingObjectRateCardEntry.All_BindingObjectRateCardEntries"
+  filterScope = "Everything"
+  label = "All Binding Object Rate Card Entries"
+  _parent = [
+    salesforce.BindingObjectRateCardEntry,
+  ]
+  _alias = "All Binding Object Rate Card Entries"
+}

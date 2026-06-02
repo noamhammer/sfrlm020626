@@ -1,0 +1,9 @@
+salesforce.UnitOfMeasureClass SMS006 {
+  Code = "SMS006"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K079EAC
+  Name = "SMS"
+  Status = "Active"
+  Type = "Usage"
+  BaseUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K079EAC
+  _alias = "SMS"
+}

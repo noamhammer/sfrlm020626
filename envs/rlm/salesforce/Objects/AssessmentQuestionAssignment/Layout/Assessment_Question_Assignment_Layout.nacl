@@ -1,0 +1,47 @@
+salesforce.Layout AssessmentQuestionAssignment_Assessment_Question_Assignment_Layout@bsss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentQuestionAssignment.field.AssessmentQuestionId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AssessmentQuestionAssignment.field.AssessmentQuestionSetId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AssessmentQuestionAssignment-Assessment Question Assignment Layout"
+  _parent = [
+    salesforce.AssessmentQuestionAssignment,
+  ]
+  _alias = "AssessmentQuestionAssignment-Assessment Question Assignment Layout"
+}

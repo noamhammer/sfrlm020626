@@ -1,0 +1,7 @@
+salesforce.SharingRules RecordActnSelItemExtrc {
+  fullName = "RecordActnSelItemExtrc"
+  _parent = [
+    salesforce.RecordActnSelItemExtrc,
+  ]
+  _alias = "RecordActnSelItemExtrc"
+}

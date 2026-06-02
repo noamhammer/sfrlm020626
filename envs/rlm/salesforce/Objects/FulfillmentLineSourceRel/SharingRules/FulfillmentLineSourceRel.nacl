@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentLineSourceRel {
+  fullName = "FulfillmentLineSourceRel"
+  _parent = [
+    salesforce.FulfillmentLineSourceRel,
+  ]
+  _alias = "FulfillmentLineSourceRel"
+}

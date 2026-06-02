@@ -1,0 +1,7 @@
+salesforce.RemoteSiteSetting MyLF {
+  disableProtocolSecurity = false
+  isActive = true
+  url = "https://rlm250pdeorg2-dev-ed.develop.lightning.force.com"
+  fullName = "MyLF"
+  _alias = "MyLF"
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentTaskAssignmentRule {
+  fullName = "FulfillmentTaskAssignmentRule"
+  _parent = [
+    salesforce.FulfillmentTaskAssignmentRule,
+  ]
+  _alias = "FulfillmentTaskAssignmentRule"
+}

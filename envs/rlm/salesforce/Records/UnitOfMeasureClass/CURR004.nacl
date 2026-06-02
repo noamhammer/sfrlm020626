@@ -1,0 +1,9 @@
+salesforce.UnitOfMeasureClass CURR004 {
+  Code = "CURR004"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07HEAS
+  Name = "Currency"
+  Status = "Active"
+  Type = "Currency"
+  BaseUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07HEAS
+  _alias = "Currency"
+}

@@ -1,0 +1,23 @@
+salesforce.BillingSettings {
+  billingContextDefinition = "BillingContext__stdctx"
+  billingContextSourceMapping = "OrderEntitiesMapping"
+  defaultAPClosureDPEDefnName = "LegalEntityAccountingPeriodClosure"
+  defaultBillingTreatment = "1BTbm0000003RwXGAU"
+  defaultEmailTemplate = "00Xbm00000PvNZQEA3"
+  defaultInvPreviewTemplate = "2dtbm000000T4LCAA0"
+  defaultInvoiceDocTemplate = "2dtbm000000T4LBAA0"
+  defaultLegalEntity = "0fwbm0000006hFBAAY"
+  defaultTaxTreatment = "1ttbm000000C853AAC"
+  enableBillingSetup = true
+  enableCrMemoApplicationToPostedInvoices = false
+  enableForeignExchangeTrxnJrnlCreation = false
+  enableInvoiceEmailDelivery = true
+  enableInvoicePdfGeneration = true
+  enableNegInvoiceLnConversionToCrMemoLn = true
+  enablePaymentSchedulesAndItemsCreation = false
+  enableTransactionJournalCreation = false
+  enableTransactionsApplicationToInvoices = false
+  enableTrxnAmountsStorageInCorpCurrency = false
+  fullName = "Billing"
+  _alias = "Billing"
+}

@@ -1,0 +1,17 @@
+salesforce.ListView UsageGrantRenewalPolicy_All {
+  fullName = "UsageGrantRenewalPolicy.All"
+  columns = [
+    salesforce.UsageGrantRenewalPolicy.field.Name,
+    salesforce.UsageGrantRenewalPolicy.field.Code,
+    salesforce.UsageGrantRenewalPolicy.field.Status,
+    salesforce.UsageGrantRenewalPolicy.field.IsRenewalAllowed,
+    salesforce.UsageGrantRenewalPolicy.field.RenewalFrequency,
+    salesforce.UsageGrantRenewalPolicy.field.RenewalFrequencyUnit,
+  ]
+  filterScope = "Everything"
+  label = "All Usage Grant Refresh Policies"
+  _parent = [
+    salesforce.UsageGrantRenewalPolicy,
+  ]
+  _alias = "All Usage Grant Refresh Policies"
+}

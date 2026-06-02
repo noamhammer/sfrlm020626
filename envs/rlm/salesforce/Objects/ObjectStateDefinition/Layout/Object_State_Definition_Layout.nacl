@@ -1,0 +1,71 @@
+salesforce.Layout ObjectStateDefinition_Object_State_Definition_Layout@bsss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ObjectStateDefinition.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ObjectStateDefinition.field.ReferenceObject
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ObjectStateDefinition.field.AdditionalField
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ObjectStateDefinition.field.VersionNumber
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ObjectStateDefinition.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ObjectStateDefinition.field.ReferenceField
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ObjectStateDefinition.field.AdditionalFieldValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ObjectStateDefinition.field.IsActive
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ObjectStateDefinition-Object State Definition Layout"
+  _parent = [
+    salesforce.ObjectStateDefinition,
+  ]
+  _alias = "ObjectStateDefinition-Object State Definition Layout"
+}

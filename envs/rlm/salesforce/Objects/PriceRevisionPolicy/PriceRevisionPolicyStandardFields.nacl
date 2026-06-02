@@ -1,0 +1,82 @@
+type salesforce.PriceRevisionPolicy {
+  salesforce.Date EffectiveFrom {
+    apiName = "PriceRevisionPolicy.EffectiveFrom"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.Date EffectiveTo {
+    apiName = "PriceRevisionPolicy.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Text Formula {
+    apiName = "PriceRevisionPolicy.Formula"
+    label = "Formula"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "PriceRevisionPolicy.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PriceRevisionPolicy.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist PolicyType {
+    apiName = "PriceRevisionPolicy.PolicyType"
+    label = "Policy Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist Region {
+    apiName = "PriceRevisionPolicy.Region"
+    label = "Region"
+  }
+  serviceid Id {
+    apiName = "PriceRevisionPolicy.Id"
+    label = "Price Revision Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PriceRevisionPolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PriceRevisionPolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PriceRevisionPolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PriceRevisionPolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PriceRevisionPolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PriceRevisionPolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

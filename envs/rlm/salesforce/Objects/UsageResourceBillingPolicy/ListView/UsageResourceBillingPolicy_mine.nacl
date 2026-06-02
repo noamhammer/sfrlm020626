@@ -1,0 +1,14 @@
+salesforce.ListView UsageResourceBillingPolicy_mine {
+  fullName = "UsageResourceBillingPolicy.mine"
+  columns = [
+    salesforce.UsageResourceBillingPolicy.field.Name,
+    salesforce.UsageResourceBillingPolicy.field.Code,
+    salesforce.UsageResourceBillingPolicy.field.Status,
+  ]
+  filterScope = "Mine"
+  label = "My Usage Resource Billing Policies"
+  _parent = [
+    salesforce.UsageResourceBillingPolicy,
+  ]
+  _alias = "My Usage Resource Billing Policies"
+}

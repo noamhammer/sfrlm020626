@@ -1,0 +1,9 @@
+salesforce.ListView PricingAdjBatchJobLog_All_PricingAdjBatchJobLogs {
+  fullName = "PricingAdjBatchJobLog.All_PricingAdjBatchJobLogs"
+  filterScope = "Everything"
+  label = "All Pricing Adjustment Batch Job Logs"
+  _parent = [
+    salesforce.PricingAdjBatchJobLog,
+  ]
+  _alias = "All Pricing Adjustment Batch Job Logs"
+}

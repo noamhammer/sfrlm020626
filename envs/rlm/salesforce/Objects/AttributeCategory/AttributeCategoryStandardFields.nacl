@@ -1,0 +1,67 @@
+type salesforce.AttributeCategory {
+  salesforce.Text Code {
+    apiName = "AttributeCategory.Code"
+    label = "Code"
+    length = 80
+    unique = true
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "AttributeCategory.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Text Name {
+    apiName = "AttributeCategory.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AttributeCategory.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  serviceid Id {
+    apiName = "AttributeCategory.Id"
+    label = "Attribute Category ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AttributeCategory.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AttributeCategory.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AttributeCategory.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AttributeCategory.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AttributeCategory.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AttributeCategory.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

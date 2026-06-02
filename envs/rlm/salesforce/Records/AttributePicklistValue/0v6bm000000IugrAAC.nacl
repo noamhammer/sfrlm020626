@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugrAAC" {
+  Code = "CSE-TB"
+  DisplayValue = "Cloud Storage Enterprise - 2 TB"
+  IsDefault = false
+  Name = "Cloud Storage Enterprise - 2 TB"
+  PicklistId = salesforce.AttributePicklist.instance.STR001
+  Sequence = 5
+  Status = "Draft"
+  Value = "Cloud Storage Enterprise - 2 TB"
+  _alias = "Storage Picklist Cloud Storage Enterprise - 2 TB"
+}

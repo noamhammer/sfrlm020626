@@ -1,0 +1,12 @@
+salesforce.IndustriesPricingSettings {
+  enableDebugPriceLogs = false
+  enableHighAvailability = false
+  enableHighestPriceCompliance = false
+  enableLowestPriceCompliance = false
+  enablePricingProcParallelization = false
+  enablePricingWaterfall = true
+  enablePricingWaterfallPersistence = true
+  enableSalesforcePricing = true
+  fullName = "IndustriesPricing"
+  _alias = "IndustriesPricing"
+}

@@ -1,0 +1,66 @@
+salesforce.DecisionTable FulfillmentFalloutRules {
+  conditionCriteria = "1 AND 2 AND 3"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "StepType"
+      fieldPath = "StepType"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ErrorCode"
+      fieldPath = "ErrorCode"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 2
+      sortType = "AscNullLast"
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "IntegrationDefinitionId"
+      fieldPath = "IntegrationDefinitionId"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RetriesAllowed"
+      fieldPath = "RetriesAllowed"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RetryPolicy"
+      fieldPath = "RetryPolicy"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Contains the rules to identify error handling policy for Fulfillment Step"
+  doesConsiderNullValue = true
+  filterResultBy = "FirstMatch"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Fulfillment Fallout Rules"
+  sourceObject = "FulfillmentFalloutRule"
+  status = "Active"
+  type = "LowVolume"
+  usageType = "Bre"
+  fullName = "FulfillmentFalloutRules"
+  _alias = "FulfillmentFalloutRules"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView ContentSource_All_ContentSource {
+  fullName = "ContentSource.All_ContentSource"
+  filterScope = "Everything"
+  label = "All Content Sources"
+  _parent = [
+    salesforce.ContentSource,
+  ]
+  _alias = "All Content Sources"
+}

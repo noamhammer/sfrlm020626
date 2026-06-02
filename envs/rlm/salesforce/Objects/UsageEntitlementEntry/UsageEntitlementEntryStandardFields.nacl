@@ -1,0 +1,128 @@
+type salesforce.UsageEntitlementEntry {
+  salesforce.Number ClosingBalance {
+    apiName = "UsageEntitlementEntry.ClosingBalance"
+    label = "Closing Balance"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime EffectiveEndDateTime {
+    apiName = "UsageEntitlementEntry.EffectiveEndDateTime"
+    label = "Effective End Date Time"
+  }
+  salesforce.DateTime EffectiveStartDateTime {
+    apiName = "UsageEntitlementEntry.EffectiveStartDateTime"
+    label = "Effective Start Date Time"
+    _required = true
+  }
+  salesforce.MasterDetail EntitlementBucketId {
+    apiName = "UsageEntitlementEntry.EntitlementBucketId"
+    label = "Entitlement Bucket ID"
+    _required = true
+    relationshipName = "EntitlementBucket"
+  }
+  salesforce.Number OpeningBalance {
+    apiName = "UsageEntitlementEntry.OpeningBalance"
+    label = "Opening Balance"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime TransactionDate {
+    apiName = "UsageEntitlementEntry.TransactionDate"
+    label = "Transaction Date"
+    _required = true
+  }
+  salesforce.Number TransactionQuantity {
+    apiName = "UsageEntitlementEntry.TransactionQuantity"
+    label = "Transaction Quantity"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist TransactionReason {
+    apiName = "UsageEntitlementEntry.TransactionReason"
+    label = "Transaction Reason"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist TransactionType {
+    apiName = "UsageEntitlementEntry.TransactionType"
+    label = "Transaction Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup TransactionUsageEntitlementId {
+    apiName = "UsageEntitlementEntry.TransactionUsageEntitlementId"
+    label = "Transaction Usage Entitlement ID"
+    relationshipName = "TransactionUsageEntitlement"
+  }
+  salesforce.Lookup TransactionalBucketId {
+    apiName = "UsageEntitlementEntry.TransactionalBucketId"
+    label = "Transactional Bucket ID"
+    relationshipName = "TransactionalBucket"
+  }
+  salesforce.Lookup UomId {
+    apiName = "UsageEntitlementEntry.UomId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "Uom"
+  }
+  salesforce.Lookup UsageSummaryId {
+    apiName = "UsageEntitlementEntry.UsageSummaryId"
+    label = "Usage Summary ID"
+    relationshipName = "UsageSummary"
+  }
+  serviceid Id {
+    apiName = "UsageEntitlementEntry.Id"
+    label = "Usage Entitlement Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageEntitlementEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "UsageEntitlementEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageEntitlementEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageEntitlementEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageEntitlementEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageEntitlementEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageEntitlementEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentEntitlementBucketId {
+    apiName = "UsageEntitlementEntry.ParentEntitlementBucketId"
+    label = "Parent Entitlement Bucket ID"
+    relationshipName = "ParentEntitlementBucket"
+  }
+}

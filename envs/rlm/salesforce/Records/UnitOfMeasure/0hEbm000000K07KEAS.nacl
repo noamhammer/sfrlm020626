@@ -1,0 +1,13 @@
+salesforce.UnitOfMeasure "0hEbm000000K07KEAS" {
+  ConversionFactor = 0.001
+  Description = "Weight in Kilograms"
+  Name = "Kilograms"
+  RoundingMethod = "Up"
+  Scale = 3
+  Sequence = 2
+  Status = "Active"
+  Type = "Weight"
+  UnitCode = "KG"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.Weight
+  _alias = "Kilograms"
+}

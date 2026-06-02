@@ -1,0 +1,5 @@
+salesforce.OrderManagementSettings {
+  enableOrderManagement = false
+  fullName = "OrderManagement"
+  _alias = "OrderManagement"
+}

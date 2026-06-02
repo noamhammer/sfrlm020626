@@ -1,0 +1,75 @@
+type salesforce.GeneratedDocument {
+  salesforce.Lookup ContentVersionId {
+    apiName = "GeneratedDocument.ContentVersionId"
+    label = "Latest Content Version ID"
+    relationshipName = "ContentVersion"
+  }
+  salesforce.Lookup DocumentTemplateId {
+    apiName = "GeneratedDocument.DocumentTemplateId"
+    label = "Document Template ID"
+    relationshipName = "DocumentTemplate"
+  }
+  salesforce.Text Name {
+    apiName = "GeneratedDocument.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "GeneratedDocument.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ReferenceObjectId {
+    apiName = "GeneratedDocument.ReferenceObjectId"
+    label = "Reference Object ID"
+    relationshipName = "ReferenceObject"
+  }
+  salesforce.Summary TotalSectionCount {
+    apiName = "GeneratedDocument.TotalSectionCount"
+    label = "Total Section Count"
+    precision = 9
+  }
+  serviceid Id {
+    apiName = "GeneratedDocument.Id"
+    label = "Generated Document ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "GeneratedDocument.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "GeneratedDocument.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "GeneratedDocument.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "GeneratedDocument.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "GeneratedDocument.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "GeneratedDocument.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

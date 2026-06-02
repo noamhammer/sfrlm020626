@@ -1,0 +1,65 @@
+type salesforce.FulfillmentWorkspaceItem {
+  salesforce.MasterDetail FulfillmentStepDefinitionGroupId {
+    apiName = "FulfillmentWorkspaceItem.FulfillmentStepDefinitionGroupId"
+    label = "Fulfillment Step Definition Group ID"
+    _required = true
+    relationshipName = "FulfillmentStepDefinitionGroup"
+  }
+  salesforce.MasterDetail FulfillmentWorkspaceId {
+    apiName = "FulfillmentWorkspaceItem.FulfillmentWorkspaceId"
+    label = "Fulfillment Workspace ID"
+    _required = true
+    relationshipName = "FulfillmentWorkspace"
+  }
+  salesforce.AutoNumber Name {
+    apiName = "FulfillmentWorkspaceItem.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Number ShowOrder {
+    apiName = "FulfillmentWorkspaceItem.ShowOrder"
+    label = "Show Order"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "FulfillmentWorkspaceItem.Id"
+    label = "Fulfillment Workspace Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentWorkspaceItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentWorkspaceItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentWorkspaceItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentWorkspaceItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentWorkspaceItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentWorkspaceItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

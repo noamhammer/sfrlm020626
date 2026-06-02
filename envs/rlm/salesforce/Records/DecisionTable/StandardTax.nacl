@@ -1,0 +1,158 @@
+salesforce.DecisionTable StandardTax {
+  collectOperator = "None"
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6 AND 7 AND 8 AND 9"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "ApplicationBasis"
+      fieldPath = "ApplicationBasis"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "RateUsageType"
+      fieldPath = "RateUsageType"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 8
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "ProductCode"
+      fieldPath = "ProductCode"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "ZipCode"
+      fieldPath = "ZipCode"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "Rate"
+      fieldPath = "Rate"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "Priority"
+      fieldPath = "Priority"
+      isGroupByField = false
+      isRequired = false
+      sortType = "AscNullFirst"
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "City"
+      fieldPath = "City"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "EndDate"
+      fieldPath = "EndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessOrEqual"
+      sequence = 7
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "FlatTaxAmount"
+      fieldPath = "FlatTaxAmount"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "StartDate"
+      fieldPath = "StartDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "GreaterOrEqual"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "State"
+      fieldPath = "State"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "LegalEntityId"
+      fieldPath = "LegalEntityId"
+      isGroupByField = false
+      isRequired = false
+      operator = "Equals"
+      sequence = 9
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "null"
+      fieldName = "Country"
+      fieldPath = "Country"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+  ]
+  description = "Gets the applicable tax rates for tax calculation."
+  doesConsiderNullValue = false
+  dtRowLevelOverrideType = "None"
+  executionType = "HBASE"
+  filterResultBy = "OutputOrder"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Revenue Standard Tax Entries"
+  sourceObject = "TaxRate"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "RevenueStandardTax"
+  fullName = "StandardTax"
+  _alias = "StandardTax"
+}

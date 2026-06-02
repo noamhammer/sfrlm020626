@@ -1,0 +1,83 @@
+type salesforce.FulfillmentLineSourceRel {
+  serviceid Id {
+    apiName = "FulfillmentLineSourceRel.Id"
+    label = "Fulfillment Line Source Rel ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "FulfillmentLineSourceRel.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "FulfillmentLineSourceRel.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "FulfillmentLineSourceRel.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "FulfillmentLineSourceRel.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "FulfillmentLineSourceRel.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "FulfillmentLineSourceRel.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "FulfillmentLineSourceRel.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "FulfillmentLineSourceRel.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup FulfilmentOrderLineId {
+    apiName = "FulfillmentLineSourceRel.FulfilmentOrderLineId"
+    label = "Fulfillment Order Product ID"
+    _required = true
+    relationshipName = "FulfilmentOrderLine"
+  }
+  salesforce.Lookup SourceLineItemId {
+    apiName = "FulfillmentLineSourceRel.SourceLineItemId"
+    label = "Source Line Item ID"
+    relationshipName = "SourceLineItem"
+  }
+  salesforce.Picklist SourceType {
+    apiName = "FulfillmentLineSourceRel.SourceType"
+    label = "Source Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text UniqueIdentifier {
+    apiName = "FulfillmentLineSourceRel.UniqueIdentifier"
+    label = "Unique Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SourceItemIdentifier {
+    apiName = "FulfillmentLineSourceRel.SourceItemIdentifier"
+    label = "Source Item Identifier"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+}

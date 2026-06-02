@@ -1,0 +1,75 @@
+type salesforce.DocGenerationQueryResult {
+  salesforce.Lookup DocumentGenerationProcessId {
+    apiName = "DocGenerationQueryResult.DocumentGenerationProcessId"
+    label = "Document Generation Process ID"
+    relationshipName = "DocumentGenerationProcess"
+  }
+  salesforce.Lookup DocumentTemplateId {
+    apiName = "DocGenerationQueryResult.DocumentTemplateId"
+    label = "Document Template ID"
+    relationshipName = "DocumentTemplate"
+  }
+  salesforce.Text Name {
+    apiName = "DocGenerationQueryResult.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DocGenerationQueryResult.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ReportFolderId {
+    apiName = "DocGenerationQueryResult.ReportFolderId"
+    label = "Folder ID"
+    relationshipName = "ReportFolder"
+  }
+  salesforce.DateTime RunDateTime {
+    apiName = "DocGenerationQueryResult.RunDateTime"
+    label = "Run Datetime"
+    _required = true
+  }
+  serviceid Id {
+    apiName = "DocGenerationQueryResult.Id"
+    label = "Document Generation Query Result ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocGenerationQueryResult.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocGenerationQueryResult.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocGenerationQueryResult.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocGenerationQueryResult.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocGenerationQueryResult.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocGenerationQueryResult.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

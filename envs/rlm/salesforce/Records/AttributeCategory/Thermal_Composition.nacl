@@ -1,0 +1,5 @@
+salesforce.AttributeCategory Thermal_Composition@s {
+  Code = "TC009088"
+  Name = "Thermal Composition"
+  _alias = "Thermal Composition"
+}

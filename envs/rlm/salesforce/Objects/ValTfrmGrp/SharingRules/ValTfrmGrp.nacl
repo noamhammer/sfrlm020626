@@ -1,0 +1,7 @@
+salesforce.SharingRules ValTfrmGrp {
+  fullName = "ValTfrmGrp"
+  _parent = [
+    salesforce.ValTfrmGrp,
+  ]
+  _alias = "ValTfrmGrp"
+}

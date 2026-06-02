@@ -1,0 +1,16 @@
+salesforce.ListView UsageResourceBillingPolicy_All {
+  fullName = "UsageResourceBillingPolicy.All"
+  columns = [
+    salesforce.UsageResourceBillingPolicy.field.Name,
+    salesforce.UsageResourceBillingPolicy.field.Code,
+    salesforce.UsageResourceBillingPolicy.field.Status,
+    salesforce.UsageResourceBillingPolicy.field.UsageAccumulationMethod,
+    salesforce.UsageResourceBillingPolicy.field.UsageAccumulationPeriod,
+  ]
+  filterScope = "Everything"
+  label = "All Usage Aggregation Policies"
+  _parent = [
+    salesforce.UsageResourceBillingPolicy,
+  ]
+  _alias = "All Usage Aggregation Policies"
+}

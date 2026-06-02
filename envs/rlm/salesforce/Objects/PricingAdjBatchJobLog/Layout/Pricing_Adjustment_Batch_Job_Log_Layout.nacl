@@ -1,0 +1,114 @@
+salesforce.Layout PricingAdjBatchJobLog_Pricing_Adjustment_Batch_Job_Log_Layout@bsssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingAdjBatchJobLog.field.AdjustedValue
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.PricingAdjBatchJobId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.TargetRecord
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PricingAdjBatchJobLogDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.ErrorCode
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingAdjBatchJobLog.field.EffectiveFrom
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.ErrorMessage
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingAdjBatchJobLog.field.EffectiveTo
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJobLog.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PricingAdjBatchJobLog-Pricing Adjustment Batch Job Log Layout"
+  _parent = [
+    salesforce.PricingAdjBatchJobLog,
+  ]
+  _alias = "PricingAdjBatchJobLog-Pricing Adjustment Batch Job Log Layout"
+}

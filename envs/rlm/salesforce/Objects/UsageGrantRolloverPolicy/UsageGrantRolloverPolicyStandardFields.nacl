@@ -1,0 +1,80 @@
+type salesforce.UsageGrantRolloverPolicy {
+  salesforce.Text Code {
+    apiName = "UsageGrantRolloverPolicy.Code"
+    label = "Code"
+    _required = true
+    length = 80
+    unique = true
+    caseSensitive = true
+  }
+  salesforce.Checkbox IsRolloverAllowed {
+    apiName = "UsageGrantRolloverPolicy.IsRolloverAllowed"
+    label = "Rollover Allowed"
+    defaultValue = false
+  }
+  salesforce.Number MaximumRolloverCount {
+    apiName = "UsageGrantRolloverPolicy.MaximumRolloverCount"
+    label = "Maximum Rollover Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "UsageGrantRolloverPolicy.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox ShouldAllowRolloverExpiry {
+    apiName = "UsageGrantRolloverPolicy.ShouldAllowRolloverExpiry"
+    label = "Allow Rollover Expiry"
+    defaultValue = false
+  }
+  salesforce.Picklist Status {
+    apiName = "UsageGrantRolloverPolicy.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "UsageGrantRolloverPolicy.Id"
+    label = "Usage Grant Rollover Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageGrantRolloverPolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageGrantRolloverPolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageGrantRolloverPolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageGrantRolloverPolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageGrantRolloverPolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageGrantRolloverPolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

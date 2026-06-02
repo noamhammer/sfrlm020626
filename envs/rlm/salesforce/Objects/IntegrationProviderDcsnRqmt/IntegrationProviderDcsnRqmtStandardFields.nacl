@@ -1,0 +1,72 @@
+type salesforce.IntegrationProviderDcsnRqmt {
+  salesforce.Lookup IntegrationProviderDefId {
+    apiName = "IntegrationProviderDcsnRqmt.IntegrationProviderDefId"
+    label = "Integration Provider Definition ID"
+    _required = true
+    relationshipName = "IntegrationProviderDef"
+  }
+  salesforce.Text Name {
+    apiName = "IntegrationProviderDcsnRqmt.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist RelatedObject {
+    apiName = "IntegrationProviderDcsnRqmt.RelatedObject"
+    label = "Related Object"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup RunAsUserId {
+    apiName = "IntegrationProviderDcsnRqmt.RunAsUserId"
+    label = "User ID"
+    relationshipName = "RunAsUser"
+  }
+  serviceid Id {
+    apiName = "IntegrationProviderDcsnRqmt.Id"
+    label = "Integration Provider Decision Requirement ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "IntegrationProviderDcsnRqmt.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "IntegrationProviderDcsnRqmt.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "IntegrationProviderDcsnRqmt.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "IntegrationProviderDcsnRqmt.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "IntegrationProviderDcsnRqmt.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "IntegrationProviderDcsnRqmt.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "IntegrationProviderDcsnRqmt.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,59 @@
+salesforce.Layout OmniProcessAsmtQuestionVer_Omni_Process_Assessment_Question_Version_Layout@bsssss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.OmniProcessAsmtQuestionVer.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.OmniProcessAsmtQuestionVer.field.OmniProcessId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.OmniProcessAsmtQuestionVer.field.AssessmentQuestionVersionId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.OmniProcessAsmtQuestionVer.field.OmniProcessElementId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.OmniProcessAsmtQuestionVer.field.IsPrefill
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "OmniProcessAsmtQuestionVer-Omni Process Assessment Question Version Layout"
+  _parent = [
+    salesforce.OmniProcessAsmtQuestionVer,
+  ]
+  _alias = "OmniProcessAsmtQuestionVer-Omni Process Assessment Question Version Layout"
+}

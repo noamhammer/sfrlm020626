@@ -1,0 +1,7 @@
+salesforce.SharingRules GeneralLedgerAcctAsgntRule {
+  fullName = "GeneralLedgerAcctAsgntRule"
+  _parent = [
+    salesforce.GeneralLedgerAcctAsgntRule,
+  ]
+  _alias = "GeneralLedgerAcctAsgntRule"
+}

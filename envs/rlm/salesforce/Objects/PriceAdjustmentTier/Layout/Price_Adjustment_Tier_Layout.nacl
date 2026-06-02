@@ -1,0 +1,97 @@
+salesforce.Layout PriceAdjustmentTier_Price_Adjustment_Tier_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PriceAdjustmentTier Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PriceAdjustmentTier.field.PriceAdjustmentScheduleId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceAdjustmentTier.field.TierType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceAdjustmentTier.field.LowerBound
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentTier.field.EffectiveFrom
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentTier.field.ProductSellingModelId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentTier.field.Product2Id
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceAdjustmentTier.field.TierValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentTier.field.UpperBound
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentTier.field.EffectiveTo
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceAdjustmentTier.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PriceAdjustmentTier.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PriceAdjustmentTier-Price Adjustment Tier Layout"
+  _parent = [
+    salesforce.PriceAdjustmentTier,
+  ]
+  _alias = "PriceAdjustmentTier-Price Adjustment Tier Layout"
+}

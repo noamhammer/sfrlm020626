@@ -1,0 +1,63 @@
+salesforce.CustomApplication standard__IndustriesDfo {
+  actionOverrides = [
+    {
+      actionName = "View"
+      comment = "Action override created by Lightning App Builder during activation."
+      content = "Order_Record_Page1"
+      formFactor = "Large"
+      skipRecordTypeSelect = false
+      type = "Flexipage"
+      pageOrSobjectType = "Order"
+    },
+  ]
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Dynamic Revenue Orchestrator"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+    "standard-Product2",
+    "standard-Order",
+    "standard-Task",
+    "standard-FulfillmentWorkspace",
+    "standard-FulfillmentPlan",
+    "standard-ProductFulfillmentDecompRule",
+    "standard-ProductFulfillmentScenario",
+  ]
+  uiType = "Lightning"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-FulfillmentPlan"
+      },
+      {
+        tab = "standard-FulfillmentWorkspace"
+      },
+      {
+        tab = "standard-Order"
+      },
+      {
+        tab = "standard-Product2"
+      },
+      {
+        tab = "standard-ProductFulfillmentDecompRule"
+      },
+      {
+        tab = "standard-ProductFulfillmentScenario"
+      },
+      {
+        tab = "standard-Task"
+      },
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__IndustriesDfo"
+  _alias = "Dynamic Revenue Orchestrator (standard)"
+}

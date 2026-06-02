@@ -1,0 +1,9 @@
+salesforce.ListView BindingObjectRateAdjustment_All_BindingObjectRateAdjustments {
+  fullName = "BindingObjectRateAdjustment.All_BindingObjectRateAdjustments"
+  filterScope = "Everything"
+  label = "All Binding Object Rate Adjustments"
+  _parent = [
+    salesforce.BindingObjectRateAdjustment,
+  ]
+  _alias = "All Binding Object Rate Adjustments"
+}

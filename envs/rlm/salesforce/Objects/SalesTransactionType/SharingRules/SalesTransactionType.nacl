@@ -1,0 +1,7 @@
+salesforce.SharingRules SalesTransactionType {
+  fullName = "SalesTransactionType"
+  _parent = [
+    salesforce.SalesTransactionType,
+  ]
+  _alias = "SalesTransactionType"
+}

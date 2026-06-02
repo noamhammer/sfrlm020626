@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductConfigurationRule {
+  fullName = "ProductConfigurationRule"
+  _parent = [
+    salesforce.ProductConfigurationRule,
+  ]
+  _alias = "ProductConfigurationRule"
+}

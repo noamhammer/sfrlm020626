@@ -1,0 +1,108 @@
+type salesforce.LegalEntyAccountingPeriod {
+  salesforce.Lookup AccountingPeriodId {
+    apiName = "LegalEntyAccountingPeriod.AccountingPeriodId"
+    label = "Accounting Period ID"
+    relationshipName = "AccountingPeriod"
+  }
+  salesforce.Picklist ClosureStage {
+    apiName = "LegalEntyAccountingPeriod.ClosureStage"
+    label = "Closure Stage"
+    restricted = true
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "LegalEntyAccountingPeriod.LegalEntityId"
+    label = "Legal Entity ID"
+    _required = true
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Text Name {
+    apiName = "LegalEntyAccountingPeriod.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "LegalEntyAccountingPeriod.Status"
+    inlineHelpText = "Use the Close Legal Entity Accounting Period and Reopen Legal Entity Accounting Period actions to update the status. Manually updating the status in this field can result in inaccuracies."
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Currency TotalAssetsAmount {
+    apiName = "LegalEntyAccountingPeriod.TotalAssetsAmount"
+    label = "Total Assets Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalEquitiesAmount {
+    apiName = "LegalEntyAccountingPeriod.TotalEquitiesAmount"
+    label = "Total Equities Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalExpensesAmount {
+    apiName = "LegalEntyAccountingPeriod.TotalExpensesAmount"
+    label = "Total Expenses Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalLiabilitiesAmount {
+    apiName = "LegalEntyAccountingPeriod.TotalLiabilitiesAmount"
+    label = "Total Liabilities Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalRevenueAmount {
+    apiName = "LegalEntyAccountingPeriod.TotalRevenueAmount"
+    label = "Total Revenue Amount"
+    scale = 2
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "LegalEntyAccountingPeriod.Id"
+    label = "Legal Entity Accounting Period ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "LegalEntyAccountingPeriod.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "LegalEntyAccountingPeriod.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "LegalEntyAccountingPeriod.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "LegalEntyAccountingPeriod.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "LegalEntyAccountingPeriod.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "LegalEntyAccountingPeriod.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "LegalEntyAccountingPeriod.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,13 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEqbEAH" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Thermal_Composition@s
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Powder_Weight@s
+  AttributeNameOverride = "Powder Weight"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Powder Weight"
+  ProductClassificationId = salesforce.ProductClassification.instance.TCM0091A42
+  Status = "Active"
+  _alias = "Powder Weight"
+}

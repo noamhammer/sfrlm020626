@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Price_Book_Entry_Decision_Table_Default {
+  decisionTableName = "Price_Book_Entry_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "PricebookEntry"
+  fullName = "Price_Book_Entry_Decision_Table_Default"
+  _alias = "Price_Book_Entry_Decision_Table_Default"
+}

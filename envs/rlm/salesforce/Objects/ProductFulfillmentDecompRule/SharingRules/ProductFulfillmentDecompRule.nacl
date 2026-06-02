@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductFulfillmentDecompRule {
+  fullName = "ProductFulfillmentDecompRule"
+  _parent = [
+    salesforce.ProductFulfillmentDecompRule,
+  ]
+  _alias = "ProductFulfillmentDecompRule"
+}

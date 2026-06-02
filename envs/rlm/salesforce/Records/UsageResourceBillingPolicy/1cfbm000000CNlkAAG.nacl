@@ -1,0 +1,8 @@
+salesforce.UsageResourceBillingPolicy "1cfbm000000CNlkAAG" {
+  Code = "Energy_Sum"
+  Name = "Energy Sum"
+  Status = "Active"
+  UsageAccumulationMethod = "Sum"
+  UsageAccumulationPeriod = "Monthly"
+  _alias = "Energy Sum"
+}

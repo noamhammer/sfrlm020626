@@ -1,0 +1,7 @@
+salesforce.SharingRules Obligation {
+  fullName = "Obligation"
+  _parent = [
+    salesforce.Obligation,
+  ]
+  _alias = "Obligation"
+}

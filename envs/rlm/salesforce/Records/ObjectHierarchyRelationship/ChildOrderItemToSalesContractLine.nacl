@@ -1,0 +1,40 @@
+salesforce.ObjectHierarchyRelationship ChildOrderItemToSalesContractLine {
+  mappingType = "ChildToChild"
+  masterLabel = "ObjectHierarchyRelationship"
+  outputPntRelationshipFieldName = "Contract"
+  parentObjectMapping = {
+    inputObject = salesforce.OrderItem
+    mappingFields = [
+      {
+        inputField = salesforce.OrderItem.field.Description
+        outputField = salesforce.SalesContractLine.field.Name
+      },
+      {
+        inputField = salesforce.OrderItem.field.EndDate
+        outputField = salesforce.SalesContractLine.field.EffectiveEndDateTime
+      },
+      {
+        inputField = salesforce.OrderItem.field.Quantity
+        outputField = salesforce.SalesContractLine.field.Quantity
+      },
+      {
+        inputField = salesforce.OrderItem.field.ServiceDate
+        outputField = salesforce.SalesContractLine.field.EffectiveStartDateTime
+      },
+      {
+        inputField = salesforce.OrderItem.field.TotalPrice
+        outputField = salesforce.SalesContractLine.field.TotalPrice
+      },
+      {
+        inputField = salesforce.OrderItem.field.UnitPrice
+        outputField = salesforce.SalesContractLine.field.UnitPrice
+      },
+    ]
+    outputObject = salesforce.SalesContractLine
+  }
+  parentRecord = salesforce.ObjectHierarchyRelationship.instance.ParentOrdertoParentContract
+  parentRelationshipFieldName = "Order"
+  usageType = "CLMFieldMapping"
+  fullName = "ChildOrderItemToSalesContractLine"
+  _alias = "ChildOrderItemToSalesContractLine"
+}

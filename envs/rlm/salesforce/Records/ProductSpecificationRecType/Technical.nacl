@@ -1,0 +1,8 @@
+salesforce.ProductSpecificationRecType Technical {
+  isCommercial = false
+  masterLabel = "Technical"
+  productSpecificationType = salesforce.ProductSpecificationType.instance.Technical
+  recordType = salesforce.RecordType.instance.Product2_Technical
+  fullName = "Technical"
+  _alias = "Technical"
+}

@@ -1,0 +1,9 @@
+salesforce.ListView InvoiceAddressGroup_mine {
+  fullName = "InvoiceAddressGroup.mine"
+  filterScope = "Mine"
+  label = "My Invoice Address Groups"
+  _parent = [
+    salesforce.InvoiceAddressGroup,
+  ]
+  _alias = "My Invoice Address Groups"
+}

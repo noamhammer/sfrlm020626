@@ -1,0 +1,227 @@
+type salesforce.OmniProcess {
+  salesforce.Picklist Language {
+    apiName = "OmniProcess.Language"
+    label = "Language"
+    restricted = false
+  }
+  salesforce.Picklist SubType {
+    apiName = "OmniProcess.SubType"
+    label = "Sub Type"
+    restricted = false
+  }
+  salesforce.Picklist Type {
+    apiName = "OmniProcess.Type"
+    label = "Type"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "OmniProcess.Id"
+    label = "Omni Process ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniProcess.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniProcess.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniProcess.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniProcess.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniProcess.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniProcess.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniProcess.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniProcess.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text Description {
+    apiName = "OmniProcess.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text RequiredPermission {
+    apiName = "OmniProcess.RequiredPermission"
+    label = "Required Permission"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea ElementTypeComponentMapping {
+    apiName = "OmniProcess.ElementTypeComponentMapping"
+    label = "Element Type Component Mapping"
+    length = 131072
+  }
+  salesforce.LongTextArea CustomJavaScript {
+    apiName = "OmniProcess.CustomJavaScript"
+    label = "Custom JavaScript"
+    length = 131072
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "OmniProcess.IsActive"
+    label = "Active"
+    defaultValue = false
+    inlineHelpText = "Please do not manually modify this field."
+  }
+  salesforce.Checkbox IsMetadataCacheDisabled {
+    apiName = "OmniProcess.IsMetadataCacheDisabled"
+    label = "Disable Metadata Cache"
+    defaultValue = false
+  }
+  salesforce.Picklist ResponseCacheType {
+    apiName = "OmniProcess.ResponseCacheType"
+    label = "Response Cache Type"
+    restricted = true
+  }
+  salesforce.Checkbox IsIntegrationProcedure {
+    apiName = "OmniProcess.IsIntegrationProcedure"
+    label = "Integration Procedure"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsOmniScriptEmbeddable {
+    apiName = "OmniProcess.IsOmniScriptEmbeddable"
+    label = "OmniScript Embeddable"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsWebCompEnabled {
+    apiName = "OmniProcess.IsWebCompEnabled"
+    label = "Web Component Enabled"
+    defaultValue = false
+  }
+  salesforce.Text OmniProcessKey {
+    apiName = "OmniProcess.OmniProcessKey"
+    label = "Omni Process Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea PropertySetConfig {
+    apiName = "OmniProcess.PropertySetConfig"
+    label = "Property Set Configuration"
+    length = 32768
+  }
+  salesforce.LongTextArea CustomHtmlTemplates {
+    apiName = "OmniProcess.CustomHtmlTemplates"
+    label = "Custom HTML Templates"
+    length = 131072
+  }
+  salesforce.Number VersionNumber {
+    apiName = "OmniProcess.VersionNumber"
+    label = "Version Number"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Text LastPreviewPage {
+    apiName = "OmniProcess.LastPreviewPage"
+    label = "Last Preview Page"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text WebComponentKey {
+    apiName = "OmniProcess.WebComponentKey"
+    label = "Web Component Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsTestProcedure {
+    apiName = "OmniProcess.IsTestProcedure"
+    label = "Test Procedure"
+    defaultValue = false
+  }
+  salesforce.Picklist OmniProcessType {
+    apiName = "OmniProcess.OmniProcessType"
+    label = "Omni Process Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text DesignerCustomizationType {
+    apiName = "OmniProcess.DesignerCustomizationType"
+    label = "Designer Customization Type"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text UniqueName {
+    apiName = "OmniProcess.UniqueName"
+    label = "Unique Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Namespace {
+    apiName = "OmniProcess.Namespace"
+    label = "Namespace"
+    length = 15
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text OverrideKey {
+    apiName = "OmniProcess.OverrideKey"
+    label = "Override Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist DiscoveryFrameworkUsageType {
+    apiName = "OmniProcess.DiscoveryFrameworkUsageType"
+    label = "Discovery Framework Usage Type"
+    restricted = true
+  }
+  salesforce.Checkbox IsManagedUsingStdDesigner {
+    apiName = "OmniProcess.IsManagedUsingStdDesigner"
+    label = "Managed Using Standard Designer"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsIntegProcdSignatureAvl {
+    apiName = "OmniProcess.IsIntegProcdSignatureAvl"
+    label = "Integration Procedure Signature Available"
+    defaultValue = false
+  }
+  salesforce.LongTextArea IntegrationProcedureInput {
+    apiName = "OmniProcess.IntegrationProcedureInput"
+    label = "Integration Procedure Input"
+    length = 32000
+  }
+  salesforce.LongTextArea IntegrationProcedureOutput {
+    apiName = "OmniProcess.IntegrationProcedureOutput"
+    label = "Integration Procedure Output"
+    length = 32000
+  }
+}

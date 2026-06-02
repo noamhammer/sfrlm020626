@@ -1,0 +1,135 @@
+salesforce.Layout Assessment_Assessment_Layout@bs {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.Assessment.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.ContactId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.Assessment.field.AssessmentStatus
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.EffectiveDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.ResponseContextId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.OwnerId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.OmniProcessId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.AccountId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.CaseId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.AssessmentRating
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.ExpirationDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.Assessment.field.Type
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "TASK.STATUS",
+        "TASK.PRIORITY",
+        "CORE.USERS.FULL_NAME",
+      ]
+      relatedList = "RelatedActivityList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "CORE.USERS.FULL_NAME",
+        "TASK.LAST_UPDATE",
+      ]
+      relatedList = "RelatedHistoryList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+    {
+      fields = [
+        "Name",
+        "AssessmentQuestion",
+        "ResponseText",
+        "ResponseValue",
+      ]
+      relatedList = "AssessmentQuestionResponses"
+    },
+    {
+      fields = [
+        "Name",
+        "Signee",
+        "SignedBy",
+        "SignedInitial",
+        "Place",
+        "DateTime",
+      ]
+      relatedList = "AssessmentSignatures"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "Assessment-Assessment Layout"
+  _parent = [
+    salesforce.Assessment,
+  ]
+  _alias = "Assessment-Assessment Layout"
+}

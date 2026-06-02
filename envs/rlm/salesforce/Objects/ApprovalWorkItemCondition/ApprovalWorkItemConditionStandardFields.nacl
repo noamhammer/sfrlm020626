@@ -1,0 +1,92 @@
+type salesforce.ApprovalWorkItemCondition {
+  salesforce.MasterDetail ApprovalWorkItemCriteriaId {
+    apiName = "ApprovalWorkItemCondition.ApprovalWorkItemCriteriaId"
+    label = "Approval Work Item Criteria ID"
+    _required = true
+    relationshipName = "ApprovalWorkItemCriteria"
+  }
+  salesforce.Number ConditionSequencePosition {
+    apiName = "ApprovalWorkItemCondition.ConditionSequencePosition"
+    label = "Condition Sequence Position"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Checkbox HasEvaluationSucceeded {
+    apiName = "ApprovalWorkItemCondition.HasEvaluationSucceeded"
+    label = "Evaluation Succeeded"
+    defaultValue = false
+  }
+  salesforce.Unknown IsConditionExcluded {
+    apiName = "ApprovalWorkItemCondition.IsConditionExcluded"
+  }
+  salesforce.LongTextArea LeftValue {
+    apiName = "ApprovalWorkItemCondition.LeftValue"
+    label = "Left Value"
+    length = 131072
+  }
+  salesforce.Picklist LeftValueDataType {
+    apiName = "ApprovalWorkItemCondition.LeftValueDataType"
+    label = "Left Value Data Type"
+    restricted = true
+  }
+  salesforce.Picklist OperatorType {
+    apiName = "ApprovalWorkItemCondition.OperatorType"
+    label = "Operator Type"
+    restricted = true
+  }
+  salesforce.LongTextArea RightValue {
+    apiName = "ApprovalWorkItemCondition.RightValue"
+    label = "Right Value"
+    length = 131072
+  }
+  salesforce.Picklist RightValueDataType {
+    apiName = "ApprovalWorkItemCondition.RightValueDataType"
+    label = "Right Value Data Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ApprovalWorkItemCondition.Id"
+    label = "Approval Work Item Condition ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApprovalWorkItemCondition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ApprovalWorkItemCondition.Name"
+    label = "Approval Work Item Condition Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApprovalWorkItemCondition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApprovalWorkItemCondition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApprovalWorkItemCondition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApprovalWorkItemCondition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApprovalWorkItemCondition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

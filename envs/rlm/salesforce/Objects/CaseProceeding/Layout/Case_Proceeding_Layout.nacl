@@ -1,0 +1,168 @@
+salesforce.Layout CaseProceeding_Case_Proceeding_Layout@bss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "CaseProceedingDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.CaseProceeding.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.Description
+            },
+            {
+              behavior = "Required"
+              field = salesforce.CaseProceeding.field.Type
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.ExternalIdentifier
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.StartDateTime
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.CaseProceeding.field.CaseId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.CaseFilingDateTime
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.SubType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.AddressId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.RelatedCaseProceedingId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.ExternalCaseIdentifier
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.EndDateTime
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceeding.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceeding.field.LastModifiedById
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.CaseProceeding.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceeding.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.CaseProceeding.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "CORE.USERS.FULL_NAME",
+        "TASK.LAST_UPDATE",
+      ]
+      relatedList = "RelatedHistoryList"
+    },
+    {
+      fields = [
+        "TASK.SUBJECT",
+        "TASK.WHO_NAME",
+        "ACTIVITY.TASK",
+        "TASK.DUE_DATE",
+        "TASK.STATUS",
+        "TASK.PRIORITY",
+        "CORE.USERS.FULL_NAME",
+      ]
+      relatedList = "RelatedActivityList"
+    },
+    {
+      fields = [
+        "Name",
+        "Participant",
+        "Role",
+        "Status",
+      ]
+      relatedList = "CaseProceedingParticipant"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "CaseProceeding-Case Proceeding Layout"
+  _parent = [
+    salesforce.CaseProceeding,
+  ]
+  _alias = "CaseProceeding-Case Proceeding Layout"
+}

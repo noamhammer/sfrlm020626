@@ -1,0 +1,121 @@
+salesforce.Layout UsageResource_Usage_Resource_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UsageResource.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageResource.field.Code
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageResource.field.Category
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UsageResource.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResource.field.UnitOfMeasureClassId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResource.field.DefaultUnitOfMeasureId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "UsageDefinitionAndPolicies"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResource.field.UsageDefinitionProductId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UsageResource.field.UsageResourceBillingPolicyId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResource.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResource.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResource.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UsageResource.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "UsageResource-Usage Resource Layout"
+  _parent = [
+    salesforce.UsageResource,
+  ]
+  _alias = "UsageResource-Usage Resource Layout"
+}

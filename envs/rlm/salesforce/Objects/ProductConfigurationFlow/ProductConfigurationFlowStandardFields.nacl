@@ -1,0 +1,69 @@
+type salesforce.ProductConfigurationFlow {
+  salesforce.Text FlowIdentifier {
+    apiName = "ProductConfigurationFlow.FlowIdentifier"
+    label = "Flow Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsDefault {
+    apiName = "ProductConfigurationFlow.IsDefault"
+    label = "Default"
+    defaultValue = false
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductConfigurationFlow.Status"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductConfigurationFlow.Id"
+    label = "Product Configuration Flow ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductConfigurationFlow.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductConfigurationFlow.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductConfigurationFlow.Name"
+    label = "Product Configuration Flow Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductConfigurationFlow.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductConfigurationFlow.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductConfigurationFlow.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductConfigurationFlow.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductConfigurationFlow.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

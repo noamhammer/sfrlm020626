@@ -1,0 +1,92 @@
+salesforce.Layout FulfillmentLineRel_Fulfillment_Order_Line_Relationship_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FulfillmentLineRelationshipLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "Name"
+            },
+            {
+              behavior = "Required"
+              field = "FulfillmentOrderId"
+            },
+            {
+              behavior = "Required"
+              field = "ProductRelationshipTypeId"
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "MainFulfillmentOrderLineRelationshipLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "MainFulfillmentOrderItemId"
+            },
+            {
+              behavior = "Required"
+              field = "MainFulfillOrderItemRole"
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "AssociatedFulfillmentOrderLineRelationshipLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "AssociatedFulfillOrderItemId"
+            },
+            {
+              behavior = "Required"
+              field = "AssociatedLineRole"
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentLineRel-Fulfillment Order Line Relationship Layout"
+  _alias = "FulfillmentLineRel-Fulfillment Order Line Relationship Layout"
+}

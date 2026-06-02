@@ -1,0 +1,78 @@
+type salesforce.ProdtAttrMappedScope {
+  salesforce.Lookup AssocProdtAttrId {
+    apiName = "ProdtAttrMappedScope.AssocProdtAttrId"
+    label = " ID"
+    _required = true
+    relationshipName = "AssocProdtAttr"
+  }
+  salesforce.Unknown IsSubcoverage {
+    apiName = "ProdtAttrMappedScope.IsSubcoverage"
+  }
+  salesforce.Text Name {
+    apiName = "ProdtAttrMappedScope.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProdtAttrMappedScope.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentMappedScopeId {
+    apiName = "ProdtAttrMappedScope.ParentMappedScopeId"
+    label = "Product Attribute Mapped Scope ID"
+    relationshipName = "ParentMappedScope"
+  }
+  salesforce.Lookup ProdtAttrScopeId {
+    apiName = "ProdtAttrMappedScope.ProdtAttrScopeId"
+    label = "ProdtAttrScope ID"
+    _required = true
+    relationshipName = "ProdtAttrScope"
+  }
+  salesforce.Unknown SubcoverageName {
+    apiName = "ProdtAttrMappedScope.SubcoverageName"
+  }
+  serviceid Id {
+    apiName = "ProdtAttrMappedScope.Id"
+    label = "Product Attribute Mapped Scope ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProdtAttrMappedScope.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProdtAttrMappedScope.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProdtAttrMappedScope.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProdtAttrMappedScope.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProdtAttrMappedScope.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProdtAttrMappedScope.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

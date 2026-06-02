@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Contract_Pricing_Entries_Decision_Table_Default {
+  decisionTableName = "Contract_Pricing_Entries_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "ContractItemPrice"
+  fullName = "Contract_Pricing_Entries_Decision_Table_Default"
+  _alias = "Contract_Pricing_Entries_Decision_Table_Default"
+}

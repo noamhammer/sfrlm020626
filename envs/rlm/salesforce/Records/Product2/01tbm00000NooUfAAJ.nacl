@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUfAAJ" {
+  BasedOnId = salesforce.ProductClassification.instance.TCM0091A4
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Zion Thermal Compound is custom made with pure aluminium powder"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Zion Thermal Compound"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  Type = "Bundle"
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07KEAS
+  IsArchived = false
+  _alias = "Zion Thermal Compound"
+}

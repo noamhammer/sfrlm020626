@@ -1,0 +1,23 @@
+salesforce.Product2 "01tbm00000NooUcAAJ" {
+  BasedOnId = salesforce.ProductClassification.instance.TIM0001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = '''
+Bundle Composition:
+Glycol-based (propylene glycol).
+Contains corrosion inhibitors to protect system components.
+Infused with dye for visibility and system monitoring.
+'''
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Thermal Compound Bundle"
+  ProductCode = "DCB09878907890"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  Type = "Bundle"
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07LEAS
+  IsArchived = false
+  _alias = "DCB09878907890 Thermal Compound Bundle"
+}

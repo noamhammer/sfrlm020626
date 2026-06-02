@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUQAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.CS001
+  BillingPolicyId = salesforce.BillingPolicy.instance.missing_1BPbm0000003IzhGAE
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Family = "Service"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Cloud Storage"
+  ProductCode = "CS001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "CS001 Service Cloud Storage"
+}

@@ -1,0 +1,124 @@
+salesforce.Layout PriceAdjustmentSchedule_Price_Adjustment_Schedule_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PriceAdjustmentSchedule Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PriceAdjustmentSchedule.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentSchedule.field.IsActive
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentSchedule.field.Description
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceAdjustmentSchedule.field.AdjustmentMethod
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentSchedule.field.Pricebook2Id
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentSchedule.field.EffectiveFrom
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PriceAdjustmentSchedule.field.EffectiveTo
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PriceAdjustmentSchedule.field.ScheduleType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "Product",
+        "AdjustmentType",
+        "AdjustmentValue",
+        "ParentProduct",
+        "RootBundle",
+        "ProductSellingModel",
+      ]
+      relatedList = "BundleBasedAdjustmentRelatedList"
+    },
+    {
+      fields = [
+        "LowerBound",
+        "UpperBound",
+        "TierType",
+        "TierValue",
+        "EffectiveFrom",
+        "EffectiveTo",
+        "Product2",
+        "ProductSellingModel",
+      ]
+      relatedList = "PriceAdjustmentTier"
+    },
+    {
+      fields = [
+        "Name",
+        "ProductSellingModel",
+        "AdjustmentType",
+        "AdjustmentValue",
+        "Product",
+        "EffectiveFrom",
+        "EffectiveTo",
+      ]
+      relatedList = "AttributeBasedAdjustmentRelatedList"
+    },
+    {
+      fields = [
+        "PricebookName",
+        "ProductName",
+        "ProductSellingModel",
+        "ProductCode",
+        "UnitPrice",
+        "IsActive",
+      ]
+      relatedList = "RelatedPricebookEntrySchedule"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hO9000003Id4P"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "PriceAdjustmentSchedule-Price Adjustment Schedule Layout"
+  _parent = [
+    salesforce.PriceAdjustmentSchedule,
+  ]
+  _alias = "PriceAdjustmentSchedule-Price Adjustment Schedule Layout"
+}

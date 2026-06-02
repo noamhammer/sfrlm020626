@@ -1,0 +1,9 @@
+salesforce.ListView TaxPolicy_mine {
+  fullName = "TaxPolicy.mine"
+  filterScope = "Mine"
+  label = "My Tax Policies"
+  _parent = [
+    salesforce.TaxPolicy,
+  ]
+  _alias = "My Tax Policies"
+}

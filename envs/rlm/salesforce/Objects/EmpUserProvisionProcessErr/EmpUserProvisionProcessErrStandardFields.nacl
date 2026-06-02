@@ -1,0 +1,71 @@
+type salesforce.EmpUserProvisionProcessErr {
+  serviceid Id {
+    apiName = "EmpUserProvisionProcessErr.Id"
+    label = "Employee User Provisioning Process Error ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "EmpUserProvisionProcessErr.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "EmpUserProvisionProcessErr.Name"
+    label = "Process Item Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "EmpUserProvisionProcessErr.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "EmpUserProvisionProcessErr.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "EmpUserProvisionProcessErr.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "EmpUserProvisionProcessErr.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "EmpUserProvisionProcessErr.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProvisioningProcessId {
+    apiName = "EmpUserProvisionProcessErr.ProvisioningProcessId"
+    label = "Employee User Provisioning Process ID"
+    _required = true
+    relationshipName = "ProvisioningProcess"
+  }
+  salesforce.Text ErrorCode {
+    apiName = "EmpUserProvisionProcessErr.ErrorCode"
+    label = "Error Code"
+    length = 32
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ErrorMessage {
+    apiName = "EmpUserProvisionProcessErr.ErrorMessage"
+    label = "Error Message"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup AccountId {
+    apiName = "EmpUserProvisionProcessErr.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+}

@@ -1,0 +1,108 @@
+salesforce.Layout ProductUsageResourcePolicy_Product_Usage_Resource_Policy_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResourcePolicy.field.ProductUsageResourcePolicyNum
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductUsageResourcePolicy.field.ProductUsageResourceId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageResourcePolicy.field.RatingFrequencyPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageResourcePolicy.field.UsageCommitmentPolicyId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageResourcePolicy.field.ProductSellingModelId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageResourcePolicy.field.UsageAggregationPolicyId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductUsageResourcePolicy.field.UsageOveragePolicyId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResourcePolicy.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResourcePolicy.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResourcePolicy.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductUsageResourcePolicy.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductUsageResourcePolicy-Product Usage Resource Policy Layout"
+  _parent = [
+    salesforce.ProductUsageResourcePolicy,
+  ]
+  _alias = "ProductUsageResourcePolicy-Product Usage Resource Policy Layout"
+}

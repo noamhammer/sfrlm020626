@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkX5GAK" {
+  Category = "Usage"
+  Code = "CS005"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07CEAS
+  Name = "Access Logs"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.COUNT003
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNldAAG
+  _alias = "Access Logs"
+}

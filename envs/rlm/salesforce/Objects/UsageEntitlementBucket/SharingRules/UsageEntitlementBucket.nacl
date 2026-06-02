@@ -1,0 +1,7 @@
+salesforce.SharingRules UsageEntitlementBucket {
+  fullName = "UsageEntitlementBucket"
+  _parent = [
+    salesforce.UsageEntitlementBucket,
+  ]
+  _alias = "UsageEntitlementBucket"
+}

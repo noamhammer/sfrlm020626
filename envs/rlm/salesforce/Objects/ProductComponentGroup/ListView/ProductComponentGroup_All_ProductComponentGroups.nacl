@@ -1,0 +1,9 @@
+salesforce.ListView ProductComponentGroup_All_ProductComponentGroups {
+  fullName = "ProductComponentGroup.All_ProductComponentGroups"
+  filterScope = "Everything"
+  label = "allProductComponentGroups"
+  _parent = [
+    salesforce.ProductComponentGroup,
+  ]
+  _alias = "allProductComponentGroups"
+}

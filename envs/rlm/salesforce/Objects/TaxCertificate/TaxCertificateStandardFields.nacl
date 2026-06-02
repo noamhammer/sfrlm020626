@@ -1,0 +1,35 @@
+type salesforce.TaxCertificate {
+  salesforce.Lookup AccountId {
+    apiName = "TaxCertificate.AccountId"
+  }
+  salesforce.Unknown CertificateNumber {
+    apiName = "TaxCertificate.CertificateNumber"
+  }
+  salesforce.Picklist CertificateType {
+    apiName = "TaxCertificate.CertificateType"
+  }
+  salesforce.Unknown Description {
+    apiName = "TaxCertificate.Description"
+  }
+  salesforce.Unknown EffectiveDate {
+    apiName = "TaxCertificate.EffectiveDate"
+  }
+  salesforce.Unknown ExpirationDate {
+    apiName = "TaxCertificate.ExpirationDate"
+  }
+  salesforce.Unknown ExternalReferenceNumber {
+    apiName = "TaxCertificate.ExternalReferenceNumber"
+  }
+  salesforce.Unknown IssueDate {
+    apiName = "TaxCertificate.IssueDate"
+  }
+  salesforce.Unknown IssuingAuthority {
+    apiName = "TaxCertificate.IssuingAuthority"
+  }
+  salesforce.Unknown Status {
+    apiName = "TaxCertificate.Status"
+  }
+  salesforce.Unknown UsageType {
+    apiName = "TaxCertificate.UsageType"
+  }
+}

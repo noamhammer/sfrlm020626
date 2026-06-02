@@ -1,0 +1,92 @@
+salesforce.DecisionTable Product_Disqualification {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5 AND 6"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "ParentProductId"
+      fieldPath = "ParentProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveFromDate"
+      fieldPath = "EffectiveFromDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RootProductId"
+      fieldPath = "RootProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 6
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "EffectiveToDate"
+      fieldPath = "EffectiveToDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "LessThan"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "ProductId"
+      fieldPath = "ProductId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 5
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "IsDisqualified"
+      fieldPath = "IsDisqualified"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "Industry__c"
+      fieldPath = "Industry__c"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+  ]
+  description = "This decision table is to process Product Disqualification Rules"
+  doesConsiderNullValue = true
+  filterResultBy = "OutputOrder"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Product Disqualification"
+  sourceObject = "ProductDisqualification"
+  status = "Active"
+  type = "LowVolume"
+  usageType = "ProductQualification"
+  fullName = "Product_Disqualification"
+  _generated_dependencies = [
+    {
+      reference = salesforce.ProductDisqualification.field.Industry__c
+    },
+  ]
+  _alias = "Product_Disqualification"
+}

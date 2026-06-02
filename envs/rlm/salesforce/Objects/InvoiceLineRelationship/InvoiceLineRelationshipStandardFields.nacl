@@ -1,0 +1,86 @@
+type salesforce.InvoiceLineRelationship {
+  salesforce.Lookup AssociatedInvoiceLineId {
+    apiName = "InvoiceLineRelationship.AssociatedInvoiceLineId"
+    label = "Invoice Line ID"
+    _required = true
+    relationshipName = "AssociatedInvoiceLine"
+  }
+  salesforce.Picklist AssociatedInvoiceLinePricing {
+    apiName = "InvoiceLineRelationship.AssociatedInvoiceLinePricing"
+    label = "Associated Invoice Line Pricing"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist AssociatedInvoiceLineRole {
+    apiName = "InvoiceLineRelationship.AssociatedInvoiceLineRole"
+    label = "Associated Invoice Line Role"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup InvoiceId {
+    apiName = "InvoiceLineRelationship.InvoiceId"
+    label = "Invoice ID"
+    relationshipName = "Invoice"
+  }
+  salesforce.MasterDetail MainInvoiceLineId {
+    apiName = "InvoiceLineRelationship.MainInvoiceLineId"
+    label = "Invoice Line ID"
+    _required = true
+    relationshipName = "MainInvoiceLine"
+  }
+  salesforce.Picklist MainInvoiceLineRole {
+    apiName = "InvoiceLineRelationship.MainInvoiceLineRole"
+    label = "Main Invoice Line Role"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup ProductRelationshipTypeId {
+    apiName = "InvoiceLineRelationship.ProductRelationshipTypeId"
+    label = "Product Relationship Type ID"
+    relationshipName = "ProductRelationshipType"
+  }
+  serviceid Id {
+    apiName = "InvoiceLineRelationship.Id"
+    label = "Invoice Line Relationship ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "InvoiceLineRelationship.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "InvoiceLineRelationship.Name"
+    label = "Invoice Line Relationship Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "InvoiceLineRelationship.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "InvoiceLineRelationship.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "InvoiceLineRelationship.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "InvoiceLineRelationship.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "InvoiceLineRelationship.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

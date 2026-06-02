@@ -1,0 +1,65 @@
+type salesforce.ProfileSkill {
+  salesforce.LongTextArea Description {
+    apiName = "ProfileSkill.Description"
+    label = "Skill Description"
+    length = 4000
+  }
+  salesforce.Text Name {
+    apiName = "ProfileSkill.Name"
+    label = "Skill Name"
+    _required = true
+    length = 99
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Summary UserCount {
+    apiName = "ProfileSkill.UserCount"
+    label = "People With Skill"
+    precision = 9
+  }
+  serviceid Id {
+    apiName = "ProfileSkill.Id"
+    label = "Skill ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProfileSkill.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProfileSkill.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProfileSkill.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProfileSkill.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProfileSkill.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProfileSkill.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProfileSkill.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

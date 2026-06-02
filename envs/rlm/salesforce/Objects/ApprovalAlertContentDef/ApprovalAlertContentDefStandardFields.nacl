@@ -1,0 +1,17 @@
+type salesforce.ApprovalAlertContentDef {
+  salesforce.Unknown ApprovalFlowApiName {
+    apiName = "ApprovalAlertContentDef.ApprovalFlowApiName"
+  }
+  salesforce.Unknown ApprovalStepApiName {
+    apiName = "ApprovalAlertContentDef.ApprovalStepApiName"
+  }
+  salesforce.Lookup EmailTemplateId {
+    apiName = "ApprovalAlertContentDef.EmailTemplateId"
+  }
+  salesforce.Unknown Name {
+    apiName = "ApprovalAlertContentDef.Name"
+  }
+  salesforce.Unknown NotificationReason {
+    apiName = "ApprovalAlertContentDef.NotificationReason"
+  }
+}

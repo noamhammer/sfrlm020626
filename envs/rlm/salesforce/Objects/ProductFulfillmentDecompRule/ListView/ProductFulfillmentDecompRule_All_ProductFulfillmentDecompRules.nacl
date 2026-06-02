@@ -1,0 +1,9 @@
+salesforce.ListView ProductFulfillmentDecompRule_All_ProductFulfillmentDecompRules {
+  fullName = "ProductFulfillmentDecompRule.All_ProductFulfillmentDecompRules"
+  filterScope = "Everything"
+  label = "AllProductFulfillmentDecompRules"
+  _parent = [
+    salesforce.ProductFulfillmentDecompRule,
+  ]
+  _alias = "AllProductFulfillmentDecompRules"
+}

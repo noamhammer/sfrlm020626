@@ -1,0 +1,28 @@
+salesforce.IntegrationProviderDef TrackDeliveryAsync {
+  active = true
+  apexClass = salesforce.ApexClass.instance.DeliveryTrackingService
+  description = "async apex interface to track delivery status"
+  developerName = "TrackDeliveryAsync"
+  integrationProviderAttributes = [
+    {
+      dataType = "String"
+      developerName = "Named_Credential"
+      label = "Named Credential"
+      required = true
+      stringValue = "LogisticsSystemNC"
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "Integer"
+      developerName = "TimeoutMs"
+      integerValue = 10000
+      label = "Timeout (ms)"
+      required = true
+      trueOrFalseValue = false
+    },
+  ]
+  providerLabel = "TrackDeliveryAsync"
+  type = "Apex"
+  fullName = "TrackDeliveryAsync"
+  _alias = "TrackDeliveryAsync"
+}

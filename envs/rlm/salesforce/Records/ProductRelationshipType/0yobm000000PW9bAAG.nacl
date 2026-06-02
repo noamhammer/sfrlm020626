@@ -1,0 +1,6 @@
+salesforce.ProductRelationshipType "0yobm000000PW9bAAG" {
+  AssociatedProductRoleCat = "SetComponent"
+  MainProductRoleCat = "Set"
+  Name = "Set to Set Component Relationship"
+  _alias = "Set to Set Component Relationship"
+}

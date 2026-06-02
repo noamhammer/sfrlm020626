@@ -1,0 +1,56 @@
+type salesforce.CreditMemoAddressGroup {
+  salesforce.MasterDetail CreditMemoId {
+    apiName = "CreditMemoAddressGroup.CreditMemoId"
+    label = "Credit Memo ID"
+    _required = true
+    relationshipName = "CreditMemo"
+  }
+  serviceid Id {
+    apiName = "CreditMemoAddressGroup.Id"
+    label = "Credit Memo Address Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "CreditMemoAddressGroup.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber CreditMemoAddressGroupNumber {
+    apiName = "CreditMemoAddressGroup.CreditMemoAddressGroupNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "CreditMemoAddressGroup.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "CreditMemoAddressGroup.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "CreditMemoAddressGroup.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "CreditMemoAddressGroup.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "CreditMemoAddressGroup.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Address Address {
+    apiName = "CreditMemoAddressGroup.Address"
+    label = "Address"
+  }
+}

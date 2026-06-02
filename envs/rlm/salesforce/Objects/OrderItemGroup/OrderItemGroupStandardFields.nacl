@@ -1,0 +1,163 @@
+type salesforce.OrderItemGroup {
+  salesforce.Text Description {
+    apiName = "OrderItemGroup.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Percent Discount {
+    apiName = "OrderItemGroup.Discount"
+    label = "Discount"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency DiscountAmount {
+    apiName = "OrderItemGroup.DiscountAmount"
+    label = "Discount Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Date EndDate {
+    apiName = "OrderItemGroup.EndDate"
+    label = "End Date"
+  }
+  salesforce.Checkbox IsRamped {
+    apiName = "OrderItemGroup.IsRamped"
+    label = "Is Ramped"
+    defaultValue = false
+  }
+  salesforce.Percent Margin {
+    apiName = "OrderItemGroup.Margin"
+    label = "Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency MarginAmount {
+    apiName = "OrderItemGroup.MarginAmount"
+    label = "Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Text Name {
+    apiName = "OrderItemGroup.Name"
+    label = "Order Product Group Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail OrderId {
+    apiName = "OrderItemGroup.OrderId"
+    label = "Order ID"
+    _required = true
+    relationshipName = "Order"
+  }
+  salesforce.Lookup ParentOrderItemGroupId {
+    apiName = "OrderItemGroup.ParentOrderItemGroupId"
+    label = "Order Product Group ID"
+    relationshipName = "ParentOrderItemGroup"
+  }
+  salesforce.Picklist SegmentType {
+    apiName = "OrderItemGroup.SegmentType"
+    label = "Segment Type"
+    restricted = true
+  }
+  salesforce.Number SortOrder {
+    apiName = "OrderItemGroup.SortOrder"
+    label = "Sort Order"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Date StartDate {
+    apiName = "OrderItemGroup.StartDate"
+    label = "Start Date"
+  }
+  salesforce.Currency SummarySubtotal {
+    apiName = "OrderItemGroup.SummarySubtotal"
+    label = "Summary Subtotal"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency SummaryTotalAmount {
+    apiName = "OrderItemGroup.SummaryTotalAmount"
+    label = "Summary Total Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent TotalAdjustment {
+    apiName = "OrderItemGroup.TotalAdjustment"
+    label = "Total Adjustment"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalAdjustmentAmount {
+    apiName = "OrderItemGroup.TotalAdjustmentAmount"
+    label = "Total Adjustment Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalCost {
+    apiName = "OrderItemGroup.TotalCost"
+    label = "Total Cost"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent TotalMargin {
+    apiName = "OrderItemGroup.TotalMargin"
+    label = "Total Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalMarginAmount {
+    apiName = "OrderItemGroup.TotalMarginAmount"
+    label = "Total Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist Type {
+    apiName = "OrderItemGroup.Type"
+    label = "Order Product Group Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "OrderItemGroup.Id"
+    label = "Order Product Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItemGroup.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItemGroup.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItemGroup.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItemGroup.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItemGroup.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItemGroup.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

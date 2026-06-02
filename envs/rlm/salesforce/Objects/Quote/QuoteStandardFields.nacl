@@ -1,0 +1,317 @@
+type salesforce.Quote {
+  salesforce.Lookup AccountId {
+    apiName = "Quote.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Address AdditionalAddress {
+    apiName = "Quote.AdditionalAddress"
+    label = "Additional To"
+  }
+  salesforce.Text AdditionalName {
+    apiName = "Quote.AdditionalName"
+    label = "Additional To Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist AdjustmentDistributionLogic {
+    apiName = "Quote.AdjustmentDistributionLogic"
+    label = "Adjustment Distribution Logic"
+    restricted = true
+  }
+  salesforce.Percent AppliedDiscount {
+    apiName = "Quote.AppliedDiscount"
+    label = "Applied Discount"
+    scale = 2
+    precision = 12
+  }
+  salesforce.Currency AppliedDiscountAmount {
+    apiName = "Quote.AppliedDiscountAmount"
+    label = "Applied Discount Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup BillToContactId {
+    apiName = "Quote.BillToContactId"
+    label = "Contact ID"
+    relationshipName = "BillToContact"
+  }
+  salesforce.Address BillingAddress {
+    apiName = "Quote.BillingAddress"
+    label = "Bill To"
+  }
+  salesforce.Text BillingName {
+    apiName = "Quote.BillingName"
+    label = "Bill To Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist CalculationStatus {
+    apiName = "Quote.CalculationStatus"
+    label = "Calculation Status"
+    restricted = true
+  }
+  salesforce.Lookup ContactId {
+    apiName = "Quote.ContactId"
+    label = "Contact ID"
+    relationshipName = "Contact"
+  }
+  salesforce.Lookup ContractId {
+    apiName = "Quote.ContractId"
+    label = "Contract ID"
+    relationshipName = "Contract"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "Quote.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Percent Discount {
+    apiName = "Quote.Discount"
+    label = "Discount"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Email Email {
+    apiName = "Quote.Email"
+    label = "Email"
+    unique = false
+  }
+  salesforce.Date ExpirationDate {
+    apiName = "Quote.ExpirationDate"
+    label = "Expiration Date"
+  }
+  salesforce.Phone Fax {
+    apiName = "Quote.Fax"
+    label = "Fax"
+  }
+  salesforce.Currency GrandTotal {
+    apiName = "Quote.GrandTotal"
+    label = "Grand Total"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Checkbox IsSyncing {
+    apiName = "Quote.IsSyncing"
+    label = "Syncing"
+    defaultValue = false
+  }
+  salesforce.DateTime LastPricedDate {
+    apiName = "Quote.LastPricedDate"
+    label = "Last Priced Date"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "Quote.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Summary LineItemCount {
+    apiName = "Quote.LineItemCount"
+    label = "Line Items"
+    precision = 9
+  }
+  salesforce.Text Name {
+    apiName = "Quote.Name"
+    label = "Quote Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail OpportunityId {
+    apiName = "Quote.OpportunityId"
+    label = "Opportunity ID"
+    relationshipName = "Opportunity"
+  }
+  salesforce.Picklist OriginalActionType {
+    apiName = "Quote.OriginalActionType"
+    label = "Original Action Type"
+    restricted = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Quote.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup PartnerAccountId {
+    apiName = "Quote.PartnerAccountId"
+    label = "Partner Account ID"
+    relationshipName = "PartnerAccount"
+  }
+  salesforce.Phone Phone {
+    apiName = "Quote.Phone"
+    label = "Phone"
+  }
+  salesforce.Lookup PricingContractId {
+    apiName = "Quote.PricingContractId"
+    label = "Contract ID"
+    relationshipName = "PricingContract"
+  }
+  salesforce.Lookup QuoteAccountId {
+    apiName = "Quote.QuoteAccountId"
+    label = "Account ID"
+    relationshipName = "QuoteAccount"
+  }
+  salesforce.Address QuoteToAddress {
+    apiName = "Quote.QuoteToAddress"
+    label = "Quote To"
+  }
+  salesforce.Text QuoteToName {
+    apiName = "Quote.QuoteToName"
+    label = "Quote To Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup RelatedQuoteId {
+    apiName = "Quote.RelatedQuoteId"
+    label = "Quote ID"
+    relationshipName = "RelatedQuote"
+  }
+  salesforce.Picklist RelatedQuoteType {
+    apiName = "Quote.RelatedQuoteType"
+    label = "Related Quote Type"
+    restricted = true
+  }
+  salesforce.Lookup RelatedWorkId {
+    apiName = "Quote.RelatedWorkId"
+    label = "Work Order ID"
+    relationshipName = "RelatedWork"
+  }
+  salesforce.Lookup SalesTransactionTypeId {
+    apiName = "Quote.SalesTransactionTypeId"
+    label = "Sales Transaction Type ID"
+    relationshipName = "SalesTransactionType"
+  }
+  salesforce.Text ServiceDocumentTemplate {
+    apiName = "Quote.ServiceDocumentTemplate"
+    label = "Service Document Template"
+    length = 18
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Address ShippingAddress {
+    apiName = "Quote.ShippingAddress"
+    label = "Ship To"
+  }
+  salesforce.Currency ShippingHandling {
+    apiName = "Quote.ShippingHandling"
+    label = "Shipping and Handling"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Text ShippingName {
+    apiName = "Quote.ShippingName"
+    label = "Ship To Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date StartDate {
+    apiName = "Quote.StartDate"
+    label = "Start Date"
+  }
+  salesforce.Picklist Status {
+    apiName = "Quote.Status"
+    label = "Status"
+    restricted = false
+    valueSetName = salesforce.StandardValueSet.instance.QuoteStatus
+  }
+  salesforce.Summary Subtotal {
+    apiName = "Quote.Subtotal"
+    label = "Subtotal"
+  }
+  salesforce.Currency Tax {
+    apiName = "Quote.Tax"
+    label = "Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Summary TotalPrice {
+    apiName = "Quote.TotalPrice"
+    label = "Total Price"
+  }
+  salesforce.Currency TotalPriceOverride {
+    apiName = "Quote.TotalPriceOverride"
+    label = "Total Price Override"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalPriceWithTax {
+    apiName = "Quote.TotalPriceWithTax"
+    label = "Total Price With Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Summary TotalTaxAmount {
+    apiName = "Quote.TotalTaxAmount"
+    label = "Total Tax Amount"
+  }
+  salesforce.Picklist ValidationResult {
+    apiName = "Quote.ValidationResult"
+    label = "Validation Result"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "Quote.Id"
+    label = "Quote ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Quote.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Quote.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Quote.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Quote.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Quote.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Quote.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup Pricebook2Id {
+    apiName = "Quote.Pricebook2Id"
+    label = "Price Book ID"
+    relationshipName = "Pricebook2"
+  }
+  salesforce.AutoNumber QuoteNumber {
+    apiName = "Quote.QuoteNumber"
+    label = "Quote Number"
+    _hidden_value = true
+  }
+  salesforce.Checkbox CanCreateQuoteLineItems {
+    apiName = "Quote.CanCreateQuoteLineItems"
+    label = "Can Create Quote Line Items"
+    defaultValue = false
+  }
+  salesforce.Summary LineGroupCount {
+    apiName = "Quote.LineGroupCount"
+    label = "Line Groups"
+    precision = 9
+  }
+}

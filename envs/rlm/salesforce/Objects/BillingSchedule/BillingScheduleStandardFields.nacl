@@ -1,0 +1,326 @@
+type salesforce.BillingSchedule {
+  salesforce.Number BillDayOfMonth {
+    apiName = "BillingSchedule.BillDayOfMonth"
+    label = "Bill Day Of Month"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Summary BilledAmount {
+    apiName = "BillingSchedule.BilledAmount"
+    label = "Billed Amount"
+  }
+  salesforce.Lookup BillingAccountId {
+    apiName = "BillingSchedule.BillingAccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "BillingAccount"
+  }
+  salesforce.Picklist BillingMethod {
+    apiName = "BillingSchedule.BillingMethod"
+    label = "Billing Method"
+    restricted = true
+  }
+  salesforce.Lookup BillingMilestonePlanId {
+    apiName = "BillingSchedule.BillingMilestonePlanId"
+    label = "Billing Milestone Plan ID"
+    relationshipName = "BillingMilestonePlan"
+  }
+  salesforce.Currency BillingPeriodAmount {
+    apiName = "BillingSchedule.BillingPeriodAmount"
+    label = "Billing Period Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Date BillingScheduleEndDate {
+    apiName = "BillingSchedule.BillingScheduleEndDate"
+    label = "Billing Schedule End Date"
+  }
+  salesforce.MasterDetail BillingScheduleGroupId {
+    apiName = "BillingSchedule.BillingScheduleGroupId"
+    label = "Billing Schedule Group ID"
+    _required = true
+    relationshipName = "BillingScheduleGroup"
+  }
+  salesforce.Date BillingScheduleStartDate {
+    apiName = "BillingSchedule.BillingScheduleStartDate"
+    label = "Billing Schedule Start Date"
+  }
+  salesforce.Number BillingTerm {
+    apiName = "BillingSchedule.BillingTerm"
+    label = "Billing Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist BillingTermUnit {
+    apiName = "BillingSchedule.BillingTermUnit"
+    label = "Billing Term Unit"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup BillingTreatmentItemId {
+    apiName = "BillingSchedule.BillingTreatmentItemId"
+    label = "Billing Treatment Item ID"
+    relationshipName = "BillingTreatmentItem"
+  }
+  salesforce.Picklist BillingType {
+    apiName = "BillingSchedule.BillingType"
+    label = "Billing Type"
+    restricted = true
+  }
+  salesforce.Date CancellationDate {
+    apiName = "BillingSchedule.CancellationDate"
+    inlineHelpText = "Date on which the subscriber can no longer access the service. For example, if a service ends on August 31, then the cancellation date is September 1, because that's the date when the subscriber no longer has access to the service."
+    label = "Cancellation Date"
+  }
+  salesforce.Picklist Category {
+    apiName = "BillingSchedule.Category"
+    label = "Category"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text CustomInvoiceGroupKey {
+    apiName = "BillingSchedule.CustomInvoiceGroupKey"
+    inlineHelpText = "Enter a key when the invoice group type is Custom. For example, to generate a single invoice for multiple billing schedules and the default group, enter the same group key for all those billing schedules. Enter a value that’s up to 100 characters."
+    label = "Custom Invoice Group Key"
+    length = 100
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup InvBatchDraftToPostedRunId {
+    apiName = "BillingSchedule.InvBatchDraftToPostedRunId"
+    label = "Invoice Batch Draft to Posted Run ID"
+    relationshipName = "InvBatchDraftToPostedRun"
+  }
+  salesforce.Lookup InvoiceBatchRunId {
+    apiName = "BillingSchedule.InvoiceBatchRunId"
+    label = "Invoice Batch Run ID"
+    relationshipName = "InvoiceBatchRun"
+  }
+  salesforce.Picklist InvoiceGroupType {
+    apiName = "BillingSchedule.InvoiceGroupType"
+    inlineHelpText = "Select the group that you want to generate an invoice for. To generate an invoice for a group of account, bill-to-contact, currency, payment term, tax engine, and legal entity, select Default. To combine the default group with the custom invoice group key, select Custom. To generate an invoice for this billing schedule, select Billing Schedule."
+    label = "Invoice Group Type"
+    restricted = true
+  }
+  salesforce.Picklist InvoiceRunMatchingValue {
+    apiName = "BillingSchedule.InvoiceRunMatchingValue"
+    label = "Invoice Run Matching Value"
+  }
+  salesforce.Currency LineAmount {
+    apiName = "BillingSchedule.LineAmount"
+    label = "Line Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency NetUnitPrice {
+    apiName = "BillingSchedule.NetUnitPrice"
+    label = "Net Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Date NextBillingDate {
+    apiName = "BillingSchedule.NextBillingDate"
+    label = "Next Billing Date"
+  }
+  salesforce.Date NextChargeFromDate {
+    apiName = "BillingSchedule.NextChargeFromDate"
+    label = "Next Charge From Date"
+  }
+  salesforce.Lookup OriginalBillingScheduleId {
+    apiName = "BillingSchedule.OriginalBillingScheduleId"
+    inlineHelpText = "The related billing schedule that was amended, canceled, or renewed."
+    label = "Billing Schedule ID"
+    relationshipName = "OriginalBillingSchedule"
+  }
+  salesforce.Currency PendingAmount {
+    apiName = "BillingSchedule.PendingAmount"
+    label = "Pending Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Unknown PricingTermUnit {
+    apiName = "BillingSchedule.PricingTermUnit"
+  }
+  salesforce.Number Quantity {
+    apiName = "BillingSchedule.Quantity"
+    label = "Quantity"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Text Reference {
+    apiName = "BillingSchedule.Reference"
+    label = "Reference"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ReferenceEntityId {
+    apiName = "BillingSchedule.ReferenceEntityId"
+    label = "ReferenceEntity ID"
+    relationshipName = "ReferenceEntity"
+  }
+  salesforce.Lookup ReferenceEntityItemId {
+    apiName = "BillingSchedule.ReferenceEntityItemId"
+    label = "ReferenceEntityItem ID"
+    relationshipName = "ReferenceEntityItem"
+  }
+  salesforce.Text ReferenceItem {
+    apiName = "BillingSchedule.ReferenceItem"
+    label = "Reference Item"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "BillingSchedule.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup TaxTreatmentId {
+    apiName = "BillingSchedule.TaxTreatmentId"
+    label = "Tax Treatment ID"
+    _required = true
+    relationshipName = "TaxTreatment"
+  }
+  salesforce.Currency TotalAmount {
+    apiName = "BillingSchedule.TotalAmount"
+    label = "Total Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist Type {
+    apiName = "BillingSchedule.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "BillingSchedule.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "BillingSchedule.UnitPrice"
+    label = "Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "BillingSchedule.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "BillingSchedule.Id"
+    label = "Billing Schedule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingSchedule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber BillingScheduleNumber {
+    apiName = "BillingSchedule.BillingScheduleNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingSchedule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingSchedule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingSchedule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingSchedule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingSchedule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text GroupingKey {
+    apiName = "BillingSchedule.GroupingKey"
+    label = "Grouping Key"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist BpiGenerationStatus {
+    apiName = "BillingSchedule.BpiGenerationStatus"
+    label = "BPI Generation Status"
+  }
+  salesforce.Date BilledThroughPeriod {
+    apiName = "BillingSchedule.BilledThroughPeriod"
+    label = "Last billing period that includes this date"
+  }
+  salesforce.Checkbox IsBilledThroughPeriodUpdated {
+    apiName = "BillingSchedule.IsBilledThroughPeriodUpdated"
+    label = "Is Billed Through Period Updated"
+    defaultValue = false
+  }
+  salesforce.Number GroupingKeyVersion {
+    apiName = "BillingSchedule.GroupingKeyVersion"
+    label = "Version of the grouping key"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Summary UnitPriceDerived {
+    apiName = "BillingSchedule.UnitPriceDerived"
+    label = "Unit Price Derived"
+    scale = 6
+    precision = 18
+  }
+  salesforce.Summary TotalAmountDerived {
+    apiName = "BillingSchedule.TotalAmountDerived"
+    label = "Total Amount Derived"
+    scale = 6
+    precision = 18
+  }
+  salesforce.Summary PendingAmountDerived {
+    apiName = "BillingSchedule.PendingAmountDerived"
+    label = "Pending Amount Derived"
+    scale = 6
+    precision = 18
+  }
+  salesforce.Summary LineAmountDerived {
+    apiName = "BillingSchedule.LineAmountDerived"
+    label = "Line Amount Derived"
+    scale = 6
+    precision = 18
+  }
+  salesforce.Summary BillingPeriodAmountDerived {
+    apiName = "BillingSchedule.BillingPeriodAmountDerived"
+    label = "Billing Period Amount Derived"
+    scale = 6
+    precision = 18
+  }
+  salesforce.Summary BilledAmountDerived {
+    apiName = "BillingSchedule.BilledAmountDerived"
+    label = "Billed Amount Derived"
+    scale = 6
+    precision = 18
+  }
+}

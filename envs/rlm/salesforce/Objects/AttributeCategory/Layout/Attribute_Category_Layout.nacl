@@ -1,0 +1,109 @@
+salesforce.Layout AttributeCategory_Attribute_Category_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ACInformationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeCategory.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeCategory.field.Code
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeCategory.field.Description
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeCategory.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeCategory.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeCategory.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "AttributeDefinition",
+        "AttributeDataType",
+        "ADDescription",
+        "ADIsActive",
+        "ADDefaultValue",
+        "ADCode",
+      ]
+      relatedList = "AttributeCategoryAttributes"
+    },
+    {
+      fields = [
+        "Name",
+        "AttributeDefinition",
+        "ProductClassification",
+        "Status",
+      ]
+      relatedList = "ProductClassificationAttrCategory"
+    },
+    {
+      fields = [
+        "Name",
+        "Product2",
+        "AttributeDefinition",
+        "Status",
+      ]
+      relatedList = "ProductAttributeDefinitions"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AttributeCategory-Attribute Category Layout"
+  _parent = [
+    salesforce.AttributeCategory,
+  ]
+  _alias = "AttributeCategory-Attribute Category Layout"
+}

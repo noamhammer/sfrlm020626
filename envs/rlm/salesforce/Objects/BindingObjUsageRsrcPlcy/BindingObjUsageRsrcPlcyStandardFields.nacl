@@ -1,0 +1,98 @@
+type salesforce.BindingObjUsageRsrcPlcy {
+  salesforce.Lookup BindingObjectId {
+    apiName = "BindingObjUsageRsrcPlcy.BindingObjectId"
+    label = "Binding Object ID"
+    _required = true
+    relationshipName = "BindingObject"
+  }
+  salesforce.Picklist DrawdownOrder {
+    apiName = "BindingObjUsageRsrcPlcy.DrawdownOrder"
+    label = "Drawdown Order"
+    restricted = true
+  }
+  salesforce.DateTime EffectiveEndDate {
+    apiName = "BindingObjUsageRsrcPlcy.EffectiveEndDate"
+    label = "Effective End Date"
+  }
+  salesforce.DateTime EffectiveStartDate {
+    apiName = "BindingObjUsageRsrcPlcy.EffectiveStartDate"
+    label = "Effective Start Date"
+    _required = true
+  }
+  salesforce.Lookup RatingFrequencyPolicyId {
+    apiName = "BindingObjUsageRsrcPlcy.RatingFrequencyPolicyId"
+    label = "Rating Frequency Policy ID"
+    relationshipName = "RatingFrequencyPolicy"
+  }
+  salesforce.Lookup UsageAggregationPolicyId {
+    apiName = "BindingObjUsageRsrcPlcy.UsageAggregationPolicyId"
+    label = "Usage Aggregation Policy ID"
+    relationshipName = "UsageAggregationPolicy"
+  }
+  salesforce.Lookup UsageCommitmentPolicyId {
+    apiName = "BindingObjUsageRsrcPlcy.UsageCommitmentPolicyId"
+    label = "Usage Commitment Policy ID"
+    relationshipName = "UsageCommitmentPolicy"
+  }
+  salesforce.Lookup UsageOveragePolicyId {
+    apiName = "BindingObjUsageRsrcPlcy.UsageOveragePolicyId"
+    label = "Usage Overage Policy ID"
+    relationshipName = "UsageOveragePolicy"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "BindingObjUsageRsrcPlcy.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "BindingObjUsageRsrcPlcy.Id"
+    label = "Binding Object Usage Resource Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "BindingObjUsageRsrcPlcy.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BindingObjUsageRsrcPlcy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "BindingObjUsageRsrcPlcy.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BindingObjUsageRsrcPlcy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BindingObjUsageRsrcPlcy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BindingObjUsageRsrcPlcy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BindingObjUsageRsrcPlcy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BindingObjUsageRsrcPlcy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

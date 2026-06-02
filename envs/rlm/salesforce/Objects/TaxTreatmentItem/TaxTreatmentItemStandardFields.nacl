@@ -1,0 +1,20 @@
+type salesforce.TaxTreatmentItem {
+  salesforce.Unknown Description {
+    apiName = "TaxTreatmentItem.Description"
+  }
+  salesforce.Unknown Name {
+    apiName = "TaxTreatmentItem.Name"
+  }
+  salesforce.Unknown ProductCode {
+    apiName = "TaxTreatmentItem.ProductCode"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "TaxTreatmentItem.ProductId"
+  }
+  salesforce.Unknown TaxCode {
+    apiName = "TaxTreatmentItem.TaxCode"
+  }
+  salesforce.MasterDetail TaxTreatmentId {
+    apiName = "TaxTreatmentItem.TaxTreatmentId"
+  }
+}

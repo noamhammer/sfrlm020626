@@ -1,0 +1,19 @@
+salesforce.ListView AttributeBasedAdjustment_All_AttributeBasedAdjustments {
+  fullName = "AttributeBasedAdjustment.All_AttributeBasedAdjustments"
+  columns = [
+    salesforce.AttributeBasedAdjustment.field.Name,
+    "ProductSellingModel",
+    "Product",
+    salesforce.AttributeBasedAdjustment.field.AttributeCount,
+    salesforce.AttributeBasedAdjustment.field.AdjustmentType,
+    salesforce.AttributeBasedAdjustment.field.AdjustmentValue,
+    salesforce.AttributeBasedAdjustment.field.EffectiveFrom,
+    salesforce.AttributeBasedAdjustment.field.EffectiveTo,
+  ]
+  filterScope = "Everything"
+  label = "All Attribute Based Adjustments"
+  _parent = [
+    salesforce.AttributeBasedAdjustment,
+  ]
+  _alias = "All Attribute Based Adjustments"
+}

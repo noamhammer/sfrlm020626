@@ -1,0 +1,100 @@
+salesforce.Layout AttributePicklistValue_Attribute_Picklist_Value_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "APVInformationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributePicklistValue.field.PicklistId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklistValue.field.Abbreviation
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklistValue.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklistValue.field.DisplayValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklistValue.field.Sequence
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributePicklistValue.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributePicklistValue.field.Code
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributePicklistValue.field.IsDefault
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributePicklistValue.field.Value
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsTopToBottom"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributePicklistValue.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributePicklistValue.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AttributePicklistValue-Attribute Picklist Value Layout"
+  _parent = [
+    salesforce.AttributePicklistValue,
+  ]
+  _alias = "AttributePicklistValue-Attribute Picklist Value Layout"
+}

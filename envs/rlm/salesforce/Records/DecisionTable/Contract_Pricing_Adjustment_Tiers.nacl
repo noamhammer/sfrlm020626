@@ -1,0 +1,127 @@
+salesforce.DecisionTable Contract_Pricing_Adjustment_Tiers {
+  conditionCriteria = "1 AND 2 AND 3 AND 4 AND 5"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "ContractItemPrice"
+      fieldName = "StartDate"
+      fieldPath = "ContractItemPriceId.StartDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "GreaterOrEqual"
+      sequence = 4
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "ContractItemPriceAdjTier"
+      fieldName = "TierType"
+      fieldPath = "TierType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "ContractItemPriceAdjTier"
+      fieldName = "LowerBound"
+      fieldPath = "LowerBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "ContractItemPriceAdjTier"
+      fieldName = "UpperBound"
+      fieldPath = "UpperBound"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "ContractItemPrice"
+      fieldName = "ProductSellingModelId"
+      fieldPath = "ContractItemPriceId.ProductSellingModelId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "ContractItemPriceAdjTier"
+      fieldName = "TierValue"
+      fieldPath = "TierValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "Contract"
+      fieldName = "Id"
+      fieldPath = "ContractItemPriceId.ContractId.Id"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "ContractItemPrice"
+      fieldName = "ItemId"
+      fieldPath = "ContractItemPriceId.ItemId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "ContractItemPrice"
+      fieldName = "EndDate"
+      fieldPath = "ContractItemPriceId.EndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessOrEqual"
+      sequence = 5
+      usage = "INPUT"
+    },
+  ]
+  decisionTableSourceCriterias = [
+    {
+      operator = "Equals"
+      sequenceNumber = 1
+      sourceFieldName = "ContractItemPriceId.AdjustmentMethod"
+      value = "Slab"
+      valueType = "Literal"
+    },
+    {
+      operator = "Equals"
+      sequenceNumber = 2
+      sourceFieldName = "ContractItemPriceId.ContractId.StatusCode"
+      value = "Activated"
+      valueType = "Literal"
+    },
+  ]
+  description = "A table that stores the contract item price adjustment tiers that are used in slab calculations."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Contract Pricing  Adjustment Tiers"
+  sourceConditionLogic = "1 AND 2"
+  sourceObject = "ContractItemPriceAdjTier"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultPricing"
+  fullName = "Contract_Pricing_Adjustment_Tiers"
+  _alias = "Contract_Pricing_Adjustment_Tiers"
+}

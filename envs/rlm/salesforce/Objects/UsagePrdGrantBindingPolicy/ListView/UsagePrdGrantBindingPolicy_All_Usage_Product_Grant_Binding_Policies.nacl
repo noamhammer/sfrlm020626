@@ -1,0 +1,15 @@
+salesforce.ListView UsagePrdGrantBindingPolicy_All_Usage_Product_Grant_Binding_Policies {
+  fullName = "UsagePrdGrantBindingPolicy.All_Usage_Product_Grant_Binding_Policies"
+  columns = [
+    salesforce.UsagePrdGrantBindingPolicy.field.Name,
+    "Product2",
+    salesforce.UsagePrdGrantBindingPolicy.field.GrantBindingType,
+    salesforce.UsagePrdGrantBindingPolicy.field.GrantBindingTargetType,
+  ]
+  filterScope = "Everything"
+  label = "All Usage Product Grant Binding Policies"
+  _parent = [
+    salesforce.UsagePrdGrantBindingPolicy,
+  ]
+  _alias = "All Usage Product Grant Binding Policies"
+}

@@ -1,0 +1,95 @@
+type salesforce.OrderItemRecipient {
+  salesforce.Text Name {
+    apiName = "OrderItemRecipient.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail OrderId {
+    apiName = "OrderItemRecipient.OrderId"
+    label = "Order ID"
+    _required = true
+    relationshipName = "Order"
+  }
+  salesforce.Picklist RecipientType {
+    apiName = "OrderItemRecipient.RecipientType"
+    label = "Recipient Type"
+    restricted = true
+  }
+  salesforce.Lookup ServiceAccountId {
+    apiName = "OrderItemRecipient.ServiceAccountId"
+    label = "Account ID"
+    relationshipName = "ServiceAccount"
+  }
+  salesforce.DateTime ServiceAddrValidationDate {
+    apiName = "OrderItemRecipient.ServiceAddrValidationDate"
+    label = "Service Address Validation Date"
+  }
+  salesforce.Text ServiceAddrValidationMsg {
+    apiName = "OrderItemRecipient.ServiceAddrValidationMsg"
+    label = "Service Address Validation Message"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ServiceAddrValidationResult {
+    apiName = "OrderItemRecipient.ServiceAddrValidationResult"
+    label = "Service Address Validation Result"
+    restricted = true
+  }
+  salesforce.Address ServiceAddress {
+    apiName = "OrderItemRecipient.ServiceAddress"
+    label = "Service Address"
+    _required = true
+  }
+  salesforce.DateTime ServiceabilityCheckDate {
+    apiName = "OrderItemRecipient.ServiceabilityCheckDate"
+    label = "Serviceability Check Date"
+  }
+  salesforce.LongTextArea ServiceabilityData {
+    apiName = "OrderItemRecipient.ServiceabilityData"
+    label = "Serviceability Data"
+    length = 131072
+  }
+  serviceid Id {
+    apiName = "OrderItemRecipient.Id"
+    label = "Order Product Recipient ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OrderItemRecipient.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OrderItemRecipient.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OrderItemRecipient.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OrderItemRecipient.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OrderItemRecipient.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OrderItemRecipient.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

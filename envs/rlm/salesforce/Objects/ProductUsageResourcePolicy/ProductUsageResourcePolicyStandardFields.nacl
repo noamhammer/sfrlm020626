@@ -1,0 +1,77 @@
+type salesforce.ProductUsageResourcePolicy {
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "ProductUsageResourcePolicy.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.MasterDetail ProductUsageResourceId {
+    apiName = "ProductUsageResourcePolicy.ProductUsageResourceId"
+    label = "Product Usage Resource ID"
+    _required = true
+    relationshipName = "ProductUsageResource"
+  }
+  salesforce.Lookup RatingFrequencyPolicyId {
+    apiName = "ProductUsageResourcePolicy.RatingFrequencyPolicyId"
+    label = "Rating Frequency Policy ID"
+    relationshipName = "RatingFrequencyPolicy"
+  }
+  salesforce.Lookup UsageAggregationPolicyId {
+    apiName = "ProductUsageResourcePolicy.UsageAggregationPolicyId"
+    label = "Usage Aggregation Policy ID"
+    relationshipName = "UsageAggregationPolicy"
+  }
+  salesforce.Lookup UsageCommitmentPolicyId {
+    apiName = "ProductUsageResourcePolicy.UsageCommitmentPolicyId"
+    label = "Usage Commitment Policy ID"
+    relationshipName = "UsageCommitmentPolicy"
+  }
+  salesforce.Lookup UsageOveragePolicyId {
+    apiName = "ProductUsageResourcePolicy.UsageOveragePolicyId"
+    label = "Usage Overage Policy ID"
+    relationshipName = "UsageOveragePolicy"
+  }
+  serviceid Id {
+    apiName = "ProductUsageResourcePolicy.Id"
+    label = "Product Usage Resource Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductUsageResourcePolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductUsageResourcePolicyNum {
+    apiName = "ProductUsageResourcePolicy.ProductUsageResourcePolicyNum"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductUsageResourcePolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductUsageResourcePolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductUsageResourcePolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductUsageResourcePolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductUsageResourcePolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

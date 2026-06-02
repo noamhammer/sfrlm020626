@@ -1,0 +1,86 @@
+type salesforce.WorkBadge {
+  salesforce.Lookup DefinitionId {
+    apiName = "WorkBadge.DefinitionId"
+    label = "Badge ID"
+    _required = true
+    relationshipName = "Definition"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "WorkBadge.Description"
+    label = "Description"
+    length = 4000
+  }
+  salesforce.Lookup GiverId {
+    apiName = "WorkBadge.GiverId"
+    label = "User ID"
+    relationshipName = "Giver"
+  }
+  salesforce.Url ImageUrl {
+    apiName = "WorkBadge.ImageUrl"
+    label = "Image"
+  }
+  salesforce.Lookup RecipientId {
+    apiName = "WorkBadge.RecipientId"
+    label = "User ID"
+    _required = true
+    relationshipName = "Recipient"
+  }
+  salesforce.Lookup RewardId {
+    apiName = "WorkBadge.RewardId"
+  }
+  salesforce.MasterDetail SourceId {
+    apiName = "WorkBadge.SourceId"
+    label = "Thanks ID"
+    _required = true
+    relationshipName = "Source"
+  }
+  serviceid Id {
+    apiName = "WorkBadge.Id"
+    label = "Badge Received ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "WorkBadge.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "WorkBadge.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "WorkBadge.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "WorkBadge.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "WorkBadge.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "WorkBadge.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup NetworkId {
+    apiName = "WorkBadge.NetworkId"
+    label = "Network ID"
+    relationshipName = "Network"
+  }
+  salesforce.LongTextArea Message {
+    apiName = "WorkBadge.Message"
+    label = "Message"
+    length = 4000
+  }
+}

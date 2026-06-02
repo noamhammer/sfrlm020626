@@ -1,0 +1,9 @@
+salesforce.ListView CostBook_All_CostBooks {
+  fullName = "CostBook.All_CostBooks"
+  filterScope = "Everything"
+  label = "All Cost Books"
+  _parent = [
+    salesforce.CostBook,
+  ]
+  _alias = "All Cost Books"
+}

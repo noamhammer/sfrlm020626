@@ -1,0 +1,181 @@
+salesforce.Flow Submit_Order_Flow {
+  fullName = "Submit_Order_Flow"
+  actionCalls = {
+    name = "Submit_Order_Action_1"
+    label = "Submit Order Action 1"
+    actionName = "submitOrder"
+    actionType = "submitOrder"
+    connector = {
+      targetReference = "Output"
+    }
+    faultConnector = {
+      targetReference = "Error"
+    }
+    flowTransactionModel = "CurrentTransaction"
+    inputParameters = [
+      {
+        name = "orderId"
+        value = {
+          elementReference = "Order_Id"
+        }
+      },
+      {
+        name = "callType"
+        value = {
+          stringValue = "Synchronous"
+        }
+      },
+    ]
+    nameSegment = "submitOrder"
+    offset = 0
+    storeOutputAutomatically = true
+  }
+  apiVersion = 61
+  areMetricsLoggedToDataCloud = false
+  environments = "Default"
+  interviewLabel = "Submit Order Flow {!$Flow.CurrentDateTime}"
+  label = "Submit Order Flow"
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "AUTO_LAYOUT_CANVAS"
+      }
+    },
+    {
+      name = "OriginBuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+  ]
+  processType = "Flow"
+  runInMode = "DefaultMode"
+  screens = [
+    {
+      name = "Error"
+      label = "Error"
+      allowBack = true
+      allowFinish = true
+      allowPause = true
+      fields = [
+        {
+          name = "Error_Message"
+          fieldText = "<p>{!$Flow.FaultMessage}</p>"
+          fieldType = "DisplayText"
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      showFooter = true
+      showHeader = true
+    },
+    {
+      name = "Output"
+      label = "Output"
+      allowBack = false
+      allowFinish = true
+      allowPause = false
+      fields = [
+        {
+          name = "output_values"
+          fieldText = "<p>Request Id:{!Submit_Order_Action_1.requestId}</p><p><br></p><p>Submit Status:{!Submit_Order_Action_1.submitStatus}</p><p><br></p>"
+          fieldType = "DisplayText"
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      showFooter = true
+      showHeader = true
+    },
+    {
+      name = "Submit_Order"
+      label = "Submit Order"
+      allowBack = false
+      allowFinish = true
+      allowPause = false
+      connector = {
+        targetReference = "Submit_Order_Action_1"
+      }
+      fields = [
+        {
+          name = "Order_Id"
+          dataType = "String"
+          defaultValue = {
+            elementReference = "recordId"
+          }
+          fieldText = "Order Id"
+          fieldType = "InputField"
+          inputsOnNextNavToAssocScrn = "UseStoredValues"
+          isRequired = true
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+        {
+          name = "FlowInfo"
+          fieldText = "<p><strong>Note</strong>: Please make sure before you use Submit Order Flow, the Custom flow to create Assets from Order - <em>Custom Assetize Order Flow</em> is de-activated. This will enable Assets to be created by DRO.</p>"
+          fieldType = "DisplayText"
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      nextOrFinishButtonLabel = "Submit Order"
+      showFooter = true
+      showHeader = true
+    },
+  ]
+  start = {
+    connector = {
+      targetReference = "Submit_Order"
+    }
+  }
+  status = "Active"
+  variables = [
+    {
+      name = "Order"
+      dataType = "SObject"
+      isCollection = false
+      isInput = true
+      isOutput = false
+      objectType = salesforce.Order
+    },
+    {
+      name = "recordId"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+    },
+  ]
+  _alias = "Submit Order Flow"
+}

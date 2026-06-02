@@ -1,0 +1,71 @@
+type salesforce.SetupDataSynchronization {
+  serviceid Id {
+    apiName = "SetupDataSynchronization.Id"
+    label = "Setup Data Synchronization Id"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "SetupDataSynchronization.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SetupDataSynchronization.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "SetupDataSynchronization.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SetupDataSynchronization.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SetupDataSynchronization.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SetupDataSynchronization.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SetupDataSynchronization.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SetupDataSynchronization.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup RecordIdentifierId {
+    apiName = "SetupDataSynchronization.RecordIdentifierId"
+    label = "Record Identifier ID"
+    relationshipName = "RecordIdentifier"
+  }
+  salesforce.DateTime LastSynchronizationDateTime {
+    apiName = "SetupDataSynchronization.LastSynchronizationDateTime"
+    label = "Last Synchronization Date Time"
+  }
+  salesforce.Picklist TargetRecordType {
+    apiName = "SetupDataSynchronization.TargetRecordType"
+    label = "Target Record Type"
+    restricted = true
+  }
+  salesforce.Picklist SynchronizationStatus {
+    apiName = "SetupDataSynchronization.SynchronizationStatus"
+    label = "Synchronization Status"
+    restricted = true
+  }
+}

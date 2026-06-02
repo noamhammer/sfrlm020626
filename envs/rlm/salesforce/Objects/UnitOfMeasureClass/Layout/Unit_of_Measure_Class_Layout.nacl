@@ -1,0 +1,111 @@
+salesforce.Layout UnitOfMeasureClass_Unit_of_Measure_Class_Layout@bssss {
+  excludeButtons = [
+    "OpenSlackRecordChannel",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.UnitOfMeasureClass.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UnitOfMeasureClass.field.Code
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasureClass.field.Description
+            },
+            {
+              behavior = "Required"
+              field = salesforce.UnitOfMeasureClass.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.UnitOfMeasureClass.field.DefaultUnitOfMeasureId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasureClass.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasureClass.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasureClass.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.UnitOfMeasureClass.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "UnitCode",
+        "Sequence",
+        "ConversionFactor",
+        "Description",
+        "Status",
+      ]
+      relatedList = "UnitOfMeasure"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs000004bIUo"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "UnitOfMeasureClass-Unit of Measure Class Layout"
+  _parent = [
+    salesforce.UnitOfMeasureClass,
+  ]
+  _alias = "UnitOfMeasureClass-Unit of Measure Class Layout"
+}

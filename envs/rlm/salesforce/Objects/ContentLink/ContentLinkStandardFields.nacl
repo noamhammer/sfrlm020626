@@ -1,0 +1,84 @@
+type salesforce.ContentLink {
+  salesforce.Lookup ContentSourceId {
+    apiName = "ContentLink.ContentSourceId"
+    label = "Content Source ID"
+    _required = true
+    relationshipName = "ContentSource"
+  }
+  salesforce.Picklist ContentSourceType {
+    apiName = "ContentLink.ContentSourceType"
+    label = "Content Source Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.DateTime LastCntntUpdateDateTime {
+    apiName = "ContentLink.LastCntntUpdateDateTime"
+    label = "Last Content Update Date Time"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ContentLink.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ReferenceObjectId {
+    apiName = "ContentLink.ReferenceObjectId"
+    label = "Reference Object ID"
+    _required = true
+    relationshipName = "ReferenceObject"
+  }
+  salesforce.Picklist Status {
+    apiName = "ContentLink.Status"
+    label = "Status"
+    restricted = true
+  }
+  salesforce.LongTextArea UpdatedContent {
+    apiName = "ContentLink.UpdatedContent"
+    label = "Updated Content"
+    length = 131072
+  }
+  serviceid Id {
+    apiName = "ContentLink.Id"
+    label = "ContentLink ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContentLink.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ContentLink.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContentLink.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContentLink.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContentLink.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContentLink.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContentLink.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentFalloutRule {
+  fullName = "FulfillmentFalloutRule"
+  _parent = [
+    salesforce.FulfillmentFalloutRule,
+  ]
+  _alias = "FulfillmentFalloutRule"
+}

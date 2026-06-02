@@ -1,0 +1,7 @@
+salesforce.SharingRules BillingArrangement {
+  fullName = "BillingArrangement"
+  _parent = [
+    salesforce.BillingArrangement,
+  ]
+  _alias = "BillingArrangement"
+}

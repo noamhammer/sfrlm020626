@@ -1,0 +1,133 @@
+type salesforce.RateCardEntry {
+  salesforce.Lookup DefaultUnitOfMeasureClassId {
+    apiName = "RateCardEntry.DefaultUnitOfMeasureClassId"
+    label = "Unit of Measure Class ID"
+    relationshipName = "DefaultUnitOfMeasureClass"
+  }
+  salesforce.Lookup DefaultUnitOfMeasureId {
+    apiName = "RateCardEntry.DefaultUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "DefaultUnitOfMeasure"
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "RateCardEntry.EffectiveFrom"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "RateCardEntry.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "RateCardEntry.ProductId"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "RateCardEntry.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Number Rate {
+    apiName = "RateCardEntry.Rate"
+    label = "Rate"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail RateCardId {
+    apiName = "RateCardEntry.RateCardId"
+    label = "Rate Card ID"
+    _required = true
+    relationshipName = "RateCard"
+  }
+  salesforce.Picklist RateNegotiation {
+    apiName = "RateCardEntry.RateNegotiation"
+    label = "Rate Negotiation"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup RateUnitOfMeasureClassId {
+    apiName = "RateCardEntry.RateUnitOfMeasureClassId"
+    label = "Unit of Measure Class ID"
+    relationshipName = "RateUnitOfMeasureClass"
+  }
+  salesforce.Lookup RateUnitOfMeasureId {
+    apiName = "RateCardEntry.RateUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "RateUnitOfMeasure"
+  }
+  salesforce.Picklist Status {
+    apiName = "RateCardEntry.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "RateCardEntry.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "RateCardEntry.Id"
+    label = "Rate Card Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RateCardEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "RateCardEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RateCardEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RateCardEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RateCardEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RateCardEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RateCardEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist RateCardType {
+    apiName = "RateCardEntry.RateCardType"
+    label = "Rate Card Type"
+    restricted = true
+  }
+  salesforce.Text RateUnitOfMeasureName {
+    apiName = "RateCardEntry.RateUnitOfMeasureName"
+    label = "Rate Unit Of Measure Name"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup UsageProductId {
+    apiName = "RateCardEntry.UsageProductId"
+    label = "Product ID"
+    relationshipName = "UsageProduct"
+  }
+}

@@ -1,0 +1,9 @@
+salesforce.ListView DocumentTemplate_All_DocumentTemplates {
+  fullName = "DocumentTemplate.All_DocumentTemplates"
+  filterScope = "Everything"
+  label = "allDocumentTemplates"
+  _parent = [
+    salesforce.DocumentTemplate,
+  ]
+  _alias = "allDocumentTemplates"
+}

@@ -1,0 +1,10 @@
+salesforce.ExplainabilityActionVersion SubmitActionVersion1 {
+  actionSpecification = "{}"
+  active = true
+  definitionVersion = 1
+  description = "Action def version record for DRO"
+  explainabilityActionDef = salesforce.ExplainabilityActionDefinition.instance.DroSubmitAction
+  masterLabel = "SubmitActionVersion1"
+  fullName = "SubmitActionVersion1"
+  _alias = "SubmitActionVersion1"
+}

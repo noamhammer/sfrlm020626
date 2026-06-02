@@ -1,0 +1,8 @@
+salesforce.UsageResourceBillingPolicy "1cfbm000000CNlfAAG" {
+  Code = "PKM"
+  Name = "Peek Monthly"
+  Status = "Active"
+  UsageAccumulationMethod = "Peak"
+  UsageAccumulationPeriod = "Monthly"
+  _alias = "Peek Monthly"
+}

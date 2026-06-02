@@ -1,0 +1,99 @@
+type salesforce.ProductComponentGroup {
+  salesforce.Text Code {
+    apiName = "ProductComponentGroup.Code"
+    label = "Code"
+    length = 255
+    unique = true
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "ProductComponentGroup.Description"
+    label = "Description"
+    length = 4000
+  }
+  salesforce.Number MaxBundleComponents {
+    apiName = "ProductComponentGroup.MaxBundleComponents"
+    label = "Max Number of Components"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MinBundleComponents {
+    apiName = "ProductComponentGroup.MinBundleComponents"
+    label = "Min Number of Components"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "ProductComponentGroup.Name"
+    label = "Group Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductComponentGroup.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentGroupId {
+    apiName = "ProductComponentGroup.ParentGroupId"
+    label = "Product Component Group ID"
+    relationshipName = "ParentGroup"
+  }
+  salesforce.Lookup ParentProductId {
+    apiName = "ProductComponentGroup.ParentProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "ParentProduct"
+  }
+  salesforce.Number Sequence {
+    apiName = "ProductComponentGroup.Sequence"
+    label = "Sequence"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "ProductComponentGroup.Id"
+    label = "Product Component Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductComponentGroup.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductComponentGroup.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductComponentGroup.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductComponentGroup.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductComponentGroup.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductComponentGroup.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,188 @@
+salesforce {
+  fetch = {
+    metadata = {
+      include = [
+        {
+          metadataType = ".*"
+          namespace = ""
+          name = ".*"
+        },
+      ]
+      exclude = [
+        {
+          metadataType = "Report"
+        },
+        {
+          metadataType = "ReportType"
+        },
+        {
+          metadataType = "ReportFolder"
+        },
+        {
+          metadataType = "Dashboard"
+        },
+        {
+          metadataType = "DashboardFolder"
+        },
+        {
+          metadataType = "Document"
+        },
+        {
+          metadataType = "DocumentFolder"
+        },
+        {
+          metadataType = "SiteDotCom"
+        },
+        {
+          metadataType = "EmailTemplate"
+          name = "Marketo_?Email_?Templates/.*"
+        },
+        {
+          metadataType = "ContentAsset"
+        },
+        {
+          metadataType = "CustomObjectTranslation"
+        },
+        {
+          metadataType = "AnalyticSnapshot"
+        },
+        {
+          metadataType = "WaveDashboard"
+        },
+        {
+          metadataType = "WaveDataflow"
+        },
+        {
+          metadataType = "StandardValueSet"
+          name = "^(AddressCountryCode)|(AddressStateCode)$"
+          namespace = ""
+        },
+        {
+          metadataType = "Layout"
+          name = "CollaborationGroup-Group Layout"
+        },
+        {
+          metadataType = "Layout"
+          name = "CaseInteraction-Case Feed Layout"
+        },
+        {
+          metadataType = "EclairGeoData"
+        },
+        {
+          metadataType = "OmniUiCard|OmniDataTransform|OmniIntegrationProcedure|OmniInteractionAccessConfig|OmniInteractionConfig|OmniScript"
+        },
+        {
+          metadataType = "DiscoveryAIModel"
+        },
+        {
+          metadataType = "Translations"
+        },
+        {
+          metadataType = "ManagedEventSubscription"
+        },
+        {
+          metadataType = "Profile"
+        },
+        {
+          metadataType = "PermissionSet"
+        },
+        {
+          metadataType = "MutingPermissionSet"
+        },
+        {
+          metadataType = "PermissionSetGroup"
+        },
+      ]
+    }
+    data = {
+      includeObjects = [
+        "AdAvailabilityViewConfig",
+        "AttributeAdjustmentCondition",
+        "AttributeBasedAdjRule",
+        "AttributeBasedAdjustment",
+        "AttributeCategory",
+        "AttributeCategoryAttribute",
+        "AttributeDefinition",
+        "AttributePicklist",
+        "AttributePicklistValue",
+        "BundleBasedAdjustment",
+        "ObjectStateActionDefinition",
+        "ObjectStateDefinition",
+        "ObjectStateTransition",
+        "ObjectStateTransitionAction",
+        "ObjectStateValue",
+        "PriceAdjustmentSchedule",
+        "PriceAdjustmentTier",
+        "PriceBookEntryDerivedPrice",
+        "PriceBookRateCard",
+        "ProductAttributeDefinition",
+        "ProductClassification",
+        "ProductClassificationAttr",
+        "ProductComponentGroup",
+        "ProductConfigurationFlow",
+        "ProductDisqualification",
+        "ProductQualification",
+        "ProductRampSegment",
+        "ProductRelatedComponent",
+        "ProductRelationshipType",
+        "ProductSellingModel",
+        "ProductUsageGrant",
+        "RateCard",
+        "RateCardEntry",
+        "UnitOfMeasure",
+        "UnitOfMeasureClass",
+        "UsageResource",
+        "UsageResourceBillingPolicy",
+      ]
+      allowReferenceTo = [
+        "Product2",
+        "Pricebook2",
+        "PricebookEntry",
+      ]
+      saltoIDSettings = {
+        defaultIdFields = [
+          "Id",
+        ]
+        overrides = [
+          {
+            objectsRegex = "AttributeCategory"
+            idFields = [
+              "Name",
+            ]
+          },
+          {
+            objectsRegex = "AttributeDefinition"
+            idFields = [
+              "Name",
+            ]
+          },
+          {
+            objectsRegex = "AttributePicklist"
+            idFields = [
+              "Code",
+            ]
+          },
+          {
+            objectsRegex = "ProductClassification"
+            idFields = [
+              "Code",
+            ]
+          },
+          {
+            objectsRegex = "UnitOfMeasureClass"
+            idFields = [
+              "Code",
+            ]
+          },
+        ]
+      }
+      brokenOutgoingReferencesSettings = {
+        defaultBehavior = "BrokenReference"
+        perTargetTypeOverrides = {
+          User = "InternalId"
+        }
+      }
+    }
+  }
+  maxItemsInRetrieveRequest = 2500
+}

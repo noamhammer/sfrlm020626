@@ -1,0 +1,11 @@
+salesforce.Role AUserPartnerPersonAccount {
+  caseAccessLevel = "None"
+  contactAccessLevel = "Edit"
+  description = "AUser Partner Person Account"
+  mayForecastManagerShare = false
+  name = "AUser Partner Person Account"
+  opportunityAccessLevel = "Edit"
+  parentRole = salesforce.Role.instance.Administrator
+  fullName = "AUserPartnerPersonAccount"
+  _alias = "AUserPartnerPersonAccount"
+}

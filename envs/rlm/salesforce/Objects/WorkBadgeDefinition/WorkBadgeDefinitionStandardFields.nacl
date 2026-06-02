@@ -1,0 +1,111 @@
+type salesforce.WorkBadgeDefinition {
+  salesforce.LongTextArea Description {
+    apiName = "WorkBadgeDefinition.Description"
+    label = "Description"
+    length = 4000
+  }
+  salesforce.Number GivenBadgeCount {
+    apiName = "WorkBadgeDefinition.GivenBadgeCount"
+    label = "Given Badge Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Url ImageUrl {
+    apiName = "WorkBadgeDefinition.ImageUrl"
+    label = "Image URL"
+    _required = true
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "WorkBadgeDefinition.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsCompanyWide {
+    apiName = "WorkBadgeDefinition.IsCompanyWide"
+    label = "Company Badge"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsLimitPerUser {
+    apiName = "WorkBadgeDefinition.IsLimitPerUser"
+    label = "Limit Per User"
+    defaultValue = false
+  }
+  salesforce.Number LimitNumber {
+    apiName = "WorkBadgeDefinition.LimitNumber"
+    label = "Limit Number"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Date LimitStartDate {
+    apiName = "WorkBadgeDefinition.LimitStartDate"
+    label = "Limit Start Date"
+  }
+  salesforce.Text Name {
+    apiName = "WorkBadgeDefinition.Name"
+    label = "Badge Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "WorkBadgeDefinition.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup RewardFundId {
+    apiName = "WorkBadgeDefinition.RewardFundId"
+  }
+  serviceid Id {
+    apiName = "WorkBadgeDefinition.Id"
+    label = "Badge ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "WorkBadgeDefinition.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "WorkBadgeDefinition.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "WorkBadgeDefinition.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "WorkBadgeDefinition.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "WorkBadgeDefinition.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "WorkBadgeDefinition.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup NetworkId {
+    apiName = "WorkBadgeDefinition.NetworkId"
+    label = "Network ID"
+    relationshipName = "Network"
+  }
+  salesforce.Checkbox IsRewardBadge {
+    apiName = "WorkBadgeDefinition.IsRewardBadge"
+    label = "Reward Badge"
+    defaultValue = false
+  }
+}

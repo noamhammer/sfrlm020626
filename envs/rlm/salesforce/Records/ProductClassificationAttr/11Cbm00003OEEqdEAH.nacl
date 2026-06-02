@@ -1,0 +1,13 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEqdEAH" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Thermal_Composition@s
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Gel_Quantity@s
+  AttributeNameOverride = "Gel Quantity"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Gel Quantity"
+  ProductClassificationId = salesforce.ProductClassification.instance.TCM0091A4
+  Status = "Active"
+  _alias = "Gel Quantity"
+}

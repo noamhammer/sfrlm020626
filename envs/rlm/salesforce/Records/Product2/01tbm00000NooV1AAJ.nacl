@@ -1,0 +1,15 @@
+salesforce.Product2 "01tbm00000NooV1AAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "NotAllowed"
+  Family = "Miscellaneous"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "USB C multiport adapter hub with 4K HDMI"
+  ProductCode = "USB01"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "USB01 Miscellaneous USB C multiport adapter hub with 4K HDMI"
+}

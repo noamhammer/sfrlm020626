@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Rate_Adjustment_by_Volume_Decision_Table_Default {
+  decisionTableName = "Rate_Adjustment_by_Volume_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "RateAdjustmentByTier"
+  fullName = "Rate_Adjustment_by_Volume_Decision_Table_Default"
+  _alias = "Rate_Adjustment_by_Volume_Decision_Table_Default"
+}

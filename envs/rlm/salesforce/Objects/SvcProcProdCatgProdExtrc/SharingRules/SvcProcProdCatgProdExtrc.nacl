@@ -1,0 +1,7 @@
+salesforce.SharingRules SvcProcProdCatgProdExtrc {
+  fullName = "SvcProcProdCatgProdExtrc"
+  _parent = [
+    salesforce.SvcProcProdCatgProdExtrc,
+  ]
+  _alias = "SvcProcProdCatgProdExtrc"
+}

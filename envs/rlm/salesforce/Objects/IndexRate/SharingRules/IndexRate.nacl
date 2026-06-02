@@ -1,0 +1,7 @@
+salesforce.SharingRules IndexRate {
+  fullName = "IndexRate"
+  _parent = [
+    salesforce.IndexRate,
+  ]
+  _alias = "IndexRate"
+}

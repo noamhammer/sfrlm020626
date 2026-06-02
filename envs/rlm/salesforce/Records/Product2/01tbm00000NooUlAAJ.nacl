@@ -1,0 +1,15 @@
+salesforce.Product2 "01tbm00000NooUlAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Skill Development Package"
+  ProductCode = "SDP001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  Type = "Bundle"
+  IsArchived = false
+  _alias = "SDP001 Skill Development Package"
+}

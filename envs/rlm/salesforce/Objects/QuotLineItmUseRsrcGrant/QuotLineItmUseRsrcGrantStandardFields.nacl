@@ -1,0 +1,103 @@
+type salesforce.QuotLineItmUseRsrcGrant {
+  salesforce.Number GrantQuantity {
+    apiName = "QuotLineItmUseRsrcGrant.GrantQuantity"
+    label = "Grant Quantity"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist GrantType {
+    apiName = "QuotLineItmUseRsrcGrant.GrantType"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "QuotLineItmUseRsrcGrant.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProductUsageGrantId {
+    apiName = "QuotLineItmUseRsrcGrant.ProductUsageGrantId"
+    label = "Product Usage Grant ID"
+    relationshipName = "ProductUsageGrant"
+  }
+  salesforce.MasterDetail QuoteLineItemId {
+    apiName = "QuotLineItmUseRsrcGrant.QuoteLineItemId"
+    label = "Quote Line Item ID"
+    _required = true
+    relationshipName = "QuoteLineItem"
+  }
+  salesforce.Lookup TokenResourceId {
+    apiName = "QuotLineItmUseRsrcGrant.TokenResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "TokenResource"
+  }
+  salesforce.Lookup UsageGrantRefreshPolicyId {
+    apiName = "QuotLineItmUseRsrcGrant.UsageGrantRefreshPolicyId"
+    label = "Usage Grant Refresh Policy ID"
+    relationshipName = "UsageGrantRefreshPolicy"
+  }
+  salesforce.Lookup UsageGrantRolloverPolicyId {
+    apiName = "QuotLineItmUseRsrcGrant.UsageGrantRolloverPolicyId"
+    label = "Usage Grant Rollover Policy ID"
+    relationshipName = "UsageGrantRolloverPolicy"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "QuotLineItmUseRsrcGrant.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  salesforce.Number ValidityPeriodTerm {
+    apiName = "QuotLineItmUseRsrcGrant.ValidityPeriodTerm"
+    label = "Validity Period Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist ValidityPeriodUnit {
+    apiName = "QuotLineItmUseRsrcGrant.ValidityPeriodUnit"
+    label = "Validity Period Unit"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "QuotLineItmUseRsrcGrant.Id"
+    label = "Quote Line Item Usage Resource Grant ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuotLineItmUseRsrcGrant.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuotLineItmUseRsrcGrant.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuotLineItmUseRsrcGrant.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuotLineItmUseRsrcGrant.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuotLineItmUseRsrcGrant.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuotLineItmUseRsrcGrant.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

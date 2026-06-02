@@ -1,0 +1,17 @@
+salesforce.Product2 "01tbm00000NooUqAAJ" {
+  BasedOnId = salesforce.ProductClassification.instance.TCM0091A42
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Sun Thermal Compound"
+  ProductCode = "Sun Thermal Compound is custom made with pure aluminium powder"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  Type = "Bundle"
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07KEAS
+  IsArchived = false
+  _alias = "Sun Thermal Compound is custom made with pure aluminium powder Sun Thermal Compound"
+}

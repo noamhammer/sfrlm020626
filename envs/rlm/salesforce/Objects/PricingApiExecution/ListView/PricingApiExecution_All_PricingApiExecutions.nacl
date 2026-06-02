@@ -1,0 +1,9 @@
+salesforce.ListView PricingApiExecution_All_PricingApiExecutions {
+  fullName = "PricingApiExecution.All_PricingApiExecutions"
+  filterScope = "Everything"
+  label = "All Pricing Api Executions"
+  _parent = [
+    salesforce.PricingApiExecution,
+  ]
+  _alias = "All Pricing Api Executions"
+}

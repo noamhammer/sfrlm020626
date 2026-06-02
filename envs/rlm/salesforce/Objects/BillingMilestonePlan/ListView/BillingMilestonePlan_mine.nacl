@@ -1,0 +1,9 @@
+salesforce.ListView BillingMilestonePlan_mine {
+  fullName = "BillingMilestonePlan.mine"
+  filterScope = "Mine"
+  label = "My Billing Milestone Plans"
+  _parent = [
+    salesforce.BillingMilestonePlan,
+  ]
+  _alias = "My Billing Milestone Plans"
+}

@@ -1,0 +1,19 @@
+salesforce.ListView PriceAdjustmentSchedule_All_PriceAdjustmentSchedules {
+  fullName = "PriceAdjustmentSchedule.All_PriceAdjustmentSchedules"
+  columns = [
+    salesforce.PriceAdjustmentSchedule.field.Name,
+    salesforce.PriceAdjustmentSchedule.field.Description,
+    salesforce.PriceAdjustmentSchedule.field.AdjustmentMethod,
+    salesforce.PriceAdjustmentSchedule.field.ScheduleType,
+    salesforce.PriceAdjustmentSchedule.field.IsActive,
+    salesforce.PriceAdjustmentSchedule.field.CreatedDate,
+    salesforce.PriceAdjustmentSchedule.field.EffectiveFrom,
+    salesforce.PriceAdjustmentSchedule.field.EffectiveTo,
+  ]
+  filterScope = "Everything"
+  label = "All Price Adjustment Schedules"
+  _parent = [
+    salesforce.PriceAdjustmentSchedule,
+  ]
+  _alias = "All Price Adjustment Schedules"
+}

@@ -1,0 +1,22 @@
+salesforce.ListView AttributeAdjustmentCondition_All_AttributeAdjustmentConditions {
+  fullName = "AttributeAdjustmentCondition.All_AttributeAdjustmentConditions"
+  columns = [
+    salesforce.AttributeAdjustmentCondition.field.Name,
+    "AttributeBasedAdjRule",
+    "AttributeDefinition",
+    "Product",
+    salesforce.AttributeAdjustmentCondition.field.Operator,
+    salesforce.AttributeAdjustmentCondition.field.StringValue,
+    salesforce.AttributeAdjustmentCondition.field.BooleanValue,
+    salesforce.AttributeAdjustmentCondition.field.DoubleValue,
+    salesforce.AttributeAdjustmentCondition.field.IntegerValue,
+    salesforce.AttributeAdjustmentCondition.field.DateValue,
+    salesforce.AttributeAdjustmentCondition.field.DateTimeValue,
+  ]
+  filterScope = "Everything"
+  label = "All Attribute Adjustment Conditions"
+  _parent = [
+    salesforce.AttributeAdjustmentCondition,
+  ]
+  _alias = "All Attribute Adjustment Conditions"
+}

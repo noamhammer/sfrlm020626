@@ -1,0 +1,7 @@
+salesforce.SharingRules PriceBookEntryDerivedPrice {
+  fullName = "PriceBookEntryDerivedPrice"
+  _parent = [
+    salesforce.PriceBookEntryDerivedPrice,
+  ]
+  _alias = "PriceBookEntryDerivedPrice"
+}

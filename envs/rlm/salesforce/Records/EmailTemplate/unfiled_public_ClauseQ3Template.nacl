@@ -1,0 +1,12 @@
+salesforce.EmailTemplate unfiled_public_ClauseQ3Template@zcd {
+  available = true
+  encodingKey = "UTF-8"
+  name = "ClauseQ3Template"
+  style = "none"
+  subject = "Your request to approve {!DocumentClause.Name} from Clause Legal Services Team"
+  type = "text"
+  uiType = "Aloha"
+  fullName = "unfiled$public/ClauseQ3Template"
+  content = file("salesforce/Records/EmailTemplate/unfiled$public/ClauseQ3Template/ClauseQ3Template.email")
+  _alias = "unfiled$public/ClauseQ3Template"
+}

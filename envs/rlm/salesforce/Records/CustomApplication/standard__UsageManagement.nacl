@@ -1,0 +1,62 @@
+salesforce.CustomApplication standard__UsageManagement {
+  formFactors = [
+    "Large",
+  ]
+  isNavAutoTempTabsDisabled = false
+  isNavPersonalizationDisabled = false
+  isNavTabPersistenceDisabled = false
+  isOmniPinnedViewEnabled = false
+  label = "Usage Management"
+  navType = "Console"
+  tabs = [
+    "standard-home",
+    "standard-TransactionUsageEntitlement",
+    "standard-UsageBillingPeriodItem",
+    "standard-UsageEntitlementAccount",
+    "standard-UsageEntitlementBucket",
+    "standard-UsageEntitlementEntry",
+    "standard-UsageRatableSummary",
+    "standard-UsageResource",
+    "standard-UsageSummary",
+  ]
+  uiType = "Lightning"
+  utilityBar = "UsageManagement_UtilityBar"
+  workspaceConfig = {
+    mappings = [
+      {
+        tab = "standard-TransactionUsageEntitlement"
+      },
+      {
+        tab = "standard-UsageBillingPeriodItem"
+      },
+      {
+        tab = "standard-UsageEntitlementAccount"
+      },
+      {
+        tab = "standard-UsageEntitlementBucket"
+      },
+      {
+        tab = "standard-UsageEntitlementEntry"
+      },
+      {
+        tab = "standard-UsageRatableSummary"
+      },
+      {
+        tab = "standard-UsageResource"
+      },
+      {
+        tab = "standard-UsageSummary"
+      },
+      {
+        tab = "standard-home"
+      },
+    ]
+  }
+  fullName = "standard__UsageManagement"
+  _generated_dependencies = [
+    {
+      reference = salesforce.LightningPage.instance.UsageManagement_UtilityBar
+    },
+  ]
+  _alias = "Usage Management (standard)"
+}

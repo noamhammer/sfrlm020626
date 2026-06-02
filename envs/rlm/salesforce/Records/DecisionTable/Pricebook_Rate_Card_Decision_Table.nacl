@@ -1,0 +1,42 @@
+salesforce.DecisionTable Pricebook_Rate_Card_Decision_Table {
+  conditionCriteria = "1"
+  conditionType = "All"
+  dataSourceType = "SingleSobject"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      fieldName = "RateCardType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "RateCardId"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      fieldName = "PriceBookId"
+      isGroupByField = true
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+  ]
+  description = "Pricebook Rate Card Decision Table"
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Pricebook Rate Card Entries"
+  sourceObject = "PriceBookRateCard"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "RatingDiscovery"
+  fullName = "Pricebook_Rate_Card_Decision_Table"
+  _alias = "Pricebook_Rate_Card_Decision_Table"
+}

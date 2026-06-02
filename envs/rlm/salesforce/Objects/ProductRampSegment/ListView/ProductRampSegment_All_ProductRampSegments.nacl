@@ -1,0 +1,9 @@
+salesforce.ListView ProductRampSegment_All_ProductRampSegments {
+  fullName = "ProductRampSegment.All_ProductRampSegments"
+  filterScope = "Everything"
+  label = "allProductRampSegments"
+  _parent = [
+    salesforce.ProductRampSegment,
+  ]
+  _alias = "allProductRampSegments"
+}

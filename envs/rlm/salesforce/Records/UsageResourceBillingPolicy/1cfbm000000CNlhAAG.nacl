@@ -1,0 +1,8 @@
+salesforce.UsageResourceBillingPolicy "1cfbm000000CNlhAAG" {
+  Code = "SD"
+  Name = "Sum Daily"
+  Status = "Active"
+  UsageAccumulationMethod = "Sum"
+  UsageAccumulationPeriod = "Daily"
+  _alias = "Sum Daily"
+}

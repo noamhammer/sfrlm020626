@@ -1,0 +1,9 @@
+salesforce.ProductQualification "13Cbm00000D4PtCEAV" {
+  EffectiveFromDate = "2024-08-01"
+  EffectiveToDate = "2026-11-01"
+  IsQualified = true
+  MaxNumberOfEmployees__c = 100
+  MinNumberOfEmployees__c = 1000
+  ProductId = salesforce.Product2.instance.01tbm00000NooV7AAJ
+  _alias = "LCP001 Service Laptop Care Package"
+}

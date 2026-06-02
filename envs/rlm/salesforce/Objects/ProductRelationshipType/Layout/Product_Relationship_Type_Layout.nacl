@@ -1,0 +1,59 @@
+salesforce.Layout ProductRelationshipType_Product_Relationship_Type_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ProductRelationshipType Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductRelationshipType.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductRelationshipType.field.MainProductRoleCat
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRelationshipType.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductRelationshipType.field.AssociatedProductRoleCat
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRelationshipType.field.CreatedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductRelationshipType-Product Relationship Type Layout"
+  _parent = [
+    salesforce.ProductRelationshipType,
+  ]
+  _alias = "ProductRelationshipType-Product Relationship Type Layout"
+}

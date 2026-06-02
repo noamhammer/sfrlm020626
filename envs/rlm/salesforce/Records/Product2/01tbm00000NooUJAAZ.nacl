@@ -1,0 +1,18 @@
+salesforce.Product2 "01tbm00000NooUJAAZ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Grow your business with Workspace"
+  DisplayUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5oXTveyqZKfIS2ne-bQSbONwoNOYcOqNThg&s"
+  Family = "Software"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Google Workspace"
+  ProductCode = "GW001"
+  SpecificationType = "Commercial"
+  StockKeepingUnit = "GW001"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "GW001 Software Google Workspace"
+}

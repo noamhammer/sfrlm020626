@@ -1,0 +1,9 @@
+salesforce.ListView ProductConfigurationRule_All_ProductConfigurationRules {
+  fullName = "ProductConfigurationRule.All_ProductConfigurationRules"
+  filterScope = "Everything"
+  label = "allProductConfigurationRules"
+  _parent = [
+    salesforce.ProductConfigurationRule,
+  ]
+  _alias = "allProductConfigurationRules"
+}

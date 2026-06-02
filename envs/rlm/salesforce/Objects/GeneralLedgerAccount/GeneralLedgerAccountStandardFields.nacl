@@ -1,0 +1,100 @@
+type salesforce.GeneralLedgerAccount {
+  salesforce.Text AccountingCode {
+    apiName = "GeneralLedgerAccount.AccountingCode"
+    label = "Accounting Code"
+    _required = true
+    length = 40
+    unique = true
+    caseSensitive = false
+  }
+  salesforce.Text AccountingName {
+    apiName = "GeneralLedgerAccount.AccountingName"
+    label = "Accounting Name"
+    _required = true
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist AccountingType {
+    apiName = "GeneralLedgerAccount.AccountingType"
+    label = "Accounting Type"
+  }
+  salesforce.Text Description {
+    apiName = "GeneralLedgerAccount.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text FinancialStatement {
+    apiName = "GeneralLedgerAccount.FinancialStatement"
+    label = "Financial Statement"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "GeneralLedgerAccount.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Text Name {
+    apiName = "GeneralLedgerAccount.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Type {
+    apiName = "GeneralLedgerAccount.Type"
+    label = "Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "GeneralLedgerAccount.Id"
+    label = "General Ledger Account ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "GeneralLedgerAccount.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "GeneralLedgerAccount.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "GeneralLedgerAccount.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "GeneralLedgerAccount.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "GeneralLedgerAccount.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "GeneralLedgerAccount.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "GeneralLedgerAccount.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

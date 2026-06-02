@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductCategoryDisqual {
+  fullName = "ProductCategoryDisqual"
+  _parent = [
+    salesforce.ProductCategoryDisqual,
+  ]
+  _alias = "ProductCategoryDisqual"
+}

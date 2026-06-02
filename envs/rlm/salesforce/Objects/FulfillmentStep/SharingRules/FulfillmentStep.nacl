@@ -1,0 +1,7 @@
+salesforce.SharingRules FulfillmentStep {
+  fullName = "FulfillmentStep"
+  _parent = [
+    salesforce.FulfillmentStep,
+  ]
+  _alias = "FulfillmentStep"
+}

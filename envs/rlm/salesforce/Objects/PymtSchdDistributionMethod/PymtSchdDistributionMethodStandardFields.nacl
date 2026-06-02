@@ -1,0 +1,74 @@
+type salesforce.PymtSchdDistributionMethod {
+  serviceid Id {
+    apiName = "PymtSchdDistributionMethod.Id"
+    label = "Payment Schedule Distribution Method ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PymtSchdDistributionMethod.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PymtSchdDistributionMethod.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "PymtSchdDistributionMethod.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PymtSchdDistributionMethod.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PymtSchdDistributionMethod.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PymtSchdDistributionMethod.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PymtSchdDistributionMethod.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PymtSchdDistributionMethod.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist DistributionMethodType {
+    apiName = "PymtSchdDistributionMethod.DistributionMethodType"
+    label = "Distribution Method Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number DistributionCount {
+    apiName = "PymtSchdDistributionMethod.DistributionCount"
+    label = "Distribution Count"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "PymtSchdDistributionMethod.Description"
+    label = "Description"
+    length = 1000
+  }
+}

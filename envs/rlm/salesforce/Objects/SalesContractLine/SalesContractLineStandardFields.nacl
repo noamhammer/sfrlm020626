@@ -1,0 +1,134 @@
+type salesforce.SalesContractLine {
+  salesforce.MasterDetail ContractId {
+    apiName = "SalesContractLine.ContractId"
+    label = "Contract ID"
+    _required = true
+    relationshipName = "Contract"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "SalesContractLine.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.DateTime EffectiveEndDateTime {
+    apiName = "SalesContractLine.EffectiveEndDateTime"
+    label = "Effective End Date Time"
+  }
+  salesforce.DateTime EffectiveStartDateTime {
+    apiName = "SalesContractLine.EffectiveStartDateTime"
+    label = "Effective Start Date Time"
+  }
+  salesforce.Text LineItemNumber {
+    apiName = "SalesContractLine.LineItemNumber"
+    label = "Line Item Number"
+    length = 30
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Name {
+    apiName = "SalesContractLine.Name"
+    label = "Sales Contract Line Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OpportunityProductId {
+    apiName = "SalesContractLine.OpportunityProductId"
+    label = "Line Item ID"
+    relationshipName = "OpportunityProduct"
+  }
+  salesforce.Lookup OrderProductId {
+    apiName = "SalesContractLine.OrderProductId"
+    label = "Order Product ID"
+    relationshipName = "OrderProduct"
+  }
+  salesforce.Lookup OriginalLineItemId {
+    apiName = "SalesContractLine.OriginalLineItemId"
+    label = "Sales Contract Line ID"
+    relationshipName = "OriginalLineItem"
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "SalesContractLine.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.LongTextArea ProductCode {
+    apiName = "SalesContractLine.ProductCode"
+    label = "Product Code"
+    length = 32000
+  }
+  salesforce.Number Quantity {
+    apiName = "SalesContractLine.Quantity"
+    label = "Quantity"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup QuoteLineItemId {
+    apiName = "SalesContractLine.QuoteLineItemId"
+    label = "Quote Line Item ID"
+    relationshipName = "QuoteLineItem"
+  }
+  salesforce.Picklist Status {
+    apiName = "SalesContractLine.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Currency TotalPrice {
+    apiName = "SalesContractLine.TotalPrice"
+    label = "Total Price"
+    scale = 0
+    precision = 18
+  }
+  salesforce.Lookup UnitOfMeasureId {
+    apiName = "SalesContractLine.UnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "UnitOfMeasure"
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "SalesContractLine.UnitPrice"
+    label = "Unit Price"
+    scale = 0
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "SalesContractLine.Id"
+    label = "Sales Contract Line ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SalesContractLine.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SalesContractLine.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SalesContractLine.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SalesContractLine.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SalesContractLine.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SalesContractLine.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

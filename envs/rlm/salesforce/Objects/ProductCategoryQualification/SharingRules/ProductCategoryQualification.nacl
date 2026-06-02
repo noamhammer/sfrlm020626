@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductCategoryQualification {
+  fullName = "ProductCategoryQualification"
+  _parent = [
+    salesforce.ProductCategoryQualification,
+  ]
+  _alias = "ProductCategoryQualification"
+}

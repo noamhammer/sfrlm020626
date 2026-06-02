@@ -1,0 +1,89 @@
+type salesforce.ContractDocumentReview {
+  serviceid Id {
+    apiName = "ContractDocumentReview.Id"
+    label = "Contract Document Review Id"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ContractDocumentReview.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractDocumentReview.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "ContractDocumentReview.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractDocumentReview.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractDocumentReview.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractDocumentReview.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractDocumentReview.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractDocumentReview.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text ExternalReviewerIdentifier {
+    apiName = "ContractDocumentReview.ExternalReviewerIdentifier"
+    label = "External Reviewer Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ContractDocumentVersionId {
+    apiName = "ContractDocumentReview.ContractDocumentVersionId"
+    label = "Contract Document Version ID"
+    _required = true
+    relationshipName = "ContractDocumentVersion"
+  }
+  salesforce.Picklist Status {
+    apiName = "ContractDocumentReview.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number UnresolvedCommentCount {
+    apiName = "ContractDocumentReview.UnresolvedCommentCount"
+    label = "Unresolved Comment Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text ExternalReviewerEmail {
+    apiName = "ContractDocumentReview.ExternalReviewerEmail"
+    label = "External Reviewer Email"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+}

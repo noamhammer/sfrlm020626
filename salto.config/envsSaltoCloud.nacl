@@ -1,0 +1,8 @@
+envs {
+  envsCloud = [
+    {
+      uuid = "2d33967b-d3ce-4cae-b1b2-2172b6b4ae73"
+      folderName = "rlm"
+    },
+  ]
+}

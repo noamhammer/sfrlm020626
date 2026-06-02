@@ -1,0 +1,25 @@
+salesforce.ObjectHierarchyRelationship ParentOrdertoParentContract {
+  mappingType = "ParentToParent"
+  masterLabel = "ObjectHierarchyRelationship"
+  parentObjectMapping = {
+    inputObject = salesforce.Order
+    mappingFields = [
+      {
+        inputField = "Account"
+        outputField = "Account"
+      },
+      {
+        inputField = salesforce.Order.field.EffectiveDate
+        outputField = salesforce.Contract.field.StartDate
+      },
+      {
+        inputField = salesforce.Order.field.OrderNumber
+        outputField = salesforce.Contract.field.Name
+      },
+    ]
+    outputObject = salesforce.Contract
+  }
+  usageType = "CLMFieldMapping"
+  fullName = "ParentOrdertoParentContract"
+  _alias = "ParentOrdertoParentContract"
+}

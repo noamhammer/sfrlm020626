@@ -1,0 +1,64 @@
+type salesforce.AssessmentQuestionAssignment {
+  salesforce.Lookup AssessmentQuestionId {
+    apiName = "AssessmentQuestionAssignment.AssessmentQuestionId"
+    label = "Assessment Question ID"
+    _required = true
+    relationshipName = "AssessmentQuestion"
+  }
+  salesforce.Lookup AssessmentQuestionSetId {
+    apiName = "AssessmentQuestionAssignment.AssessmentQuestionSetId"
+    label = "Assessment Question Set ID"
+    _required = true
+    relationshipName = "AssessmentQuestionSet"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AssessmentQuestionAssignment.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  serviceid Id {
+    apiName = "AssessmentQuestionAssignment.Id"
+    label = "Assessment Question Assignment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssessmentQuestionAssignment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AssessmentQuestionAssignment.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssessmentQuestionAssignment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssessmentQuestionAssignment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssessmentQuestionAssignment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssessmentQuestionAssignment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssessmentQuestionAssignment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

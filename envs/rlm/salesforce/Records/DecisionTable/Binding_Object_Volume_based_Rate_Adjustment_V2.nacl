@@ -1,0 +1,79 @@
+salesforce.DecisionTable Binding_Object_Volume_based_Rate_Adjustment_V2 {
+  conditionCriteria = "1 AND 2 AND 3"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "AdjustmentValue"
+      fieldPath = "AdjustmentValue"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateUnitOfMeasureName"
+      fieldPath = "BindingObjectRateCardEntryId.RateCardEntryId.RateUnitOfMeasureName"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "LowerBound"
+      fieldPath = "LowerBound"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "UpperBound"
+      fieldPath = "UpperBound"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "BindingObjectRateCardEntryId"
+      fieldPath = "BindingObjectRateCardEntryId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "BindingObjectRateAdjustment"
+      fieldName = "AdjustmentType"
+      fieldPath = "AdjustmentType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+  ]
+  description = "Fetch the volume-based rate adjustment related to the binding object ID specified in this decision table along with other input values."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Binding Object Volume-based Rate Adjustment 2"
+  sourceObject = "BindingObjectRateAdjustment"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Binding_Object_Volume_based_Rate_Adjustment_V2"
+  _alias = "Binding_Object_Volume_based_Rate_Adjustment_V2"
+}

@@ -1,0 +1,22 @@
+salesforce.NamedCredential OrderFulfillmentSystemNCcanned {
+  allowMergeFieldsInBody = false
+  allowMergeFieldsInHeader = false
+  calloutStatus = "Enabled"
+  generateAuthorizationHeader = true
+  label = "OrderFulfillmentSystemNCcanned"
+  namedCredentialParameters = [
+    {
+      parameterName = "Url"
+      parameterType = "Url"
+      parameterValue = "https://callouts-mock.dev.vlocity.xom.vloc-dev.com/canned"
+    },
+    {
+      externalCredential = salesforce.ExternalCredential.instance.BillingSystemExtCredentials
+      parameterName = "ExternalCredential"
+      parameterType = "Authentication"
+    },
+  ]
+  namedCredentialType = "SecuredEndpoint"
+  fullName = "OrderFulfillmentSystemNCcanned"
+  _alias = "OrderFulfillmentSystemNCcanned"
+}

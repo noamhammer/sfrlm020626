@@ -1,0 +1,7 @@
+salesforce.SharingRules DebitMemo {
+  fullName = "DebitMemo"
+  _parent = [
+    salesforce.DebitMemo,
+  ]
+  _alias = "DebitMemo"
+}

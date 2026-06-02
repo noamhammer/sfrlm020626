@@ -1,0 +1,14 @@
+salesforce.AttributeBasedAdjustment "12Dbm00000QolhWEAR" {
+  AdjustmentType = "Amount"
+  AdjustmentValue = 150
+  AttributeBasedAdjRuleId = salesforce.AttributeBasedAdjRule.instance.12Hbm000000O0jeEAC
+  AttributeCount = 1
+  EffectiveFrom = "2024-07-10T07:06:00.000+0000"
+  PriceAdjustmentScheduleId = salesforce.PriceAdjustmentSchedule.instance.84Xbm000000K3GHEA0
+  ProductId = salesforce.Product2.instance.01tbm00000NooUMAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
+  SellingModelType = "OneTime"
+  AttributeAdjConditionsHash = "f9a5229459d073d901c16efab0a54fdb"
+  ScheduleType = "Attribute"
+  _alias = "P001 Hardware Printer One Time Amount"
+}

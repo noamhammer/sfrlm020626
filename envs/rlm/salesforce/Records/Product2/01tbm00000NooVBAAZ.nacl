@@ -1,0 +1,14 @@
+salesforce.Product2 "01tbm00000NooVBAAZ" {
+  CanRamp = false
+  Description = "This is Usage definition product. Should not come in Catalog."
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "API Access Premium Definition Product"
+  ProductCode = "DEF001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "DEF001 API Access Premium Definition Product"
+}

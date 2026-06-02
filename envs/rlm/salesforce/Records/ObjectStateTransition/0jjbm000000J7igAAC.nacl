@@ -1,0 +1,7 @@
+salesforce.ObjectStateTransition "0jjbm000000J7igAAC" {
+  FromStateId = salesforce.ObjectStateValue.instance.2p3bm000000JElhAAG
+  Name = "Negotiating_To_AwaitingSignature"
+  ObjectStateDefinitionId = salesforce.ObjectStateDefinition.instance.0o4bm000000J793AAC
+  ToStateId = salesforce.ObjectStateValue.instance.2p3bm000000JEliAAG
+  _alias = "Contract LifeCycle Management Negotiating_To_AwaitingSignature"
+}

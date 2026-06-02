@@ -1,0 +1,21 @@
+salesforce.ObjectHierarchyRelationship ParentOpptoParentContract {
+  mappingType = "ParentToParent"
+  masterLabel = "ObjectHierarchyRelationship"
+  parentObjectMapping = {
+    inputObject = salesforce.Opportunity
+    mappingFields = [
+      {
+        inputField = "Account"
+        outputField = "Account"
+      },
+      {
+        inputField = salesforce.Opportunity.field.CloseDate
+        outputField = salesforce.Contract.field.StartDate
+      },
+    ]
+    outputObject = salesforce.Contract
+  }
+  usageType = "CLMFieldMapping"
+  fullName = "ParentOpptoParentContract"
+  _alias = "ParentOpptoParentContract"
+}

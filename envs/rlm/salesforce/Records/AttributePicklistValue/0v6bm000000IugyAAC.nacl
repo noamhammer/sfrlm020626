@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugyAAC" {
+  Code = "Premium Plus Support"
+  DisplayValue = "Premium Plus Support"
+  IsDefault = false
+  Name = "Premium Plus Support"
+  PicklistId = salesforce.AttributePicklist.instance.SP001
+  Sequence = 2
+  Status = "Draft"
+  Value = "Premium Plus Support"
+  _alias = "Support Level Picklist Premium Plus Support"
+}

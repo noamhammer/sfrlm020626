@@ -1,0 +1,224 @@
+salesforce.Layout BillingSchedule_Billing_Schedule_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingSchedule.field.BillingScheduleNumber
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.ReferenceEntityItemId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.BillingScheduleGroupId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.ReferenceEntityId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.Status
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.Category
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "BillingAmountInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingSchedule.field.TotalAmount
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.Quantity
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingSchedule.field.PendingAmount
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.UnitPrice
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "BillingDateInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.BillingScheduleStartDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingSchedule.field.BillingScheduleEndDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingSchedule.field.NextBillingDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingSchedule.field.NextChargeFromDate
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "BillingChanges"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BillingSchedule.field.OriginalBillingScheduleId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.BillingSchedule.field.CancellationDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "TaxInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingSchedule.field.TaxTreatmentId
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingSchedule.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingSchedule.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingSchedule.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingSchedule.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "BillingPeriodStartDate",
+        "BillingPeriodEndDate",
+        "Amount",
+        "InvoiceStatus",
+      ]
+      relatedList = "BillingPeriodItems"
+    },
+    {
+      fields = [
+        "RTEL.NAME",
+        "RTEL.ERROR_MESSAGE",
+        "RTEL.RELATED_RECORD",
+      ]
+      relatedList = "PrimaryRevenueTransactionErrorLogs"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingSchedule-Billing Schedule Layout"
+  _parent = [
+    salesforce.BillingSchedule,
+  ]
+  _alias = "BillingSchedule-Billing Schedule Layout"
+}

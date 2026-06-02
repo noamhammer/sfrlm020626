@@ -1,0 +1,130 @@
+type salesforce.RateAdjustmentByAttribute {
+  salesforce.Picklist AdjustmentType {
+    apiName = "RateAdjustmentByAttribute.AdjustmentType"
+    label = "Adjustment Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number AdjustmentValue {
+    apiName = "RateAdjustmentByAttribute.AdjustmentValue"
+    label = "Adjustment Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup AttributeBasedAdjRuleId {
+    apiName = "RateAdjustmentByAttribute.AttributeBasedAdjRuleId"
+    label = "Attribute Based Adjustment Rule ID"
+    relationshipName = "AttributeBasedAdjRule"
+  }
+  salesforce.Number AttributeCount {
+    apiName = "RateAdjustmentByAttribute.AttributeCount"
+    label = "Attribute Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.MasterDetail RateCardEntryId {
+    apiName = "RateAdjustmentByAttribute.RateCardEntryId"
+    label = "Rate Card Entry ID"
+    _required = true
+    relationshipName = "RateCardEntry"
+  }
+  salesforce.Picklist RateCardEntryStatus {
+    apiName = "RateAdjustmentByAttribute.RateCardEntryStatus"
+    label = "Rate Card Entry Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "RateAdjustmentByAttribute.Id"
+    label = "Rate Adjustment By Attribute ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RateAdjustmentByAttribute.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "RateAdjustmentByAttribute.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RateAdjustmentByAttribute.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RateAdjustmentByAttribute.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RateAdjustmentByAttribute.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RateAdjustmentByAttribute.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RateAdjustmentByAttribute.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text AttributeAdjConditionsHash {
+    apiName = "RateAdjustmentByAttribute.AttributeAdjConditionsHash"
+    label = "Attribute Adjustment Conditions Hash"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup RateCardId {
+    apiName = "RateAdjustmentByAttribute.RateCardId"
+    label = "Rate Card ID"
+    relationshipName = "RateCard"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "RateAdjustmentByAttribute.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "RateAdjustmentByAttribute.ProductId"
+    label = "Product ID"
+    relationshipName = "Product"
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "RateAdjustmentByAttribute.EffectiveFrom"
+    label = "Effective From"
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "RateAdjustmentByAttribute.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Lookup RateUnitOfMeasureId {
+    apiName = "RateAdjustmentByAttribute.RateUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "RateUnitOfMeasure"
+  }
+  salesforce.Text RateUnitOfMeasureName {
+    apiName = "RateAdjustmentByAttribute.RateUnitOfMeasureName"
+    label = "Rate Unit Of Measure Name"
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "RateAdjustmentByAttribute.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+}

@@ -1,0 +1,15 @@
+salesforce.CspTrustedSite Unsplash {
+  canAccessCamera = false
+  canAccessMicrophone = false
+  context = "All"
+  endpointUrl = "https://plus.unsplash.com"
+  isActive = true
+  isApplicableToConnectSrc = false
+  isApplicableToFontSrc = false
+  isApplicableToFrameSrc = false
+  isApplicableToImgSrc = true
+  isApplicableToMediaSrc = false
+  isApplicableToStyleSrc = false
+  fullName = "Unsplash"
+  _alias = "Unsplash"
+}

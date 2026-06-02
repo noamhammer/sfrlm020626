@@ -1,0 +1,96 @@
+salesforce.Layout ProductQualification_Product_Qualification_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "ProductQualificationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductQualification.field.ProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductQualification.field.ParentProductId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductQualification.field.EffectiveFromDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductQualification.field.MinNumberOfEmployees__c
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductQualification.field.MaxNumberOfEmployees__c
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductQualification.field.RootProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductQualification.field.IsQualified
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductQualification.field.EffectiveToDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductQualification.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductQualification.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductQualification.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductQualification-Product Qualification Layout"
+  _parent = [
+    salesforce.ProductQualification,
+  ]
+  _alias = "ProductQualification-Product Qualification Layout"
+}

@@ -1,0 +1,99 @@
+salesforce.DecisionTable Asset_Rate_Card_Entry_Resolution_V2 {
+  conditionCriteria = "1 AND 2 AND 3 AND 4"
+  conditionType = "All"
+  dataSourceType = "MultipleSobjects"
+  decisionTableParameters = [
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "StartDate"
+      fieldPath = "StartDate"
+      isGroupByField = false
+      isRequired = true
+      operator = "GreaterOrEqual"
+      sequence = 3
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "RateCardEntryId"
+      fieldPath = "RateCardEntryId"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "BindingObjectFormula"
+      fieldPath = "BindingObjectFormula"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 1
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "RateCardEntry"
+      fieldName = "RateCardType"
+      fieldPath = "RateCardEntryId.RateCardType"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "UsageResourceId"
+      fieldPath = "UsageResourceId"
+      isGroupByField = false
+      isRequired = true
+      operator = "Equals"
+      sequence = 2
+      usage = "INPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "Id"
+      fieldPath = "Id"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "BindingObjectRateOrder"
+      fieldPath = "BindingObjectRateOrder"
+      isGroupByField = false
+      isRequired = false
+      usage = "OUTPUT"
+    },
+    {
+      dataType = "String"
+      domainObject = "AssetRateCardEntry"
+      fieldName = "EndDate"
+      fieldPath = "EndDate"
+      isGroupByField = false
+      isRequired = false
+      operator = "LessThan"
+      sequence = 4
+      usage = "INPUT"
+    },
+  ]
+  description = "Fetch rate card entry ID and rate card type based on input values specified in this decision table."
+  doesConsiderNullValue = true
+  executionType = "HBASE"
+  hasIncrementalSyncFailed = false
+  isIncrementalSyncEnabled = false
+  setupName = "Asset Rate Card Entry 2"
+  sourceObject = "AssetRateCardEntry"
+  status = "Active"
+  type = "MediumVolume"
+  usageType = "DefaultRating"
+  fullName = "Asset_Rate_Card_Entry_Resolution_V2"
+  _alias = "Asset_Rate_Card_Entry_Resolution_V2"
+}

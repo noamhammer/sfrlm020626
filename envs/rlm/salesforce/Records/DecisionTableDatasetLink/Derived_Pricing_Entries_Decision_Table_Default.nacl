@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Derived_Pricing_Entries_Decision_Table_Default {
+  decisionTableName = "Derived_Pricing_Entries_Decision_Table"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "PricebookEntryDerivedPrice"
+  fullName = "Derived_Pricing_Entries_Decision_Table_Default"
+  _alias = "Derived_Pricing_Entries_Decision_Table_Default"
+}

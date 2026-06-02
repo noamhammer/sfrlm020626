@@ -1,0 +1,8 @@
+salesforce.RuleLibraryDefinition Configuration_Rules {
+  contextDefinition = "RLM_SalesTransactionContext"
+  contextRuleStatus = "Draft"
+  label = "Configuration Rules"
+  usageType = "Configurator"
+  fullName = "Configuration_Rules"
+  _alias = "Configuration Rules"
+}

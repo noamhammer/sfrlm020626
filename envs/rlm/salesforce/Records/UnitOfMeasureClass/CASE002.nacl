@@ -1,0 +1,9 @@
+salesforce.UnitOfMeasureClass CASE002 {
+  Code = "CASE002"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07AEAS
+  Name = "Case"
+  Status = "Active"
+  Type = "Usage"
+  BaseUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07AEAS
+  _alias = "Case"
+}

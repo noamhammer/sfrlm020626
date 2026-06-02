@@ -1,0 +1,14 @@
+salesforce.ListView UsageResource_mine {
+  fullName = "UsageResource.mine"
+  columns = [
+    salesforce.UsageResource.field.Name,
+    salesforce.UsageResource.field.Code,
+    salesforce.UsageResource.field.Status,
+  ]
+  filterScope = "Mine"
+  label = "My Usage Resources"
+  _parent = [
+    salesforce.UsageResource,
+  ]
+  _alias = "My Usage Resources"
+}

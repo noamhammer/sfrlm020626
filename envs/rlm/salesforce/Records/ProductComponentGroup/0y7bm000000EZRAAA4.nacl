@@ -1,0 +1,5 @@
+salesforce.ProductComponentGroup "0y7bm000000EZRAAA4" {
+  Name = "Thermal Interface Materials"
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUcAAJ
+  _alias = "Thermal Interface Materials"
+}

@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUdAAJ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Description = "Purified Aluminium Powder, 99.99% Purity Metal aluminum."
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Purified Aluminium Powder"
+  ProductCode = "PUP001A45"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07JEAS
+  IsArchived = false
+  _alias = "PUP001A45 Purified Aluminium Powder"
+}

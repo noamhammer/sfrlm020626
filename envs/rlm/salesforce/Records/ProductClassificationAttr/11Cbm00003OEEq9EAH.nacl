@@ -1,0 +1,13 @@
+salesforce.ProductClassificationAttr "11Cbm00003OEEq9EAH" {
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Paste_Ratio@s
+  AttributeNameOverride = "Paste Ratio"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Paste Ratio"
+  ProductClassificationId = salesforce.ProductClassification.instance.TIM0001
+  Status = "Active"
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07MEAS
+  _alias = "Paste Ratio"
+}

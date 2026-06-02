@@ -1,0 +1,109 @@
+type salesforce.BusinessProfile {
+  salesforce.MasterDetail AccountId {
+    apiName = "BusinessProfile.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Unknown BusinessOperatingName {
+    apiName = "BusinessProfile.BusinessOperatingName"
+  }
+  salesforce.Unknown BusinessPartnerCode {
+    apiName = "BusinessProfile.BusinessPartnerCode"
+  }
+  salesforce.Unknown BusinessPartnerRegisteredName {
+    apiName = "BusinessProfile.BusinessPartnerRegisteredName"
+  }
+  salesforce.Picklist BusinessPartnerType {
+    apiName = "BusinessProfile.BusinessPartnerType"
+  }
+  salesforce.Picklist BusinessStructure {
+    apiName = "BusinessProfile.BusinessStructure"
+  }
+  salesforce.Unknown BusinessTaxIdentifier {
+    apiName = "BusinessProfile.BusinessTaxIdentifier"
+  }
+  salesforce.Unknown ConsecWorkersCompCoverage {
+    apiName = "BusinessProfile.ConsecWorkersCompCoverage"
+  }
+  salesforce.Unknown CreditTypesUsed {
+    apiName = "BusinessProfile.CreditTypesUsed"
+  }
+  salesforce.Unknown ExternalReferenceNumber {
+    apiName = "BusinessProfile.ExternalReferenceNumber"
+  }
+  salesforce.Unknown HasDishonoredPolicies {
+    apiName = "BusinessProfile.HasDishonoredPolicies"
+  }
+  salesforce.Unknown HasSufferedBankruptcy {
+    apiName = "BusinessProfile.HasSufferedBankruptcy"
+  }
+  salesforce.Unknown HasUncorrectedSafetyViolations {
+    apiName = "BusinessProfile.HasUncorrectedSafetyViolations"
+  }
+  salesforce.Picklist RegionName {
+    apiName = "BusinessProfile.RegionName"
+  }
+  salesforce.Lookup ServiceTerritoryId {
+    apiName = "BusinessProfile.ServiceTerritoryId"
+  }
+  salesforce.Picklist ServiceType {
+    apiName = "BusinessProfile.ServiceType"
+  }
+  salesforce.Unknown SourceSystem {
+    apiName = "BusinessProfile.SourceSystem"
+  }
+  salesforce.Unknown SourceSystemIdentifier {
+    apiName = "BusinessProfile.SourceSystemIdentifier"
+  }
+  salesforce.Unknown WorkersCompClaims {
+    apiName = "BusinessProfile.WorkersCompClaims"
+  }
+  salesforce.Unknown WorkersCompMedicalClaims {
+    apiName = "BusinessProfile.WorkersCompMedicalClaims"
+  }
+  serviceid Id {
+    apiName = "BusinessProfile.Id"
+    label = "Business Profile ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BusinessProfile.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "BusinessProfile.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BusinessProfile.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BusinessProfile.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BusinessProfile.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BusinessProfile.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BusinessProfile.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

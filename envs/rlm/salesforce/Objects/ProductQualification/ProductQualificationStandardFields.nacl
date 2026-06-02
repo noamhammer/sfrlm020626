@@ -1,0 +1,83 @@
+type salesforce.ProductQualification {
+  salesforce.Date EffectiveFromDate {
+    apiName = "ProductQualification.EffectiveFromDate"
+    label = "Effective From"
+    _required = true
+  }
+  salesforce.Date EffectiveToDate {
+    apiName = "ProductQualification.EffectiveToDate"
+    label = "Effective To"
+    _required = true
+  }
+  salesforce.Checkbox IsQualified {
+    apiName = "ProductQualification.IsQualified"
+    label = "Qualified"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductQualification.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentProductId {
+    apiName = "ProductQualification.ParentProductId"
+    label = "Product ID"
+    relationshipName = "ParentProduct"
+  }
+  salesforce.Lookup ProductId {
+    apiName = "ProductQualification.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  salesforce.Lookup RootProductId {
+    apiName = "ProductQualification.RootProductId"
+    label = "Product ID"
+    relationshipName = "RootProduct"
+  }
+  serviceid Id {
+    apiName = "ProductQualification.Id"
+    label = "Product Qualification ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductQualification.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductQualification.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductQualification.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductQualification.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductQualification.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductQualification.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductQualification.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

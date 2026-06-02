@@ -1,0 +1,9 @@
+salesforce.ListView IndexRate_All_IndexRates {
+  fullName = "IndexRate.All_IndexRates"
+  filterScope = "Everything"
+  label = "All Index Rates"
+  _parent = [
+    salesforce.IndexRate,
+  ]
+  _alias = "All Index Rates"
+}

@@ -1,0 +1,119 @@
+salesforce.Layout PaymentRetryRuleSet_Payment_Retry_Rule_Set_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = true
+      label = "Details"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PaymentRetryRuleSet.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentRetryRuleSet.field.IsDefaultRuleSet
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PaymentRetryRuleSet.field.DefaultRetryIntervalType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PaymentRetryRuleSet.field.DefaultIntervalUnit
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentRetryRuleSet.field.CanUseAltrnPaymentMethod
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PaymentRetryRuleSet.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentRetryRuleSet.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PaymentRetryRuleSet.field.DefaultMaximumRetryCount
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PaymentRetryRuleSet.field.DefaultIntervalValue
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "CreatedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "CreatedDate"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = "LastModifiedById"
+            },
+            {
+              behavior = "Readonly"
+              field = "LastModifiedDate"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "RetryIntervalType",
+        "IntervalUnit",
+        "PaymentGatewayErrorCategory",
+      ]
+      relatedList = "PaymentRetryRules"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PaymentRetryRuleSet-Payment Retry Rule Set Layout"
+  _parent = [
+    salesforce.PaymentRetryRuleSet,
+  ]
+  _alias = "PaymentRetryRuleSet-Payment Retry Rule Set Layout"
+}

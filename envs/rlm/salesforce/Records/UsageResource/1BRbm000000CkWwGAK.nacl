@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkWwGAK" {
+  Category = "Usage"
+  Code = "DT00909"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07BEAS
+  Name = "Data Transfers"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.DAT005
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNldAAG
+  _alias = "Data Transfers"
+}

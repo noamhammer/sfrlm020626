@@ -1,0 +1,55 @@
+salesforce.Layout RuleLibrary_Rule_Library_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RuleLibrary.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RuleLibrary.field.ContextDefinitionName
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RuleLibrary.field.ApiName
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RuleLibrary.field.UsageType
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "RuleLibrary-Rule Library Layout"
+  _parent = [
+    salesforce.RuleLibrary,
+  ]
+  _alias = "RuleLibrary-Rule Library Layout"
+}

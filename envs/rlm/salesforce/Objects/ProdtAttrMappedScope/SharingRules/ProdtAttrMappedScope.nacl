@@ -1,0 +1,7 @@
+salesforce.SharingRules ProdtAttrMappedScope {
+  fullName = "ProdtAttrMappedScope"
+  _parent = [
+    salesforce.ProdtAttrMappedScope,
+  ]
+  _alias = "ProdtAttrMappedScope"
+}

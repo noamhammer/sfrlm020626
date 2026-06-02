@@ -1,0 +1,60 @@
+salesforce.Layout PricingApiExecution_Pricing_Api_Execution_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PricingApiExecution"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingApiExecution.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PricingApiExecution.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingApiExecution.field.ApiType
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PricingApiExecution.field.ExecutionKey
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingApiExecution.field.ReferenceKey
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingApiExecution.field.ApiEndpoint
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PricingApiExecution-Pricing Api Execution Layout"
+  _parent = [
+    salesforce.PricingApiExecution,
+  ]
+  _alias = "PricingApiExecution-Pricing Api Execution Layout"
+}

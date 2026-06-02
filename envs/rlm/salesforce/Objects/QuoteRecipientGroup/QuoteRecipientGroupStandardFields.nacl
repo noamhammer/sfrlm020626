@@ -1,0 +1,81 @@
+type salesforce.QuoteRecipientGroup {
+  salesforce.Number ActualMemberCount {
+    apiName = "QuoteRecipientGroup.ActualMemberCount"
+    label = "Actual Member Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text Description {
+    apiName = "QuoteRecipientGroup.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number ExpectedMemberCount {
+    apiName = "QuoteRecipientGroup.ExpectedMemberCount"
+    label = "Expected Member Count"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "QuoteRecipientGroup.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail QuoteId {
+    apiName = "QuoteRecipientGroup.QuoteId"
+    label = "Quote ID"
+    _required = true
+    relationshipName = "Quote"
+  }
+  salesforce.Picklist Status {
+    apiName = "QuoteRecipientGroup.Status"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "QuoteRecipientGroup.Id"
+    label = "Quote Recipient Group ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteRecipientGroup.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteRecipientGroup.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteRecipientGroup.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteRecipientGroup.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteRecipientGroup.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteRecipientGroup.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

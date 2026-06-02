@@ -1,0 +1,130 @@
+salesforce.Layout AttributeBasedAdjustment_Attribute_Based_Adjustment_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjustment.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeBasedAdjustment.field.ProductSellingModelId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjustment.field.SellingModelType
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributeBasedAdjustment.field.AttributeBasedAdjRuleId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeBasedAdjustment.field.PriceAdjustmentScheduleId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributeBasedAdjustment.field.ProductId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "AttributeBasedAdjustmentDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.AttributeBasedAdjustment.field.EffectiveFrom
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributeBasedAdjustment.field.AdjustmentType
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjustment.field.PricingTerm
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.AttributeBasedAdjustment.field.EffectiveTo
+            },
+            {
+              behavior = "Required"
+              field = salesforce.AttributeBasedAdjustment.field.AdjustmentValue
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjustment.field.PricingTermUnit
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjustment.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjustment.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.AttributeBasedAdjustment.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "AttributeBasedAdjustment-Attribute Based Adjustment Layout"
+  _parent = [
+    salesforce.AttributeBasedAdjustment,
+  ]
+  _alias = "AttributeBasedAdjustment-Attribute Based Adjustment Layout"
+}

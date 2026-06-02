@@ -1,0 +1,16 @@
+salesforce.ListView Product2_Bundled_Products_List_View {
+  fullName = "Product2.Bundled_Products_List_View"
+  columns = [
+    "PRODUCT2.NAME",
+    "PRODUCT2.DESCRIPTION",
+    "PRODUCT2.CUSTOMER_PRODUCT_ID",
+    "PRODUCT2.PRODUCT_TYPE",
+    "PRODUCT2.CONFIGURE_DURING_SALE",
+  ]
+  filterScope = "Everything"
+  label = "Bundled Products"
+  _parent = [
+    salesforce.Product2,
+  ]
+  _alias = "Bundled Products"
+}

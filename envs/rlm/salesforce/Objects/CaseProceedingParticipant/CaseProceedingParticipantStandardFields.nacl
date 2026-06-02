@@ -1,0 +1,73 @@
+type salesforce.CaseProceedingParticipant {
+  salesforce.MasterDetail CaseProceedingId {
+    apiName = "CaseProceedingParticipant.CaseProceedingId"
+    label = "Case Proceeding ID"
+    _required = true
+    relationshipName = "CaseProceeding"
+  }
+  salesforce.Lookup ParticipantId {
+    apiName = "CaseProceedingParticipant.ParticipantId"
+    label = "Participant ID"
+    _required = true
+    relationshipName = "Participant"
+  }
+  salesforce.Picklist ParticipationType {
+    apiName = "CaseProceedingParticipant.ParticipationType"
+    label = "Participation Type"
+    restricted = false
+  }
+  salesforce.Picklist Role {
+    apiName = "CaseProceedingParticipant.Role"
+    label = "Role"
+    restricted = false
+  }
+  salesforce.Picklist Status {
+    apiName = "CaseProceedingParticipant.Status"
+    label = "Status"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "CaseProceedingParticipant.Id"
+    label = "Case Proceeding Participant ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "CaseProceedingParticipant.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "CaseProceedingParticipant.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "CaseProceedingParticipant.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "CaseProceedingParticipant.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "CaseProceedingParticipant.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "CaseProceedingParticipant.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "CaseProceedingParticipant.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

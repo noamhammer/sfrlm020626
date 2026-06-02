@@ -1,0 +1,10 @@
+salesforce.UserCriteria Partner_Portal_RLM_Partner_and_Customer_members@ssvuuu {
+  description = "Member criteria matches customer and partner member"
+  masterLabel = "Customer and Partner Members"
+  userTypes = [
+    "Partner",
+    "Customer",
+  ]
+  fullName = "Partner Portal RLM.Partner_and_Customer_members"
+  _alias = "Partner Portal RLM.Partner_and_Customer_members"
+}

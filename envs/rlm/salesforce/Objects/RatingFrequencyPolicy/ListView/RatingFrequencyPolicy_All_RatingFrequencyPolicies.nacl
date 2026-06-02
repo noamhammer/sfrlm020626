@@ -1,0 +1,9 @@
+salesforce.ListView RatingFrequencyPolicy_All_RatingFrequencyPolicies {
+  fullName = "RatingFrequencyPolicy.All_RatingFrequencyPolicies"
+  filterScope = "Everything"
+  label = "All Rating Frequency Policies"
+  _parent = [
+    salesforce.RatingFrequencyPolicy,
+  ]
+  _alias = "All Rating Frequency Policies"
+}

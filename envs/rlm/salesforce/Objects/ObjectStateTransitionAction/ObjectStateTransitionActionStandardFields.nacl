@@ -1,0 +1,86 @@
+type salesforce.ObjectStateTransitionAction {
+  salesforce.Number DisplaySequence {
+    apiName = "ObjectStateTransitionAction.DisplaySequence"
+    label = "Display Sequence"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "ObjectStateTransitionAction.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "ObjectStateTransitionAction.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ObjectStateActionDefinitionId {
+    apiName = "ObjectStateTransitionAction.ObjectStateActionDefinitionId"
+    label = "Object State Action Definition ID"
+    _required = true
+    relationshipName = "ObjectStateActionDefinition"
+  }
+  salesforce.Lookup ObjectStateDefinitionId {
+    apiName = "ObjectStateTransitionAction.ObjectStateDefinitionId"
+    label = "Object State Definition ID"
+    _required = true
+    relationshipName = "ObjectStateDefinition"
+  }
+  salesforce.Lookup ObjectStateTransitionId {
+    apiName = "ObjectStateTransitionAction.ObjectStateTransitionId"
+    label = "Object State Transition ID"
+    _required = true
+    relationshipName = "ObjectStateTransition"
+  }
+  serviceid Id {
+    apiName = "ObjectStateTransitionAction.Id"
+    label = "Object State Transition Action ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ObjectStateTransitionAction.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ObjectStateTransitionAction.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ObjectStateTransitionAction.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ObjectStateTransitionAction.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ObjectStateTransitionAction.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ObjectStateTransitionAction.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ObjectStateTransitionAction.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,110 @@
+type salesforce.ProductFulfillmentDecompRule {
+  salesforce.LongTextArea ConditionData {
+    apiName = "ProductFulfillmentDecompRule.ConditionData"
+    label = "Condition"
+    length = 131072
+  }
+  salesforce.Text DestinationIdentifier {
+    apiName = "ProductFulfillmentDecompRule.DestinationIdentifier"
+    label = "Destination Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup DestinationProductId {
+    apiName = "ProductFulfillmentDecompRule.DestinationProductId"
+    label = "Product ID"
+    relationshipName = "DestinationProduct"
+  }
+  salesforce.Lookup ExecuteOnRuleId {
+    apiName = "ProductFulfillmentDecompRule.ExecuteOnRuleId"
+    label = "Ruleset ID"
+    relationshipName = "ExecuteOnRule"
+  }
+  salesforce.Text Name {
+    apiName = "ProductFulfillmentDecompRule.Name"
+    label = "Decomposition Rule Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number Priority {
+    apiName = "ProductFulfillmentDecompRule.Priority"
+    label = "Priority"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text SourceClassIdentifier {
+    apiName = "ProductFulfillmentDecompRule.SourceClassIdentifier"
+    label = "Source Class Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SourceIdentifier {
+    apiName = "ProductFulfillmentDecompRule.SourceIdentifier"
+    label = "Source Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup SourceProductClassificationId {
+    apiName = "ProductFulfillmentDecompRule.SourceProductClassificationId"
+    inlineHelpText = "Select either a source product or a source product classification for the decomposition rule"
+    label = "Product Classification ID"
+    relationshipName = "SourceProductClassification"
+  }
+  salesforce.Lookup SourceProductId {
+    apiName = "ProductFulfillmentDecompRule.SourceProductId"
+    inlineHelpText = "Select either a source product or a source product classification for the decomposition rule"
+    label = "Product ID"
+    relationshipName = "SourceProduct"
+  }
+  serviceid Id {
+    apiName = "ProductFulfillmentDecompRule.Id"
+    label = "Decomposition Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductFulfillmentDecompRule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductFulfillmentDecompRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductFulfillmentDecompRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductFulfillmentDecompRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductFulfillmentDecompRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductFulfillmentDecompRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductFulfillmentDecompRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

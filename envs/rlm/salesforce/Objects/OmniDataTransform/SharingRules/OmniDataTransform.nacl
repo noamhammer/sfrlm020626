@@ -1,0 +1,20 @@
+salesforce.SharingRules OmniDataTransform {
+  sharingOwnerRules = {
+    PartnerSharing = {
+      fullName = "PartnerSharing"
+      accessLevel = "Edit"
+      label = "PartnerSharing"
+      sharedTo = {
+        allPartnerUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "OmniDataTransform"
+  _parent = [
+    salesforce.OmniDataTransform,
+  ]
+  _alias = "OmniDataTransform"
+}

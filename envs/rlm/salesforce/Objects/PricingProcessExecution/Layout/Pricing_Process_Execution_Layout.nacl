@@ -1,0 +1,60 @@
+salesforce.Layout PricingProcessExecution_Pricing_Process_Execution_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PricingProcessExecution"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingProcessExecution.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PricingProcessExecution.field.ExecutionKey
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PricingProcessExecution.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PricingProcessExecution.field.ExecutionTypeKey
+            },
+            {
+              behavior = "Required"
+              field = salesforce.PricingProcessExecution.field.ExecutionType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingProcessExecution.field.Message
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PricingProcessExecution-Pricing Process Execution Layout"
+  _parent = [
+    salesforce.PricingProcessExecution,
+  ]
+  _alias = "PricingProcessExecution-Pricing Process Execution Layout"
+}

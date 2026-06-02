@@ -1,0 +1,362 @@
+type salesforce.Order {
+  salesforce.Lookup AccountId {
+    apiName = "Order.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Unknown AccountNumber {
+    apiName = "Order.AccountNumber"
+  }
+  salesforce.Lookup ActivatedById {
+    apiName = "Order.ActivatedById"
+    label = "Activated By ID"
+    relationshipName = "ActivatedBy"
+  }
+  salesforce.DateTime ActivatedDate {
+    apiName = "Order.ActivatedDate"
+    label = "Activated Date"
+  }
+  salesforce.Picklist AdjustmentDistributionLogic {
+    apiName = "Order.AdjustmentDistributionLogic"
+    label = "Adjustment Distribution Logic"
+    restricted = true
+  }
+  salesforce.Percent AppliedDiscount {
+    apiName = "Order.AppliedDiscount"
+    label = "Applied Discount"
+    scale = 2
+    precision = 12
+  }
+  salesforce.Currency AppliedDiscountAmount {
+    apiName = "Order.AppliedDiscountAmount"
+    label = "Applied Discount Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup BillToContactId {
+    apiName = "Order.BillToContactId"
+    label = "Bill To Contact ID"
+    relationshipName = "BillToContact"
+  }
+  salesforce.Address BillingAddress {
+    apiName = "Order.BillingAddress"
+    label = "Billing Address"
+  }
+  salesforce.Unknown BillingEmailAddress {
+    apiName = "Order.BillingEmailAddress"
+  }
+  salesforce.Unknown BillingPhoneNumber {
+    apiName = "Order.BillingPhoneNumber"
+  }
+  salesforce.Picklist CalculationStatus {
+    apiName = "Order.CalculationStatus"
+    label = "Calculation Status"
+    restricted = true
+  }
+  salesforce.Lookup CompanyAuthorizedById {
+    apiName = "Order.CompanyAuthorizedById"
+    label = "Company Authorized By ID"
+    relationshipName = "CompanyAuthorizedBy"
+  }
+  salesforce.Date CompanyAuthorizedDate {
+    apiName = "Order.CompanyAuthorizedDate"
+    label = "Company Authorized Date"
+  }
+  salesforce.Unknown ContractEndDate {
+    apiName = "Order.ContractEndDate"
+  }
+  salesforce.Lookup ContractId {
+    apiName = "Order.ContractId"
+    label = "Contract ID"
+    relationshipName = "Contract"
+  }
+  salesforce.Unknown ContractName {
+    apiName = "Order.ContractName"
+  }
+  salesforce.Lookup CustomerAuthorizedById {
+    apiName = "Order.CustomerAuthorizedById"
+    label = "Customer Authorized By ID"
+    relationshipName = "CustomerAuthorizedBy"
+  }
+  salesforce.Date CustomerAuthorizedDate {
+    apiName = "Order.CustomerAuthorizedDate"
+    label = "Customer Authorized Date"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "Order.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Percent DiscountPercent {
+    apiName = "Order.DiscountPercent"
+    label = "Discount Percent"
+    scale = 2
+    precision = 3
+  }
+  salesforce.Date EffectiveDate {
+    apiName = "Order.EffectiveDate"
+    label = "Order Start Date"
+    _required = true
+  }
+  salesforce.Date EndDate {
+    apiName = "Order.EndDate"
+    label = "Order End Date"
+  }
+  salesforce.Lookup FulfillmentPlanId {
+    apiName = "Order.FulfillmentPlanId"
+    label = "Fulfillment Plan ID"
+    relationshipName = "FulfillmentPlan"
+  }
+  salesforce.Currency GrandTotalAmount {
+    apiName = "Order.GrandTotalAmount"
+    label = "Total with Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Checkbox IsReductionOrder {
+    apiName = "Order.IsReductionOrder"
+    label = "Reduction Order"
+    defaultValue = false
+  }
+  salesforce.DateTime LastPricedDate {
+    apiName = "Order.LastPricedDate"
+    label = "Last Priced Date"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "Order.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Text Name {
+    apiName = "Order.Name"
+    label = "Order Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+    _hidden_value = true
+  }
+  salesforce.Lookup OpportunityId {
+    apiName = "Order.OpportunityId"
+  }
+  salesforce.Picklist OrchestrationSbmsStatus {
+    apiName = "Order.OrchestrationSbmsStatus"
+    label = "Orchestration Submission Status"
+    restricted = true
+  }
+  salesforce.Text OrderReferenceNumber {
+    apiName = "Order.OrderReferenceNumber"
+    label = "Order Reference Number"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime OrderedDate {
+    apiName = "Order.OrderedDate"
+    label = "Ordered Date"
+  }
+  salesforce.Picklist OriginalActionType {
+    apiName = "Order.OriginalActionType"
+    label = "Original Action Type"
+    restricted = true
+  }
+  salesforce.Lookup OriginalOrderId {
+    apiName = "Order.OriginalOrderId"
+    label = "Order ID"
+    relationshipName = "OriginalOrder"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Order.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup PaymentTermId {
+    apiName = "Order.PaymentTermId"
+    label = "Payment Term ID"
+    relationshipName = "PaymentTerm"
+  }
+  salesforce.Date PoDate {
+    apiName = "Order.PoDate"
+    label = "PO Date"
+  }
+  salesforce.Text PoNumber {
+    apiName = "Order.PoNumber"
+    label = "PO Number"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup Pricebook2Id {
+    apiName = "Order.Pricebook2Id"
+    label = "Price Book ID"
+    relationshipName = "Pricebook2"
+  }
+  salesforce.Lookup PricingContractId {
+    apiName = "Order.PricingContractId"
+  }
+  salesforce.Lookup QuoteId {
+    apiName = "Order.QuoteId"
+    label = "Quote ID"
+    relationshipName = "Quote"
+  }
+  salesforce.Lookup RelatedOrderId {
+    apiName = "Order.RelatedOrderId"
+    label = "Order ID"
+    relationshipName = "RelatedOrder"
+  }
+  salesforce.Picklist RelatedOrderType {
+    apiName = "Order.RelatedOrderType"
+    label = "Related Order Type"
+    restricted = true
+  }
+  salesforce.Lookup SalesChannelId {
+    apiName = "Order.SalesChannelId"
+  }
+  salesforce.Lookup SalesTransactionTypeId {
+    apiName = "Order.SalesTransactionTypeId"
+    label = "Sales Transaction Type ID"
+    relationshipName = "SalesTransactionType"
+  }
+  salesforce.Lookup SavedPaymentMethodId {
+    apiName = "Order.SavedPaymentMethodId"
+  }
+  salesforce.Lookup ShipToContactId {
+    apiName = "Order.ShipToContactId"
+    label = "Ship To Contact ID"
+    relationshipName = "ShipToContact"
+  }
+  salesforce.Address ShippingAddress {
+    apiName = "Order.ShippingAddress"
+    label = "Shipping Address"
+  }
+  salesforce.Picklist Status {
+    apiName = "Order.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+    valueSetName = salesforce.StandardValueSet.instance.OrderStatus
+  }
+  salesforce.Unknown TaxLocaleType {
+    apiName = "Order.TaxLocaleType"
+  }
+  salesforce.Unknown TotalAdjDeliveryAmtWithTax {
+    apiName = "Order.TotalAdjDeliveryAmtWithTax"
+  }
+  salesforce.Unknown TotalAdjProductAmtWithTax {
+    apiName = "Order.TotalAdjProductAmtWithTax"
+  }
+  salesforce.Unknown TotalAdjustedDeliveryAmount {
+    apiName = "Order.TotalAdjustedDeliveryAmount"
+  }
+  salesforce.Unknown TotalAdjustedDeliveryTaxAmount {
+    apiName = "Order.TotalAdjustedDeliveryTaxAmount"
+  }
+  salesforce.Unknown TotalAdjustedProductAmount {
+    apiName = "Order.TotalAdjustedProductAmount"
+  }
+  salesforce.Unknown TotalAdjustedProductTaxAmount {
+    apiName = "Order.TotalAdjustedProductTaxAmount"
+  }
+  salesforce.Currency TotalAmount {
+    apiName = "Order.TotalAmount"
+    label = "Order Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalAmountOverride {
+    apiName = "Order.TotalAmountOverride"
+    label = "Total Amount Override"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Unknown TotalDeliveryAdjDistAmount {
+    apiName = "Order.TotalDeliveryAdjDistAmount"
+  }
+  salesforce.Unknown TotalDeliveryAdjDistAmtWithTax {
+    apiName = "Order.TotalDeliveryAdjDistAmtWithTax"
+  }
+  salesforce.Unknown TotalDeliveryAdjDistTaxAmount {
+    apiName = "Order.TotalDeliveryAdjDistTaxAmount"
+  }
+  salesforce.Unknown TotalProductAdjDistAmount {
+    apiName = "Order.TotalProductAdjDistAmount"
+  }
+  salesforce.Unknown TotalProductAdjDistAmtWithTax {
+    apiName = "Order.TotalProductAdjDistAmtWithTax"
+  }
+  salesforce.Unknown TotalProductAdjDistTaxAmount {
+    apiName = "Order.TotalProductAdjDistTaxAmount"
+  }
+  salesforce.Currency TotalRoundedLineAmount {
+    apiName = "Order.TotalRoundedLineAmount"
+    label = "Product Subtotal"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalTaxAmount {
+    apiName = "Order.TotalTaxAmount"
+    label = "Total Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist Type {
+    apiName = "Order.Type"
+    label = "Order Type"
+  }
+  salesforce.Picklist ValidationResult {
+    apiName = "Order.ValidationResult"
+    label = "Validation Result"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "Order.Id"
+    label = "Order ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Picklist StatusCode {
+    apiName = "Order.StatusCode"
+    label = "Status Category"
+    _required = true
+    restricted = true
+  }
+  salesforce.AutoNumber OrderNumber {
+    apiName = "Order.OrderNumber"
+    label = "Order Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Order.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Order.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Order.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Order.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Order.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Order.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

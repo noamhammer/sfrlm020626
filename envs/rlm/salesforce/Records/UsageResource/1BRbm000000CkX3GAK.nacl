@@ -1,0 +1,10 @@
+salesforce.UsageResource "1BRbm000000CkX3GAK" {
+  Category = "Usage"
+  Code = "URCASE01"
+  DefaultUnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07AEAS
+  Name = "Usage for Case"
+  Status = "Active"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.CASE002
+  UsageResourceBillingPolicyId = salesforce.UsageResourceBillingPolicy.instance.1cfbm000000CNliAAG
+  _alias = "Usage for Case"
+}

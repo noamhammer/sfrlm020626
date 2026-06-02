@@ -1,0 +1,109 @@
+type salesforce.RuleLibraryVersion {
+  salesforce.Text ApiName {
+    apiName = "RuleLibraryVersion.ApiName"
+    label = "API Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ContextDefinitionName {
+    apiName = "RuleLibraryVersion.ContextDefinitionName"
+    label = "Context Definition Name"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "RuleLibraryVersion.EndDateTime"
+    label = "End Date Time"
+  }
+  salesforce.Text Name {
+    apiName = "RuleLibraryVersion.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail RuleLibraryId {
+    apiName = "RuleLibraryVersion.RuleLibraryId"
+    label = "Rule Library ID"
+    _required = true
+    relationshipName = "RuleLibrary"
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "RuleLibraryVersion.StartDateTime"
+    label = "Start Date Time"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "RuleLibraryVersion.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number VersionNumber {
+    apiName = "RuleLibraryVersion.VersionNumber"
+    label = "Version Number"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "RuleLibraryVersion.Id"
+    label = "Rule Library Version ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RuleLibraryVersion.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RuleLibraryVersion.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RuleLibraryVersion.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RuleLibraryVersion.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RuleLibraryVersion.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RuleLibraryVersion.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.TextArea Description {
+    apiName = "RuleLibraryVersion.Description"
+    label = "Description"
+    _required = true
+  }
+  salesforce.Lookup RuleLibraryDefVersionId {
+    apiName = "RuleLibraryVersion.RuleLibraryDefVersionId"
+    label = "Rule Library Definition Version ID"
+    _required = true
+    relationshipName = "RuleLibraryDefVersion"
+  }
+  salesforce.Lookup CloneSourceRuleLibVerId {
+    apiName = "RuleLibraryVersion.CloneSourceRuleLibVerId"
+    label = "Rule Library Version ID"
+    relationshipName = "CloneSourceRuleLibVer"
+  }
+}

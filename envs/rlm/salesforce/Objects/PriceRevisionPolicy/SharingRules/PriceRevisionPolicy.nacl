@@ -1,0 +1,7 @@
+salesforce.SharingRules PriceRevisionPolicy {
+  fullName = "PriceRevisionPolicy"
+  _parent = [
+    salesforce.PriceRevisionPolicy,
+  ]
+  _alias = "PriceRevisionPolicy"
+}

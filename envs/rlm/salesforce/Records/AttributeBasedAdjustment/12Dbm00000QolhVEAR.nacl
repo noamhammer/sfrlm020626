@@ -1,0 +1,14 @@
+salesforce.AttributeBasedAdjustment "12Dbm00000QolhVEAR" {
+  AdjustmentType = "Override"
+  AdjustmentValue = 9.99
+  AttributeBasedAdjRuleId = salesforce.AttributeBasedAdjRule.instance.12Hbm000000O0jdEAC
+  AttributeCount = 1
+  EffectiveFrom = "2024-07-10T13:00:00.000+0000"
+  PriceAdjustmentScheduleId = salesforce.PriceAdjustmentSchedule.instance.84Xbm000000K3GHEA0
+  ProductId = salesforce.Product2.instance.01tbm00000NooUPAAZ
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
+  SellingModelType = "OneTime"
+  AttributeAdjConditionsHash = "a3d86a394876215f8629b5ff79bba3f4"
+  ScheduleType = "Attribute"
+  _alias = "MO001 Hardware Mouse One Time Override"
+}

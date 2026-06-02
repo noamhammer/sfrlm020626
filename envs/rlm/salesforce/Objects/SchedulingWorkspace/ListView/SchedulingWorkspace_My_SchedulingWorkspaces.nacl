@@ -1,0 +1,9 @@
+salesforce.ListView SchedulingWorkspace_My_SchedulingWorkspaces {
+  fullName = "SchedulingWorkspace.My_SchedulingWorkspaces"
+  filterScope = "Mine"
+  label = "My Scheduling Workspaces"
+  _parent = [
+    salesforce.SchedulingWorkspace,
+  ]
+  _alias = "My Scheduling Workspaces"
+}

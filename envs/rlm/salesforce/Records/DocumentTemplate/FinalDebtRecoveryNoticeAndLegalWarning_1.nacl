@@ -1,0 +1,22 @@
+salesforce.DocumentTemplate FinalDebtRecoveryNoticeAndLegalWarning_1 {
+  documentGenerationMechanism = "ServerSide"
+  extractOmniDataTransformName = "GetDataForDebtRecoveryFinalNotice"
+  fileExtension = "docx"
+  hasBatchableSection = false
+  isActive = false
+  isSectionProcessed = false
+  mapperOmniDataTransformName = "TransformDataForDebtRecoveryFinalNotice"
+  name = "FinalDebtRecoveryNoticeAndLegalWarning"
+  namespace = "fsc_cp_docgen"
+  shouldDisplayUnmappedToken = false
+  shouldExtractEmbeddedTmplToken = false
+  status = "Draft"
+  tokenMappingMethodType = "OmniDataTransform"
+  tokenMappingType = "JSON"
+  type = "MicrosoftWord"
+  uniqueName = "FinalDebtRecoveryNoticeAndLegalWarning_1"
+  versionNumber = "1"
+  fullName = "FinalDebtRecoveryNoticeAndLegalWarning_1"
+  content = file("salesforce/Records/DocumentTemplate/FinalDebtRecoveryNoticeAndLegalWarning_1.dt")
+  _alias = "FinalDebtRecoveryNoticeAndLegalWarning_1"
+}

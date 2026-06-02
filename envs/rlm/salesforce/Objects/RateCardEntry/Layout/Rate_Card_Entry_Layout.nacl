@@ -1,0 +1,197 @@
+salesforce.Layout RateCardEntry_Rate_Card_Entry_Layout@bsss {
+  excludeButtons = [
+    "OpenSlackRecordChannel",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RateCardEntry.field.RateNegotiation
+            },
+            {
+              behavior = "Required"
+              field = salesforce.RateCardEntry.field.Status
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RateCardEntry.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RateCardEntry.field.UsageResourceId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RateCardEntry.field.DefaultUnitOfMeasureId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RateCardEntry.field.ProductSellingModelId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RateCardEntry.field.RateCardId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.RateCardEntry.field.ProductId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Rate"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RateCardEntry.field.RateUnitOfMeasureId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RateCardEntry.field.DefaultUnitOfMeasureClassId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.RateCardEntry.field.Rate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RateCardEntry.field.RateUnitOfMeasureClassId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RateCardEntryDates"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.RateCardEntry.field.EffectiveFrom
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.RateCardEntry.field.EffectiveTo
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateCardEntry.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.RateCardEntry.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.RateCardEntry.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  miniLayout = {
+    fields = [
+      "RateNegotiation",
+      "Status",
+    ]
+  }
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "AdjustmentType",
+        "AdjustmentValue",
+        "AttributeBasedAdjRule",
+      ]
+      relatedList = "RateAdjustmentByAttribute"
+    },
+    {
+      fields = [
+        "Name",
+        "LowerBound",
+        "UpperBound",
+        "AdjustmentType",
+        "AdjustmentValue",
+      ]
+      relatedList = "RateAdjustmentByTier"
+    },
+    {
+      relatedList = "RelatedFileList"
+    },
+    {
+      relatedList = "RelatedNoteList"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  summaryLayout = {
+    masterLabel = "00hWs0000032WN3"
+    sizeX = 4
+    sizeY = 0
+    summaryLayoutStyle = "Default"
+  }
+  fullName = "RateCardEntry-Rate Card Entry Layout"
+  _parent = [
+    salesforce.RateCardEntry,
+  ]
+  _alias = "RateCardEntry-Rate Card Entry Layout"
+}

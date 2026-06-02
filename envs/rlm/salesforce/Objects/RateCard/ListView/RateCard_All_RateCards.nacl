@@ -1,0 +1,9 @@
+salesforce.ListView RateCard_All_RateCards {
+  fullName = "RateCard.All_RateCards"
+  filterScope = "Everything"
+  label = "All Rate Cards"
+  _parent = [
+    salesforce.RateCard,
+  ]
+  _alias = "All Rate Cards"
+}

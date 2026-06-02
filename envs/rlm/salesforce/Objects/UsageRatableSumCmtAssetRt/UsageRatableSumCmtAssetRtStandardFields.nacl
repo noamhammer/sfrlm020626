@@ -1,0 +1,82 @@
+type salesforce.UsageRatableSumCmtAssetRt {
+  salesforce.Lookup CommitmentAssetId {
+    apiName = "UsageRatableSumCmtAssetRt.CommitmentAssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "CommitmentAsset"
+  }
+  salesforce.Picklist ErrorCode {
+    apiName = "UsageRatableSumCmtAssetRt.ErrorCode"
+    label = "Error Code"
+    restricted = true
+  }
+  salesforce.Text ErrorDescription {
+    apiName = "UsageRatableSumCmtAssetRt.ErrorDescription"
+    label = "Error Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.AutoNumber Name {
+    apiName = "UsageRatableSumCmtAssetRt.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.Number NetUnitRate {
+    apiName = "UsageRatableSumCmtAssetRt.NetUnitRate"
+    label = "Net Unit Rate"
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime RatingDecisionDateTime {
+    apiName = "UsageRatableSumCmtAssetRt.RatingDecisionDateTime"
+    label = "Rating Decision Date Time"
+    _required = true
+  }
+  salesforce.MasterDetail UsageRatableSummaryId {
+    apiName = "UsageRatableSumCmtAssetRt.UsageRatableSummaryId"
+    label = "Usage Ratable Summary ID"
+    _required = true
+    relationshipName = "UsageRatableSummary"
+  }
+  serviceid Id {
+    apiName = "UsageRatableSumCmtAssetRt.Id"
+    label = "Usage Ratable Sum Cmt Asset Rate ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageRatableSumCmtAssetRt.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageRatableSumCmtAssetRt.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageRatableSumCmtAssetRt.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageRatableSumCmtAssetRt.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageRatableSumCmtAssetRt.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageRatableSumCmtAssetRt.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

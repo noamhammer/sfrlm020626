@@ -1,0 +1,145 @@
+type salesforce.UsageSummary {
+  salesforce.Lookup AccountId {
+    apiName = "UsageSummary.AccountId"
+    label = "Account ID"
+    _required = true
+    relationshipName = "Account"
+  }
+  salesforce.Lookup AssetId {
+    apiName = "UsageSummary.AssetId"
+    label = "Asset ID"
+    relationshipName = "Asset"
+  }
+  salesforce.Number ConsumptionUnits {
+    apiName = "UsageSummary.ConsumptionUnits"
+    label = "Consumption Units"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Number DebitedUnits {
+    apiName = "UsageSummary.DebitedUnits"
+    label = "Debited Units"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "UsageSummary.EndDateTime"
+    label = "End Date Time"
+    _required = true
+  }
+  salesforce.Lookup GrantBindingTargetId {
+    apiName = "UsageSummary.GrantBindingTargetId"
+    label = "Binding Object ID"
+    relationshipName = "GrantBindingTarget"
+  }
+  salesforce.Lookup LiableSummaryId {
+    apiName = "UsageSummary.LiableSummaryId"
+    label = "Liable Summary ID"
+    relationshipName = "LiableSummary"
+  }
+  salesforce.Number OverageUnits {
+    apiName = "UsageSummary.OverageUnits"
+    label = "Overage Units"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup ParentUsageSummaryId {
+    apiName = "UsageSummary.ParentUsageSummaryId"
+    label = "Usage Summary ID"
+    relationshipName = "ParentUsageSummary"
+  }
+  salesforce.Lookup RatableSummaryId {
+    apiName = "UsageSummary.RatableSummaryId"
+    label = "Usage Ratable Summary ID"
+    relationshipName = "RatableSummary"
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "UsageSummary.StartDateTime"
+    label = "Start Date Time"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "UsageSummary.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup UomId {
+    apiName = "UsageSummary.UomId"
+    label = "Unit of Measure ID"
+    _required = true
+    relationshipName = "Uom"
+  }
+  salesforce.Lookup UsageEntitlementAccountId {
+    apiName = "UsageSummary.UsageEntitlementAccountId"
+    label = "Usage Entitlement Account ID"
+    relationshipName = "UsageEntitlementAccount"
+  }
+  salesforce.Lookup UsageEntitlementBucketId {
+    apiName = "UsageSummary.UsageEntitlementBucketId"
+    label = "Usage Entitlement Bucket ID"
+    _required = true
+    relationshipName = "UsageEntitlementBucket"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "UsageSummary.UsageResourceId"
+    label = "Usage Resource ID"
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "UsageSummary.Id"
+    label = "Usage Summary ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UsageSummary.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UsageSummary.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "UsageSummary.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UsageSummary.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UsageSummary.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UsageSummary.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UsageSummary.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UsageSummary.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

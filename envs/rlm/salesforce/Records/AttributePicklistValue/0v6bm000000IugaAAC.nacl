@@ -1,0 +1,11 @@
+salesforce.AttributePicklistValue "0v6bm000000IugaAAC" {
+  Code = "27IN"
+  DisplayValue = "27 Inch"
+  IsDefault = false
+  Name = "27 Inch"
+  PicklistId = salesforce.AttributePicklist.instance.DISSIZE001
+  Sequence = 4
+  Status = "Draft"
+  Value = "27 Inch"
+  _alias = "Display Size Picklist 27 Inch"
+}

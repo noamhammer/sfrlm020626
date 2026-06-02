@@ -1,0 +1,68 @@
+type salesforce.WorkThanks {
+  salesforce.Lookup FeedItemId {
+    apiName = "WorkThanks.FeedItemId"
+    label = "Feed Item ID"
+    relationshipName = "FeedItem"
+  }
+  salesforce.Lookup GiverId {
+    apiName = "WorkThanks.GiverId"
+    label = "User ID"
+    _required = true
+    relationshipName = "Giver"
+  }
+  salesforce.LongTextArea Message {
+    apiName = "WorkThanks.Message"
+    label = "Message"
+    length = 4000
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "WorkThanks.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  serviceid Id {
+    apiName = "WorkThanks.Id"
+    label = "Thanks ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "WorkThanks.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "WorkThanks.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "WorkThanks.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "WorkThanks.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "WorkThanks.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "WorkThanks.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup NetworkId {
+    apiName = "WorkThanks.NetworkId"
+    label = "Network ID"
+    relationshipName = "Network"
+  }
+}

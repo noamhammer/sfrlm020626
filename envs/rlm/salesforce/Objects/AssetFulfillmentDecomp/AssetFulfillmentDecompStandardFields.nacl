@@ -1,0 +1,85 @@
+type salesforce.AssetFulfillmentDecomp {
+  salesforce.Lookup FulfillmentSourceAssetId {
+    apiName = "AssetFulfillmentDecomp.FulfillmentSourceAssetId"
+    label = "Fulfillment Source Asset ID"
+    _required = true
+    relationshipName = "FulfillmentSourceAsset"
+  }
+  salesforce.Lookup FulfillmentTargetAssetId {
+    apiName = "AssetFulfillmentDecomp.FulfillmentTargetAssetId"
+    label = "Fulfillment Asset ID"
+    _required = true
+    relationshipName = "FulfillmentTargetAsset"
+  }
+  salesforce.Unknown IsUsedForFulfmtAssetActivation {
+    apiName = "AssetFulfillmentDecomp.IsUsedForFulfmtAssetActivation"
+  }
+  salesforce.Picklist RelationshipType {
+    apiName = "AssetFulfillmentDecomp.RelationshipType"
+    label = "Relationship Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text SegmentIdentifier {
+    apiName = "AssetFulfillmentDecomp.SegmentIdentifier"
+    label = "Segment Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "AssetFulfillmentDecomp.Status"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "AssetFulfillmentDecomp.Id"
+    label = "Asset Fulfillment Decomp ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "AssetFulfillmentDecomp.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssetFulfillmentDecomp.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "AssetFulfillmentDecomp.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssetFulfillmentDecomp.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssetFulfillmentDecomp.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssetFulfillmentDecomp.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssetFulfillmentDecomp.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssetFulfillmentDecomp.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

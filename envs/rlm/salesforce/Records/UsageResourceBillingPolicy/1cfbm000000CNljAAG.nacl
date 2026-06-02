@@ -1,0 +1,8 @@
+salesforce.UsageResourceBillingPolicy "1cfbm000000CNljAAG" {
+  Code = "Monthly_Aggregation"
+  Name = "Monthly Usage Aggregation Policy"
+  Status = "Active"
+  UsageAccumulationMethod = "Sum"
+  UsageAccumulationPeriod = "Monthly"
+  _alias = "Monthly Usage Aggregation Policy"
+}

@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Commitment_based_Rate_Adjustment_Default {
+  decisionTableName = "Commitment_based_Rate_Adjustment"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "AssetRateAdjustment"
+  fullName = "Commitment_based_Rate_Adjustment_Default"
+  _alias = "Commitment_based_Rate_Adjustment_Default"
+}

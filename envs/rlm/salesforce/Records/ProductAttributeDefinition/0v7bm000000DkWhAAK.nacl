@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWhAAK" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Connection_Type@s
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Wireless
+  AttributeNameOverride = "Wireless"
+  DefaultValue = "false"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Wireless"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUPAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqOEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "MO001 Hardware Mouse Wireless"
+}

@@ -1,0 +1,20 @@
+salesforce.SharingRules RateCard {
+  sharingOwnerRules = {
+    Rate_Card_Rule = {
+      fullName = "Rate_Card_Rule"
+      accessLevel = "Read"
+      label = "Rate Card Rule"
+      sharedTo = {
+        allInternalUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "RateCard"
+  _parent = [
+    salesforce.RateCard,
+  ]
+  _alias = "RateCard"
+}

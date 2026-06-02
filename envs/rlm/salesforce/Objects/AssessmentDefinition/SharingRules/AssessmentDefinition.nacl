@@ -1,0 +1,7 @@
+salesforce.SharingRules AssessmentDefinition {
+  fullName = "AssessmentDefinition"
+  _parent = [
+    salesforce.AssessmentDefinition,
+  ]
+  _alias = "AssessmentDefinition"
+}

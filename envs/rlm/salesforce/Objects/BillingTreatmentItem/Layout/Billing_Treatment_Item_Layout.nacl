@@ -1,0 +1,136 @@
+salesforce.Layout BillingTreatmentItem_Billing_Treatment_Item_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = true
+      detailHeading = true
+      editHeading = true
+      label = "Billing Treatment Item"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingTreatmentItem.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingTreatmentItem.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.ProcessingOrder
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.Percentage
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.Sequencing
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.MilestoneType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.MilestoneStartDateOffset
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.BillingTreatmentItem.field.BillingTreatmentId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.Handling0Amount
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.Type
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.FlatAmount
+            },
+            {
+              behavior = "Required"
+              field = salesforce.BillingTreatmentItem.field.BillingType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.Controller
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.MilestoneStartDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.BillingTreatmentItem.field.MilestoneStartDateOffsetUnit
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatmentItem.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatmentItem.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatmentItem.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.BillingTreatmentItem.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "BillingTreatmentItem-Billing Treatment Item Layout"
+  _parent = [
+    salesforce.BillingTreatmentItem,
+  ]
+  _alias = "BillingTreatmentItem-Billing Treatment Item Layout"
+}

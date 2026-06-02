@@ -1,0 +1,10 @@
+salesforce.UnitOfMeasure "0hEbm000000K07AEAS" {
+  ConversionFactor = 1
+  Name = "Each"
+  Sequence = 1
+  Status = "Active"
+  Type = "Count"
+  UnitCode = "EACH"
+  UnitOfMeasureClassId = salesforce.UnitOfMeasureClass.instance.CASE002
+  _alias = "Each"
+}

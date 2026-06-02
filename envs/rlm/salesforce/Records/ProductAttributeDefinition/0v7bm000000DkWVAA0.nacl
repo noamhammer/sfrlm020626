@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWVAA0" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Connection_Type@s
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Wireless
+  AttributeNameOverride = "Wireless"
+  DefaultValue = "false"
+  IsHidden = false
+  IsPriceImpacting = false
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Wireless"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUNAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqNEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "KB001 Hardware Keyboard Wireless"
+}

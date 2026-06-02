@@ -1,0 +1,7 @@
+salesforce.RateCard "1CIbm000000CeJSGA0" {
+  Description = "Tier Rate Card for Data Transfers"
+  EffectiveFrom = "2025-01-01T08:00:00.000+0000"
+  Name = "API Access Premium Tier Rate Card"
+  Type = "Tier"
+  _alias = "API Access Premium Tier Rate Card"
+}

@@ -1,0 +1,96 @@
+salesforce.Layout FulfillmentStepDefinitionGroup_Fulfillment_Step_Definition_Group_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.FulfillmentStepDefinitionGroup.field.Name
+            },
+          ]
+        },
+        {
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStepDefinitionGroup.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStepDefinitionGroup.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStepDefinitionGroup.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.FulfillmentStepDefinitionGroup.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "StepType",
+        "Scope",
+        "UsageType",
+        "ExecuteOnRule",
+        "ResumeOnRule",
+        "RunAsUser",
+      ]
+      relatedList = "FulfillmentStepDefinitions"
+    },
+    {
+      fields = [
+        "Name",
+        "Product",
+        "ScenarioRule",
+      ]
+      relatedList = "ProductFulfillmentScenarios"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FulfillmentStepDefinitionGroup-Fulfillment Step Definition Group Layout"
+  _parent = [
+    salesforce.FulfillmentStepDefinitionGroup,
+  ]
+  _alias = "FulfillmentStepDefinitionGroup-Fulfillment Step Definition Group Layout"
+}

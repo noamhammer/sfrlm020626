@@ -1,0 +1,84 @@
+type salesforce.BillingTreatment {
+  salesforce.Lookup BillingPolicyId {
+    apiName = "BillingTreatment.BillingPolicyId"
+    label = "Billing Policy ID"
+    relationshipName = "BillingPolicy"
+  }
+  salesforce.Unknown CanChangeBillingFrequency {
+    apiName = "BillingTreatment.CanChangeBillingFrequency"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "BillingTreatment.Description"
+    label = "Description"
+    length = 1000
+  }
+  salesforce.Picklist ExcludeFromBilling {
+    apiName = "BillingTreatment.ExcludeFromBilling"
+    label = "Exclude From Billing"
+    _required = true
+    restricted = true
+  }
+  salesforce.Checkbox IsMilestoneBilling {
+    apiName = "BillingTreatment.IsMilestoneBilling"
+    label = "Enable milestone billing"
+    defaultValue = false
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "BillingTreatment.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Text Name {
+    apiName = "BillingTreatment.Name"
+    label = "Billing Treatment Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "BillingTreatment.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "BillingTreatment.Id"
+    label = "Billing Treatment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "BillingTreatment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "BillingTreatment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "BillingTreatment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "BillingTreatment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "BillingTreatment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "BillingTreatment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

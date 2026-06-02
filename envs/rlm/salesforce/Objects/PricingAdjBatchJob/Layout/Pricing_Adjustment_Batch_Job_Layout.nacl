@@ -1,0 +1,143 @@
+salesforce.Layout PricingAdjBatchJob_Pricing_Adjustment_Batch_Job_Layout@bssss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.Name
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.Status
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PricingAdjBatchJob.field.TargetObject
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.RecordCount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PricingAdjBatchJobDetails"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PricingAdjBatchJob.field.UpdateType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingAdjBatchJob.field.EffectiveFrom
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.LastTriggeredDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PricingAdjBatchJob.field.UpdateValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingAdjBatchJob.field.EffectiveTo
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.ProcessedRecordsCount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RecordListSection"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.PricingAdjBatchJob.field.RecordList
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.LastModifiedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.PricingAdjBatchJob.field.LastModifiedById
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.PricingAdjBatchJob.field.OwnerId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "PricingAdjBatchJob-Pricing Adjustment Batch Job Layout"
+  _parent = [
+    salesforce.PricingAdjBatchJob,
+  ]
+  _alias = "PricingAdjBatchJob-Pricing Adjustment Batch Job Layout"
+}

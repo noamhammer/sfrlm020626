@@ -1,0 +1,9 @@
+salesforce.ListView ProductComponentGrpOverride_All_ProductComponentGrpOverrides {
+  fullName = "ProductComponentGrpOverride.All_ProductComponentGrpOverrides"
+  filterScope = "Everything"
+  label = "allProductComponentGrpOverrides"
+  _parent = [
+    salesforce.ProductComponentGrpOverride,
+  ]
+  _alias = "allProductComponentGrpOverrides"
+}

@@ -1,0 +1,19 @@
+salesforce.Product2 "01tbm00000NooVAAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.Cloud_Services
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  DecompositionScope = "OrderLineItem"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Cloud Storage"
+  ProductCode = "CC"
+  QuantityUnitOfMeasure = "Each"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UnitOfMeasureId = salesforce.UnitOfMeasure.instance.0hEbm000000K07NEAS
+  UsageModelType = "Anchor"
+  IsArchived = false
+  _alias = "CC Cloud Storage"
+}

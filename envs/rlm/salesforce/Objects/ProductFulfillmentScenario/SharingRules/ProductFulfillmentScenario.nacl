@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductFulfillmentScenario {
+  fullName = "ProductFulfillmentScenario"
+  _parent = [
+    salesforce.ProductFulfillmentScenario,
+  ]
+  _alias = "ProductFulfillmentScenario"
+}

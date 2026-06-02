@@ -1,0 +1,116 @@
+type salesforce.ValTfrm {
+  salesforce.Date InputDate {
+    apiName = "ValTfrm.InputDate"
+    label = "Input Date"
+  }
+  salesforce.DateTime InputDatetime {
+    apiName = "ValTfrm.InputDatetime"
+    label = "Input Datetime"
+  }
+  salesforce.Number InputNumber {
+    apiName = "ValTfrm.InputNumber"
+    label = "Input Number"
+    scale = 4
+    precision = 20
+    unique = false
+  }
+  salesforce.Lookup InputPicklistValueId {
+    apiName = "ValTfrm.InputPicklistValueId"
+    label = "Attribute Picklist Value ID"
+    relationshipName = "InputPicklistValue"
+  }
+  salesforce.Text InputString {
+    apiName = "ValTfrm.InputString"
+    label = "Input String"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsInputBoolean {
+    apiName = "ValTfrm.IsInputBoolean"
+    label = "Input Boolean"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsOutputBoolean {
+    apiName = "ValTfrm.IsOutputBoolean"
+    label = "Output Boolean"
+    defaultValue = false
+  }
+  salesforce.Date OutputDate {
+    apiName = "ValTfrm.OutputDate"
+    label = "Output Date"
+  }
+  salesforce.DateTime OutputDatetime {
+    apiName = "ValTfrm.OutputDatetime"
+    label = "Output Datetime"
+  }
+  salesforce.Number OutputNumber {
+    apiName = "ValTfrm.OutputNumber"
+    label = "Output Number"
+    scale = 4
+    precision = 20
+    unique = false
+  }
+  salesforce.Lookup OutputPicklistValueId {
+    apiName = "ValTfrm.OutputPicklistValueId"
+    label = "Attribute Picklist Value ID"
+    relationshipName = "OutputPicklistValue"
+  }
+  salesforce.Text OutputString {
+    apiName = "ValTfrm.OutputString"
+    label = "Output String"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail ValueTransformGroupId {
+    apiName = "ValTfrm.ValueTransformGroupId"
+    label = "Value Transformation Groups ID"
+    _required = true
+    relationshipName = "ValueTransformGroup"
+  }
+  serviceid Id {
+    apiName = "ValTfrm.Id"
+    label = "Value Transformation ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ValTfrm.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ValTfrm.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ValTfrm.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ValTfrm.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ValTfrm.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ValTfrm.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ValTfrm.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

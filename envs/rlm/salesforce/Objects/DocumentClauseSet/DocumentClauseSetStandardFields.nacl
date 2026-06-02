@@ -1,0 +1,75 @@
+type salesforce.DocumentClauseSet {
+  salesforce.Picklist Category {
+    apiName = "DocumentClauseSet.Category"
+    label = "Category"
+    _required = true
+  }
+  salesforce.Lookup CategoryReferenceId {
+    apiName = "DocumentClauseSet.CategoryReferenceId"
+    label = "Clause Category Configuration ID"
+    relationshipName = "CategoryReference"
+  }
+  salesforce.Picklist DefaultLanguage {
+    apiName = "DocumentClauseSet.DefaultLanguage"
+    label = "Default Language"
+    restricted = true
+  }
+  salesforce.Text Name {
+    apiName = "DocumentClauseSet.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DocumentClauseSet.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Status {
+    apiName = "DocumentClauseSet.Status"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "DocumentClauseSet.Id"
+    label = "Document Clause Set ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DocumentClauseSet.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DocumentClauseSet.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DocumentClauseSet.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DocumentClauseSet.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DocumentClauseSet.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DocumentClauseSet.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,513 @@
+type salesforce.QuoteLineItem {
+  salesforce.Number AggregatedQuantity {
+    apiName = "QuoteLineItem.AggregatedQuantity"
+    label = "Aggregated Quantity"
+    scale = 2
+    precision = 16
+    unique = false
+  }
+  salesforce.Text BatchIdentifier {
+    apiName = "QuoteLineItem.BatchIdentifier"
+    label = "Batch Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist BillingFrequency {
+    apiName = "QuoteLineItem.BillingFrequency"
+    label = "Billing Frequency"
+    restricted = true
+  }
+  salesforce.Text BillingReference {
+    apiName = "QuoteLineItem.BillingReference"
+    label = "Billing Reference"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup BillingTreatmentId {
+    apiName = "QuoteLineItem.BillingTreatmentId"
+    label = "Billing Treatment ID"
+    relationshipName = "BillingTreatment"
+  }
+  salesforce.Lookup BindingInstanceTargetId {
+    apiName = "QuoteLineItem.BindingInstanceTargetId"
+    label = "BindingInstanceTarget ID"
+    relationshipName = "BindingInstanceTarget"
+  }
+  salesforce.Text CustomProductName {
+    apiName = "QuoteLineItem.CustomProductName"
+    label = "Custom Product Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Description {
+    apiName = "QuoteLineItem.Description"
+    label = "Line Item Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Percent Discount {
+    apiName = "QuoteLineItem.Discount"
+    label = "Discount (Percentage)"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency DiscountAmount {
+    apiName = "QuoteLineItem.DiscountAmount"
+    label = "Discount (Amount)"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Checkbox DoesAutomaticallyRenew {
+    apiName = "QuoteLineItem.DoesAutomaticallyRenew"
+    label = "Automatically Renew"
+    defaultValue = false
+  }
+  salesforce.Date EffectiveGrantDate {
+    apiName = "QuoteLineItem.EffectiveGrantDate"
+    label = "Effective Grant Date"
+  }
+  salesforce.Date EndDate {
+    apiName = "QuoteLineItem.EndDate"
+    label = "End Date"
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "QuoteLineItem.EndDateTime"
+    label = "End Date Time"
+  }
+  salesforce.Number EndQuantity {
+    apiName = "QuoteLineItem.EndQuantity"
+    label = "End Quantity"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Time EndTime {
+    apiName = "QuoteLineItem.EndTime"
+    label = "End Time"
+  }
+  salesforce.Checkbox IsPrimarySegment {
+    apiName = "QuoteLineItem.IsPrimarySegment"
+    label = "Is Primary Segment"
+    defaultValue = false
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "QuoteLineItem.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Currency ListPrice {
+    apiName = "QuoteLineItem.ListPrice"
+    label = "List Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent Margin {
+    apiName = "QuoteLineItem.Margin"
+    label = "Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency MarginAmount {
+    apiName = "QuoteLineItem.MarginAmount"
+    label = "Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency NetTotalPrice {
+    apiName = "QuoteLineItem.NetTotalPrice"
+    label = "Net Total Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency NetUnitPrice {
+    apiName = "QuoteLineItem.NetUnitPrice"
+    label = "Net Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup ParentQuoteLineItemId {
+    apiName = "QuoteLineItem.ParentQuoteLineItemId"
+    label = "Quote Line Item ID"
+    relationshipName = "ParentQuoteLineItem"
+  }
+  salesforce.Percent PartnerDiscountPercent {
+    apiName = "QuoteLineItem.PartnerDiscountPercent"
+    label = "Partner Discount Percent"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency PartnerUnitPrice {
+    apiName = "QuoteLineItem.PartnerUnitPrice"
+    label = "Partner Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Picklist PeriodBoundary {
+    apiName = "QuoteLineItem.PeriodBoundary"
+    label = "Period Boundary"
+    restricted = true
+  }
+  salesforce.Number PeriodBoundaryDay {
+    apiName = "QuoteLineItem.PeriodBoundaryDay"
+    label = "Period Boundary Day"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist PeriodBoundaryStartMonth {
+    apiName = "QuoteLineItem.PeriodBoundaryStartMonth"
+    label = "Period Boundary Start Month"
+    restricted = true
+  }
+  salesforce.Lookup PriceRevisionPolicyId {
+    apiName = "QuoteLineItem.PriceRevisionPolicyId"
+    label = "Price Revision Policy ID"
+    relationshipName = "PriceRevisionPolicy"
+  }
+  salesforce.Text PriceWaterfallIdentifier {
+    apiName = "QuoteLineItem.PriceWaterfallIdentifier"
+    label = "Price Waterfall Identifier"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PricingContractId {
+    apiName = "QuoteLineItem.PricingContractId"
+    label = "Contract ID"
+    relationshipName = "PricingContract"
+  }
+  salesforce.Number PricingTerm {
+    apiName = "QuoteLineItem.PricingTerm"
+    label = "Pricing Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number PricingTermCount {
+    apiName = "QuoteLineItem.PricingTermCount"
+    label = "Pricing Term Count"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist PricingTermUnit {
+    apiName = "QuoteLineItem.PricingTermUnit"
+    label = "Pricing Term Unit"
+    restricted = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "QuoteLineItem.Product2Id"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product2"
+  }
+  salesforce.Unknown ProductCode {
+    apiName = "QuoteLineItem.ProductCode"
+  }
+  salesforce.Text ProductInstanceIdentifier {
+    apiName = "QuoteLineItem.ProductInstanceIdentifier"
+    label = "Product Instance Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ProrationPolicyId {
+    apiName = "QuoteLineItem.ProrationPolicyId"
+    label = "Proration Policy ID"
+    relationshipName = "ProrationPolicy"
+  }
+  salesforce.Number Quantity {
+    apiName = "QuoteLineItem.Quantity"
+    label = "Quantity"
+    _required = true
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Lookup QuantityUnitOfMeasureId {
+    apiName = "QuoteLineItem.QuantityUnitOfMeasureId"
+    label = "Unit of Measure ID"
+    relationshipName = "QuantityUnitOfMeasure"
+  }
+  salesforce.Lookup QuoteActionId {
+    apiName = "QuoteLineItem.QuoteActionId"
+    label = "Quote Action ID"
+    relationshipName = "QuoteAction"
+  }
+  salesforce.MasterDetail QuoteId {
+    apiName = "QuoteLineItem.QuoteId"
+    label = "Quote ID"
+    _required = true
+    relationshipName = "Quote"
+  }
+  salesforce.Lookup QuoteLineGroupId {
+    apiName = "QuoteLineItem.QuoteLineGroupId"
+    label = "Quote Line Group ID"
+    relationshipName = "QuoteLineGroup"
+  }
+  salesforce.Lookup QuoteLineItemRecipientId {
+    apiName = "QuoteLineItem.QuoteLineItemRecipientId"
+    label = "Quote Line Item Recipient ID"
+    relationshipName = "QuoteLineItemRecipient"
+  }
+  salesforce.Lookup QuoteRecipientGroupId {
+    apiName = "QuoteLineItem.QuoteRecipientGroupId"
+    label = "Quote Recipient Group ID"
+    relationshipName = "QuoteRecipientGroup"
+  }
+  salesforce.Text RampIdentifier {
+    apiName = "QuoteLineItem.RampIdentifier"
+    label = "Ramp Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number RecipientScaledQuantity {
+    apiName = "QuoteLineItem.RecipientScaledQuantity"
+    label = "Recipient Scaled Quantity"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup RelatedQuoteLineItemId {
+    apiName = "QuoteLineItem.RelatedQuoteLineItemId"
+    label = "Quote Line Item ID"
+    relationshipName = "RelatedQuoteLineItem"
+  }
+  salesforce.Lookup ReplacementGroupId {
+    apiName = "QuoteLineItem.ReplacementGroupId"
+  }
+  salesforce.Text SegmentIdentifier {
+    apiName = "QuoteLineItem.SegmentIdentifier"
+    label = "Segment Identifier"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SegmentName {
+    apiName = "QuoteLineItem.SegmentName"
+    label = "Segment Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist SegmentType {
+    apiName = "QuoteLineItem.SegmentType"
+    label = "Segment Type"
+    restricted = true
+  }
+  salesforce.Picklist SellingModelType {
+    apiName = "QuoteLineItem.SellingModelType"
+    label = "Selling Model Type"
+    restricted = true
+  }
+  salesforce.Date ServiceDate {
+    apiName = "QuoteLineItem.ServiceDate"
+    label = "Date"
+  }
+  salesforce.Number SortOrder {
+    apiName = "QuoteLineItem.SortOrder"
+    label = "Sort Order"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Date StartDate {
+    apiName = "QuoteLineItem.StartDate"
+    label = "Start Date"
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "QuoteLineItem.StartDateTime"
+    label = "Start Date Time"
+  }
+  salesforce.Picklist StartEndTimeZone {
+    apiName = "QuoteLineItem.StartEndTimeZone"
+    label = "Start and End Time Zone"
+    restricted = true
+  }
+  salesforce.Number StartQuantity {
+    apiName = "QuoteLineItem.StartQuantity"
+    label = "Start Quantity"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Time StartTime {
+    apiName = "QuoteLineItem.StartTime"
+    label = "Start Time"
+  }
+  salesforce.Number SubscriptionTerm {
+    apiName = "QuoteLineItem.SubscriptionTerm"
+    label = "Subscription Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist SubscriptionTermUnit {
+    apiName = "QuoteLineItem.SubscriptionTermUnit"
+    label = "Subscription Term Unit"
+    restricted = true
+  }
+  salesforce.Currency Subtotal {
+    apiName = "QuoteLineItem.Subtotal"
+    label = "Subtotal "
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup TaxTreatmentId {
+    apiName = "QuoteLineItem.TaxTreatmentId"
+    label = "Tax Treatment ID"
+    relationshipName = "TaxTreatment"
+  }
+  salesforce.Percent TotalAdjustment {
+    apiName = "QuoteLineItem.TotalAdjustment"
+    label = "Total Adjustment"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalAdjustmentAmount {
+    apiName = "QuoteLineItem.TotalAdjustmentAmount"
+    label = "Total Adjustment Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalCost {
+    apiName = "QuoteLineItem.TotalCost"
+    label = "Total Cost"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalLineAmount {
+    apiName = "QuoteLineItem.TotalLineAmount"
+    label = "Total Line Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent TotalMargin {
+    apiName = "QuoteLineItem.TotalMargin"
+    label = "Total Margin"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Currency TotalMarginAmount {
+    apiName = "QuoteLineItem.TotalMarginAmount"
+    label = "Total Margin Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalPrice {
+    apiName = "QuoteLineItem.TotalPrice"
+    label = "Total Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalPriceWithTax {
+    apiName = "QuoteLineItem.TotalPriceWithTax"
+    label = "Total Price with Tax"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Summary TotalTaxAmount {
+    apiName = "QuoteLineItem.TotalTaxAmount"
+    label = "Total Tax Amount"
+  }
+  salesforce.Currency UnitCost {
+    apiName = "QuoteLineItem.UnitCost"
+    label = "Unit Cost"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "QuoteLineItem.UnitPrice"
+    label = "Sales Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Percent UnitPriceUplift {
+    apiName = "QuoteLineItem.UnitPriceUplift"
+    label = "Unit Price Uplift"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Picklist ValidationResult {
+    apiName = "QuoteLineItem.ValidationResult"
+    label = "Validation Result"
+    restricted = true
+  }
+  salesforce.Picklist Visibility {
+    apiName = "QuoteLineItem.Visibility"
+    label = "Visibility"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "QuoteLineItem.Id"
+    label = "Quote Line Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "QuoteLineItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber LineNumber {
+    apiName = "QuoteLineItem.LineNumber"
+    label = "Line Item Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "QuoteLineItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "QuoteLineItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "QuoteLineItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "QuoteLineItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "QuoteLineItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup PricebookEntryId {
+    apiName = "QuoteLineItem.PricebookEntryId"
+    label = "Price Book Entry ID"
+    _required = true
+    relationshipName = "PricebookEntry"
+  }
+  salesforce.Lookup OpportunityLineItemId {
+    apiName = "QuoteLineItem.OpportunityLineItemId"
+    label = "Line Item ID"
+    relationshipName = "OpportunityLineItem"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "QuoteLineItem.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Text RevenueCloudPackagingFlag {
+    apiName = "QuoteLineItem.RevenueCloudPackagingFlag"
+    label = "Revenue Cloud Packaging Flag"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+}

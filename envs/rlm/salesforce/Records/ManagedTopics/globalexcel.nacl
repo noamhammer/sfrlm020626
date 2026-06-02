@@ -1,0 +1,4 @@
+salesforce.ManagedTopics globalexcel {
+  fullName = "globalexcel"
+  _alias = "globalexcel"
+}

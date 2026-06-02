@@ -1,0 +1,169 @@
+type salesforce.CreditMemoLineTax {
+  salesforce.Lookup BillingAddressId {
+    apiName = "CreditMemoLineTax.BillingAddressId"
+    label = "Credit Memo Address Group ID"
+    relationshipName = "BillingAddress"
+  }
+  salesforce.Picklist CalculationStatus {
+    apiName = "CreditMemoLineTax.CalculationStatus"
+    label = "Calculation Status"
+    restricted = true
+  }
+  salesforce.Unknown CorpCrcyCnvTaxAmount {
+    apiName = "CreditMemoLineTax.CorpCrcyCnvTaxAmount"
+  }
+  salesforce.Unknown CorporateCurrencyCvsnDate {
+    apiName = "CreditMemoLineTax.CorporateCurrencyCvsnDate"
+  }
+  salesforce.Unknown CorporateCurrencyCvsnRate {
+    apiName = "CreditMemoLineTax.CorporateCurrencyCvsnRate"
+  }
+  salesforce.MasterDetail CreditMemoLineId {
+    apiName = "CreditMemoLineTax.CreditMemoLineId"
+    label = "Credit Memo Line ID"
+    _required = true
+    relationshipName = "CreditMemoLine"
+  }
+  salesforce.Text Description {
+    apiName = "CreditMemoLineTax.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date EndDate {
+    apiName = "CreditMemoLineTax.EndDate"
+    label = "End Date"
+  }
+  salesforce.Unknown FuncCrcyCnvTaxAmount {
+    apiName = "CreditMemoLineTax.FuncCrcyCnvTaxAmount"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnDate {
+    apiName = "CreditMemoLineTax.FunctionalCurrencyCvsnDate"
+  }
+  salesforce.Unknown FunctionalCurrencyCvsnRate {
+    apiName = "CreditMemoLineTax.FunctionalCurrencyCvsnRate"
+  }
+  salesforce.Lookup LegalEntityAccountingPeriodId {
+    apiName = "CreditMemoLineTax.LegalEntityAccountingPeriodId"
+    label = "Legal Entity Accounting Period ID"
+    relationshipName = "LegalEntityAccountingPeriod"
+  }
+  salesforce.Lookup LegalEntityId {
+    apiName = "CreditMemoLineTax.LegalEntityId"
+    label = "Legal Entity ID"
+    relationshipName = "LegalEntity"
+  }
+  salesforce.Lookup ReferenceEntityItemId {
+    apiName = "CreditMemoLineTax.ReferenceEntityItemId"
+    label = "Invoice Line Tax ID"
+    relationshipName = "ReferenceEntityItem"
+  }
+  salesforce.Lookup ShipFromAddressId {
+    apiName = "CreditMemoLineTax.ShipFromAddressId"
+    label = "Credit Memo Address Group ID"
+    relationshipName = "ShipFromAddress"
+  }
+  salesforce.Lookup ShippingAddressId {
+    apiName = "CreditMemoLineTax.ShippingAddressId"
+    label = "Credit Memo Address Group ID"
+    relationshipName = "ShippingAddress"
+  }
+  salesforce.Date StartDate {
+    apiName = "CreditMemoLineTax.StartDate"
+    label = "Start Date"
+  }
+  salesforce.Currency TaxAmount {
+    apiName = "CreditMemoLineTax.TaxAmount"
+    label = "Tax Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Text TaxCode {
+    apiName = "CreditMemoLineTax.TaxCode"
+    label = "Tax Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text TaxDocumentNumber {
+    apiName = "CreditMemoLineTax.TaxDocumentNumber"
+    label = "Tax Document Number"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date TaxEffectiveDate {
+    apiName = "CreditMemoLineTax.TaxEffectiveDate"
+    label = "Tax Effective Date"
+  }
+  salesforce.Text TaxName {
+    apiName = "CreditMemoLineTax.TaxName"
+    label = "Tax Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Percent TaxRate {
+    apiName = "CreditMemoLineTax.TaxRate"
+    label = "Tax Rate"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Text TaxTransactionNumber {
+    apiName = "CreditMemoLineTax.TaxTransactionNumber"
+    label = "Tax Transaction Number"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup TaxTreatmentId {
+    apiName = "CreditMemoLineTax.TaxTreatmentId"
+    label = "Tax Treatment ID"
+    relationshipName = "TaxTreatment"
+  }
+  serviceid Id {
+    apiName = "CreditMemoLineTax.Id"
+    label = "Credit Memo Line Tax ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "CreditMemoLineTax.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber CreditMemoLineTaxNumber {
+    apiName = "CreditMemoLineTax.CreditMemoLineTaxNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "CreditMemoLineTax.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "CreditMemoLineTax.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "CreditMemoLineTax.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "CreditMemoLineTax.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "CreditMemoLineTax.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

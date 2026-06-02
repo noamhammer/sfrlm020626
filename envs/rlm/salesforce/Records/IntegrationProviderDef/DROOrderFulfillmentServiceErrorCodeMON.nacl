@@ -1,0 +1,86 @@
+salesforce.IntegrationProviderDef DROOrderFulfillmentServiceErrorCodeMON {
+  active = true
+  developerName = "DROOrderFulfillmentServiceErrorCodeMON"
+  integrationProviderAttributes = [
+    {
+      dataType = "String"
+      developerName = "Named_Credentials"
+      label = "Named Credentials"
+      required = true
+      stringValue = "OrderFulfillmentSystemNC"
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "String"
+      developerName = "path"
+      label = "path"
+      required = true
+      stringValue = "/delay/3?mockedCode=408"
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "Integer"
+      developerName = "Timeout"
+      integerValue = 10000
+      label = "Timeout (ms)"
+      required = false
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "String"
+      developerName = "Callback_URI"
+      label = "Callback URI"
+      required = false
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "String"
+      developerName = "Input_Processor"
+      label = "Input Processor"
+      required = false
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "String"
+      developerName = "Output_Processor"
+      label = "Output Processor"
+      required = false
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "String"
+      developerName = "Attributes_Encoding_Style"
+      label = "Attribute Encoding Style"
+      required = true
+      stringValue = "Structure"
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "Boolean"
+      developerName = "Send_Empty_Values"
+      label = "Send Empty Attributes"
+      required = false
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "String"
+      developerName = "Items_Encoding_Style"
+      label = "Item Encoding Style"
+      required = true
+      stringValue = "Flat"
+      trueOrFalseValue = false
+    },
+    {
+      dataType = "Boolean"
+      developerName = "Enable_default_request_payload"
+      label = "Send Payload"
+      required = false
+      trueOrFalseValue = true
+    },
+  ]
+  javaClassName = "industries.fulfillment.orchestrator.impl.steps.types.callout.provider.CalloutIntegrationProvider"
+  providerLabel = "DROOrderFulfillmentServiceErrorCodeMON"
+  type = "Java"
+  fullName = "DROOrderFulfillmentServiceErrorCodeMON"
+  _alias = "DROOrderFulfillmentServiceErrorCodeMON"
+}

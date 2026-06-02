@@ -1,0 +1,291 @@
+salesforce.Layout DebitMemoLine_Debit_Memo_Line_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.DebitMemoLine.field.DebitMemoId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.Product2Id
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.StartDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.DebitMemoLine.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.EndDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "DebitMemoLineAmountInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.DebitMemoLine.field.ChargeAmount
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.LineAmount
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemoLine.field.TaxAmount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "DebitMemoLineTaxInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.TaxTreatmentId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.TaxDocumentNumber
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.CalculationStatus
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.TaxEffectiveDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "DebitMemoLineReferenceInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.LegalEntityId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.ReferenceRecordId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.LegalEntityAccountingPeriodId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "DebitMemoAddressInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.ShippingAddressId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.ShipFromAddressId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.BillingAddressId
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "CorporateCurrencyInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.CorporateCurrencyCvsnDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.CorporateCurrencyCvsnRate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.CorpCurrencyCnvChargeAmt
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "FunctionalCurrencyInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.FunctionalCurrencyCvsnDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.FunctionalCurrencyCvsnRate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.DebitMemoLine.field.FuncCrcyCnvChargeAmount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "SystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemoLine.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemoLine.field.CreatedDate
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemoLine.field.LastModifiedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.DebitMemoLine.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "TaxAmount",
+      ]
+      relatedList = "DebitMemoLineTaxes"
+    },
+    {
+      fields = [
+        "Name",
+        "Invoice",
+        "ChargeAmount",
+      ]
+      relatedList = "InvoiceLines"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "DebitMemoLine-Debit Memo Line Layout"
+  _parent = [
+    salesforce.DebitMemoLine,
+  ]
+  _alias = "DebitMemoLine-Debit Memo Line Layout"
+}

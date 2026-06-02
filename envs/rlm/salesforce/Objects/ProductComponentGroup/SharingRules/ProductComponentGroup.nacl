@@ -1,0 +1,7 @@
+salesforce.SharingRules ProductComponentGroup {
+  fullName = "ProductComponentGroup"
+  _parent = [
+    salesforce.ProductComponentGroup,
+  ]
+  _alias = "ProductComponentGroup"
+}

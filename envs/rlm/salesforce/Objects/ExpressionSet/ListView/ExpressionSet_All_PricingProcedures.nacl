@@ -1,0 +1,16 @@
+salesforce.ListView ExpressionSet_All_PricingProcedures {
+  fullName = "ExpressionSet.All_PricingProcedures"
+  filterScope = "Everything"
+  filters = [
+    {
+      field = "UsageType"
+      operation = "equals"
+      value = "7"
+    },
+  ]
+  label = "All Pricing Procedures"
+  _parent = [
+    salesforce.ExpressionSet,
+  ]
+  _alias = "All Pricing Procedures"
+}

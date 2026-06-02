@@ -1,0 +1,90 @@
+type salesforce.ProductUsageResource {
+  salesforce.DateTime EffectiveEndDate {
+    apiName = "ProductUsageResource.EffectiveEndDate"
+    label = "Effective End Date"
+  }
+  salesforce.DateTime EffectiveStartDate {
+    apiName = "ProductUsageResource.EffectiveStartDate"
+    label = "Effective Start Date"
+    _required = true
+  }
+  salesforce.Checkbox IsOptional {
+    apiName = "ProductUsageResource.IsOptional"
+    label = "Optional"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductUsageResource.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ProductId {
+    apiName = "ProductUsageResource.ProductId"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product"
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductUsageResource.Status"
+    label = "Status"
+    _required = true
+    restricted = true
+  }
+  salesforce.Lookup TokenResourceId {
+    apiName = "ProductUsageResource.TokenResourceId"
+    inlineHelpText = "Enter a value manually or leave the field blank to automatically populate it with the value from the associated Usage Resource’s Token Resource field."
+    label = "Usage Resource ID"
+    relationshipName = "TokenResource"
+  }
+  salesforce.Lookup UsageResourceId {
+    apiName = "ProductUsageResource.UsageResourceId"
+    label = "Usage Resource ID"
+    _required = true
+    relationshipName = "UsageResource"
+  }
+  serviceid Id {
+    apiName = "ProductUsageResource.Id"
+    label = "Product Usage Resource ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductUsageResource.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductUsageResourceNum {
+    apiName = "ProductUsageResource.ProductUsageResourceNum"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductUsageResource.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductUsageResource.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductUsageResource.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductUsageResource.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductUsageResource.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

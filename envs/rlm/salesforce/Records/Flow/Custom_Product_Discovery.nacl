@@ -1,0 +1,492 @@
+salesforce.Flow Custom_Product_Discovery {
+  fullName = "Custom_Product_Discovery"
+  actionCalls = {
+    name = "AdditionalContextData"
+    label = "AdditionalContextData"
+    actionName = salesforce.ApexClass.instance.ProductDiscoveryAdditionalContextData
+    actionType = "apex"
+    connector = {
+      targetReference = "All_Products"
+    }
+    flowTransactionModel = "Automatic"
+    inputParameters = [
+      {
+        name = "objectApiName"
+        value = {
+          elementReference = "QuoteAPIName"
+        }
+      },
+      {
+        name = "recordId"
+        value = {
+          elementReference = "QuoteRecordId"
+        }
+      },
+    ]
+    nameSegment = "ProductDiscoveryAdditionalContextData"
+    offset = 0
+    storeOutputAutomatically = true
+  }
+  apiVersion = 62
+  areMetricsLoggedToDataCloud = false
+  assignments = [
+    {
+      name = "Assign_Catalog_Count"
+      label = "Assign Catalog Count"
+      assignmentItems = [
+        {
+          assignToReference = "CatalogCount"
+          operator = "AssignCount"
+          value = {
+            elementReference = "Get_Catalogs"
+          }
+        },
+      ]
+      connector = {
+        targetReference = "Check_Catalog_Size"
+      }
+    },
+    {
+      name = "Assign_the_Catalog_Record"
+      label = "Assign the Catalog Record"
+      assignmentItems = [
+        {
+          assignToReference = "ChosenCatalog.Id"
+          operator = "Assign"
+          value = {
+            elementReference = "Set_the_Chosen_Catalog.Id"
+          }
+        },
+        {
+          assignToReference = "ChosenCatalog.Name"
+          operator = "Assign"
+          value = {
+            elementReference = "Set_the_Chosen_Catalog.Name"
+          }
+        },
+      ]
+      connector = {
+        targetReference = "Set_the_Chosen_Catalog"
+      }
+    },
+    {
+      name = "Set_Quote_Record_Id"
+      label = "Set Quote Record Id"
+      assignmentItems = [
+        {
+          assignToReference = "QuoteRecordId"
+          operator = "Assign"
+          value = {
+            elementReference = "recordId"
+          }
+        },
+      ]
+      connector = {
+        targetReference = "AdditionalContextData"
+      }
+    },
+  ]
+  constants = [
+    {
+      name = "QuoteAPIName"
+      dataType = "String"
+      value = {
+        stringValue = "Quote"
+      }
+    },
+  ]
+  decisions = [
+    {
+      name = "Check_Catalog_Size"
+      label = "Check Catalog Size"
+      defaultConnector = {
+        targetReference = "Choose_Catalog"
+      }
+      defaultConnectorLabel = "Has multiple Catalogs"
+      rules = [
+        {
+          name = "No_Catalogs_Found"
+          conditionLogic = "or"
+          conditions = [
+            {
+              leftValueReference = "CatalogCount"
+              operator = "IsNull"
+              rightValue = {
+                booleanValue = true
+              }
+            },
+            {
+              leftValueReference = "CatalogCount"
+              operator = "IsBlank"
+              rightValue = {
+                booleanValue = true
+              }
+            },
+            {
+              leftValueReference = "CatalogCount"
+              operator = "LessThanOrEqualTo"
+              rightValue = {
+                numberValue = 0
+              }
+            },
+          ]
+          connector = {
+            targetReference = "No_Catalogs_Found_Header"
+          }
+          label = "No Catalogs Found"
+        },
+        {
+          name = "Only_One_Catalog"
+          conditionLogic = "and"
+          conditions = [
+            {
+              leftValueReference = "CatalogCount"
+              operator = "EqualTo"
+              rightValue = {
+                numberValue = 1
+              }
+            },
+          ]
+          connector = {
+            targetReference = "Set_the_Chosen_Catalog"
+          }
+          label = "Only One Catalog"
+        },
+      ]
+    },
+    {
+      name = "Decision_2"
+      label = "Quote Vs Order Processing"
+      defaultConnector = {
+        targetReference = "Get_Quote_from_Order"
+      }
+      defaultConnectorLabel = "Is this Order?"
+      rules = [
+        {
+          name = "Is_this_Quote"
+          conditionLogic = "and"
+          conditions = [
+            {
+              leftValueReference = "objectApiName"
+              operator = "EqualTo"
+              rightValue = {
+                stringValue = "Quote"
+              }
+            },
+          ]
+          connector = {
+            targetReference = "Set_Quote_Record_Id"
+          }
+          label = "Is this Quote?"
+        },
+      ]
+    },
+  ]
+  dynamicChoiceSets = {
+    description = "This step helps user choose a Catalog"
+    name = "CatalogsChoice"
+    collectionReference = "Get_Catalogs"
+    dataType = "String"
+    displayField = salesforce.ProductCatalog.field.Name
+    object = salesforce.ProductCatalog
+    valueField = salesforce.ProductCatalog.field.Id
+  }
+  environments = "Default"
+  interviewLabel = "Custom Product Discovery {!$Flow.CurrentDateTime}"
+  label = "Custom Product Discovery"
+  loops = [
+    {
+      name = "Set_the_Chosen_Catalog"
+      label = "Set the Chosen Catalog"
+      collectionReference = "Get_Catalogs"
+      iterationOrder = "Asc"
+      nextValueConnector = {
+        targetReference = "Assign_the_Catalog_Record"
+      }
+      noMoreValuesConnector = {
+        targetReference = "Decision_2"
+      }
+    },
+  ]
+  processMetadataValues = [
+    {
+      name = "BuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+    {
+      name = "CanvasMode"
+      value = {
+        stringValue = "AUTO_LAYOUT_CANVAS"
+      }
+    },
+    {
+      name = "OriginBuilderType"
+      value = {
+        stringValue = "LightningFlowBuilder"
+      }
+    },
+  ]
+  processType = "Flow"
+  recordLookups = [
+    {
+      name = "Get_Catalogs"
+      label = "Get Catalogs"
+      assignNullValuesIfNoRecordsFound = false
+      connector = {
+        targetReference = "Assign_Catalog_Count"
+      }
+      filterLogic = "and"
+      filters = [
+        {
+          field = salesforce.ProductCatalog.field.NumberOfCategories
+          operator = "GreaterThan"
+          value = {
+            numberValue = 0
+          }
+        },
+      ]
+      getFirstRecordOnly = false
+      object = salesforce.ProductCatalog
+      queriedFields = [
+        salesforce.ProductCatalog.field.Id,
+        salesforce.ProductCatalog.field.Name,
+      ]
+      sortField = salesforce.ProductCatalog.field.Name
+      sortOrder = "Asc"
+      storeOutputAutomatically = true
+    },
+    {
+      name = "Get_Chosen_Catalog_Details"
+      label = "Get Chosen Catalog Details"
+      assignNullValuesIfNoRecordsFound = true
+      connector = {
+        targetReference = "Decision_2"
+      }
+      filterLogic = "and"
+      filters = [
+        {
+          field = salesforce.ProductCatalog.field.Id
+          operator = "EqualTo"
+          value = {
+            elementReference = "Choose_a_Catalog"
+          }
+        },
+      ]
+      object = salesforce.ProductCatalog
+      outputReference = "ChosenCatalog"
+      queriedFields = [
+        salesforce.ProductCatalog.field.Id,
+        salesforce.ProductCatalog.field.Name,
+      ]
+      sortField = salesforce.ProductCatalog.field.Id
+      sortOrder = "Asc"
+    },
+    {
+      name = "Get_Quote_from_Order"
+      label = "Get Quote from Order"
+      assignNullValuesIfNoRecordsFound = false
+      connector = {
+        targetReference = "AdditionalContextData"
+      }
+      filterLogic = "and"
+      filters = [
+        {
+          field = salesforce.Order.field.Id
+          operator = "EqualTo"
+          value = {
+            elementReference = "recordId"
+          }
+        },
+      ]
+      object = salesforce.Order
+      outputAssignments = [
+        {
+          assignToReference = "QuoteRecordId"
+          field = salesforce.Order.field.QuoteId
+        },
+      ]
+      sortField = salesforce.Order.field.Id
+      sortOrder = "Asc"
+    },
+  ]
+  screens = [
+    {
+      name = "All_Products"
+      label = "All Products"
+      allowBack = true
+      allowFinish = true
+      allowPause = true
+      fields = [
+        {
+          name = "PLP"
+          extensionName = "runtime_revenue_products:prdLstContainer"
+          fieldType = "ComponentInstance"
+          inputParameters = [
+            {
+              name = "objectApiName"
+              value = {
+                elementReference = "objectApiName"
+              }
+            },
+            {
+              name = "recordId"
+              value = {
+                elementReference = "recordId"
+              }
+            },
+            {
+              name = "catalogName"
+              value = {
+                elementReference = "ChosenCatalog.Name"
+              }
+            },
+            {
+              name = "catalogId"
+              value = {
+                elementReference = "ChosenCatalog.Id"
+              }
+            },
+            {
+              name = "additionalContextData"
+              value = {
+                elementReference = "AdditionalContextData.additionalContextData"
+              }
+            },
+          ]
+          inputsOnNextNavToAssocScrn = "UseStoredValues"
+          isRequired = true
+          storeOutputAutomatically = true
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      showFooter = false
+      showHeader = true
+    },
+    {
+      name = "Choose_Catalog"
+      label = "Choose Catalog"
+      allowBack = false
+      allowFinish = true
+      allowPause = false
+      connector = {
+        targetReference = "Get_Chosen_Catalog_Details"
+      }
+      fields = [
+        {
+          name = "Choose_a_Catalog"
+          choiceReferences = "CatalogsChoice"
+          dataType = "String"
+          fieldText = "Choose a Catalog"
+          fieldType = "RadioButtons"
+          inputsOnNextNavToAssocScrn = "UseStoredValues"
+          isRequired = true
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      showFooter = true
+      showHeader = true
+    },
+    {
+      name = "No_Catalogs_Found_Header"
+      label = "No Catalogs Found Header"
+      allowBack = false
+      allowFinish = true
+      allowPause = false
+      fields = [
+        {
+          name = "NoCatalogsFound"
+          fieldText = "<p>There are No Catalogs Found in the Org. Please setup Catalogs and try again.</p>"
+          fieldType = "DisplayText"
+          styleProperties = {
+            verticalAlignment = {
+              stringValue = "top"
+            }
+            width = {
+              stringValue = "12"
+            }
+          }
+        },
+      ]
+      showFooter = true
+      showHeader = true
+    },
+  ]
+  start = {
+    connector = {
+      targetReference = "Get_Catalogs"
+    }
+  }
+  status = "Active"
+  variables = [
+    {
+      description = "Count of Catalogs from Get Catalogs Step"
+      name = "CatalogCount"
+      dataType = "Number"
+      isCollection = false
+      isInput = false
+      isOutput = false
+      scale = 0
+      value = {
+        numberValue = 0
+      }
+    },
+    {
+      description = "This is the Chosen Product Catalog"
+      name = "ChosenCatalog"
+      dataType = "SObject"
+      isCollection = false
+      isInput = false
+      isOutput = false
+      objectType = salesforce.ProductCatalog
+    },
+    {
+      description = "Object API Name of Quote/Order"
+      name = "objectApiName"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+      value = {
+        stringValue = "Quote"
+      }
+    },
+    {
+      name = "QuoteRecordId"
+      dataType = "String"
+      isCollection = false
+      isInput = false
+      isOutput = false
+      value = {
+        elementReference = "recordId"
+      }
+    },
+    {
+      description = "RecordId of Quote/Order"
+      name = "recordId"
+      dataType = "String"
+      isCollection = false
+      isInput = true
+      isOutput = false
+      value = {
+        stringValue = "0Q0DU0000002Rr40AE"
+      }
+    },
+  ]
+  _alias = "Custom Product Discovery"
+}

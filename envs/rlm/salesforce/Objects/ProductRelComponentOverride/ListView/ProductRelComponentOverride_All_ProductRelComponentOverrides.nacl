@@ -1,0 +1,9 @@
+salesforce.ListView ProductRelComponentOverride_All_ProductRelComponentOverrides {
+  fullName = "ProductRelComponentOverride.All_ProductRelComponentOverrides"
+  filterScope = "Everything"
+  label = "allProductRelComponentOverrides"
+  _parent = [
+    salesforce.ProductRelComponentOverride,
+  ]
+  _alias = "allProductRelComponentOverrides"
+}

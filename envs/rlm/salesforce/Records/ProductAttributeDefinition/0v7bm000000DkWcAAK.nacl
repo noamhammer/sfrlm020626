@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWcAAK" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Processor
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Processor
+  AttributeNameOverride = "Processor"
+  DefaultValue = "i5-CPU 4.4GHz"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = true
+  Name = "Processor"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUUAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqIEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "LP001 Hardware Laptop Processor"
+}

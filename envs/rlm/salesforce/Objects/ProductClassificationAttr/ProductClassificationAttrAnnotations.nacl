@@ -1,0 +1,282 @@
+type salesforce.ProductClassificationAttr {
+  annotations {
+    serviceid apiName {
+    }
+    serviceid metadataType {
+    }
+    string label {
+    }
+    string description {
+    }
+    hidden_string keyPrefix {
+    }
+    salesforce.ActionOverride actionOverrides {
+    }
+    string compactLayoutAssignment {
+    }
+    boolean enableDataTranslation {
+    }
+    boolean enableDivisions {
+    }
+    boolean enableEnhancedLookup {
+    }
+    boolean enableFeeds {
+    }
+    boolean enableHistory {
+    }
+    boolean enableLicensing {
+    }
+    boolean enablePublishStatusTracking {
+    }
+    string externalDataSource {
+    }
+    string externalName {
+    }
+    string externalRepository {
+    }
+    salesforce.HistoryRetentionPolicy historyRetentionPolicy {
+    }
+    salesforce.MktDataLakeAttributes mktDataLakeAttributes {
+    }
+    salesforce.MktDataModelAttributes mktDataModelAttributes {
+    }
+    salesforce.ProfileSearchLayouts profileSearchLayouts {
+    }
+    boolean recordTypeTrackFeedHistory {
+    }
+    boolean recordTypeTrackHistory {
+    }
+    salesforce.SearchLayouts searchLayouts {
+    }
+    salesforce.SharingRecalculation sharingRecalculations {
+    }
+    string externalSharingModel {
+    }
+    hidden_string internalId {
+    }
+  }
+  apiName = "ProductClassificationAttr"
+  metadataType = "CustomObject"
+  label = "Product Classification Attribute"
+  description = ""
+  actionOverrides = [
+    {
+      actionName = "CancelEdit"
+      type = "Default"
+    },
+    {
+      actionName = "CancelEdit"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "CancelEdit"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "Clone"
+      type = "Default"
+    },
+    {
+      actionName = "Clone"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "Clone"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "ConfigureInheritedAttributes"
+      type = "Default"
+    },
+    {
+      actionName = "ConfigureInheritedAttributes"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "ConfigureInheritedAttributes"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "ConfigureInheritedProductClassAttributes"
+      type = "Default"
+    },
+    {
+      actionName = "ConfigureInheritedProductClassAttributes"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "ConfigureInheritedProductClassAttributes"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "Delete"
+      type = "Default"
+    },
+    {
+      actionName = "Delete"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "Delete"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "Edit"
+      type = "Default"
+    },
+    {
+      actionName = "Edit"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "Edit"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "ExcludePicklistValuesFromCAD"
+      type = "Default"
+    },
+    {
+      actionName = "ExcludePicklistValuesFromCAD"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "ExcludePicklistValuesFromCAD"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "List"
+      type = "Default"
+    },
+    {
+      actionName = "List"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "List"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "MultiAssignAttributesToProductClassification"
+      type = "Default"
+    },
+    {
+      actionName = "MultiAssignAttributesToProductClassification"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "MultiAssignAttributesToProductClassification"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "New"
+      type = "Default"
+    },
+    {
+      actionName = "New"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "New"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "SaveEdit"
+      type = "Default"
+    },
+    {
+      actionName = "SaveEdit"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "SaveEdit"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "Tab"
+      type = "Default"
+    },
+    {
+      actionName = "Tab"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "Tab"
+      formFactor = "Small"
+      type = "Default"
+    },
+    {
+      actionName = "View"
+      type = "Default"
+    },
+    {
+      actionName = "View"
+      formFactor = "Large"
+      type = "Default"
+    },
+    {
+      actionName = "View"
+      formFactor = "Small"
+      type = "Default"
+    },
+  ]
+  compactLayoutAssignment = "SYSTEM"
+  enableFeeds = true
+  externalSharingModel = "Private"
+  searchLayouts = {
+    customTabListAdditionalFields = [
+      "AttributeDefinition",
+      "ProductClassification",
+      "AttributeCategory",
+      "AttributeDataType",
+      "AttributeNameOverride",
+    ]
+    lookupDialogsAdditionalFields = [
+      "AttributeDefinition",
+      "ProductClassification",
+      "AttributeCategory",
+      "AttributeDataType",
+      "AttributeNameOverride",
+    ]
+    lookupPhoneDialogsAdditionalFields = [
+      "AttributeDefinition",
+      "ProductClassification",
+      "AttributeCategory",
+      "AttributeDataType",
+      "AttributeNameOverride",
+    ]
+    searchResultsAdditionalFields = [
+      "AttributeDefinition",
+      "ProductClassification",
+      "AttributeCategory",
+      "AttributeDataType",
+      "AttributeNameOverride",
+    ]
+  }
+  _alias = "Product Classification Attribute"
+  feedHistoryTrackedFields = {
+  }
+}

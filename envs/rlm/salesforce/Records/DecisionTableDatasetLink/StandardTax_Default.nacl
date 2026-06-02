@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink StandardTax_Default {
+  decisionTableName = "StandardTax"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "TaxRate"
+  fullName = "StandardTax_Default"
+  _alias = "StandardTax_Default"
+}

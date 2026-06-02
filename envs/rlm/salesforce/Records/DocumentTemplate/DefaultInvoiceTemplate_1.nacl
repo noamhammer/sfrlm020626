@@ -1,0 +1,22 @@
+salesforce.DocumentTemplate DefaultInvoiceTemplate_1 {
+  documentGenerationMechanism = "ServerSide"
+  extractOmniDataTransformName = "BillingDocumentGenerationGetInvoiceDetails"
+  fileExtension = "docx"
+  hasBatchableSection = false
+  isActive = true
+  isSectionProcessed = false
+  mapperOmniDataTransformName = "BillingDocumentGenerationTransformInvoiceDetails"
+  name = "DefaultInvoiceTemplate"
+  shouldDisplayUnmappedToken = false
+  shouldExtractEmbeddedTmplToken = false
+  status = "Active"
+  tokenMappingMethodType = "OmniDataTransform"
+  tokenMappingType = "JSON"
+  type = "MicrosoftWord"
+  uniqueName = "DefaultInvoiceTemplate_1"
+  usageType = "Invoice"
+  versionNumber = "1"
+  fullName = "DefaultInvoiceTemplate_1"
+  content = file("salesforce/Records/DocumentTemplate/DefaultInvoiceTemplate_1.dt")
+  _alias = "DefaultInvoiceTemplate_1"
+}

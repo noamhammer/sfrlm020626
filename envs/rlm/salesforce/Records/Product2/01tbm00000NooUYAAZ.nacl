@@ -1,0 +1,15 @@
+salesforce.Product2 "01tbm00000NooUYAAZ" {
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "API Access Premium"
+  ProductCode = "CLOUD00910"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  UsageModelType = "Anchor"
+  IsArchived = false
+  _alias = "CLOUD00910 API Access Premium"
+}

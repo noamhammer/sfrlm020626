@@ -1,0 +1,9 @@
+salesforce.EACSettings {
+  autoPopulateGoogleMeetLinks = false
+  enableInsightsInTimeline = true
+  enableInsightsInTimelineEacStd = false
+  s2XSvcAccEmail = false
+  syncInternalEvents = true
+  fullName = "EAC"
+  _alias = "EAC"
+}

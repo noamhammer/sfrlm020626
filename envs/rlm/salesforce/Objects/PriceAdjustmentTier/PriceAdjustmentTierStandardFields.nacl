@@ -1,0 +1,127 @@
+type salesforce.PriceAdjustmentTier {
+  salesforce.Picklist AdjustmentType {
+    apiName = "PriceAdjustmentTier.AdjustmentType"
+    label = "Adjustment Type"
+    restricted = true
+  }
+  salesforce.DateTime EffectiveFrom {
+    apiName = "PriceAdjustmentTier.EffectiveFrom"
+    label = "Effective From"
+  }
+  salesforce.DateTime EffectiveTo {
+    apiName = "PriceAdjustmentTier.EffectiveTo"
+    label = "Effective To"
+  }
+  salesforce.Number LowerBound {
+    apiName = "PriceAdjustmentTier.LowerBound"
+    label = "Lower Bound"
+    _required = true
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail PriceAdjustmentScheduleId {
+    apiName = "PriceAdjustmentTier.PriceAdjustmentScheduleId"
+    label = "Price Adjustment Schedule ID"
+    _required = true
+    relationshipName = "PriceAdjustmentSchedule"
+  }
+  salesforce.Number PricingTerm {
+    apiName = "PriceAdjustmentTier.PricingTerm"
+    label = "Pricing Term"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist PricingTermUnit {
+    apiName = "PriceAdjustmentTier.PricingTermUnit"
+    label = "Pricing Term Unit"
+    restricted = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "PriceAdjustmentTier.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Lookup ProductSellingModelId {
+    apiName = "PriceAdjustmentTier.ProductSellingModelId"
+    label = "Product Selling Model ID"
+    relationshipName = "ProductSellingModel"
+  }
+  salesforce.Picklist SellingModelType {
+    apiName = "PriceAdjustmentTier.SellingModelType"
+    label = "Selling Model Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist TierType {
+    apiName = "PriceAdjustmentTier.TierType"
+    label = "Tier Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number TierValue {
+    apiName = "PriceAdjustmentTier.TierValue"
+    label = "Tier Value"
+    _required = true
+    scale = 6
+    precision = 18
+    unique = false
+  }
+  salesforce.Number UpperBound {
+    apiName = "PriceAdjustmentTier.UpperBound"
+    label = "Upper Bound"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  serviceid Id {
+    apiName = "PriceAdjustmentTier.Id"
+    label = "Price Adjustment Tier ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "PriceAdjustmentTier.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "PriceAdjustmentTier.Name"
+    label = "Price Adjustment Tier Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "PriceAdjustmentTier.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "PriceAdjustmentTier.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "PriceAdjustmentTier.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "PriceAdjustmentTier.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "PriceAdjustmentTier.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist ScheduleType {
+    apiName = "PriceAdjustmentTier.ScheduleType"
+    label = "Schedule Type"
+    restricted = true
+  }
+}

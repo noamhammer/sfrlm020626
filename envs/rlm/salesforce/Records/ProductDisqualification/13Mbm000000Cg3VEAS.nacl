@@ -1,0 +1,10 @@
+salesforce.ProductDisqualification "13Mbm000000Cg3VEAS" {
+  EffectiveFromDate = "2024-08-01"
+  EffectiveToDate = "2026-11-01"
+  Industry__c = salesforce.ProductDisqualification.field.Industry__c.valueSet.values.Recreation.fullName
+  IsDisqualified = true
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUGAAZ
+  ProductId = salesforce.Product2.instance.01tbm00000NooUVAAZ
+  RootProductId = salesforce.Product2.instance.01tbm00000NooUGAAZ
+  _alias = "PP001 Hardware Printer Paper"
+}

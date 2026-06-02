@@ -1,0 +1,7 @@
+salesforce.SharingRules CostBook {
+  fullName = "CostBook"
+  _parent = [
+    salesforce.CostBook,
+  ]
+  _alias = "CostBook"
+}

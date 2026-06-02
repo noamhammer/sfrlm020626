@@ -1,0 +1,7 @@
+salesforce.SharingRules DocGenerationBatchProcess {
+  fullName = "DocGenerationBatchProcess"
+  _parent = [
+    salesforce.DocGenerationBatchProcess,
+  ]
+  _alias = "DocGenerationBatchProcess"
+}

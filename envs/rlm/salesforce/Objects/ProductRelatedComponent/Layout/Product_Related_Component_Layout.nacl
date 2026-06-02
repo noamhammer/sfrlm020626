@@ -1,0 +1,197 @@
+salesforce.Layout ProductRelatedComponent_Product_Related_Component_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RelationshipInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.UnitOfMeasureId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.QuoteVisibility
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRelatedComponent.field.Name
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductRelatedComponent.field.ParentProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.ChildProductId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.ParentSellingModelId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.Sequence
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.ParentProductRole
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductRelatedComponent.field.ProductRelationshipTypeId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.ProductComponentGroupId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.ChildProductClassificationId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.ChildSellingModelId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.ChildProductRole
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "CardinalitySection"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.IsComponentRequired
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.QuantityScaleMethod
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductRelatedComponent.field.Quantity
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.MinQuantity
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.IsDefaultComponent
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.DoesBundlePriceIncludeChild
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.IsQuantityEditable
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductRelatedComponent.field.MaxQuantity
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRelatedComponent.field.CreatedById
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRelatedComponent.field.LastModifiedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRelatedComponent.field.CreatedDate
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductRelatedComponent.field.LastModifiedDate
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  miniLayout = {
+    fields = [
+      "UnitOfMeasureId",
+      "QuoteVisibility",
+    ]
+  }
+  multilineLayoutFields = [
+    "ParentProductId",
+    "UnitOfMeasureId",
+    "ChildProductId",
+    "QuoteVisibility",
+    "ChildProductClassificationId",
+    "Sequence",
+    "Quantity",
+    "ParentSellingModelId",
+    "ChildSellingModelId",
+    "ProductRelationshipTypeId",
+    "ProductComponentGroupId",
+    "IsComponentRequired",
+    "IsDefaultComponent",
+    "IsQuantityEditable",
+    "MinQuantity",
+    "MaxQuantity",
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductRelatedComponent-Product Related Component Layout"
+  _parent = [
+    salesforce.ProductRelatedComponent,
+  ]
+  _alias = "ProductRelatedComponent-Product Related Component Layout"
+}

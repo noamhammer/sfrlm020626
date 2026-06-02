@@ -1,0 +1,9 @@
+salesforce.ListView UsageCmtAssetRelatedObj_All_UsageCmtAssetRelatedObjs {
+  fullName = "UsageCmtAssetRelatedObj.All_UsageCmtAssetRelatedObjs"
+  filterScope = "Everything"
+  label = "All Usage Commitment Asset Related Objects"
+  _parent = [
+    salesforce.UsageCmtAssetRelatedObj,
+  ]
+  _alias = "All Usage Commitment Asset Related Objects"
+}

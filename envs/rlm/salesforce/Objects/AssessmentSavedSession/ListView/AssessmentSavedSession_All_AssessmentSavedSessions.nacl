@@ -1,0 +1,9 @@
+salesforce.ListView AssessmentSavedSession_All_AssessmentSavedSessions {
+  fullName = "AssessmentSavedSession.All_AssessmentSavedSessions"
+  filterScope = "Everything"
+  label = "All Assessment Saved Sessions"
+  _parent = [
+    salesforce.AssessmentSavedSession,
+  ]
+  _alias = "All Assessment Saved Sessions"
+}

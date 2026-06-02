@@ -1,0 +1,22 @@
+salesforce.DocumentTemplate OverdueAccountCollectionNotice_1 {
+  documentGenerationMechanism = "ServerSide"
+  extractOmniDataTransformName = "GetDataForOverdueAccountNotice"
+  fileExtension = "docx"
+  hasBatchableSection = false
+  isActive = false
+  isSectionProcessed = false
+  mapperOmniDataTransformName = "TransformDataForOverdueAccountNotice"
+  name = "OverdueAccountCollectionNotice"
+  namespace = "fsc_cp_docgen"
+  shouldDisplayUnmappedToken = false
+  shouldExtractEmbeddedTmplToken = false
+  status = "Draft"
+  tokenMappingMethodType = "OmniDataTransform"
+  tokenMappingType = "JSON"
+  type = "MicrosoftWord"
+  uniqueName = "OverdueAccountCollectionNotice_1"
+  versionNumber = "1"
+  fullName = "OverdueAccountCollectionNotice_1"
+  content = file("salesforce/Records/DocumentTemplate/OverdueAccountCollectionNotice_1.dt")
+  _alias = "OverdueAccountCollectionNotice_1"
+}

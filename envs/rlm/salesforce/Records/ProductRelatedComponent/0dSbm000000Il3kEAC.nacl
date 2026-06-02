@@ -1,0 +1,17 @@
+salesforce.ProductRelatedComponent "0dSbm000000Il3kEAC" {
+  ChildProductId = salesforce.Product2.instance.01tbm00000NooUuAAJ
+  ChildProductRole = "BundleComponent"
+  DoesBundlePriceIncludeChild = false
+  IsComponentRequired = false
+  IsDefaultComponent = true
+  IsQuantityEditable = true
+  MaxQuantity = 100
+  MinQuantity = 1
+  ParentProductId = salesforce.Product2.instance.01tbm00000NooUWAAZ
+  ParentProductRole = "Bundle"
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.0y7bm000000EZR8AAO
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  Sequence = 4
+  _alias = "PRC-000000021"
+}

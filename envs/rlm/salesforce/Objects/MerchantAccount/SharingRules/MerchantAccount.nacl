@@ -1,0 +1,7 @@
+salesforce.SharingRules MerchantAccount {
+  fullName = "MerchantAccount"
+  _parent = [
+    salesforce.MerchantAccount,
+  ]
+  _alias = "MerchantAccount"
+}

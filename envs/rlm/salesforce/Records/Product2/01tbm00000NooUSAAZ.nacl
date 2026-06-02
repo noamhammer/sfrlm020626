@@ -1,0 +1,16 @@
+salesforce.Product2 "01tbm00000NooUSAAZ" {
+  BasedOnId = salesforce.ProductClassification.instance.SL001
+  CanRamp = false
+  ConfigureDuringSale = "Allowed"
+  Family = "Service"
+  IsActive = true
+  IsAssetizable = true
+  IsSerialized = false
+  IsSoldOnlyWithOtherProds = false
+  Name = "Support"
+  ProductCode = "SP001"
+  SpecificationType = "Commercial"
+  TaxPolicyId = salesforce.TaxPolicy.instance.missing_1Tpbm000000JGPFCA4
+  IsArchived = false
+  _alias = "SP001 Service Support"
+}

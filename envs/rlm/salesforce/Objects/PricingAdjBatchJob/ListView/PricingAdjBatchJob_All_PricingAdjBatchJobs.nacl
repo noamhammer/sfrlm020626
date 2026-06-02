@@ -1,0 +1,9 @@
+salesforce.ListView PricingAdjBatchJob_All_PricingAdjBatchJobs {
+  fullName = "PricingAdjBatchJob.All_PricingAdjBatchJobs"
+  filterScope = "Everything"
+  label = "All Pricing Adjustment Batch Jobs"
+  _parent = [
+    salesforce.PricingAdjBatchJob,
+  ]
+  _alias = "All Pricing Adjustment Batch Jobs"
+}

@@ -1,0 +1,20 @@
+salesforce.SharingRules UnitOfMeasure {
+  sharingOwnerRules = {
+    UOM_Rule = {
+      fullName = "UOM_Rule"
+      accessLevel = "Read"
+      label = "UOM Rule"
+      sharedTo = {
+        allInternalUsers = ""
+      }
+      sharedFrom = {
+        allInternalUsers = ""
+      }
+    }
+  }
+  fullName = "UnitOfMeasure"
+  _parent = [
+    salesforce.UnitOfMeasure,
+  ]
+  _alias = "UnitOfMeasure"
+}

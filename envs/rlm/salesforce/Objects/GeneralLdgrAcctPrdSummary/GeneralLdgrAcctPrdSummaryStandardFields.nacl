@@ -1,0 +1,88 @@
+type salesforce.GeneralLdgrAcctPrdSummary {
+  salesforce.Currency ClosingBalanceAmount {
+    apiName = "GeneralLdgrAcctPrdSummary.ClosingBalanceAmount"
+    label = "Closing Balance Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.MasterDetail GeneralLedgerAccountId {
+    apiName = "GeneralLdgrAcctPrdSummary.GeneralLedgerAccountId"
+    label = "General Ledger Account ID"
+    _required = true
+    relationshipName = "GeneralLedgerAccount"
+  }
+  salesforce.Lookup LegalEntityAccountingPeriodId {
+    apiName = "GeneralLdgrAcctPrdSummary.LegalEntityAccountingPeriodId"
+    label = "Legal Entity Accounting Period ID"
+    _required = true
+    relationshipName = "LegalEntityAccountingPeriod"
+  }
+  salesforce.Text Name {
+    apiName = "GeneralLdgrAcctPrdSummary.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Currency OpeningBalanceAmount {
+    apiName = "GeneralLdgrAcctPrdSummary.OpeningBalanceAmount"
+    label = "Opening Balance Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalCreditAmount {
+    apiName = "GeneralLdgrAcctPrdSummary.TotalCreditAmount"
+    label = "Total Credit Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalDebitAmount {
+    apiName = "GeneralLdgrAcctPrdSummary.TotalDebitAmount"
+    label = "Total Debit Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "GeneralLdgrAcctPrdSummary.Id"
+    label = "General Ledger Accounting Period Summary ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "GeneralLdgrAcctPrdSummary.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "GeneralLdgrAcctPrdSummary.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "GeneralLdgrAcctPrdSummary.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "GeneralLdgrAcctPrdSummary.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "GeneralLdgrAcctPrdSummary.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "GeneralLdgrAcctPrdSummary.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,9 @@
+salesforce.ListView ContentLink_All_ContentLink {
+  fullName = "ContentLink.All_ContentLink"
+  filterScope = "Everything"
+  label = "All Content Links"
+  _parent = [
+    salesforce.ContentLink,
+  ]
+  _alias = "All Content Links"
+}

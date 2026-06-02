@@ -1,0 +1,7 @@
+salesforce.SharingRules RuleLibrary {
+  fullName = "RuleLibrary"
+  _parent = [
+    salesforce.RuleLibrary,
+  ]
+  _alias = "RuleLibrary"
+}

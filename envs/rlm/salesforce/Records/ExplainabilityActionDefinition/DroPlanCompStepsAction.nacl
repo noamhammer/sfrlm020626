@@ -1,0 +1,11 @@
+salesforce.ExplainabilityActionDefinition DroPlanCompStepsAction {
+  actionLogSchemaType = "Other"
+  applicationSubtype = salesforce.ApplicationSubtypeDefinition.instance.DroPcmp
+  applicationType = "IndustriesDroOrderProcess"
+  description = "Action def record for DRO"
+  internal = false
+  masterLabel = "DroPlanCompStepsAction"
+  processType = salesforce.BusinessProcessTypeDefinition.instance.PcmpSteps
+  fullName = "DroPlanCompStepsAction"
+  _alias = "DroPlanCompStepsAction"
+}

@@ -1,0 +1,11 @@
+salesforce.ExplainabilityActionDefinition DroDecompScopeAction {
+  actionLogSchemaType = "Other"
+  applicationSubtype = salesforce.ApplicationSubtypeDefinition.instance.DroDcmp
+  applicationType = "IndustriesDroOrderProcess"
+  description = "Action def record for DRO"
+  internal = false
+  masterLabel = "DroDecompScopeAction"
+  processType = salesforce.BusinessProcessTypeDefinition.instance.DcmpScp
+  fullName = "DroDecompScopeAction"
+  _alias = "DroDecompScopeAction"
+}

@@ -1,0 +1,205 @@
+salesforce.Layout ProductAttributeDefinition_Product_Attribute_Definition_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RelatedInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductAttributeDefinition.field.Product2Id
+            },
+            {
+              behavior = "Required"
+              field = salesforce.ProductAttributeDefinition.field.AttributeDefinitionId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.AttributeCategoryId
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PADInformationLabel"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.ProductAttributeDefinition.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.AttributeNameOverride
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.DefaultValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.DisplayType
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.MinimumValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.MinimumCharacterCount
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.Sequence
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.StepValue
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.Status
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.HelpText
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.UnitOfMeasureId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.ValueDescription
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.IsPriceImpacting
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.MaximumValue
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.MaximumCharacterCount
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "RuntimeControls"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.IsRequired
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.IsHidden
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.IsReadOnly
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "PADPCASystemInformation"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = salesforce.ProductAttributeDefinition.field.OwnerId
+            },
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductAttributeDefinition.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.ProductAttributeDefinition.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      layoutColumns = [
+        {
+        },
+      ]
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "OverrideContext",
+        "DefaultValue",
+        "Status",
+      ]
+      relatedList = "RelatedOverriddenProductAttributeDef"
+    },
+    {
+      fields = [
+        "Attribute",
+        "AttributePicklistValue",
+        "Name",
+      ]
+      relatedList = "AttrPicklistExcludedValues"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "ProductAttributeDefinition-Product Attribute Definition Layout"
+  _parent = [
+    salesforce.ProductAttributeDefinition,
+  ]
+  _alias = "ProductAttributeDefinition-Product Attribute Definition Layout"
+}

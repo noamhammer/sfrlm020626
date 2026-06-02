@@ -1,0 +1,18 @@
+salesforce.ListView UsageSummary_mine {
+  fullName = "UsageSummary.mine"
+  columns = [
+    salesforce.UsageSummary.field.Name,
+    salesforce.UsageSummary.field.DebitedUnits,
+    "UsageEntitlementBucket",
+    "Asset",
+    "Uom",
+    salesforce.UsageSummary.field.Status,
+    "RatableSummary",
+  ]
+  filterScope = "Mine"
+  label = "My Usage Summaries"
+  _parent = [
+    salesforce.UsageSummary,
+  ]
+  _alias = "My Usage Summaries"
+}

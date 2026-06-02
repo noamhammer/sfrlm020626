@@ -1,0 +1,21 @@
+type salesforce.AssessmentQuestionVerChoice {
+  salesforce.MasterDetail AssessmentQuestionVersionId {
+    apiName = "AssessmentQuestionVerChoice.AssessmentQuestionVersionId"
+    inlineHelpText = "The assessment question version associated with the assessment question version choice (deprecated)."
+  }
+  salesforce.Unknown DisplayOrder {
+    apiName = "AssessmentQuestionVerChoice.DisplayOrder"
+    inlineHelpText = "The order in which the question choices are displayed for an assessment question version."
+  }
+  salesforce.Unknown Icon {
+    apiName = "AssessmentQuestionVerChoice.Icon"
+    inlineHelpText = "The name of the icon presented as a question choice for an Icon-Type assessment question."
+  }
+  salesforce.Unknown Key {
+    apiName = "AssessmentQuestionVerChoice.Key"
+    inlineHelpText = "A unique code or identifier for a question choice that's mapped to an assessment question version."
+  }
+  salesforce.Unknown Name {
+    apiName = "AssessmentQuestionVerChoice.Name"
+  }
+}

@@ -1,0 +1,87 @@
+type salesforce.RecordActnSelItemExtrc {
+  serviceid Id {
+    apiName = "RecordActnSelItemExtrc.Id"
+    label = "Record Action Selectable Item Extract Id"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "RecordActnSelItemExtrc.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RecordActnSelItemExtrc.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "RecordActnSelItemExtrc.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RecordActnSelItemExtrc.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RecordActnSelItemExtrc.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RecordActnSelItemExtrc.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RecordActnSelItemExtrc.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RecordActnSelItemExtrc.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text RecordActionDeployment {
+    apiName = "RecordActnSelItemExtrc.RecordActionDeployment"
+    label = "Record Action Deployment"
+    _required = true
+    length = 40
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Identifier {
+    apiName = "RecordActnSelItemExtrc.Identifier"
+    label = "Identifier"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text ItemName {
+    apiName = "RecordActnSelItemExtrc.ItemName"
+    label = "Item Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Description {
+    apiName = "RecordActnSelItemExtrc.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Type {
+    apiName = "RecordActnSelItemExtrc.Type"
+    label = "Type"
+    restricted = true
+  }
+}

@@ -1,0 +1,16 @@
+salesforce.ProductAttributeDefinition "0v7bm000000DkWaAAK" {
+  AttributeCategoryId = salesforce.AttributeCategory.instance.Support
+  AttributeDefinitionId = salesforce.AttributeDefinition.instance.Support_Level@s
+  AttributeNameOverride = "Support Level"
+  DefaultValue = "Premium Support"
+  IsHidden = false
+  IsPriceImpacting = true
+  IsReadOnly = false
+  IsRequired = false
+  Name = "Support Level"
+  Product2Id = salesforce.Product2.instance.01tbm00000NooUSAAZ
+  ProductClassificationAttributeId = salesforce.ProductClassificationAttr.instance.11Cbm00003OEEqGEAX
+  Sequence = 0
+  Status = "Active"
+  _alias = "SP001 Service Support Support Level"
+}

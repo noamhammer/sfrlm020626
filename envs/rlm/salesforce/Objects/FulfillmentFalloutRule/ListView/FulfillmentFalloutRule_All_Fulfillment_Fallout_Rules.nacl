@@ -1,0 +1,16 @@
+salesforce.ListView FulfillmentFalloutRule_All_Fulfillment_Fallout_Rules {
+  fullName = "FulfillmentFalloutRule.All_Fulfillment_Fallout_Rules"
+  columns = [
+    salesforce.FulfillmentFalloutRule.field.Name,
+    salesforce.FulfillmentFalloutRule.field.StepType,
+    salesforce.FulfillmentFalloutRule.field.ErrorCode,
+    salesforce.FulfillmentFalloutRule.field.RetryPolicy,
+    salesforce.FulfillmentFalloutRule.field.RetriesAllowed,
+  ]
+  filterScope = "Everything"
+  label = "All Fulfillment Fallout Rules"
+  _parent = [
+    salesforce.FulfillmentFalloutRule,
+  ]
+  _alias = "All Fulfillment Fallout Rules"
+}

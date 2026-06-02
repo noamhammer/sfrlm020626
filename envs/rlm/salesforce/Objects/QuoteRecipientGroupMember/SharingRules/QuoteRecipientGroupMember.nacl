@@ -1,0 +1,7 @@
+salesforce.SharingRules QuoteRecipientGroupMember {
+  fullName = "QuoteRecipientGroupMember"
+  _parent = [
+    salesforce.QuoteRecipientGroupMember,
+  ]
+  _alias = "QuoteRecipientGroupMember"
+}

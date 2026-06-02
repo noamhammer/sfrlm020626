@@ -1,0 +1,96 @@
+type salesforce.OmniESignatureTemplate {
+  serviceid Id {
+    apiName = "OmniESignatureTemplate.Id"
+    label = "Omni Electronic Signature Template ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "OmniESignatureTemplate.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "OmniESignatureTemplate.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.Text Name {
+    apiName = "OmniESignatureTemplate.Name"
+    label = "Name"
+    _required = true
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "OmniESignatureTemplate.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "OmniESignatureTemplate.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "OmniESignatureTemplate.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "OmniESignatureTemplate.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "OmniESignatureTemplate.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.TextArea Description {
+    apiName = "OmniESignatureTemplate.Description"
+    label = "Description"
+  }
+  salesforce.Text VendorSystemAccountIdentifier {
+    apiName = "OmniESignatureTemplate.VendorSystemAccountIdentifier"
+    label = "Vendor System Account ID"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea RecipientFieldMap {
+    apiName = "OmniESignatureTemplate.RecipientFieldMap"
+    label = "Recipient Field Map"
+    length = 32768
+  }
+  salesforce.Text RecipientList {
+    apiName = "OmniESignatureTemplate.RecipientList"
+    label = "Recipient List"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea FieldsData {
+    apiName = "OmniESignatureTemplate.FieldsData"
+    label = "Fields Data"
+    length = 131072
+  }
+  salesforce.Text TemplateIdentifier {
+    apiName = "OmniESignatureTemplate.TemplateIdentifier"
+    label = "Template ID"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Vendor {
+    apiName = "OmniESignatureTemplate.Vendor"
+    label = "Vendor"
+    _required = true
+    restricted = true
+  }
+}

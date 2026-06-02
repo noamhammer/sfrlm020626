@@ -1,0 +1,7 @@
+salesforce.SharingRules GeneralLedgerAccount {
+  fullName = "GeneralLedgerAccount"
+  _parent = [
+    salesforce.GeneralLedgerAccount,
+  ]
+  _alias = "GeneralLedgerAccount"
+}

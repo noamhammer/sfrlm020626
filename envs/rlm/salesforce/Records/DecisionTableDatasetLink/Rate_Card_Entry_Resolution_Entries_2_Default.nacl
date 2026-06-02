@@ -1,0 +1,8 @@
+salesforce.DecisionTableDatasetLink Rate_Card_Entry_Resolution_Entries_2_Default {
+  decisionTableName = "Rate_Card_Entry_Resolution_Entries_2"
+  isDefault = true
+  setupName = "Default Payload"
+  sourceObject = "RateCardEntry"
+  fullName = "Rate_Card_Entry_Resolution_Entries_2_Default"
+  _alias = "Rate_Card_Entry_Resolution_Entries_2_Default"
+}

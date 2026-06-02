@@ -1,0 +1,9 @@
+salesforce.ListView GeneralLedgerAccount_mine {
+  fullName = "GeneralLedgerAccount.mine"
+  filterScope = "Mine"
+  label = "My General Ledger Accounts"
+  _parent = [
+    salesforce.GeneralLedgerAccount,
+  ]
+  _alias = "My General Ledger Accounts"
+}

@@ -1,0 +1,4 @@
+salesforce.ManagedTopics SFCPartnerCommunitySite {
+  fullName = "SFCPartnerCommunitySite"
+  _alias = "SFCPartnerCommunitySite"
+}

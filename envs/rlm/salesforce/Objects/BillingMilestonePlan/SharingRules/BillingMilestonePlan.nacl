@@ -1,0 +1,7 @@
+salesforce.SharingRules BillingMilestonePlan {
+  fullName = "BillingMilestonePlan"
+  _parent = [
+    salesforce.BillingMilestonePlan,
+  ]
+  _alias = "BillingMilestonePlan"
+}
