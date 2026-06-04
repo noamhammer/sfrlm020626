@@ -2,13 +2,10 @@ salesforce.PricebookEntry PBE_CPQ2020_K2F55000220 {
   Pricebook2Id = salesforce.Pricebook2.instance.CPQ_2020_Price_Book
   Product2Id = salesforce.Product2.instance.K2F55000220
   ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
-  ProductCode = "K2F55000220"
   UnitPrice = 2000
   IsActive = true
   IsDerived = false
   UseStandardPrice = false
-  Name = "2 K-Blocks K2  & Exp. Shelf of 1920GB"
-  IsArchived = false
   _generated_dependencies = [
     {
       reference = salesforce.PricebookEntry.instance.PBE_K2F55000220

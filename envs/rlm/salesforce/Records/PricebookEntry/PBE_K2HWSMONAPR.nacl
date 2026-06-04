@@ -2,12 +2,9 @@ salesforce.PricebookEntry PBE_K2HWSMONAPR {
   Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
   Product2Id = salesforce.Product2.instance.K2HWSMONAPR
   ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
-  ProductCode = "K2HWSMONAPR"
   UnitPrice = 0
   IsActive = true
   IsDerived = false
   UseStandardPrice = false
-  Name = "Premium 24x7x4 HW support&maint per month"
-  IsArchived = false
   _alias = "Standard Price Book Premium HW support&maint"
 }

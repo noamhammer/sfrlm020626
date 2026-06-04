@@ -1,8 +1,6 @@
 salesforce.ProductRelatedComponent V6BundleAuto_Switches_KITL5IB000001 {
   ParentProductId = salesforce.Product2.instance.V6BundleAuto
   ChildProductId = salesforce.Product2.instance.KITL5IB000001
-  ParentProductRole = "Bundle"
-  ChildProductRole = "BundleComponent"
   ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6BundleAuto_Switches
   ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
   Quantity = 1

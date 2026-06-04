@@ -2,12 +2,9 @@ salesforce.PricebookEntry PBE_K2SWTBUPRNAM {
   Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
   Product2Id = salesforce.Product2.instance.K2SWTBUPRNAM
   ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
-  ProductCode = "K2SWTBUPRNAM"
   UnitPrice = 0
   IsActive = true
   IsDerived = false
   UseStandardPrice = false
-  Name = "Perpetual software license per TiB usable"
-  IsArchived = false
   _alias = "Standard Price Book Perpetual software license"
 }

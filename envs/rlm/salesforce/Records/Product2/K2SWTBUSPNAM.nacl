@@ -2,10 +2,8 @@ salesforce.Product2 K2SWTBUSPNAM {
   Name = "Pre-paid software subscription per TiB usable"
   ProductCode = "K2SWTBUSPNAM"
   Family = "S&M"
-  SpecificationType = "Commercial"
   IsActive = true
   ConfigureDuringSale = "NotAllowed"
   IsSoldOnlyWithOtherProds = false
-  IsArchived = false
   _alias = "K2SWTBUSPNAM Pre-paid software subscription per TiB usable (migrated from CPQ)"
 }

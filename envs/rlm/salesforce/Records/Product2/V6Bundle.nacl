@@ -2,10 +2,8 @@ salesforce.Product2 V6Bundle {
   Name = "V6 Bundle"
   ProductCode = "V6Bundle"
   Type = "Bundle"
-  SpecificationType = "Commercial"
   IsActive = true
   ConfigureDuringSale = "Allowed"
   IsSoldOnlyWithOtherProds = false
-  IsArchived = false
   _alias = "V6Bundle V6 Bundle (migrated from CPQ)"
 }

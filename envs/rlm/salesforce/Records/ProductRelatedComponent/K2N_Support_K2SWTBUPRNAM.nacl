@@ -1,8 +1,6 @@
 salesforce.ProductRelatedComponent K2N_Support_K2SWTBUPRNAM {
   ParentProductId = salesforce.Product2.instance.K2N_Bundle
   ChildProductId = salesforce.Product2.instance.K2SWTBUPRNAM
-  ParentProductRole = "Bundle"
-  ChildProductRole = "BundleComponent"
   ProductComponentGroupId = salesforce.ProductComponentGroup.instance.K2N_Support
   ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
   Quantity = 1

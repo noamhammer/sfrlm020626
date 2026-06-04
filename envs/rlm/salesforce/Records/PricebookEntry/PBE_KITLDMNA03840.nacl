@@ -2,12 +2,9 @@ salesforce.PricebookEntry PBE_KITLDMNA03840 {
   Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
   Product2Id = salesforce.Product2.instance.KITLDMNA03840
   ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
-  ProductCode = "KITLDMNA03840"
   UnitPrice = 0
   IsActive = true
   IsDerived = false
   UseStandardPrice = false
-  Name = "Type D M-node with 3840GB (A) NVMe Drives"
-  IsArchived = false
   _alias = "Standard Price Book Type D M-node"
 }

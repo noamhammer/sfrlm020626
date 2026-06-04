@@ -5,6 +5,5 @@ salesforce.Product2 KITL8CNF16001 {
   IsActive = true
   ConfigureDuringSale = "NotAllowed"
   IsSoldOnlyWithOtherProds = false
-  IsArchived = false
   _alias = "KITL8CNF16001 NVMe C-node (migrated from CPQ)"
 }

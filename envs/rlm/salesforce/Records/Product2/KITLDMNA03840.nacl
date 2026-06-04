@@ -5,6 +5,5 @@ salesforce.Product2 KITLDMNA03840 {
   IsActive = true
   ConfigureDuringSale = "NotAllowed"
   IsSoldOnlyWithOtherProds = false
-  IsArchived = false
   _alias = "KITLDMNA03840 Type D M-node (migrated from CPQ)"
 }

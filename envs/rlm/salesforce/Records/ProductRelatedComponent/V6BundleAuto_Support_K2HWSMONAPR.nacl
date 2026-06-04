@@ -1,8 +1,6 @@
 salesforce.ProductRelatedComponent V6BundleAuto_Support_K2HWSMONAPR {
   ParentProductId = salesforce.Product2.instance.V6BundleAuto
   ChildProductId = salesforce.Product2.instance.K2HWSMONAPR
-  ParentProductRole = "Bundle"
-  ChildProductRole = "BundleComponent"
   ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6BundleAuto_Support
   ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
   Quantity = 1

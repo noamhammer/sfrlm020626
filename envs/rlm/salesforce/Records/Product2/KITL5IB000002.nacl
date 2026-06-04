@@ -2,10 +2,8 @@ salesforce.Product2 KITL5IB000002 {
   Name = "Pair of IB Switches 18P"
   ProductCode = "KITL5IB000002"
   Family = "FG-V5"
-  SpecificationType = "Commercial"
   IsActive = true
   ConfigureDuringSale = "NotAllowed"
   IsSoldOnlyWithOtherProds = true
-  IsArchived = false
   _alias = "KITL5IB000002 Pair of IB Switches 18P (migrated from CPQ)"
 }
