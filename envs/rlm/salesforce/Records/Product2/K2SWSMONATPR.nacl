@@ -1,0 +1,9 @@
+salesforce.Product2 K2SWSMONATPR {
+  Name = "Premium 24x7x4 SW support&maint per system per month"
+  ProductCode = "K2SWSMONATPR"
+  Family = "S&M"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "K2SWSMONATPR Premium SW support&maint (migrated from CPQ)"
+}

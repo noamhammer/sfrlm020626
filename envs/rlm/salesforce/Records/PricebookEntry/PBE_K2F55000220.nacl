@@ -1,0 +1,10 @@
+salesforce.PricebookEntry PBE_K2F55000220 {
+  Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  Product2Id = salesforce.Product2.instance.K2F55000220
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
+  UnitPrice = 1000
+  IsActive = true
+  IsDerived = false
+  UseStandardPrice = false
+  _alias = "Standard Price Book 2 K-Blocks K2  & Exp. Shelf of 1920GB"
+}

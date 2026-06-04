@@ -1,0 +1,9 @@
+salesforce.Product2 KITLBSHG07680 {
+  Name = "Type B JBOD with 7680GB (G) Enclosure shelf"
+  ProductCode = "KITLBSHG07680"
+  Family = "FG-V6"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITLBSHG07680 Type B JBOD with 7680GB (G) Enclosure shelf (migrated from CPQ)"
+}

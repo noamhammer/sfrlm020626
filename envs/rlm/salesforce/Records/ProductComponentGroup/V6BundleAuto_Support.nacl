@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup V6BundleAuto_Support {
+  Code = "V6BundleAuto_Support"
+  Name = "Support"
+  ParentProductId = salesforce.Product2.instance.V6BundleAuto
+  Sequence = 30
+  _alias = "Support"
+}

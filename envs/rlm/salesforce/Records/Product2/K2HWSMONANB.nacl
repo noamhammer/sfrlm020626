@@ -1,0 +1,9 @@
+salesforce.Product2 K2HWSMONANB {
+  Name = "Onsite NBD HW support&maint per month"
+  ProductCode = "K2HWSMONANB"
+  Family = "S&M"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "K2HWSMONANB Onsite NBD HW support&maint (migrated from CPQ)"
+}

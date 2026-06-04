@@ -1,0 +1,9 @@
+salesforce.Product2 KITL5KN000001 {
+  Name = "Pair of V5 K-nodes"
+  ProductCode = "KITL5KN000001"
+  Family = "FG-V5"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITL5KN000001 Pair of V5 K-nodes (migrated from CPQ)"
+}

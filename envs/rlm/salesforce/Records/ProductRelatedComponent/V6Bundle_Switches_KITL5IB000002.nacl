@@ -1,0 +1,14 @@
+salesforce.ProductRelatedComponent V6Bundle_Switches_KITL5IB000002 {
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  ChildProductId = salesforce.Product2.instance.KITL5IB000002
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6Bundle_Switches
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 645
+  _alias = "V6 Bundle Switches Pair of IB Switches 18P"
+}

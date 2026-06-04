@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup V6BundleAuto_Switches {
+  Code = "V6BundleAuto_Switches"
+  Name = "Switches"
+  ParentProductId = salesforce.Product2.instance.V6BundleAuto
+  Sequence = 60
+  _alias = "Switches"
+}

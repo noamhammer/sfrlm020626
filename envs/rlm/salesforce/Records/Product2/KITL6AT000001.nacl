@@ -1,0 +1,9 @@
+salesforce.Product2 KITL6AT000001 {
+  Name = "V6 ISCSI 25GE SFP+ SR Optical module KIT"
+  ProductCode = "KITL6AT000001"
+  Family = "K2-V6"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITL6AT000001 V6 ISCSI 25GE SFP+ SR Optical module KIT (migrated from CPQ)"
+}

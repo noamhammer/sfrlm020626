@@ -1,0 +1,9 @@
+salesforce.Product2 KITLBSHA00480 {
+  Name = "Type B JBOD with 480GB (A) Enclosure shelf"
+  ProductCode = "KITLBSHA00480"
+  Family = "K2-V6"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITLBSHA00480 Type B JBOD with 480GB (A) Enclosure shelf (migrated from CPQ)"
+}

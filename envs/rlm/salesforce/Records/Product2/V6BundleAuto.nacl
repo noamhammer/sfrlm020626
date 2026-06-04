@@ -1,0 +1,9 @@
+salesforce.Product2 V6BundleAuto {
+  Name = "V6 Bundle Auto"
+  ProductCode = "V6BundleAuto"
+  Type = "Bundle"
+  IsActive = true
+  ConfigureDuringSale = "Allowed"
+  IsSoldOnlyWithOtherProds = false
+  _alias = "V6BundleAuto V6 Bundle Auto (migrated from CPQ)"
+}

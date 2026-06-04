@@ -1,0 +1,10 @@
+salesforce.PricebookEntry PBE_KITL8CNF16001 {
+  Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  Product2Id = salesforce.Product2.instance.KITL8CNF16001
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm5EAC
+  UnitPrice = 0
+  IsActive = true
+  IsDerived = false
+  UseStandardPrice = false
+  _alias = "Standard Price Book NVMe C-node"
+}

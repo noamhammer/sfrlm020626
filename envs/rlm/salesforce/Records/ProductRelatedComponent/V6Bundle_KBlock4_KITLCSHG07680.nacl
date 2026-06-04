@@ -1,0 +1,14 @@
+salesforce.ProductRelatedComponent V6Bundle_KBlock4_KITLCSHG07680 {
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  ChildProductId = salesforce.Product2.instance.KITLCSHG07680
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6Bundle_KBlock4
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 555
+  _alias = "V6 Bundle K-Block 4 Type C JBOD with 7680GB (G) Enclosure shelf"
+}

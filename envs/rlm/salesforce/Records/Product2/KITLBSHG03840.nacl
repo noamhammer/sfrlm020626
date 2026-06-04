@@ -1,0 +1,8 @@
+salesforce.Product2 KITLBSHG03840 {
+  Name = "Type B JBOD with 3840GB (G) Enclosure shelf"
+  ProductCode = "KITLBSHG03840"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITLBSHG03840 Type B JBOD with 3840GB (G) Enclosure shelf (migrated from CPQ)"
+}

@@ -1,0 +1,8 @@
+salesforce.Product2 KITLASHJ01920 {
+  Name = "Type A JBOD with 19200GB (J) Enclosure shelf"
+  ProductCode = "KITLASHJ01920"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITLASHJ01920 Type A JBOD with 19200GB (J) Enclosure shelf (migrated from CPQ)"
+}

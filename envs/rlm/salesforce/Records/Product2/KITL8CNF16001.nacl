@@ -1,0 +1,9 @@
+salesforce.Product2 KITL8CNF16001 {
+  Name = "NVMe C-node – D"
+  ProductCode = "KITL8CNF16001"
+  Family = "FG-.N"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = false
+  _alias = "KITL8CNF16001 NVMe C-node (migrated from CPQ)"
+}

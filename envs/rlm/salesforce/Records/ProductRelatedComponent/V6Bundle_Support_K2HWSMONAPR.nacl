@@ -1,0 +1,14 @@
+salesforce.ProductRelatedComponent V6Bundle_Support_K2HWSMONAPR {
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  ChildProductId = salesforce.Product2.instance.K2HWSMONAPR
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6Bundle_Support
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 570
+  _alias = "V6 Bundle Support Premium 24x7x4 HW support&maint per month"
+}

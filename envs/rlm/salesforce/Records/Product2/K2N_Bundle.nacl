@@ -1,0 +1,9 @@
+salesforce.Product2 K2N_Bundle {
+  Name = "K2N Bundle"
+  ProductCode = "K2NBundle"
+  Type = "Bundle"
+  IsActive = true
+  ConfigureDuringSale = "Allowed"
+  IsSoldOnlyWithOtherProds = false
+  _alias = "K2NBundle K2N Bundle (migrated from CPQ)"
+}

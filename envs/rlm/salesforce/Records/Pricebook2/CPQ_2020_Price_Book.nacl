@@ -1,0 +1,5 @@
+salesforce.Pricebook2 CPQ_2020_Price_Book {
+  IsActive = true
+  Name = "CPQ 2020 Price Book"
+  _alias = "CPQ 2020 Price Book"
+}

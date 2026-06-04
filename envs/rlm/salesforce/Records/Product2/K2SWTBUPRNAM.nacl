@@ -1,0 +1,8 @@
+salesforce.Product2 K2SWTBUPRNAM {
+  Name = "Perpetual software license per TiB usable"
+  ProductCode = "K2SWTBUPRNAM"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "K2SWTBUPRNAM Perpetual software license (migrated from CPQ)"
+}

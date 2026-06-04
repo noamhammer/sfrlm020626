@@ -1,0 +1,9 @@
+salesforce.Product2 KITL5IB000001 {
+  Name = "Pair of IB Switches 12P"
+  ProductCode = "KITL5IB000001"
+  Family = "FG-V5+V6"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITL5IB000001 Pair of IB Switches 12P (migrated from CPQ)"
+}

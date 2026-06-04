@@ -1,0 +1,14 @@
+salesforce.ProductRelatedComponent V6BundleAuto_HWComponents_KITLCSHG01920 {
+  ParentProductId = salesforce.Product2.instance.V6BundleAuto
+  ChildProductId = salesforce.Product2.instance.KITLCSHG01920
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6BundleAuto_HWComponents
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 155
+  _alias = "V6 Bundle Auto HW Components Type C JBOD with 1920GB (G) Enclosure shelf"
+}

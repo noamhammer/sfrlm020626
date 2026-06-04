@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup V6BundleAuto_Installation {
+  Code = "V6BundleAuto_Installation"
+  Name = "Installation"
+  ParentProductId = salesforce.Product2.instance.V6BundleAuto
+  Sequence = 20
+  _alias = "Installation"
+}

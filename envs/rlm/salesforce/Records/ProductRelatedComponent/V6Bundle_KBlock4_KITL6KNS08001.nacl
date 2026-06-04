@@ -1,0 +1,14 @@
+salesforce.ProductRelatedComponent V6Bundle_KBlock4_KITL6KNS08001 {
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  ChildProductId = salesforce.Product2.instance.KITL6KNS08001
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6Bundle_KBlock4
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 510
+  _alias = "V6 Bundle K-Block 4 Pair of V6 K-nodes 256GB - S (K6300)"
+}

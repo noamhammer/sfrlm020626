@@ -1,0 +1,9 @@
+salesforce.Product2 KITL5AU000001 {
+  Name = "Scale up Accessories Kit for V5 systems"
+  ProductCode = "KITL5AU000001"
+  Family = "FG-V5"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITL5AU000001 Scale up Accessories Kit for V5 systems (migrated from CPQ)"
+}

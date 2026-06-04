@@ -1,0 +1,9 @@
+salesforce.Product2 KITL6AU000004 {
+  Name = "Scale up Accessories - Type B to Type B - 3m"
+  ProductCode = "KITL6AU000004"
+  Family = "FG-V6"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  _alias = "KITL6AU000004 Scale up Accessories - Type B to Type B - 3m (migrated from CPQ)"
+}

@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup V6Bundle_Connectivity {
+  Code = "V6Bundle_Connectivity"
+  Name = "Connectivity"
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  Sequence = 50
+  _alias = "Connectivity"
+}
