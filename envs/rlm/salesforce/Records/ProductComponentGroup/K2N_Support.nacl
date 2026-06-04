@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup K2N_Support {
+  Code = "K2N_SUPP"
+  Name = "Support"
+  ParentProductId = salesforce.Product2.instance.K2N_Bundle
+  Sequence = 50
+  _alias = "Support"
+}

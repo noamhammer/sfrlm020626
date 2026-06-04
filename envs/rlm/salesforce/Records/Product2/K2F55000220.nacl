@@ -1,0 +1,11 @@
+salesforce.Product2 K2F55000220 {
+  Name = "2 K-Blocks K2  & Exp. Shelf of 1920GB"
+  ProductCode = "K2F55000220"
+  Family = "K2-V5"
+  SpecificationType = "Commercial"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = false
+  IsArchived = false
+  _alias = "K2F55000220 2 K-Blocks K2  & Exp. Shelf of 1920GB (migrated from CPQ)"
+}

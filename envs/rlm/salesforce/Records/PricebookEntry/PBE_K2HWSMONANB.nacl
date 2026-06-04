@@ -1,0 +1,13 @@
+salesforce.PricebookEntry PBE_K2HWSMONANB {
+  Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  Product2Id = salesforce.Product2.instance.K2HWSMONANB
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
+  ProductCode = "K2HWSMONANB"
+  UnitPrice = 0
+  IsActive = true
+  IsDerived = false
+  UseStandardPrice = false
+  Name = "Onsite NBD HW support&maint per month"
+  IsArchived = false
+  _alias = "Standard Price Book Onsite NBD HW support&maint"
+}

@@ -1,0 +1,11 @@
+salesforce.Product2 K2HWSMONAPRDR {
+  Name = "Premium 24x7x4 HW support&maint per month with disk retention"
+  ProductCode = "K2HWSMONAPRDR"
+  Family = "S&M"
+  SpecificationType = "Commercial"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  IsArchived = false
+  _alias = "K2HWSMONAPRDR Premium HW support&maint w/ disk retention (migrated from CPQ)"
+}

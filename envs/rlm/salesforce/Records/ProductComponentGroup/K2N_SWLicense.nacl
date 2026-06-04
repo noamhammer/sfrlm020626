@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup K2N_SWLicense {
+  Code = "K2N_SWLIC"
+  Name = "SW License"
+  ParentProductId = salesforce.Product2.instance.K2N_Bundle
+  Sequence = 40
+  _alias = "SW License"
+}

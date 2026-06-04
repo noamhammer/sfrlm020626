@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup V6BundleAuto_SWLicense {
+  Code = "V6BundleAuto_SWLicense"
+  Name = "SW License"
+  ParentProductId = salesforce.Product2.instance.V6BundleAuto
+  Sequence = 40
+  _alias = "SW License"
+}

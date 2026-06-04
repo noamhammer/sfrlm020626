@@ -1,0 +1,16 @@
+salesforce.ProductRelatedComponent V6BundleAuto_Connectivity_KITL6AU000004 {
+  ParentProductId = salesforce.Product2.instance.V6BundleAuto
+  ChildProductId = salesforce.Product2.instance.KITL6AU000004
+  ParentProductRole = "Bundle"
+  ChildProductRole = "BundleComponent"
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6BundleAuto_Connectivity
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 615
+  _alias = "V6 Bundle Auto Connectivity Scale up Accessories - Type B to Type B - 3m"
+}

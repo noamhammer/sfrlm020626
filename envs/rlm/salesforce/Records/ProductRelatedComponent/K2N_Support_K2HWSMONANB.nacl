@@ -1,0 +1,16 @@
+salesforce.ProductRelatedComponent K2N_Support_K2HWSMONANB {
+  ParentProductId = salesforce.Product2.instance.K2N_Bundle
+  ChildProductId = salesforce.Product2.instance.K2HWSMONANB
+  ParentProductRole = "Bundle"
+  ChildProductRole = "BundleComponent"
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.K2N_Support
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 11
+  _alias = "K2N Bundle Support Onsite NBD HW support&maint"
+}

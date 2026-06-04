@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup K2N_Installation {
+  Code = "K2N_INST"
+  Name = "Installation"
+  ParentProductId = salesforce.Product2.instance.K2N_Bundle
+  Sequence = 20
+  _alias = "Installation"
+}

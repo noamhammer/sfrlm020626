@@ -1,0 +1,7 @@
+salesforce.Pricebook2 CPQ_2020_Price_Book {
+  IsActive = true
+  IsStandard = false
+  Name = "CPQ 2020 Price Book"
+  IsArchived = false
+  _alias = "CPQ 2020 Price Book"
+}

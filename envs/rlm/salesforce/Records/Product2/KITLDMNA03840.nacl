@@ -1,0 +1,10 @@
+salesforce.Product2 KITLDMNA03840 {
+  Name = "Type D M-node with 3840GB (A) NVMe Drives"
+  ProductCode = "KITLDMNA03840"
+  Family = "FG-.N"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = false
+  IsArchived = false
+  _alias = "KITLDMNA03840 Type D M-node (migrated from CPQ)"
+}

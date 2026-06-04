@@ -1,0 +1,16 @@
+salesforce.ProductRelatedComponent V6Bundle_KBlock1_KITLBSHJ03840 {
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  ChildProductId = salesforce.Product2.instance.KITLBSHJ03840
+  ParentProductRole = "Bundle"
+  ChildProductRole = "BundleComponent"
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6Bundle_KBlock1
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 20
+  _alias = "V6 Bundle K-Block 1 Type B JBOD with 3840GB (J) Enclosure shelf"
+}

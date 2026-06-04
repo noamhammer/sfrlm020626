@@ -1,0 +1,13 @@
+salesforce.PricebookEntry PBE_K2NBundle {
+  Pricebook2Id = salesforce.Pricebook2.instance.01sbm00000GBipJAAT
+  Product2Id = salesforce.Product2.instance.K2N_Bundle
+  ProductSellingModelId = salesforce.ProductSellingModel.instance.0jPbm000000Gsm6EAC
+  ProductCode = "K2NBundle"
+  UnitPrice = 1000
+  IsActive = true
+  IsDerived = false
+  UseStandardPrice = false
+  Name = "K2N Bundle"
+  IsArchived = false
+  _alias = "Standard Price Book K2N Bundle"
+}

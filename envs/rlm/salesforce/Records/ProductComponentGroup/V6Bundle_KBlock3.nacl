@@ -1,0 +1,7 @@
+salesforce.ProductComponentGroup V6Bundle_KBlock3 {
+  Code = "V6Bundle_KBlock3"
+  Name = "K-Block 3"
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  Sequence = 14
+  _alias = "K-Block 3"
+}

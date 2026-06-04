@@ -1,0 +1,11 @@
+salesforce.Product2 KITL6KNS16001 {
+  Name = "Pair of V6 K-nodes 512GB - S (K6500)"
+  ProductCode = "KITL6KNS16001"
+  Family = "FG-V6"
+  SpecificationType = "Commercial"
+  IsActive = true
+  ConfigureDuringSale = "NotAllowed"
+  IsSoldOnlyWithOtherProds = true
+  IsArchived = false
+  _alias = "KITL6KNS16001 Pair of V6 K-nodes 512GB - S (K6500) (migrated from CPQ)"
+}

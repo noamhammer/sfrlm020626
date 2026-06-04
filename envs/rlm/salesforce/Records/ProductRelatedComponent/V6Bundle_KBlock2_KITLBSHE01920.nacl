@@ -1,0 +1,16 @@
+salesforce.ProductRelatedComponent V6Bundle_KBlock2_KITLBSHE01920 {
+  ParentProductId = salesforce.Product2.instance.V6Bundle
+  ChildProductId = salesforce.Product2.instance.KITLBSHE01920
+  ParentProductRole = "Bundle"
+  ChildProductRole = "BundleComponent"
+  ProductComponentGroupId = salesforce.ProductComponentGroup.instance.V6Bundle_KBlock2
+  ProductRelationshipTypeId = salesforce.ProductRelationshipType.instance.0yobm000000PW9ZAAW
+  Quantity = 1
+  IsComponentRequired = false
+  IsDefaultComponent = false
+  IsQuantityEditable = true
+  DoesBundlePriceIncludeChild = false
+  QuantityScaleMethod = "Proportional"
+  Sequence = 200
+  _alias = "V6 Bundle K-Block 2 Type B JBOD with 1920GB (E) Enclosure shelf"
+}
